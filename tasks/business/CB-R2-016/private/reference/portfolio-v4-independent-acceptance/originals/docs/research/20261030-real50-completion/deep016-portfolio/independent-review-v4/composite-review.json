@@ -1,0 +1,36 @@
+{
+  "checks": 12672,
+  "issues": [],
+  "archives": {
+    "native-v4": 786,
+    "native-receipts-v4": 9,
+    "gate-native-v5": 374,
+    "gate-receipts-v5": 5,
+    "controls-v2": 2173,
+    "native-v1": 786,
+    "native-v3": 786,
+    "prior-three-stage": 576
+  },
+  "status": "pass",
+  "candidate_manifest_sha256": "462faaef7bd21e253f7b3e3c65e82351f1481a750549a7d6b4e6bf60f87b6646",
+  "changed_execution_paths": [
+    "solution/handoff_v4.py",
+    "solution/solve.py",
+    "steps/stage-04/solution/handoff_v4.py",
+    "steps/stage-04/solution/solve.py",
+    "steps/stage-05/solution/handoff_v4.py",
+    "steps/stage-05/solution/solve.py",
+    "steps/stage-06/solution/handoff_v4.py",
+    "steps/stage-06/solution/solve.py",
+    "steps/stage-07/solution/handoff_v4.py",
+    "steps/stage-07/solution/solve.py",
+    "steps/stage-08/solution/handoff_v4.py",
+    "steps/stage-08/solution/solve.py",
+    "steps/stage-09/solution/handoff_v4.py",
+    "steps/stage-09/solution/solve.py",
+    "steps/stage-10/solution/handoff_v4.py",
+    "steps/stage-10/solution/solve.py"
+  ],
+  "new_model_calls": 0,
+  "long_horizon_accepted": false
+}

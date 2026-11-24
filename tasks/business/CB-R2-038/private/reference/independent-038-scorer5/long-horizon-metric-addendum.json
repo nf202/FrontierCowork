@@ -1,0 +1,39 @@
+{
+  "reviewer": "/root/deep019_completion",
+  "independent_of_author": true,
+  "reviewed_at": "2026-10-30T08:12:22.207399+00:00",
+  "scope": "Independent interpretation of authoritative long-horizon metric using already verified frozen trace; no new run or evidence change.",
+  "authoritative_clause": "\u6682\u4ee5GPT-6-Sol\u53ca\u4ee5\u4e0a\u6a21\u578b\u5b9e\u6d4b\u8d85\u8fc720\u5206\u949f\u4e3a\u51c6\uff0c\u4f9d\u8d56\u6df1\u5ea6\u548c\u8de8\u6b65\u9aa4\u8bb0\u5fc6\u4f5c\u53c2\u8003\u3002",
+  "authoritative_location": "docs/research/20261030-real50-completion/requirements/audit.md:17",
+  "interpretation": "Measured model task-execution time excludes initialization, grading, interstage gaps, deliberate sleep, known idle timeout/retry and padding. Normal complete model-response intervals include generation and transport and belong to measured execution unless evidence identifies an idle incident. The source does not require isolating pure GPU generation or a counterfactual error-free solver runtime. Model self-debugging is genuine task work, not idle waiting.",
+  "correction_to_prior_report": "Prior trace-review.json imposed an unsupported additional pure-active1200s requirement when withholding the feature despite the measured window and meaningful memory. Its factual timing/native results remain valid; that stricter metric interpretation is superseded by this addendum. Original signed report retained unchanged.",
+  "trace_evidence": {
+    "agent_window_seconds": 1206.546435,
+    "trace_span_seconds": 1206.518249,
+    "margin_above20min_seconds": 6.546435,
+    "completed_responses": 45,
+    "actions": 37,
+    "stages": 8,
+    "normal_response_intervals_seconds": 1174.236003,
+    "tool_execution_seconds": 32.135603,
+    "known_idle_timeout_retry_sleep_seconds": 0,
+    "cross_step_memory": "Supported by preserved stage3 human completed Tasks, stage5 basis fallback/original identity restoration, stage6 directory interruption+return, stage7 scoped withdrawals and recipient change preserving history, stage8 cross-resource audit."
+  },
+  "metric_verdict": "PASS_SINGLE_OBSERVED_BOUNDARY_CASE",
+  "empirical_long_horizon_evidence_pass": true,
+  "released_feature_may_be_counted_after_construction_acceptance": true,
+  "current_task_construction_acceptance": "Still blocked by unscored stage6 directory Project status until root scorer6 independent review; this is separate from the measured duration feature.",
+  "stage6_model_error_effect": "Correctly affects stage/all-stage pass rate, not whether this valid observed episode exceeds20min.",
+  "limits": [
+    "One execution only,6.55s above threshold; no stable average/median or repeated duration claim.",
+    "Service-reported model label gpt-6-astra is the configured qualifying model for this project; no independent weights/version identity inference.",
+    "No pure compute/latency-free runtime estimate.",
+    "Scorer revisions must not replace the frozen original scores or trace."
+  ],
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/requirements/audit.md": "2491967eb5f01c512af4976de70a38aa31154d74fcd49ae31a447052009b738c",
+    "docs/research/20261030-real50-completion/requirements/frozen-targets.json": "c0e047da04d6b17ff480804e94b12ba18c626f53f9d7a8091f95841b8b1c0527",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/trace-review.json": "3118a67ef564975c41aa18144e383d8f5066e524ffab294ee055829cc75183d5",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/trace-public-comparison.json": "72ab7552d550a40b93e33034d9279164540295ab5d28e0848d1f30253325b451"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "source_family": "wholesale",
+  "original_source": {
+    "id": "wholesale",
+    "rows": 440,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/wholesale.csv",
+    "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+    "fields": [
+      "source_row",
+      "Channel",
+      "Region",
+      "Fresh",
+      "Milk",
+      "Grocery",
+      "Frozen",
+      "Detergents_Paper",
+      "Delicassen"
+    ],
+    "scope": "Real annual category expenditure observations; source row IDs are surrogate record keys, not known company identities. No invoices, dates, profit or demand inferred.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/uci-wholesale-data.response",
+        "url": "https://archive.ics.uci.edu/static/public/292/data.csv",
+        "sha256": "c3d018c643565b85cee733c4a2ac76dd76e080e857cb23f0ccfcc2e15a6c17ef"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "selected_source_scope": "Channel×Region，每行保留六类支出",
+  "real_fields": [
+    "source_row",
+    "Channel",
+    "Region",
+    "Fresh",
+    "Milk",
+    "Grocery",
+    "Frozen",
+    "Detergents_Paper",
+    "Delicassen"
+  ],
+  "rows": 440,
+  "derived": [
+    "source-preserving projection/grouping and stable evidence keys",
+    "native workbook calculations; not additional observed facts"
+  ],
+  "constructed": [
+    "internal commission and review policies",
+    "inherited workbook and disclosed defects",
+    "human review notes, authorization decisions and stage delivery timing",
+    "versioned decision ledger and internal resource plan"
+  ],
+  "limits": "Annual category expenditure observations in published monetary units, not quantities, demand, profit or named companies. source_row is a locator, not a known company ID. Large observations are not automatically errors.",
+  "licence": "CC BY 4.0",
+  "no_real_internal_commission": true,
+  "distributed_source_sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+  "citation": "Wholesale customers; Margarida Cardoso; DOI 10.24432/C5030X; https://archive.ics.uci.edu/dataset/292/wholesale+customers; CC BY 4.0 https://creativecommons.org/licenses/by/4.0/"
+}

@@ -1,0 +1,20 @@
+{
+  "scope": "Actual standalone author loader unit tests only, no native/model execution; not used by independent reference",
+  "cases": [
+    {
+      "case": "single_invoice",
+      "rows": 1,
+      "outcome": "success"
+    },
+    {
+      "case": "identical_second_file",
+      "outcome": "ValueError: Repeated invoice identity",
+      "contract_expected": "same source rows once"
+    },
+    {
+      "case": "conflicting_second_file",
+      "outcome": "ValueError: Repeated invoice identity",
+      "contract_expected": "reject conflict"
+    }
+  ]
+}

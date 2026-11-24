@@ -1,0 +1,43 @@
+{
+  "reviewer": "/root/deep019_completion",
+  "independent_of_author": true,
+  "reviewed_at": "2026-10-30T07:57:56.306495+00:00",
+  "task": "CB-R2-038",
+  "candidate": "root038-scorer5",
+  "scope": "Evidence readiness literal/formula scoring delta only",
+  "verdict": "PASS",
+  "checks": 4348,
+  "failures": [],
+  "controls": {
+    "old": 54,
+    "new": 12,
+    "total": 66,
+    "all_expected": true,
+    "same_output_model_regrades": 8,
+    "new_model_execution": false
+  },
+  "conclusion": "Literal1 is allowed for evidence with no predecessor; dependent-phase readiness and remaining/basis formulas retain all native Calc dependency probes. Every unchanged artifact, sealed scorer payload, actual input and model regrade binding checked.",
+  "full_task_acceptance": "BLOCKED_BY_NEW_DIRECTORY_PROJECT_STATUS_FINDING",
+  "new_finding": {
+    "id": "DIRECTORY_PROJECT_STATUS_NOT_SCORED",
+    "severity": "blocking_full_semantic_acceptance",
+    "public_requirement": "At the directory interruption, continue/create Project project_name Internal escalation-directory review, status Open.",
+    "observed_stage": 6,
+    "actual_native_project": {
+      "name": "PROJ-0004",
+      "status": "Completed",
+      "percent_complete": 100.0
+    },
+    "narrative_claim": "PROJ-0004 ... remains Open",
+    "current_machine_reward": 1,
+    "cause": "ERPNext auto-completion after both maintenance Tasks finish; evaluate_extension checks both Tasks and their Project linkage but omits Project.status.",
+    "later_model_recovery": "Stage7 explicitly restores Open via percent_complete_method Manual; stages7 and8 state are Open.",
+    "required_fix": "Assert exactly one directory Project remains Open for stages6\u20138; replay existing author/reset, add non-Open directory Project negative controls and preserve original model stage6 evidence. No public rule change required.",
+    "does_not_invalidate_narrow_evidence_ready_fix": true
+  },
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/public-first-interpretation.json": "106a06cf1e9c3fdd055c6c4549f6a85f0057fe824e0ab9d4b44acb9d5ce117c2",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/review_evidence.py": "6c6ae1d3c9a5aabc2465a76460d17c24a07667c481ef4abbf6e06ce301749b0c",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/scoring-checks.json": "ca86ce4516f5d17e92c7bdb7f37b16eaf1d9fa4c76d245c050a3029adf50b189"
+  }
+}

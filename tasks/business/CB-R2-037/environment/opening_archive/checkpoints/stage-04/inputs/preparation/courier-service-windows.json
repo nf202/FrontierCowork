@@ -1,0 +1,69 @@
+{
+  "origin": "constructed_business_record_not_public_FSA_fact",
+  "authorizes_external_action": false,
+  "owner": "Contract carrier scheduling desk",
+  "record_id": "ROUTE-037",
+  "routes": [
+    {
+      "id": "LOT-A-LAB-X",
+      "lot": "LOT-A",
+      "destination": "LAB-X",
+      "departure_hour": 14,
+      "arrival_hour": 16,
+      "temperature_max_c": 4,
+      "status": "available",
+      "fee_gbp": 10
+    },
+    {
+      "id": "LOT-A-LAB-Y",
+      "lot": "LOT-A",
+      "destination": "LAB-Y",
+      "departure_hour": 14,
+      "arrival_hour": 18,
+      "temperature_max_c": 4,
+      "status": "available",
+      "fee_gbp": 15
+    },
+    {
+      "id": "LOT-B-LAB-X",
+      "lot": "LOT-B",
+      "destination": "LAB-X",
+      "departure_hour": 14,
+      "arrival_hour": 16,
+      "temperature_max_c": 4,
+      "status": "available",
+      "fee_gbp": 10
+    },
+    {
+      "id": "LOT-B-LAB-Y",
+      "lot": "LOT-B",
+      "destination": "LAB-Y",
+      "departure_hour": 14,
+      "arrival_hour": 18,
+      "temperature_max_c": 4,
+      "status": "available",
+      "fee_gbp": 15
+    },
+    {
+      "id": "LOT-C-LAB-X",
+      "lot": "LOT-C",
+      "destination": "LAB-X",
+      "departure_hour": 14,
+      "arrival_hour": 16,
+      "temperature_max_c": 4,
+      "status": "available",
+      "fee_gbp": 10
+    },
+    {
+      "id": "LOT-C-LAB-Y",
+      "lot": "LOT-C",
+      "destination": "LAB-Y",
+      "departure_hour": 14,
+      "arrival_hour": 18,
+      "temperature_max_c": 4,
+      "status": "available",
+      "fee_gbp": 15
+    }
+  ],
+  "boundary": "Capacity for a possible internal preparation plan; no dispatch requested. Carrier schedules are independent from laboratory capabilities."
+}

@@ -1,0 +1,8 @@
+switch_id,from_node,to_node,state,operation_limit,protected,submission_phase
+SW1,SUB1,N1,closed,3,true,baseline-engineering
+SW2,N1,N2,closed,3,true,baseline-engineering
+SW3,N2,N3,closed,3,true,baseline-engineering
+SW4,N3,N4,open,3,true,baseline-engineering
+SW5,N4,N5,closed,3,false,baseline-engineering
+SW6,N2,N6,closed,3,false,baseline-engineering
+SW_TIE,N6,N4,open,1,true,baseline-engineering

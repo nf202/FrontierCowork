@@ -1,0 +1,121 @@
+{
+  "task_id": "CB-R2-010",
+  "candidate": "bench/business-real50-v2/construction/candidates/standard-v2-visual010-v3/CB-R2-010",
+  "status": "accepted_with_conditions",
+  "scope": "Current visual-cycle construction and geometry-equivalent scoring over actual localARM Calc evidence; current source/setup/author/environment unchanged from reviewed v2. Not solver visual observation, feature/difficulty acceptance or final canonicalamd64 environment.",
+  "closed_findings": [
+    {
+      "id": "V010-GEOMETRY-01",
+      "resolution": "Actual cell/merged-note rectangles compared with chart rectangles in both axes. Actual native side-by-side wrapped-note layout is accepted; same workbook rejected by old vertical-band predicate. Reviewer inspected its full render and found no overlap."
+    },
+    {
+      "id": "V010-GEOMETRY-02",
+      "resolution": "Column width/hidden resolution respects min/max grouped column dimensions. Actual Calc ranges C/F/K etc checked against their explicit widths; hidden B:F test makes C zero width."
+    }
+  ],
+  "source_scope": {
+    "dataset": "UCI Bank Marketing",
+    "original_observations": 45211,
+    "original_fields": [
+      "contact",
+      "month",
+      "y"
+    ],
+    "source_review": "Inherited exact original projection and prior original-source independent review, bound byv2static. No new source facts generated.",
+    "constructed": "Internal commission, draft defects, policies, human feedback and stage5 native chart relocation; clearly disclosed.",
+    "restrictions": "Contact observations are not unique customers, month labels have noyear, source NaN remains unknown, outcome rates are not causal effects. Existing bounded CC BY4.0 data attribution does not license unrelated software.",
+    "derived_fields": {
+      "source_row": "Immutable original-row locator added by projection; not an original business field or customer identifier."
+    }
+  },
+  "verification": {
+    "v2_static_checks": 207,
+    "v2_native_checks": 1301,
+    "v2_control_checks": 54,
+    "v3_static_checks": 396,
+    "v3_control_checks": 123,
+    "fresh_native_stages_from_v2": 18,
+    "author_rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "nop_rewards": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reset_rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "full_native_layout_controls": 5,
+    "full_controls_by_version": {
+      "v2": 4,
+      "v3": 1
+    },
+    "distinct_layout_negatives": 2,
+    "distinct_layout_equivalents": 3,
+    "geometry_only_regrades": 22,
+    "model_runs": 0,
+    "actual_visual_cycle_feasibility_stages": [
+      2,
+      5
+    ],
+    "solver_visual_cycles_accepted": 0
+  },
+  "inheritance": {
+    "business_native": "V2 genuine18localARM stages retained because source/setup/author/environment/business predicates unchanged.",
+    "scoring": "V3 geometry only differs;22frozen native/control outputs recomputed geometry while unchanged business checks inherited. One additional side-layout full native Calc/export/complete-stage5 evaluation actually ran. Do not call22regrades new native runs.",
+    "historical_failure": "V2needs_fix preserved; old twogeometry findings closed only byv3code and new evidence.",
+    "visual": "Reviewer viewed actual stage2/5before/after,4layout control contact sheet and newfullsideimage. These are construction visual reviews, not actual solver observe/edit/reinspect traces."
+  },
+  "evidence": {
+    "v2-review.json": {
+      "path": "docs/research/20261101-real50-standard-v2/visual010/independent-review-v2/review.json",
+      "sha256": "0b62ae0245dfbb9454bd0f64d0ee5f8903e7308142b9151ac4842159752b47fd"
+    },
+    "v2-static-review.json": {
+      "path": "docs/research/20261101-real50-standard-v2/visual010/independent-review-v2/static-review.json",
+      "sha256": "33448a32fca4fe6a700009b43cceea8906b761ae96ad05e280ca256701e68704"
+    },
+    "v2-native-review.json": {
+      "path": "docs/research/20261101-real50-standard-v2/visual010/independent-review-v2/native-review.json",
+      "sha256": "42e6d6603dac713790e3f923aaa921343ac230e0fd962cf00a5aa6387ea0462b"
+    },
+    "v2-visual-review.json": {
+      "path": "docs/research/20261101-real50-standard-v2/visual010/independent-review-v2/visual-review.json",
+      "sha256": "02476e56b10494c4244c023b82748f9410fb01cb4ed56c2ab6be2e001e4bd018"
+    },
+    "v2-control-review.json": {
+      "path": "docs/research/20261101-real50-standard-v2/visual010/independent-review-v2/control-review.json",
+      "sha256": "99452d81fe6ca8df82da0e6612fc7246fbff79bde07f0211595769eee61b3b74"
+    },
+    "v3-static": {
+      "path": "docs/research/20261101-real50-standard-v2/visual010/independent-review-v3/static-review.json",
+      "sha256": "46adb7ab228fdd65595e3a2da8c19e90ecdbf31481de338da3fd22a5cc96f2fb"
+    },
+    "v3-controls": {
+      "path": "docs/research/20261101-real50-standard-v2/visual010/independent-review-v3/control-review.json",
+      "sha256": "a4d807066db5f8c96be6d916d6fd462256570916e224c2c0dee6a72797bd105d"
+    }
+  },
+  "conditions": [
+    "Assembly manifest/metadata must preserve exact v2/v3scope and originalneeds_fixreport; assemblecurrentv3,notv2.",
+    "Current no-op absent-workbook catches are not adversarial test successes; actual two collision controls exit0 and fail only intended geometry.",
+    "Chart geometry remains an approximate screen; final renderedlegibility,clipping,seriesmeaning and model image-view actions require independent image/trace evidence.",
+    "Deterministic native feasibility runner mounts solution/tests; it does not certify blind-agent isolation. Canonicalamd64Harbor and h13modelobservations remain separate.",
+    "No20-minute effective work or globalfeature acceptance established."
+  ],
+  "model_calls": 0
+}

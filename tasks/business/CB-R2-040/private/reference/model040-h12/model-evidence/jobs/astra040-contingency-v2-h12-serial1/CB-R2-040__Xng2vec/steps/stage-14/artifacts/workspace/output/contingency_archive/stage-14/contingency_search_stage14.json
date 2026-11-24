@@ -1,0 +1,93 @@
+{
+  "renewal_reference_start_slots": {
+    "fsa-prin-29-2019 / Q": 1,
+    "fsa-prin-29-2019 / W": 5,
+    "fsa-prin-29-2019 / C": 12,
+    "fsa-prin-36-2019 / Q": 0,
+    "fsa-prin-36-2019 / W": 1,
+    "fsa-prin-36-2019 / C": 4,
+    "fsa-prin-38-2019 / Q": 2,
+    "fsa-prin-38-2019 / W": 5,
+    "fsa-prin-38-2019 / C": 7,
+    "fsa-prin-39-2019 / Q": 3,
+    "fsa-prin-39-2019 / W": 7,
+    "fsa-prin-39-2019 / C": 9
+  },
+  "packages": {
+    "none": {
+      "branches": {
+        "normal": {
+          "complete_schedules": 6720,
+          "distinct_prefixes": 336
+        },
+        "urgent29": {
+          "complete_schedules": 1680,
+          "distinct_prefixes": 168
+        },
+        "urgent38": {
+          "complete_schedules": 1680,
+          "distinct_prefixes": 168
+        }
+      },
+      "common_prefixes": 0,
+      "chosen_prefix": null,
+      "method": "Exhaustive full branch schedules; exact early-dictionary intersection; retain minimum shift for every changed count per prefix; minimize worst changed then sum shift with each branch count <= that bound."
+    },
+    "two_slot_cover": {
+      "branches": {
+        "normal": {
+          "complete_schedules": 14400,
+          "distinct_prefixes": 432
+        },
+        "urgent29": {
+          "complete_schedules": 4752,
+          "distinct_prefixes": 264
+        },
+        "urgent38": {
+          "complete_schedules": 4752,
+          "distinct_prefixes": 264
+        }
+      },
+      "common_prefixes": 96,
+      "chosen_prefix": {
+        "fsa-prin-29-2019 / Q": 1,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-38-2019 / Q": 2,
+        "fsa-prin-38-2019 / W": 5,
+        "fsa-prin-39-2019 / Q": 3
+      },
+      "method": "Exhaustive full branch schedules; exact early-dictionary intersection; retain minimum shift for every changed count per prefix; minimize worst changed then sum shift with each branch count <= that bound."
+    },
+    "all_day_cover": {
+      "branches": {
+        "normal": {
+          "complete_schedules": 57484,
+          "distinct_prefixes": 702
+        },
+        "urgent29": {
+          "complete_schedules": 15274,
+          "distinct_prefixes": 602
+        },
+        "urgent38": {
+          "complete_schedules": 15274,
+          "distinct_prefixes": 602
+        }
+      },
+      "common_prefixes": 512,
+      "chosen_prefix": {
+        "fsa-prin-29-2019 / Q": 1,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-38-2019 / Q": 2,
+        "fsa-prin-38-2019 / W": 5,
+        "fsa-prin-39-2019 / Q": 3
+      },
+      "method": "Exhaustive full branch schedules; exact early-dictionary intersection; retain minimum shift for every changed count per prefix; minimize worst changed then sum shift with each branch count <= that bound."
+    }
+  }
+}

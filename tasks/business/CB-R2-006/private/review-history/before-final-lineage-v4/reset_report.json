@@ -1,0 +1,66 @@
+{
+  "status": "pass_fresh_ten_stage_author_nop_reset",
+  "native_runs": [
+    {
+      "role": "author",
+      "rewards": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "execution_files": 204,
+      "allocated_compose_sha256": "11c9159a51fbebc6c06e201355af4b3eb597c1b4f6b17e0c8fe95aff620a9d3d"
+    },
+    {
+      "role": "nop",
+      "rewards": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "execution_files": 204,
+      "allocated_compose_sha256": "13b2839d79837ca0956886fd110c08f97aab47171d2193df6c83ad48f62b0581"
+    },
+    {
+      "role": "reset",
+      "rewards": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "execution_files": 204,
+      "allocated_compose_sha256": "3006e8c663c9a90cebb55edf0d0900cf5c2fed20524d10a88e7fbe869adbe370"
+    }
+  ],
+  "native_version": "lineage-v2",
+  "current_scorer": "lineage-v4",
+  "current_scorer_frozen_regrades": 15,
+  "current_scorer_controls": 28,
+  "scorer_revision_new_resets": 0,
+  "evidence": "private/validation/lineage-v3/execution-binding.json",
+  "model_feature_acceptance": {
+    "status": "not_measured",
+    "long_horizon_accepted": false
+  }
+}

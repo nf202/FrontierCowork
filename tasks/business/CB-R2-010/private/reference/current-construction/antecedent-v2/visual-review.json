@@ -1,0 +1,36 @@
+{
+  "status": "accepted_with_conditions",
+  "scope": "Independent visual inspection of two deterministic author before/after feasibility cycles, not evidence of a solver viewing images.",
+  "cases": [
+    {
+      "stage": 2,
+      "before": "docs/research/20261101-real50-standard-v2/visual010/native-v2/author/stage-02/before-input/visual-feedback/stage-02/before.png",
+      "before_sha256": "bbc6bff123e235b880d0bc4f8bead0f3fbff586aae3b7b8469c9fce436dfad63",
+      "after": "docs/research/20261101-real50-standard-v2/visual010/native-v2/author/stage-02/output/dashboard.png",
+      "after_sha256": "b81204240580e93235ec8e92a0ff55dedda0b4ca173a0453f95f1350dec3c82f",
+      "receipt_sha256": "be14e8f05b44b767035476a836e21829eb0fe1b6cb6eae9e311ba1a6132effd6",
+      "before_workbook_sha256": "1c5e69da3a70d0ef4cb651690e43ee7e15d7d5e8aa7a6f1a469363dd64a88e19",
+      "assessment": "Before: one rate panel, all twelve month labels, retained notes and unknown-channel rows visible. After: separate count panel added without covering rate chart, table or notes; legend and zero baselines visible. Wrapped table headers remain readable at the provided resolution.",
+      "review_method": "Reviewer actually opened these PNGs with image viewing tool and inspected rendered content.",
+      "status": "accepted_with_conditions"
+    },
+    {
+      "stage": 5,
+      "before": "docs/research/20261101-real50-standard-v2/visual010/native-v2/author/stage-05/before-input/visual-feedback/stage-05/before.png",
+      "before_sha256": "640c621055651e0da72623cf9d25d1558d734f99e5289c2407bfaa5e64120936",
+      "after": "docs/research/20261101-real50-standard-v2/visual010/native-v2/author/stage-05/output/comparison.png",
+      "after_sha256": "a49e225e40f1ff1d849ea55d48d03f71ecead11a66a48bd00915611dfc73628c",
+      "receipt_sha256": "bcd669617737f0dee23a45078161a2ddfa4455e2911a1e1eaff3ae0a3a7663f8",
+      "before_workbook_sha256": "32ff7226ed635f3bbd994b76832947ab72ae1719bcf849e1da87e81f042ad67c",
+      "assessment": "Before: actual chart visibly occludes profile/human explanation and upper comparison table. After: chart relocated below the top table, profile reviewed-feb-nov-double and excluded May visible; human statement retained; February/November weights33.3% and July/August16.7% visible; native chart three metrics remain distinct. No causal uplift/unique-customer assertion.",
+      "review_method": "Reviewer actually opened these PNGs with image viewing tool and inspected rendered content.",
+      "status": "accepted_with_conditions"
+    }
+  ],
+  "conditions": [
+    "Geometry screen alone does not certify legibility, clipping, series meaning or submitted/native correspondence.",
+    "Exact printed page size and source/native numeric bindings are checked separately.",
+    "No independent agent observe/edit/reinspect trace exists for this revision; feature acceptance and difficulty not established."
+  ],
+  "model_calls": 0
+}

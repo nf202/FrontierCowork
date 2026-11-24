@@ -1,0 +1,12 @@
+{
+  "services": {
+    "main": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:16b931516484df8440ecfa093a268a98ec5a9f516c29eb52add23304dcd78e34",
+      "network_mode": "none",
+      "volumes": [
+        "../environment/opening_archive:/opt/coworkbench/fixed-opening:ro"
+      ],
+      "pull_policy": "missing"
+    }
+  }
+}

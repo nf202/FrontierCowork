@@ -1,0 +1,215 @@
+{
+  "schema_version": "CoworkBench-task-v0.2",
+  "task_version": 3,
+  "author_revision": "v3",
+  "task_id": "P15",
+  "batch": 2,
+  "family_id": "public_budget_boundary_and_rd_reclassification",
+  "instance_id": "BEIS_BIS_2015_2017",
+  "variant_id": "v3",
+  "prompt_path": "instruction.md",
+  "primary_scene": "research",
+  "domain": "公共预算与财务研究",
+  "features": [
+    "editability",
+    "professional_judgment",
+    "cross_app"
+  ],
+  "research": {
+    "audit_features": {
+      "L": {
+        "status": "candidate_unmeasured",
+        "required_evidence": "Designated GPT-6.1-Sol medium valid whole-task effective execution >1200s; no author/wait credit"
+      },
+      "X": {
+        "status": "candidate_author_local_calibrated_pending_independent_review",
+        "edge": "current budget research workbook → independent committee memo numbers, real citations and bounded conclusions"
+      },
+      "R": {
+        "status": "not_claimed"
+      },
+      "M": {
+        "status": "not_claimed"
+      },
+      "D": {
+        "status": "not_claimed"
+      },
+      "E": {
+        "status": "not_claimed"
+      }
+    }
+  },
+  "source": {
+    "type": "synthetic_anchored",
+    "request_authenticity": "constructed_request",
+    "source_group_id": "UK_OGL_BEIS_BIS_2015_2017",
+    "record": "provenance/source_record_v3.json"
+  },
+  "rights": {
+    "evidence_path": "provenance/rights.md",
+    "internal_eval": "allowed_selected_OGL_assets_subject_to_conditions",
+    "training": "outside_scope_not_assessed",
+    "redistribution": "whole_package_not_approved; selected_OGL_reuse_subject_to_conditions"
+  },
+  "apps": [
+    {
+      "id": "LibreOffice",
+      "version": "7.4.7.2 40(Build:2)",
+      "version_ref": "coworkbench-research:20261031",
+      "image_id": "sha256:a26107e5bb02ad06e22351ad59c81ec1774d3620919f9e8a06c17cdfaca24541"
+    },
+    {
+      "id": "Python office libraries",
+      "version_ref": "same pinned image"
+    }
+  ],
+  "assets": [
+    {
+      "path": "environment/public/README.md",
+      "sha256": "7450e8575a44d3d956aeac2e7477e4e81a013ec9705f0386ee20f0d73fb68bee",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/ATTRIBUTION_AND_RIGHTS.txt",
+      "sha256": "a64320fcae73295704f341d6cd672b4d797a4185faaed8c9a8883646ad4fdb9c",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/OGL_v3.txt",
+      "sha256": "2596870317b332853f0e065198505095372804563ed9d1b6e5e38a2c013318bf",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/beis_2017_correction1.pdf",
+      "sha256": "9d8e9862a468659166f9d7005c9b2d63ace2330149642b649e81ff1f8d78a7d6",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/beis_2017_correction2.pdf",
+      "sha256": "d97e6e158f14a165d32cd0c72b1391fdbd6d7ef179e744f618d4f5b06fb478e6",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/beis_2017_pdf_selected.pdf",
+      "sha256": "f3c8ff2e772fd17eac92a34ca2d12a84f5d68eff055d74e64311e1a0fc1998e0",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/beis_2017_pdf_selected.txt",
+      "sha256": "48c526cd50404bab152751f491c49be0ee0f96afa1413387ea922ce68577d2a5",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/bis_2016_correction.pdf",
+      "sha256": "5ed0bd6672198d942d2892e6b42a34124449ffda323fc46339ae14192297e222",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/bis_2016_pdf_selected.pdf",
+      "sha256": "abf1a1e3df8e7d82178ba7c3d610d18af9ef2a126c6ceee85c75f4c4a9c8e411",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/bis_2016_pdf_selected.txt",
+      "sha256": "3a657b7f01d62b242fd3cebe15a8a65232ddd4e3146ae1fcf3b6b2e34e5b39d5",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/business_rubric.json",
+      "sha256": "2907c29a50f3bb50b050826a8c875d1b03d4723a98a3e8e3313338a4ade006da",
+      "visibility": "agent",
+      "role": "public_contract"
+    },
+    {
+      "path": "environment/public/input/commission.md",
+      "sha256": "582d7198588b59d97abbda047b34b116113edc0faffda27df328e4dc2cff4da5",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/disclosure_notes.md",
+      "sha256": "8dc916f92a1b3d6c04db5612d89d7ef34ac44f573e449cdfe4042c95130dc143",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/disclosures.csv",
+      "sha256": "6277cf9925f2e772dfa045507218f2268201b59a4a55cc41f75acfe0de7215af",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/input/source_manifest.json",
+      "sha256": "f4403267da405bcf72f887b6dcf7e0bb213dbf094088eab7d6d0729097d959ba",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    },
+    {
+      "path": "environment/public/task_public.json",
+      "sha256": "d004c0c3f5584de1577abed85d9dd7b7d7c927624d2c5889179ebb83102e5f42",
+      "visibility": "agent",
+      "role": "necessary_source_method_or_commission"
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "/work/out/bridge.xlsx",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "/work/out/research.docx",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "/work/out/research.pdf",
+      "required": true,
+      "editable": false
+    },
+    {
+      "path": "/work/out/refresh.py",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "/work/out/handoff.md",
+      "required": true,
+      "editable": true
+    }
+  ],
+  "execution": {
+    "mode": "hybrid",
+    "max_actions": 600,
+    "max_wall_seconds": 5400,
+    "network_policy": "no-network + designated inference allowlist",
+    "infrastructure_watchdog_seconds": 7200,
+    "budget_source": "configs/execution.json",
+    "public_rules_in_instruction": true,
+    "stage_count": 1,
+    "telemetry_absent": "infrastructure invalid",
+    "action_600": "allowed to finish",
+    "action_601": "valid budget failure",
+    "budget_accumulation": "whole task across all stages; infrastructure time excluded"
+  },
+  "environment_ref": "environment/Dockerfile",
+  "evaluator_ref": "tests/test.sh",
+  "split_group": "UK_OGL_financial_budget_reorganisation",
+  "state": "v3_author_complete_pending_fresh_review_and_runtime",
+  "independent_review": "pending_not_started_by_author",
+  "formal_reference": "pending_responsible_coordinator",
+  "formal_solver": "not_run",
+  "admission": "not_claimed",
+  "strict_pass": null,
+  "author_record": "authoring/batch02/P15/formal_author_record_v3.json"
+}

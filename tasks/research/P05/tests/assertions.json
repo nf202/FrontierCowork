@@ -1,0 +1,104 @@
+{
+  "status": "candidate_not_calibrated",
+  "assertions": [
+    {
+      "assertion_id": "native_artifacts",
+      "checker": "mechanical+native_review",
+      "evidence": "out/research.xlsx; out/differences.xlsx; out/memo.docx",
+      "pass_condition": "Three required editable valid native documents, later native reopen/recalculation.",
+      "weight": 1,
+      "required": true
+    },
+    {
+      "assertion_id": "three_bridges",
+      "checker": "mechanical+semantic",
+      "evidence": "research/Bridge and independent differences",
+      "pass_condition": "16 entity/year/metric records with three versions and differences; 0.011 USD million tolerance; equivalents accepted.",
+      "weight": 2,
+      "required": true
+    },
+    {
+      "assertion_id": "protection",
+      "checker": "semantic+mechanical",
+      "evidence": "public editing_contract.md; private gold/project",
+      "pass_condition": "Preserve meaningful original values, live formula semantics, comments and protected memo content; no byte gates.",
+      "weight": 2,
+      "required": true
+    },
+    {
+      "assertion_id": "cross_resource",
+      "checker": "semantic+mechanical",
+      "evidence": "three deliverables incl native chart and actual memo image",
+      "pass_condition": "Same entity/year/metric/version and claim disposition/action; chart values/labels agree.",
+      "weight": 2,
+      "required": true
+    },
+    {
+      "assertion_id": "claim_dispositions",
+      "checker": "professional_rubric",
+      "evidence": "C01–C06 / three deliverables",
+      "pass_condition": "Evidence-supported retain/retract/pending decisions and actions, not statuses alone.",
+      "weight": 3,
+      "required": true
+    },
+    {
+      "assertion_id": "rubric_A",
+      "checker": "independent_public_rubric_0_3",
+      "evidence": "environment/public/input/rubric.md; actual deliverables and sources",
+      "pass_condition": "score >= 2; all 0–3 anchors public; no critical contradiction",
+      "weight": 2,
+      "required": true
+    },
+    {
+      "assertion_id": "rubric_B",
+      "checker": "independent_public_rubric_0_3",
+      "evidence": "environment/public/input/rubric.md; actual deliverables and sources",
+      "pass_condition": "score >= 2; all 0–3 anchors public; no critical contradiction",
+      "weight": 2,
+      "required": true
+    },
+    {
+      "assertion_id": "rubric_C",
+      "checker": "independent_public_rubric_0_3",
+      "evidence": "environment/public/input/rubric.md; actual deliverables and sources",
+      "pass_condition": "score >= 2; all 0–3 anchors public; no critical contradiction",
+      "weight": 2,
+      "required": true
+    },
+    {
+      "assertion_id": "rubric_D",
+      "checker": "independent_public_rubric_0_3",
+      "evidence": "environment/public/input/rubric.md; actual deliverables and sources",
+      "pass_condition": "score >= 2; all 0–3 anchors public; no critical contradiction",
+      "weight": 2,
+      "required": true
+    },
+    {
+      "assertion_id": "rubric_E",
+      "checker": "independent_public_rubric_0_3",
+      "evidence": "environment/public/input/rubric.md; actual deliverables and sources",
+      "pass_condition": "score >= 2; all 0–3 anchors public; no critical contradiction",
+      "weight": 2,
+      "required": true
+    },
+    {
+      "assertion_id": "rubric_F",
+      "checker": "independent_public_rubric_0_3",
+      "evidence": "environment/public/input/rubric.md; actual deliverables and sources",
+      "pass_condition": "score >= 2; all 0–3 anchors public; no critical contradiction",
+      "weight": 2,
+      "required": true
+    },
+    {
+      "assertion_id": "rubric_G",
+      "checker": "independent_public_rubric_0_3",
+      "evidence": "environment/public/input/rubric.md; actual deliverables and sources",
+      "pass_condition": "score >= 2; all 0–3 anchors public; no critical contradiction",
+      "weight": 2,
+      "required": true
+    }
+  ],
+  "strict_pass": null,
+  "aggregation": "All required after runtime validity; no author self-judgment. Partial score = weighted mean(boolean checks and rubric/3) only after independent completion.",
+  "parser_equivalence": "unrecognized layout/formula requires independent semantics, not automatic failure"
+}

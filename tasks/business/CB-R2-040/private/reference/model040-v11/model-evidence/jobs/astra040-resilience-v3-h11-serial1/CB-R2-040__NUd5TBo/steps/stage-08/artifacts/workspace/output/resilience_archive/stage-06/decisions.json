@@ -1,0 +1,118 @@
+{
+  "stage": 6,
+  "source_sha256": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d",
+  "scenarios_sha256": "ce93dcebad40ac6673d7135667e1cc62cddecbd5533dc6fcbafdc5c573f0192a",
+  "baseline_sha256": "f313212ead89b09b64253ee4c9f6bc341fb33bd1162e50e8db0ffaa2ce3ec1f8",
+  "scenarios": {
+    "current": {
+      "feasible": true,
+      "plan": {
+        "fsa-prin-29-2019 / Q": 1,
+        "fsa-prin-29-2019 / W": 9,
+        "fsa-prin-29-2019 / C": 11,
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-38-2019 / Q": 2,
+        "fsa-prin-38-2019 / W": 5,
+        "fsa-prin-38-2019 / C": 7,
+        "fsa-prin-39-2019 / Q": 3,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9
+      },
+      "objective": [
+        0,
+        0
+      ],
+      "search_nodes": 46
+    },
+    "warehouse_outage": {
+      "feasible": false,
+      "plan": null,
+      "objective": null,
+      "search_nodes": 519
+    },
+    "extended_day": {
+      "feasible": true,
+      "plan": {
+        "fsa-prin-29-2019 / Q": 1,
+        "fsa-prin-29-2019 / W": 10,
+        "fsa-prin-29-2019 / C": 12,
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-38-2019 / Q": 2,
+        "fsa-prin-38-2019 / W": 5,
+        "fsa-prin-38-2019 / C": 7,
+        "fsa-prin-39-2019 / Q": 3,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9
+      },
+      "objective": [
+        2,
+        2
+      ],
+      "search_nodes": 65
+    },
+    "extra_warehouse_cover": {
+      "feasible": true,
+      "plan": {
+        "fsa-prin-29-2019 / Q": 1,
+        "fsa-prin-29-2019 / W": 7,
+        "fsa-prin-29-2019 / C": 11,
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-38-2019 / Q": 2,
+        "fsa-prin-38-2019 / W": 5,
+        "fsa-prin-38-2019 / C": 7,
+        "fsa-prin-39-2019 / Q": 3,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9
+      },
+      "objective": [
+        1,
+        2
+      ],
+      "search_nodes": 61
+    },
+    "approval_deadline_conflict": {
+      "feasible": false,
+      "plan": null,
+      "objective": null,
+      "search_nodes": 1
+    },
+    "warehouse_outage_and_late_comms": {
+      "feasible": false,
+      "plan": null,
+      "objective": null,
+      "search_nodes": 267
+    },
+    "two_slot_extension": {
+      "feasible": true,
+      "plan": {
+        "fsa-prin-29-2019 / Q": 1,
+        "fsa-prin-29-2019 / W": 10,
+        "fsa-prin-29-2019 / C": 13,
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-38-2019 / Q": 2,
+        "fsa-prin-38-2019 / W": 5,
+        "fsa-prin-38-2019 / C": 7,
+        "fsa-prin-39-2019 / Q": 3,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9
+      },
+      "objective": [
+        2,
+        3
+      ],
+      "search_nodes": 56
+    }
+  },
+  "selected_scenario": null,
+  "implemented": false,
+  "restoration_is_executed": false,
+  "restoration": null
+}

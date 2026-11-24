@@ -1,0 +1,145 @@
+USGS Daily Values Service Details — excerpt from archived official page.
+Unrelated navigation removed. Original preserved in source archive.
+
+You can use this service to retrieve daily statistical data about the hundreds of thousands of hydrologic sites served by the USGS. This service provides USGS water data in WaterML 1.1 (an XML schema) as well as the legacy RDB (tab-delimited) format and a JSON (Javascript-friendly) format.
+How the service works
+This is a REST-friendly service, which means it is URL accessible and can be run from a browser
+The service can return daily values for one or more sites in one request
+Data for historical, as well as currently active sites are available.
+With hundreds of thousands of qualifying sites across the nation, the amount of data available is very large. No one user is allowed to download all of the data with a single call. The service has consequently been engineered to facilitate common mass queries, defaulting to returning a narrower set of data. You are encouraged to make your queries efficient too, mindful that many others need access to the data at the same time.
+Always specify the minimum amount of data you need in your request, using built in filters and date ranges to the maximum extent possible.
+Testing the service
+Probably the best way to learn how to use the service is to try it out!
+The USGS provides
+this tool
+that allows you to generate syntactically correct calls to the service. You can even run the query live in your browser. The XML output may look somewhat strange if you are new to XML. When you have perfected your query you can copy and paste the URL into your application to get the precise data you need.
+Test the service now
+Enabling gzip compression
+Typically data is downloaded as plain text via Hypertext Transfer Protocol (HTTP). However,
+gzip compression
+is supported by this service. Use of gzip compression may markedly speed up acquisition of data, particularly on large queries. It also is a more efficient use of USGS servers, so we appreciate when you are thoughtful enough to use it. Whether you can receive the data in gzip compressed formats depends on the capabilities of your client. Web browsers support gzip compression natively, but most regular users will use specialized utility programs like
+wget
+and
+curl
+to acquire data. If you can handle gzip compression, please place the following string into your HTTP request headers:
+Accept-Encoding: gzip, compress
+curl and wget are typically used to download data. They may be configured to use gzip compression if the server will accept it. You may also explicitly have to tell it to use gzip compression. If so these tips should work:
+curl: try adding the argument:
+-H 'Accept-Encoding: gzip,deflate'
+wget: try adding the argument:
+--header="Accept-Encoding: gzip"
+gzip files are typically returned as a file with a .gz file suffix unless you instruct your program to uncompress it. See the
+gzip man page
+for instructions on uncompressing .gz files.
+Output
+Please note that most recent data are marked provisional, so these data should be interpreted with caution as it is possible (although unlikely) to be incorrect. See the
+USGS Provisional Data Disclaimer page
+for more information.
+When using
+format=waterml
+(the default format), data are returned in
+XML
+using the
+WaterML 1.1 schema
+.
+WaterML
+is a schema that has recently been adopted by the
+Open Geospatial Consortium
+. The crucial data are the instantaneous values, which can be found inside the
+<value>
+tag, which is nested inside the
+<timeSeries>
+tag, such as in this example:
+<ns1:values>
+<ns1:value
+qualifiers
+=
+"P"
+dateTime
+=
+"2011-05-02"
+>14.8</ns1:value>
+<ns1:qualifier
+qualifierID
+=
+"0"
+ns1:network
+=
+"NWIS"
+ns1:vocabulary
+=
+"uv_rmk_cd"
+>
+<ns1:qualifierCode>P</ns1:qualifierCode>
+<ns1:qualifierDescription>Provisional data subject to revision.</ns1:qualifierDescription>
+</ns1:qualifier>
+<ns1:method
+methodID
+=
+"0"
+>
+<ns1:methodDescription>sensor:null:7</ns1:methodDescription>
+</ns1:method>
+</ns1:values>
+By itself this imparts no information as to what the daily value represents, other than the statistic is provisional because qualifiers=“P”. We do know the value is 14.8 and it represents a daily value for May 2, 2011. We also need to know what was measured. The key to figuring this out is to examine the outer
+<timeSeries>
+tag, which contains some important information, shown below in bold:
+<ns1:timeSeries
+name
+=
+"USGS:01646500:00010:00002"
+>
+...
+</ns1:timeSeries>
+The name attribute contains a sequence of useful information with key fields delimited by colons. The pattern is
+<agencyCd>:<siteNo>:<parameterCd>:<statisticsCd>
+.
+So this node contains data about site number 01646500 (Little Falls Pumping Station on the Potomac River) monitored by the USGS. Specifically it has a calculated daily statistic for USGS parameter 00010, which is water temperature in degrees Celsius. How do we know this? It is made clear inside the
+<variable>
+node within the
+<timeSeries>
+node.
+<ns1:variable ns1:oid
+=
+"45807042"
+>
+<ns1:variableCode
+network
+=
+"NWIS"
+vocabulary
+=
+"NWIS:UnitValues"
+default
+=
+"true"
+variableID
+=
+"45807042"
+>00010</ns1:variableCode>
+<ns1:variableName>Temperature, water,
+&
+#176;C</ns1:variableName>
+<ns1:variableDescription>Temperature, water, degrees Celsius</ns1:variableDescription>
+<ns1:valueType>Derived Value</ns1:valueType>
+<ns1:unit>
+<ns1:unitAbbreviation>deg C</ns1:unitAbbreviation>
+</ns1:unit>
+<ns1:options>
+<ns1:option
+name
+=
+"Statistic"
+optionCode
+=
+"00002"
+>Minimum</ns1:option>
+</ns1:options><ns1:noDataValue>-999999.0</ns1:noDataValue>
+</ns1:variable>
+Since a daily value is a computation of many regular timeseries measurements, the next question is what statistic is being measured? A mean temperature? Maximum temperature? Minimum temperature? The statistics code is 00002, which the
+<options>
+tag nested inside the
+<variable>
+tag tells us is minimum (see above).
+Putting it altogether, this means that for this site, the provisional minimum water temperature on May 2, 2011 was 14.8 degrees Celsius, or about 59 degrees Fahrenheit.
+With other output formats, the location of the data will depend on the syntax of the format. You will need to inspect the format to locate the relevant data.

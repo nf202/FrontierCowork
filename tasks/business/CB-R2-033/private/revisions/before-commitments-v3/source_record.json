@@ -1,0 +1,54 @@
+{
+  "source_kind": "organization_work",
+  "sources": [
+    {
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=1000",
+      "retrieved_at": "2026-10-29T03:44:57.060863+00:00",
+      "sha256": "08101b26e5d29bbc4c5d7d26cf28ed1aabeda4e73eb6927563cf947f20403c9a",
+      "bytes": 118744
+    },
+    {
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=10000",
+      "retrieved_at": "2026-10-29T04:33:39.077682+00:00",
+      "sha256": "5a74652ae43868280ad5519893388b443ce6b403c645e16ad1b0e25d366a54df",
+      "bytes": 5453977
+    },
+    {
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=10000&page%5Bnumber%5D=2",
+      "retrieved_at": "2026-10-29T04:35:18.276635+00:00",
+      "sha256": "4c219234d79b58e6cb3bbc78945d06b6b1b99a03a456ea5a12b6cf68cb07358c",
+      "bytes": 636773
+    }
+  ],
+  "source_group": "US-Treasury-DTS-2025-Q1",
+  "raw_data_real": true,
+  "observed_user_request": false,
+  "constructed": [
+    "commission",
+    "working workbook draft",
+    "internal reserve policy",
+    "reviewer notes and staged delivery",
+    "internal publication versions and approvals",
+    "human ERPTask edits",
+    "cumulative evidence delivery timing",
+    "source archival window",
+    "late duplicate delivery",
+    "future-only report revision"
+  ],
+  "no_benchmark_derived_material": true,
+  "raw_pages_complete": true,
+  "new_projection_fields": [
+    "transaction_mtd_amt",
+    "transaction_fytd_amt"
+  ],
+  "forecast_extension": {
+    "source": "Unchanged61 supplied Treasury dates and daily total records; no new factual observations",
+    "constructed": "Forecast methods, selection/holdout protocol, exact-version human approvals, sensitivity appendix and ERPNext review Tasks",
+    "limits": "Historical demonstration, not Treasury practices/guidance or calibrated prediction; genuine old source remains intact"
+  },
+  "risk_extension": {
+    "source": "Same61 genuine Treasury dates and unchanged original balances/flows",
+    "constructed": "Empirical intervals, calibration/review scope, screening thresholds, internal commission and human events",
+    "limits": "No probability guarantee, official Treasury workflow claim, financial action or production approval"
+  }
+}

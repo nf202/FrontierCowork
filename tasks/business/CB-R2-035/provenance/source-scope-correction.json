@@ -1,0 +1,113 @@
+{
+  "finding": "Prior active_rules had January-only window and irrelevant reserve floors, while source corpus, commission and verifier covered February/March.",
+  "changes": [
+    {
+      "stage": 1,
+      "old": {
+        "kind": "classification",
+        "floors": {
+          "2025-01": 600000,
+          "2025-02": 600000,
+          "2025-03": 600000
+        },
+        "window_start": "2025-01-01",
+        "window_end": "2025-01-31",
+        "export_sheets": [
+          "Detail",
+          "Categories",
+          "Bridge",
+          "Management"
+        ],
+        "origin": "constructed_internal_policy",
+        "stage": 1
+      },
+      "new": {
+        "kind": "classification",
+        "window_start": "2025-01-02",
+        "window_end": "2025-02-28",
+        "export_sheets": [
+          "Detail",
+          "Categories",
+          "Bridge",
+          "Management"
+        ],
+        "origin": "constructed_internal_policy",
+        "stage": 1,
+        "scope_meaning": "inclusive published record_date range of all supplied daily observations; apply every supplied row"
+      }
+    },
+    {
+      "stage": 2,
+      "old": {
+        "kind": "classification",
+        "floors": {
+          "2025-01": 600000,
+          "2025-02": 600000,
+          "2025-03": 600000
+        },
+        "window_start": "2025-01-01",
+        "window_end": "2025-01-31",
+        "export_sheets": [
+          "Detail",
+          "Categories",
+          "Bridge",
+          "Management"
+        ],
+        "origin": "constructed_internal_policy",
+        "stage": 2
+      },
+      "new": {
+        "kind": "classification",
+        "window_start": "2025-01-02",
+        "window_end": "2025-03-31",
+        "export_sheets": [
+          "Detail",
+          "Categories",
+          "Bridge",
+          "Management"
+        ],
+        "origin": "constructed_internal_policy",
+        "stage": 2,
+        "scope_meaning": "inclusive published record_date range of all supplied daily observations; apply every supplied row"
+      }
+    },
+    {
+      "stage": 3,
+      "old": {
+        "kind": "classification",
+        "floors": {
+          "2025-01": 600000,
+          "2025-02": 600000,
+          "2025-03": 600000
+        },
+        "window_start": "2025-01-01",
+        "window_end": "2025-01-31",
+        "export_sheets": [
+          "Detail",
+          "Categories",
+          "Bridge",
+          "Management"
+        ],
+        "origin": "constructed_internal_policy",
+        "stage": 3
+      },
+      "new": {
+        "kind": "classification",
+        "window_start": "2025-01-02",
+        "window_end": "2025-03-31",
+        "export_sheets": [
+          "Detail",
+          "Categories",
+          "Bridge",
+          "Management"
+        ],
+        "origin": "constructed_internal_policy",
+        "stage": 3,
+        "scope_meaning": "inclusive published record_date range of all supplied daily observations; apply every supplied row"
+      }
+    }
+  ],
+  "prior_candidate": "/Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/group-c-material035/CB-R2-035",
+  "real_source_bytes_changed": false,
+  "scorer_bytes_changed": false
+}

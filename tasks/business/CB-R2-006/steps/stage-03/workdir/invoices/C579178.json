@@ -1,0 +1,50 @@
+{
+  "origin": "reconstructed_complete_published_invoice_unit_not_original_document",
+  "source_dataset": "UCI Online Retail",
+  "source_family": "retail",
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "citation": "Daqing Chen, Online Retail, DOI10.24432/C5BW33, CC BY4.0",
+  "invoice_id": "C579178",
+  "complete_in_published_table": true,
+  "line_count": 3,
+  "row_locator": "source_row is the 1-based logical CSV record ordinal including the header; embedded line breaks are not separate records.",
+  "limits": [
+    "No original invoice PDF or company ledger obtained.",
+    "No invented payment, refund, shipment, tax, stock or invoice-to-cancellation link.",
+    "Published missing values and duplicate-looking lines retained; product descriptions excluded under existing reviewed projection scope."
+  ],
+  "lines": [
+    {
+      "source_row": "507367",
+      "InvoiceNo": "C579178",
+      "StockCode": "22941",
+      "Quantity": "-2",
+      "InvoiceDate": "11/28/2011 14:55",
+      "UnitPrice": "8.5",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "507368",
+      "InvoiceNo": "C579178",
+      "StockCode": "22942",
+      "Quantity": "-2",
+      "InvoiceDate": "11/28/2011 14:55",
+      "UnitPrice": "8.5",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "507369",
+      "InvoiceNo": "C579178",
+      "StockCode": "22943",
+      "Quantity": "-3",
+      "InvoiceDate": "11/28/2011 14:55",
+      "UnitPrice": "4.95",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    }
+  ]
+}

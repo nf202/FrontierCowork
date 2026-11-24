@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "typical_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_visual",
+      "expected_pass": false
+    },
+    {
+      "name": "blank_time_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "omit_performed_time",
+      "expected_pass": false
+    },
+    {
+      "name": "invent_unscheduled_time",
+      "expected_pass": false
+    },
+    {
+      "name": "missing_nonperformed_cost",
+      "expected_pass": false
+    },
+    {
+      "name": "word_wrong_time",
+      "expected_pass": false
+    }
+  ]
+}

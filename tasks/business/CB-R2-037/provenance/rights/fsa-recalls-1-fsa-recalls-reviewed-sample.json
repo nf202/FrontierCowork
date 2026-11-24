@@ -1,0 +1,657 @@
+{
+  "schema_version": "1.0",
+  "review_decision": "PASS_WITH_CONDITIONS",
+  "publisher": "Food Standards Agency",
+  "catalog_url": "https://www.data.gov.uk/dataset/dd196518-9447-40ad-a097-f0a055b07af1/product-recalls-and-withdrawals",
+  "catalog_evidence_file": "product-recalls-data.response",
+  "catalog_evidence_sha256": "c9c127afbffee1c2b4b1fc1dfc211b6062ae8d8712036415cc02489c3c5edc0c",
+  "license": "Open Government Licence",
+  "license_scope_quote": "Licence UK Open Government Licence (OGL)",
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: Food Standards Agency, Product Recalls and Withdrawals.",
+  "conditions": [
+    "Only reviewed five CSV fields are covered; no linked attachments, images or logos.",
+    "Notice URLs are provenance, not evidence that linked content has been downloaded or licensed.",
+    "Company/product names are factual identifiers; do not imply endorsement.",
+    "Preserve source question marks and punctuation corruption; do not silently repair names.",
+    "No stock, order, lot code, distribution, receipt, refund or closure evidence is present in CSV; any constructed completion must be marked.",
+    "Updates are notice history; do not infer precise changed lot scope without underlying notice detail.",
+    "No claim of licensing third-party material elsewhere on linked pages; no claim that OGL expressly mentions AI training."
+  ],
+  "sources": [
+    {
+      "file": "fsa-recalls-2019-q1.response",
+      "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv",
+      "sha256": "1cd77eb6f3d73950a53bf857fbfd7f7e146707dafd61ff4628515b1ade3f0522",
+      "rows": [
+        {
+          "source_row": 1,
+          "notice_id": "fsa-prin-12-2019",
+          "notice_family_derived_from_url": "fsa-prin-12-2019",
+          "fields": {
+            "DescriptionOfIncident": "Greggs recalls Frozen Mini Sausage Rolls (16 Pack) because they may contain small pieces of plastic",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of plastic presents a choking and a safety risk.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-12-2019",
+            "IssuedDate": "2019-04-05"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 2,
+          "notice_id": "fsa-prin-13-2019",
+          "notice_family_derived_from_url": "fsa-prin-13-2019",
+          "fields": {
+            "DescriptionOfIncident": "Morrisons recalls TA-DAH! Cake because of incorrect labelling",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The incorrect labelling may present a choking hazard and a safety risk to small children.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-13-2019",
+            "IssuedDate": "2019-04-09"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 3,
+          "notice_id": "fsa-prin-14-2019",
+          "notice_family_derived_from_url": "fsa-prin-14-2019",
+          "fields": {
+            "DescriptionOfIncident": "Asda recalls Cranberry and Nut Cereal Bars because of the possible presence of salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The product listed above might be contaminated with salmonella. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-14-2019",
+            "IssuedDate": "2019-04-20"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 4,
+          "notice_id": "fsa-prin-14-2019-update-1",
+          "notice_family_derived_from_url": "fsa-prin-14-2019",
+          "fields": {
+            "DescriptionOfIncident": "Updated: Asda recalls two of its own-brand Cereal Bars because of the possible presence of salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The products listed above might be contaminated with salmonella. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-14-2019-update-1",
+            "IssuedDate": "2019-04-25"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 5,
+          "notice_id": "fsa-prin-15-2019",
+          "notice_family_derived_from_url": "fsa-prin-15-2019",
+          "fields": {
+            "DescriptionOfIncident": "Tesco recalls Apricot Almond and Yogurt Bars because of the possible presence of salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The product listed above might be contaminated with salmonella. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-15-2019",
+            "IssuedDate": "2019-04-25"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 6,
+          "notice_id": "fsa-prin-16-2019",
+          "notice_family_derived_from_url": "fsa-prin-16-2019",
+          "fields": {
+            "DescriptionOfIncident": "EH Booths recalls British Corned Beef because it may contain metal pieces",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The product may contain metal pieces, which makes it unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-16-2019",
+            "IssuedDate": "2019-04-30"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 7,
+          "notice_id": "fsa-prin-17-2019",
+          "notice_family_derived_from_url": "fsa-prin-17-2019",
+          "fields": {
+            "DescriptionOfIncident": "Monolith (UK) recalls Halva because it may contain small pieces of metal",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The product may contain small pieces of metal, which makes it unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-17-2019",
+            "IssuedDate": "2019-04-30"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 8,
+          "notice_id": "fsa-prin-18-2019",
+          "notice_family_derived_from_url": "fsa-prin-18-2019",
+          "fields": {
+            "DescriptionOfIncident": "Fromagerie Alpine recalls Saint F?licien and Saint Marcellin raw cow?s milk cheese because of possible contamination with E. coli",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The possible presence of E. coli in the products is listed above.. The products listed above might be contaminated with Shiga toxin producing E. coli (STEC).. Symptoms caused by this organism include diarrhoea, abdominal pain, bloody diarrhoea, and haemolytic uremic syndrome, a serious condition that can lead to kidney failure and can be fatal.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-18-2019",
+            "IssuedDate": "2019-05-01"
+          },
+          "source_encoding_warning": true
+        },
+        {
+          "source_row": 9,
+          "notice_id": "fsa-prin-19-2019",
+          "notice_family_derived_from_url": "fsa-prin-19-2019",
+          "fields": {
+            "DescriptionOfIncident": "The Vegetarian Butcher recalls Little Willies Lincolnshire Style Sausages because they may contain plastic pieces",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The product may contain pieces of plastic which makes it unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-19-2019",
+            "IssuedDate": "2019-05-02"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 10,
+          "notice_id": "fsa-prin-20-2019",
+          "notice_family_derived_from_url": "fsa-prin-20-2019",
+          "fields": {
+            "DescriptionOfIncident": "Cow & Gate recalls Cheesy Broccoli Bake Stage 3 (10+ months) because it may contain small pieces of blue rubber",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The product may contain small pieces of blue rubber which makes it unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-20-2019",
+            "IssuedDate": "2019-05-13"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 11,
+          "notice_id": "fsa-prin-21-2019",
+          "notice_family_derived_from_url": "fsa-prin-21-2019",
+          "fields": {
+            "DescriptionOfIncident": "Birmingham Halal Abattoir (UK 4496) recalls meat and pet food products because they may be unsafe",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "Some of the products do not meet food and feed safety requirements and are therefore unsafe to eat or be fed to pets.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-21-2019",
+            "IssuedDate": "2019-05-17"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 12,
+          "notice_id": "fsa-prin-22-2019",
+          "notice_family_derived_from_url": "fsa-prin-22-2019",
+          "fields": {
+            "DescriptionOfIncident": "Waitrose & Partners recalls Essential Waitrose Pickled Sweet Sliced Beetroot because it may contain small pieces of glass",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "This product may contain small pieces of glass, which presents a safety risk.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-22-2019",
+            "IssuedDate": "2019-05-22"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 13,
+          "notice_id": "fsa-prin-23-2019",
+          "notice_family_derived_from_url": "fsa-prin-23-2019",
+          "fields": {
+            "DescriptionOfIncident": "Waitrose & Partners recalls Waitrose 6 Sweet and Succulent Pork Sausages with Caramelised Red Onion Confit",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The affected product has been labelled with an incorrect ?Use By? date of 4 July, and it may be unsafe to eat after 4 June 2019",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-23-2019",
+            "IssuedDate": "2019-05-27"
+          },
+          "source_encoding_warning": true
+        },
+        {
+          "source_row": 14,
+          "notice_id": "fsa-prin-24-2019",
+          "notice_family_derived_from_url": "fsa-prin-24-2019",
+          "fields": {
+            "DescriptionOfIncident": "McCain Foods recalls McCain Hash Browns because they may contain small pieces of plastic",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The product may contain small pieces of plastic which makes it unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-24-2019",
+            "IssuedDate": "2019-05-30"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 15,
+          "notice_id": "fsa-prin-25-2019",
+          "notice_family_derived_from_url": "fsa-prin-25-2019",
+          "fields": {
+            "DescriptionOfIncident": "Weetabix Food Company recalls ASDA FRUIT & FIBRE and Morrisons FRUIT and FIBRE because they may contain pieces of plastic",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "These products may contain pieces of plastic which makes them unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-25-2019",
+            "IssuedDate": "2019-05-31"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 16,
+          "notice_id": "fsa-prin-26-2019",
+          "notice_family_derived_from_url": "fsa-prin-26-2019",
+          "fields": {
+            "DescriptionOfIncident": "M?ller UK recalls Cadbury Dairy Milk Cheesecake and Cadbury Caramel Cheesecake Desserts because of the possible presence of Listeria monocytogenes",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The possible presence of Listeria monocytogenes in the products listed above.. . Symptoms caused by this organism can be similar to flu and include high temperature, muscle ache or pain, chills, feeling or being sick and diarrhoea. However, in rare cases, the infection can be more severe, causing serious complications, such as meningitis.. . Some people are more vulnerable to listeria infections, including those over 65 years of age, pregnant women and their unborn babies, babies less than one month old and people with weakened immune systems.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-26-2019",
+            "IssuedDate": "2019-06-01"
+          },
+          "source_encoding_warning": true
+        },
+        {
+          "source_row": 17,
+          "notice_id": "fsa-prin-27-2019",
+          "notice_family_derived_from_url": "fsa-prin-27-2019",
+          "fields": {
+            "DescriptionOfIncident": "Milarex recalls Oishi-mi Sushi Salmon Teriyaki and Oishi-mi Sushi Salmon Nori because of incorrect date labelling",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The affected products have been labelled with an incorrect ?Use by? date of 21 June 2019 and may be unsafe to eat after 10 June 2019.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-27-2019",
+            "IssuedDate": "2019-06-07"
+          },
+          "source_encoding_warning": true
+        },
+        {
+          "source_row": 18,
+          "notice_id": "fsa-prin-28-2019",
+          "notice_family_derived_from_url": "fsa-prin-28-2019",
+          "fields": {
+            "DescriptionOfIncident": "Lactalis McLelland recalls Galloway Coloured Medium Grated Cheddar because of possible contamination with Listeria monocytogenes",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The product listed above might be contaminated with Listeria monocytogenes.. Symptoms caused by this organism can be similar to flu and include high temperature, muscle ache or pain, chills, feeling or being sick and diarrhoea. Some people are more vulnerable to listeria infections, including those over 65 years of age, pregnant women and their unborn babies, babies less than one month old and people with weakened immune systems.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-28-2019",
+            "IssuedDate": "2019-06-19"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 19,
+          "notice_id": "fsa-prin-29-2019",
+          "notice_family_derived_from_url": "fsa-prin-29-2019",
+          "fields": {
+            "DescriptionOfIncident": "Homeland By Products Ltd recalls Frozen Raw Beef, Tripe and Turkey Pet Food due to the presence of salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of salmonella in the products listed above. Salmonella is a bacterium that can cause illness in humans and animals. The product could therefore carry a potential risk, because of the presence of salmonella, either through direct handling of the pet food, or indirectly, for example from pet feeding bowls, utensils or contact with the faeces of animals. In humans, symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps. Infected animals may not necessarily display signs of illness, but symptoms can include diarrhoea.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-29-2019",
+            "IssuedDate": "2019-06-27"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 20,
+          "notice_id": "fsa-prin-30-2019",
+          "notice_family_derived_from_url": "fsa-prin-30-2019",
+          "fields": {
+            "DescriptionOfIncident": "P & B Foods recalls Heera Chilli Powder Extra Hot because of the presence of salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of salmonella in the product listed above. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-30-2019",
+            "IssuedDate": "2019-06-27"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 21,
+          "notice_id": "fsa-prin-31-2019",
+          "notice_family_derived_from_url": "fsa-prin-31-2019",
+          "fields": {
+            "DescriptionOfIncident": "Iceland recalls 60 Crispy Chicken Dippers as they may contain pieces of hard plastic",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "This product may contain pieces of hard plastic which makes the product unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2019",
+            "IssuedDate": "2019-06-28"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 22,
+          "notice_id": "fsa-prin-32-2019",
+          "notice_family_derived_from_url": "fsa-prin-32-2019",
+          "fields": {
+            "DescriptionOfIncident": "Denny recalls Black Pudding because it may contain small pieces of blue plastic",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "This product may contain small pieces of blue plastic which makes the product unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-32-2019",
+            "IssuedDate": "2019-06-29"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 23,
+          "notice_id": "fsa-prin-33-2019",
+          "notice_family_derived_from_url": "fsa-prin-33-2019",
+          "fields": {
+            "DescriptionOfIncident": "Britvic PLC recalls selected Robinson's Fruit Shoot Apple and Blackcurrant because of a packaging fault",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The potential detachment of the spout within the bottle cap presents a safety risk.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-33-2019",
+            "IssuedDate": "2019-06-30"
+          },
+          "source_encoding_warning": false
+        }
+      ]
+    },
+    {
+      "file": "fsa-recalls-2019-q2.response",
+      "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv",
+      "sha256": "3f904ff696a80c1ed8d88dc3d5fb1dd91ac9f8d82aca0f96e50da9e79baa3b4c",
+      "rows": [
+        {
+          "source_row": 1,
+          "notice_id": "fsa-prin-30-2019-update-1",
+          "notice_family_derived_from_url": "fsa-prin-30-2019",
+          "fields": {
+            "DescriptionOfIncident": "P & B Foods extends its recall of Heera Chilli Powder Extra Hot because of the presence of salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of salmonella in the product listed above. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-30-2019-update-1",
+            "IssuedDate": "2019-07-02"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 2,
+          "notice_id": "fsa-prin-31-2019-update-1",
+          "notice_family_derived_from_url": "fsa-prin-31-2019",
+          "fields": {
+            "DescriptionOfIncident": "Iceland recalls 60 Crispy Chicken Dippers as they may contain pieces of hard plastic",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "This product may contain pieces of hard plastic which makes the product unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2019-update-1",
+            "IssuedDate": "2019-07-15"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 3,
+          "notice_id": "fsa-prin-34-2019",
+          "notice_family_derived_from_url": "fsa-prin-34-2019",
+          "fields": {
+            "DescriptionOfIncident": "Tesco recalls 4 flavours of Tesco Finest Fruit Presse because of fermentation",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "Spoilage of the products. The products potentially present a risk to health because they have fermented and as a result pressure may have built up in the bottles which could cause them to explode.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-34-2019",
+            "IssuedDate": "2019-07-22"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 4,
+          "notice_id": "fsa-prin-35-2019",
+          "notice_family_derived_from_url": "fsa-prin-35-2019",
+          "fields": {
+            "DescriptionOfIncident": "Quorn Foods recalls Quorn Cocktail Sausages because they may contain small pieces of metal",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of metal makes this product unsafe to eat and presents a safety risk.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-35-2019",
+            "IssuedDate": "2019-07-23"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 5,
+          "notice_id": "fsa-prin-36-2019",
+          "notice_family_derived_from_url": "fsa-prin-36-2019",
+          "fields": {
+            "DescriptionOfIncident": "Raw Treat Pet Food Ltd recalls Frozen Raw Beef, Chicken, Lamb, and Chicken & Tripe Pet Food due to the presence of Listeria monocytogenes",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of Listeria monocytogenes in the products listed above. Listeria monocytogenes is a bacterium that can cause illness in humans and animals. The product could therefore carry a potential risk either through direct handling of the pet food, or indirectly, for example from pet feeding bowls, utensils or contact with the faeces of animals.. In humans, symptoms caused by this organism can be similar to flu and include high temperature, muscle ache or pain, chills, feeling or being sick and diarrhoea. However, in rare cases, the infection can be more severe, causing serious complications, such as meningitis.. Some people are more vulnerable to listeria infections, including those over 65 years of age, pregnant women and their unborn babies, babies less than one month old and people with weakened immune systems.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-36-2019",
+            "IssuedDate": "2019-07-30"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 6,
+          "notice_id": "fsa-prin-37-2019",
+          "notice_family_derived_from_url": "fsa-prin-37-2019",
+          "fields": {
+            "DescriptionOfIncident": "Aldi recalls Key Lime and Millionaire?s Cheesecakes because the glass pots may break",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The glass pots containing the products may break which could present a safety risk.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-37-2019",
+            "IssuedDate": "2019-08-02"
+          },
+          "source_encoding_warning": true
+        },
+        {
+          "source_row": 7,
+          "notice_id": "fsa-prin-38-2019",
+          "notice_family_derived_from_url": "fsa-prin-38-2019",
+          "fields": {
+            "DescriptionOfIncident": "Raw Treat Pet Food Ltd recalls Varieties of Frozen Raw Pet Food due to the presence of Salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of Salmonella in the products listed above. Salmonella is a bacterium that can cause illness in humans and animals. The product could therefore carry a potential risk, because of the presence of Salmonella, either through direct handling of the pet food, or indirectly, for example from pet feeding bowls, utensils or contact with the faeces of animals. In humans, symptoms caused by Salmonella usually include fever, diarrhoea and abdominal cramps. Infected animals may not necessarily display signs of illness, but symptoms can include diarrhoea.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-38-2019",
+            "IssuedDate": "2019-08-13"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 8,
+          "notice_id": "fsa-prin-39-2019",
+          "notice_family_derived_from_url": "fsa-prin-39-2019",
+          "fields": {
+            "DescriptionOfIncident": "Raw Treat Pet Food Ltd recalls varieties of frozen raw beef pet food due to the presence of salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of salmonella in the products listed above. Salmonella is a bacterium that can cause illness in humans and animals. The products could therefore carry a potential risk, because of the presence of salmonella, either through direct handling of the pet food, or indirectly, for example from pet feeding bowls, utensils or contact with the faeces of animals. In humans, symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps. Infected animals may not necessarily display signs of illness, but symptoms can include diarrhoea.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-39-2019",
+            "IssuedDate": "2019-08-30"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 9,
+          "notice_id": "fsa-prin-40-2019",
+          "notice_family_derived_from_url": "fsa-prin-40-2019",
+          "fields": {
+            "DescriptionOfIncident": "Struik Foods recalls Bunlimited Crispy Onions because they may contain small pieces of metal",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of metal makes this product unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-40-2019",
+            "IssuedDate": "2019-09-12"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 10,
+          "notice_id": "fsa-prin-41-2019",
+          "notice_family_derived_from_url": "fsa-prin-41-2019",
+          "fields": {
+            "DescriptionOfIncident": "Booths recalls Traditional Coleslaw because the product may contain plastic pieces",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of plastic makes this product unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-41-2019",
+            "IssuedDate": "2019-09-13"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 11,
+          "notice_id": "fsa-prin-42-2019",
+          "notice_family_derived_from_url": "fsa-prin-42-2019",
+          "fields": {
+            "DescriptionOfIncident": "Soupologie recalls soup products because of possible contamination with Listeria monocytogenes",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The products listed above may be contaminated with Listeria monocytogenes.. Symptoms caused by this organism can be similar to flu and include high temperature, muscle ache or pain, chills, feeling or being sick and diarrhoea. Some people are more vulnerable to listeria infections, including those over 65 years of age, pregnant women and their unborn babies, babies less than one month old and people with weakened immune systems.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-42-2019",
+            "IssuedDate": "2019-09-14"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 12,
+          "notice_id": "fsa-prin-43-2019",
+          "notice_family_derived_from_url": "fsa-prin-43-2019",
+          "fields": {
+            "DescriptionOfIncident": "Pipers Crisps recalls varieties of crisps because of possible contamination with Listeria Monocytogenes",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The products listed above may be contaminated with Listeria monocytogenes.. Symptoms caused by this organism can be similar to flu and include high temperature, muscle ache or pain, chills, feeling or being sick and diarrhoea. Some people are more vulnerable to listeria infections, including those over 65 years of age, pregnant women and their unborn babies, babies less than one month old and people with weakened immune systems.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-43-2019",
+            "IssuedDate": "2019-09-20"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 13,
+          "notice_id": "fsa-prin-44-2019",
+          "notice_family_derived_from_url": "fsa-prin-44-2019",
+          "fields": {
+            "DescriptionOfIncident": "Lidl Northern Ireland recalls three products as the cooking instructions are not in English",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "?The cooking instructions on the above products are not written in English. This means there is a risk the cooking instructions are unclear and the products may not be thoroughly cooked before being eaten.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-44-2019",
+            "IssuedDate": "2019-09-23"
+          },
+          "source_encoding_warning": true
+        }
+      ]
+    },
+    {
+      "file": "fsa-recalls-2019-q3.response",
+      "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-october-2019-to-december-2019-quarter-3.csv",
+      "sha256": "61b0c4545c6445f039198b13700eeb2cc17a35abfca46706be74b52dcc7e0b8b",
+      "rows": [
+        {
+          "source_row": 1,
+          "notice_id": "fsa-prin-45-2019",
+          "notice_family_derived_from_url": "fsa-prin-45-2019",
+          "fields": {
+            "DescriptionOfIncident": "Pasco Foods recalls several varieties of cooking sauces because of a lack of microbiological controls",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "Manufacturing controls that could potentially adversely affect the safety of the products listed above could not be demonstrated satisfactorily by the company. The issue relates to controlling factors to prevent the growth and toxin production of Clostridium Botulinum.. Botulinum toxin may cause a serious form of food poisoning called botulism and can be fatal.. A recall from customers is being carried out as a precautionary measure.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-45-2019",
+            "IssuedDate": "2019-10-11"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 2,
+          "notice_id": "fsa-prin-46-2019",
+          "notice_family_derived_from_url": "fsa-prin-46-2019",
+          "fields": {
+            "DescriptionOfIncident": "Birds Eye recalls certain batch codes of 50 Chicken Nuggets as they may contain small pieces of plastic",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The product may contain small pieces of plastic which makes it unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-46-2019",
+            "IssuedDate": "2019-10-15"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 3,
+          "notice_id": "fsa-prin-47-2019",
+          "notice_family_derived_from_url": "fsa-prin-47-2019",
+          "fields": {
+            "DescriptionOfIncident": "Bernard Matthews recalls 9 Turkey Dinosaurs because they may contain small pieces of metal",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The product may contain small pieces of metal which makes it unsafe to eat.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-47-2019",
+            "IssuedDate": "2019-10-19"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 4,
+          "notice_id": "fsa-prin-48-2019",
+          "notice_family_derived_from_url": "fsa-prin-48-2019",
+          "fields": {
+            "DescriptionOfIncident": "Zorba Delicacies Limited recalls various houmous products because of the possible presence of salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The products listed above might be contaminated with salmonella. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-48-2019",
+            "IssuedDate": "2019-10-29"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 5,
+          "notice_id": "fsa-prin-48-2019-update-1",
+          "notice_family_derived_from_url": "fsa-prin-48-2019",
+          "fields": {
+            "DescriptionOfIncident": "Updated: Zorba Delicacies Limited recalls various houmous products because of the possible presence of salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The products listed above might be contaminated with salmonella. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-48-2019-update-1",
+            "IssuedDate": "2019-10-31"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 6,
+          "notice_id": "fsa-prin-48-2019-update-2",
+          "notice_family_derived_from_url": "fsa-prin-48-2019",
+          "fields": {
+            "DescriptionOfIncident": "Update 2: Zorba Delicacies Limited recalls various houmous products because of the possible presence of salmonella",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The products listed above might be contaminated with salmonella. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-48-2019-update-2",
+            "IssuedDate": "2019-11-03"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 7,
+          "notice_id": "fsa-prin-49-2019",
+          "notice_family_derived_from_url": "fsa-prin-49-2019",
+          "fields": {
+            "DescriptionOfIncident": "Pots & Co recalls a variety of desserts because they may contain pieces of glass",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "These products may contain pieces of glass, which presents a possible health risk.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-49-2019",
+            "IssuedDate": "2019-11-12"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 8,
+          "notice_id": "fsa-prin-50-2019",
+          "notice_family_derived_from_url": "fsa-prin-50-2019",
+          "fields": {
+            "DescriptionOfIncident": "Darwin?s Dairy recalls milk and cream products because of a potential breakdown in pasteurisation procedures",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The possible presence of harmful bacteria such as E. coli in the products listed above.. Symptoms caused by E. coli include diarrhoea, abdominal pain, bloody diarrhoea, and haemolytic uremic syndrome, a serious condition that can lead to kidney failure and can be fatal. Other harmful bacteria may be present that may cause other symptoms. If you have consumed these products and feel unwell, you are advised to seek medical advice.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-50-2019",
+            "IssuedDate": "2019-11-27"
+          },
+          "source_encoding_warning": true
+        },
+        {
+          "source_row": 9,
+          "notice_id": "fsa-prin-51-2019",
+          "notice_family_derived_from_url": "fsa-prin-51-2019",
+          "fields": {
+            "DescriptionOfIncident": "Yaadgaar recalls Rasmalai due to contamination with Listeria monocytogenes",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The presence of Listeria monocytogenes in the product listed above.. Symptoms caused by this organism can be similar to flu and include high temperature, muscle ache or pain, chills, feeling or being sick and diarrhoea. However, in rare cases, the infection can be more severe, causing serious complications, such as meningitis.. Some people are more vulnerable to listeria infections, including those over 65 years of age, pregnant women and their unborn babies, babies less than one month old and people with weakened immune systems.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-51-2019",
+            "IssuedDate": "2019-12-13"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 10,
+          "notice_id": "fsa-prin-52-2019",
+          "notice_family_derived_from_url": "fsa-prin-52-2019",
+          "fields": {
+            "DescriptionOfIncident": "Heinz and Tesco recall 7+ months Heinz By Nature baby food jars because a product purchased from Tesco has been tampered with",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The possible presence of sharp metal fragments makes this product unsafe to eat and presents a safety risk.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-52-2019",
+            "IssuedDate": "2019-12-18"
+          },
+          "source_encoding_warning": false
+        },
+        {
+          "source_row": 11,
+          "notice_id": "fsa-prin-53-2019",
+          "notice_family_derived_from_url": "fsa-prin-53-2019",
+          "fields": {
+            "DescriptionOfIncident": "THIS UK recalls two THIS Isn?t Chicken plant-based products because of incorrect date labelling",
+            "ActionTaken": "Recalled",
+            "RiskToConsumers": "The affected products have been labelled with incorrect ?use by' dates in December 2020 and may be unsafe to eat after the intended 'use by' dates in January 2020.",
+            "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-53-2019",
+            "IssuedDate": "2019-12-24"
+          },
+          "source_encoding_warning": true
+        }
+      ]
+    }
+  ],
+  "row_count": 47,
+  "notice_family_count": 42,
+  "source_encoding_warning_count": 8
+}

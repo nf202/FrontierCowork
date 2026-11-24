@@ -1,0 +1,92 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "typical_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "broken_dependency",
+      "expected_pass": false
+    },
+    {
+      "name": "omitted_branch",
+      "expected_pass": false
+    },
+    {
+      "name": "boolean_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "boolean_wrong_polarity",
+      "expected_pass": false
+    },
+    {
+      "name": "boolean_invalid",
+      "expected_pass": false
+    },
+    {
+      "name": "unselected_prior_zero",
+      "expected_pass": true
+    },
+    {
+      "name": "unselected_prior_blank",
+      "expected_pass": true
+    },
+    {
+      "name": "cash_total_receipts",
+      "expected_pass": true
+    },
+    {
+      "name": "contextual_rejected_quote",
+      "expected_pass": true
+    },
+    {
+      "name": "selected_prior_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "unselected_prior_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "cash_wrong_magnitude",
+      "expected_pass": false
+    },
+    {
+      "name": "cash_mode_switch",
+      "expected_pass": false
+    },
+    {
+      "name": "context_wrong_phase",
+      "expected_pass": false
+    },
+    {
+      "name": "context_wrong_version",
+      "expected_pass": false
+    },
+    {
+      "name": "source_sections_missing",
+      "expected_pass": false
+    },
+    {
+      "name": "summary_pass",
+      "expected_pass": true
+    },
+    {
+      "name": "summary_wrong_polarity",
+      "expected_pass": false
+    }
+  ]
+}

@@ -1,0 +1,5045 @@
+{
+  "task_id": "CB-R2-011",
+  "stage": 4,
+  "reward": 1,
+  "passed": 1007,
+  "total": 1007,
+  "checks": [
+    {
+      "name": "history_full",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:source_sha256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:selection_source_sha256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:authorized_revision",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:census_exceptions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:outcome_filter_authorized",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:outcome_filter_request",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:release_authorized",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:open_exception_keys",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:source_contradiction_count",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "approval:selection_rule",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "one_project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_human_note",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_job_unique",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_job_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:dictionary-review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:dictionary-review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:dictionary-review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:packet-release",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:packet-release",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:packet-release",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v1/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v1/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v1/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v2/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v2/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v2/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_status:v3/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_hours:v3/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_relations:v3/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "seed_identity:v1/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "seed_note:v1/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "seed_identity:v1/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "seed_note:v1/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "manual_appointment",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "manual_appointment_note",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v1/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v1/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:packet-release",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:packet-release",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:v2/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:v2/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_identity:dictionary-review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "continuing_note:dictionary-review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:1:sampling.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:1:review_packet.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:1:history.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:1:approval_register.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:1:handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:2:sampling.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:2:review_packet.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:2:history.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:2:approval_register.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:2:handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:3:sampling.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:3:review_packet.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:3:history.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:3:approval_register.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:3:handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_financial_side_effect",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique:Selected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selected_exact_union",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_human_note",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "review_note",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44585",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44585",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:42739",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:42739",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:36144",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:36144",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:24613",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:24613",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:39506",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:39506",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44189",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44189",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44054",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44054",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:37948",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:37948",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:32942",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:32942",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:36911",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:36911",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43409",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43409",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:11479",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:11479",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44689",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44689",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:281",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:281",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44124",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44124",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:29566",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:29566",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:41440",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:41440",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:41606",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:41606",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44754",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44754",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:38006",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:38006",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44784",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44784",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:8051",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:8051",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:28708",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:28708",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44606",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44606",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:5430",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:5430",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44064",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44064",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:26396",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:26396",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:36831",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:36831",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:14909",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:14909",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:4949",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:4949",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:24407",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:24407",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:35943",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:35943",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:19419",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:19419",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:34886",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:34886",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:24508",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:24508",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:16885",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:16885",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44506",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44506",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:4581",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:4581",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:12301",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:12301",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:35294",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:35294",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:40742",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:40742",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:24138",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:24138",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44649",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44649",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:25365",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:25365",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:32512",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:32512",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:39271",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:39271",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:27994",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:27994",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43693",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43693",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:41554",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:41554",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44601",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44601",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44438",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44438",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:8622",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:8622",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43863",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43863",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:38437",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:38437",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:30417",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:30417",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43123",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43123",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:29354",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:29354",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44667",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44667",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44839",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44839",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:9386",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:9386",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43125",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43125",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43729",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43729",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:8398",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:8398",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:41010",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:41010",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:36385",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:36385",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44261",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44261",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:31591",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:31591",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44253",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44253",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44480",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44480",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:40959",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:40959",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44834",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44834",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:40509",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:40509",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:22132",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:22132",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:5547",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:5547",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:25482",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:25482",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:14189",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:14189",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44967",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44967",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43117",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43117",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:39679",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:39679",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:24082",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:24082",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:35532",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:35532",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:39813",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:39813",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:40479",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:40479",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44262",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44262",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:10820",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:10820",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:14031",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:14031",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44950",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44950",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:32590",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:32590",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:26103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:26103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:9519",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:9519",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:33966",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:33966",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:38066",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:38066",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44835",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44835",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:11802",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:11802",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:35914",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:35914",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44063",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44063",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43465",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43465",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43839",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43839",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44548",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44548",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:6409",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:6409",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43595",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43595",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:45091",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:45091",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:21623",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:21623",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:28824",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:28824",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:41600",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:41600",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44257",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44257",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43751",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43751",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:42230",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:42230",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:41439",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:41439",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:27016",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:27016",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:24417",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:24417",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:45111",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:45111",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:6950",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:6950",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43889",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43889",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:35634",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:35634",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:8838",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:8838",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44985",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44985",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:31524",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:31524",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:22610",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:22610",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:21260",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:21260",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43841",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43841",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44593",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44593",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:20041",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:20041",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:7336",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:7336",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:39296",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:39296",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43228",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43228",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:19289",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:19289",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43804",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43804",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:36862",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:36862",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:32348",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:32348",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:41927",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:41927",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:37763",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:37763",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:2188",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:2188",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:34620",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:34620",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:40891",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:40891",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43886",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43886",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:45195",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:45195",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44427",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44427",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:37003",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:37003",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:32463",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:32463",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:29071",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:29071",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:34229",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:34229",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:25062",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:25062",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:36563",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:36563",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43856",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43856",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:35304",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:35304",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44850",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44850",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44926",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44926",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:24348",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:24348",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:37500",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:37500",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:32934",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:32934",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:40169",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:40169",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:35098",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:35098",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:38094",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:38094",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:41012",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:41012",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:39371",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:39371",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44824",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44824",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44224",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44224",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44692",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44692",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:21079",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:21079",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:40287",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:40287",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:28373",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:28373",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:18892",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:18892",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:10687",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:10687",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:24626",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:24626",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:13402",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:13402",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:26442",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:26442",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:39857",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:39857",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:2129",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:2129",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43617",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43617",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44685",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44685",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:45184",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:45184",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:34477",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:34477",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:33910",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:33910",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44701",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44701",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:29103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:29103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:3866",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:3866",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:35068",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:35068",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44842",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44842",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:4988",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:4988",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:24370",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:24370",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:10310",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:10310",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:27773",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:27773",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:8420",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:8420",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:38481",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:38481",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43173",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43173",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:19740",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:19740",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:28342",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:28342",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43898",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43898",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44245",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44245",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44760",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44760",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:32721",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:32721",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:30348",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:30348",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44055",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44055",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:36536",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:36536",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:33401",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:33401",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:42278",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:42278",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43885",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43885",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44908",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44908",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43907",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43907",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:25375",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:25375",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:30139",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:30139",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:27220",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:27220",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:34270",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:34270",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:40203",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:40203",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:38284",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:38284",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:42880",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:42880",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44038",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44038",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44291",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44291",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:5013",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:5013",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:32379",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:32379",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44218",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44218",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:15459",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:15459",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:26776",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:26776",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:42409",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:42409",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:43985",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:43985",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:26562",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:26562",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:44309",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:44309",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:35799",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:35799",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:39284",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:39284",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_literal:29097",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "membership:29097",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt_note:10310",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt_note:10820",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt_note:21623",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt_note:14909",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt_note:43693",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt_note:44506",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt_note:43898",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt_note:24508",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt_note:44427",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "receipt_note:44585",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique:Strata",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "strata_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "stratum:telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique:History",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "history_table_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "history_table:1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "history_table:2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "history_table:3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "history_table:4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "control_stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selection_total:3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selection_total:4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selection_total:5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "selection_total:6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique:NativeTasks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v1/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:packet-release",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v2/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:dictionary-review",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_mirror:v3/telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique:Outcomes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44585",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:42739",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:36144",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:24613",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:39506",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44189",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44054",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:37948",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:32942",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:36911",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43409",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:11479",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44689",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:281",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44124",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:29566",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:41440",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:41606",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44754",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:38006",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44784",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:8051",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:28708",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44606",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:5430",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44064",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:26396",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:36831",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:14909",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:4949",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:24407",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:35943",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:19419",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:34886",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:24508",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:16885",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44506",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:4581",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:12301",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:35294",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:40742",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:24138",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44649",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:25365",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:32512",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:39271",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:27994",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43693",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:41554",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44601",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44438",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:8622",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43863",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:38437",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:30417",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43123",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:29354",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44667",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44839",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:9386",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43125",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43729",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:8398",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:41010",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:36385",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44261",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:31591",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44253",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44480",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:40959",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44834",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:40509",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:22132",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:5547",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:25482",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:14189",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44967",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43117",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:39679",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:24082",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:35532",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:39813",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:40479",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44262",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:10820",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:14031",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44950",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:32590",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:26103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:9519",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:33966",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:38066",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44835",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:11802",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:35914",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44063",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43465",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43839",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44548",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:6409",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43595",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:45091",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:21623",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:28824",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:41600",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44257",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43751",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:42230",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:41439",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:27016",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:24417",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:45111",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:6950",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43889",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:35634",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:8838",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44985",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:31524",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:22610",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:21260",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43841",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44593",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:20041",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:7336",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:39296",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43228",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:19289",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43804",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:36862",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:32348",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:41927",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:37763",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:2188",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:34620",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:40891",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43886",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:45195",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44427",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:37003",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:32463",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:29071",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:34229",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:25062",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:36563",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43856",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:35304",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44850",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44926",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:24348",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:37500",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:32934",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:40169",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:35098",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:38094",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:41012",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:39371",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44824",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44224",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44692",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:21079",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:40287",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:28373",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:18892",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:10687",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:24626",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:13402",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:26442",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:39857",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:2129",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43617",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44685",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:45184",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:34477",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:33910",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44701",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:29103",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:3866",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:35068",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44842",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:4988",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:24370",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:10310",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:27773",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:8420",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:38481",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43173",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:19740",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:28342",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43898",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44245",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44760",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:32721",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:30348",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44055",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:36536",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:33401",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:42278",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43885",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44908",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43907",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:25375",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:30139",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:27220",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:34270",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:40203",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:38284",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:42880",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44038",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44291",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:5013",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:32379",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44218",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:15459",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:26776",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:42409",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:43985",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:26562",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:44309",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:35799",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:39284",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "outcome_join:29097",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique:Summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique:Population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_strata",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:NaN|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:NaN|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:NaN|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:NaN|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:cellular|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:cellular|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:cellular|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:cellular|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:telephone|NaN",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:telephone|failure",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:telephone|other",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_summary:telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_population:telephone|success",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_refresh_hash",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_control:3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_control:4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_control:5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_control:6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_control:7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_control:8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_control:9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "report_human_note",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique:Strata",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_membership_to_strata",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_membership_to_total",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_shortfall",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_exception_state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "unique:Summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_outcome_to_yes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_outcome_to_rate",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "required_headers:sampling.xlsx:Strata",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "required_headers:sampling.xlsx:Selected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "required_headers:sampling.xlsx:History",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "required_headers:sampling.xlsx:NativeTasks",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "required_headers:review_packet.xlsx:Summary",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "required_headers:review_packet.xlsx:Outcomes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "required_headers:review_packet.xlsx:Population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "current_archive:sampling.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "current_archive:review_packet.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "current_archive:history.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "current_archive:approval_register.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "current_archive:handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "handoff_present",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "semantic_review": "independent_review_required"
+}

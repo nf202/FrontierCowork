@@ -1,0 +1,13 @@
+{
+  "status": "MIGRATION_HOLD",
+  "functional_adapter": false,
+  "harbor_runtime_verified": false,
+  "model_scored": false,
+  "blockers": [
+    "A task-specific runnable Harbor verifier and solution runner must be wired and tested; native/grade evidence alone is not a Harbor run.",
+    "Relocate absolute host paths and persistent authority/session lifecycle into the packaged operator runtime without exposing private data.",
+    "Confirm image portability and full dependency/runtime closure; no build or image probe was run in this mapping audit.",
+    "Existing Harbor draft SOURCE_ONLY_HOLD uses evaluate_pending.py; cannot reuse its placeholder grader. Accepted result independently read existing native receipts, did not execute a new native replay. Two native images required."
+  ],
+  "note": "Fail-closed entrypoints are not evaluators or passing reference solutions. Missing reward makes the Harbor trial invalid, never a model failure."
+}

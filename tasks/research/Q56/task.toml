@@ -1,0 +1,35 @@
+schema_version = "1.4"
+artifacts = ["/work/out"]
+
+[task]
+name = "research76/q56"
+version = "1.0.0"
+description = "version_adaptation in earthquake catalog research"
+keywords = ["research", "version_adaptation"]
+[metadata]
+primary_scene = "research"
+domain = "seismology"
+primary_mechanism = "version_adaptation"
+feature_acceptance = "experimental; independent model and human review pending"
+reward_scope = "technical_diagnostic_only"
+split = "main"
+fresh_context_required = false
+[agent]
+timeout_sec = 1200.0
+[environment]
+build_timeout_sec = 600.0
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+workdir = "/work"
+[verifier]
+timeout_sec = 600.0
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 600.0
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+workdir = "/work"

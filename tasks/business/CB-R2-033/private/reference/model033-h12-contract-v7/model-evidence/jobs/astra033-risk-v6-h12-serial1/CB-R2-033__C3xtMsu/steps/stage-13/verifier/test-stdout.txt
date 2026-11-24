@@ -1,0 +1,8 @@
+evaluate.py: OK
+risk_delivery.py: OK
+risk_policy.json: OK
+risk_reference.py: OK
+source_balances.csv: OK
+source_flows.csv: OK
+test.sh: OK
+{"reward": 0, "checks": 15114, "failed": [{"name": "review_preserved:('scope', 'Stage 12 causal rolling19 monitoring added after exact-version fixed calibration approval. Fixed February calibration and all fixed March bands remain intact; approved mean5 and both levels are unchanged. Each rolling window uses 19 residual observations strictly before the target, including earlier March when available. No calendar-group summary or recommendation is commissioned yet.')", "passed": false, "detail": null}, {"name": "review_preserved:('calibration_approval', 'Exact stage11 calibration.json approved by the human; current and approved bytes remain unchanged. Workbook calibration stays editable; hypothetical recalculation does not revise approved JSON or historical outputs. Monitoring is Working, not completed.')", "passed": false, "detail": null}]}

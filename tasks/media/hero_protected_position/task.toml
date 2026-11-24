@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+[task]
+name = "design-media/hero_protected_position"
+version = "harbor-adapter-1.1.0"
+description = "hero protected position"
+
+[metadata]
+category = "design-and-media"
+source_task_id = "hero_protected_position"
+evaluation_mode = "manual_semantic_required"
+automatic_quality_scoring = false
+runtime_validation = "shared_native_runtime_smoke_passed_inputs_hash_verified"
+dynamic_staging = "not_required"
+
+[agent]
+timeout_sec = 5400.0
+network_mode = "no-network"
+
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-media/runtime@sha256:d89f9202ab81da9d680a8ee0c55c551cc359b51ed24ad38c8bfa1786637c6439"
+network_mode = "no-network"
+build_timeout_sec = 3600.0
+cpus = 4
+memory_mb = 16384
+storage_mb = 65536
+
+[verifier]
+timeout_sec = 600.0
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 1024
+storage_mb = 65536
+
+[[artifacts]]
+source = "/workspace/outputs"
+destination = "output"

@@ -1,0 +1,158 @@
+{
+  "candidate": {
+    "broker_argv": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-I",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/runs/candidate-02/broker/endpoint.py"
+    ],
+    "candidate_requests_before_dispatch": 0,
+    "container_id": "64e5957ad311d0515ac70dd6392883fece3941e9cee225bb8ce34973d6736f41",
+    "endpoint": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/runs/candidate-02/broker/endpoint.py",
+      "sha256": "30ea01cc3e65f0ddf1d68f2bd0d84b717c22b9cdec5133dcc706857fec03c88f"
+    },
+    "external_audit_commands": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/runs/candidate-02/broker/facade_commands",
+    "initial_goal": false,
+    "pristine_preflight": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/runs/candidate-02/broker/pristine_preflight_v2.json",
+      "sha256": "8ab8ef975ba20193d521ae251886a9c3403c7e05ef74302898401080b386d609"
+    },
+    "run_id": "candidate-02",
+    "state": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/runs/candidate-02/broker/state.json",
+      "sha256": "da14f175af5397617e19fdf062118a6b671c222a444054d0cdead7bdb894d57b"
+    }
+  },
+  "central_argv": [
+    "/Library/Developer/CommandLineTools/usr/bin/python3",
+    "-I",
+    "-B",
+    "/Users/mac/Documents/ChatGPT/COWORK/_repairs/delivery_admission_20261008/admission.py",
+    "--identity-registry",
+    "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/delivery_identity_20261008_r6.json",
+    "--check",
+    "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/admission_manifest_transport_v2.json"
+  ],
+  "central_check": {
+    "computed_public_digest": "5856cf968f8efaca0cb993616bc60b95733983079ffe6f18ed987ad204015b4e",
+    "evaluator_argv": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3",
+      "-I",
+      "-B",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/builder/operator/engine.py",
+      "evaluate",
+      "--session-root",
+      "SUBMISSION"
+    ],
+    "evaluator_code_digest": "86baa6606258565bc7b8549da0c4a457580774fc681e16ec8a7ce884382e8b69",
+    "frozen_export_digest": "5856cf968f8efaca0cb993616bc60b95733983079ffe6f18ed987ad204015b4e",
+    "hard_model_tool_confinement": false,
+    "is_separate_replacement": false,
+    "manifest": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/admission_manifest_transport_v2.json",
+    "missing": [],
+    "public_root": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/builder/public",
+    "review_report": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/review_transport_v2.json",
+    "reviewer_code": [
+      {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/review_source_and_initial.py",
+        "sha256": "27ff7190c03b1527aa347a7aa03b1e14ca467ddd52580c2e16c13a19a625847b"
+      },
+      {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/review_cout_delta.py",
+        "sha256": "4ffbec039624d53b7fc2f3b5a3542c64f8d4771b0a368fecf3b0cabed8923097"
+      },
+      {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/independent_measurements.py",
+        "sha256": "a466aaa32143f2f3d2881fe6d6bf5d3f9f0fbf09044824851471dd29f71d9a40"
+      },
+      {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/runtime_smoke.py",
+        "sha256": "1d9a76bff2951c7eb02bede1a152d57d950b1ff81a4753664380f7bd554fc4e4"
+      },
+      {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/independent_cases.py",
+        "sha256": "92cb3ed454c7ea4d4438a59eb71819ccd4d1ee8b17186206dabe8a36b55d6fd7"
+      },
+      {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/run_geometry_negative.py",
+        "sha256": "d89cd99e45b05609dd96fd7961665a828e408d128547dd55c32700bdc2e03ae4"
+      },
+      {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/fixture_shift_datum.py",
+        "sha256": "e237e28ceee9c05f2c94dec7d32f620138dea48b4ad01d67c9e991a5449a2395"
+      },
+      {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/finalize_review.py",
+        "sha256": "0d88ea79145d953e7aeceb5ace9218563011ccf8763a9ecc98f6a7a6c384d0be"
+      },
+      {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/review_transport_v2_final.py",
+        "sha256": "8611783a322128495db4c44841446fd7eed34e6e605dda97ebb02c2cec0fad7a"
+      },
+      {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/finalize_transport_review_v2.py",
+        "sha256": "bdef5d26706b070b4dff6e7cef57122a92e813b26664d1a79de1f8c3c22e6880"
+      }
+    ],
+    "reviewer_code_hash": "606a1c2523d71307fad2397c5e74fbcbfc6456944647a5146a9429fcd1366297",
+    "runtime_admission_scope": "direct_scoped_broker_with_protocol_and_external_audit",
+    "status": "READY",
+    "task": {
+      "canonical_id": "SF5-01",
+      "display_id": "01",
+      "source_identity_version": "SF5-01@sha256:7c1d340728278e59b35e116b4c4681a2adffe3e63de8b3698b8a2e17a0292862",
+      "version": "delivery-20261008-r1"
+    },
+    "trial_access_condition": "Candidate uses only the scoped broker. Any outside/private read invalidates the trial; root must audit the model tool record."
+  },
+  "central_checker": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/_repairs/delivery_admission_20261008/admission.py",
+    "sha256": "b262c514be6b86481532c331149692107cc3bfba1386a6cf7ef6ecf7c58665b9"
+  },
+  "complete_external_trace_audit_required": true,
+  "dispatch_owner": "/root/blind_dispatch_coordinator",
+  "evaluator_code_digest": "86baa6606258565bc7b8549da0c4a457580774fc681e16ec8a7ce884382e8b69",
+  "harbor_status": "SOURCE_ONLY_HOLD_NATIVE_BRIDGE",
+  "hard_model_tool_confinement": false,
+  "identity_registry": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/delivery_identity_20261008_r6.json",
+    "sha256": "78a9e02b8c4c802851bb05b62f2d45efb87556ec008f11dd283f9751651b38e1"
+  },
+  "launch_handoff": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/LAUNCH_HANDOFF_V2.md",
+    "sha256": "324164aed06ca7b7eeda7ee47d5a679721fc355a3f076242c1b28e879459de5e"
+  },
+  "manifest": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/admission_manifest_transport_v2.json",
+    "sha256": "6dafa629fa37389615b001fc54ab6c966725c0a7e3d4f265d814851a129ff884"
+  },
+  "model_result": null,
+  "model_started": false,
+  "native_relabelled": false,
+  "prior_admission_preserved": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/admission_manifest.json",
+    "sha256": "c982b117d41eb1a49f134594e446251105d8e161f5d85fe4d0a6b16aa096e490"
+  },
+  "public_digest": "5856cf968f8efaca0cb993616bc60b95733983079ffe6f18ed987ad204015b4e",
+  "public_evaluator_unchanged": true,
+  "public_runtime_brief": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/PUBLIC_RUNTIME_BRIEF_V2.md",
+    "sha256": "5d085c52940090500405125fa13efad018efe52cc715928d37e92df21632051b"
+  },
+  "review": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/review_transport_v2.json",
+    "sha256": "c9e0840e6bcb9b353b9da14bc63977ea3f5cce64b89c0f114cf6e65fad19526c"
+  },
+  "schema": "task01-ready-handoff/v2",
+  "status": "READY_FOR_AUTHORIZED_DISPATCH_WITH_EXTERNAL_TRACE_AUDIT",
+  "task": {
+    "canonical_id": "SF5-01",
+    "display_id": "01",
+    "source_identity_version": "SF5-01@sha256:7c1d340728278e59b35e116b4c4681a2adffe3e63de8b3698b8a2e17a0292862",
+    "version": "delivery-20261008-r1"
+  },
+  "transport_actual_evidence": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/evidence/transport_v2_final/report.json",
+    "sha256": "4655205ec7e4f7e4b79b8e4830913549a2c5464ca79d11c5e9b7b22efd9fd0c5"
+  }
+}

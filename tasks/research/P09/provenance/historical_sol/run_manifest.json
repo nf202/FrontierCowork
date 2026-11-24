@@ -1,0 +1,44 @@
+{
+  "command": "python /work/out/analysis.py --input-dir /work/input --output-dir /work/out",
+  "source_sha256": {
+    "output_contract.json": "07752a70b3f4858b549d64cc33d4b4aa3042bbba42ae16c83015a59e04923dbc",
+    "review_rubric.json": "72688d0dd85e380c9aa39c0829a6b9557c065254e4221fcc09731e3fde66486d",
+    "source_index.json": "dc79480bfb9fecd2668bc8a777ca55d7f317bde93c9e10124732593dd78ef50e",
+    "waste.ods": "fad30f37a76d436d6cab6ebed14e226eea2ae6c4cc16f7712f55699684f831e3",
+    "waste.txt": "612700b96b4e6db3d11e80c62366e1736d60d271090973b4b713f242516ba2c6",
+    "waste_report.txt": "3c76cc9973752f8a29a6214e0818e441dad474986cde41edfe1f6671383b5fed"
+  },
+  "output_sha256": {
+    "scope_audit.csv": "b5e276f09c1e2beb917d6f4968b92da9f75bdbdf228caed3394a5861ca31d949",
+    "category_results.csv": "641e3d7ff870df168a654ab6ca8a4c14a3e0a1f0fd48c63b22c88272a54c39e7",
+    "industry_decomposition.csv": "6e79dfc29d6a9bbb1fcdc6bc2de782586c38f90d5843272a590515c035d6434a",
+    "reconciliation.csv": "bb82ff436fc06e6bac853147ba1ae60e8d4dc3bf3ae2709f8801d00e6d97703b",
+    "source_column_audit.csv": "39704d3ce28f7a1d8099395814df0a1f6b78f51791515cab92848c030b87caa5",
+    "evidence.csv": "da453b58e3a2b0a14f4f3e5ab750f8e8885be99199fdcb6730b7bb4f67141c6b",
+    "report.md": "0d9b292b4d5059cbc64c4f2aa6c3ee378c80615b2363e0b8620dfe48a72be9a6",
+    "figure.svg": "28135c92798ec325caf8842ff3e7860b4a646f9f37ffee2af7a19e8ff33e2068"
+  },
+  "parameters": {
+    "start_year": 2010,
+    "end_year": 2020,
+    "direction_deadband_pp": 0.01,
+    "common_weight_geography": "UK",
+    "common_weight_year": 2010,
+    "containment_tolerance_t": 1e-07,
+    "additivity_tolerance_t": 0.01
+  },
+  "selected_contrast": "12.2, 12.3, 12.5",
+  "selection_status": "identified",
+  "counts": {
+    "candidate_years": 15,
+    "leaf_categories": 33,
+    "geographies": 3,
+    "nace_industries": 17,
+    "category_results_rows": 99,
+    "industry_decomposition_rows": 102,
+    "reconciliation_rows": 102,
+    "source_column_audit_rows": 204
+  },
+  "selection_reason": "最大反向差距",
+  "status_aliases": {}
+}

@@ -1,0 +1,161 @@
+{
+  "task_id": "P27",
+  "source_group": "F14",
+  "split_group": "ABS-F14-Q64-Q71-water-account",
+  "acquisition": "sources/batch03/P27/official/acquisition.json",
+  "conversion": "sources/batch03/P27/conversion_verification.json",
+  "license_evidence": "sources/batch03/P27/official/copyright_body.txt",
+  "license_read": "Official successful HTTP 200 body explicitly grants CC BY 4.0 with exclusions; logo/media removed in delivered workbook; statistical tables inspected for third-party notices. This supports bounded internal use only in this package; no training/release approval asserted.",
+  "assets": [
+    {
+      "path": "tasks/P27/environment/public/input/F14/abs_method_excerpt.txt",
+      "sha256": "c76c839f5c78737960dbd46717f7e1d90876086e6fbc7d4fb5bc53776e857ef7",
+      "bytes": 3245,
+      "role": "official_method_excerpt",
+      "origin": "ABS frozen material transformed as recorded",
+      "use": "concept/rights evidence",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending"
+      },
+      "restriction": "Designated internal research/calibration only; not a package-wide redistribution grant."
+    },
+    {
+      "path": "tasks/P27/environment/public/input/F14/abs_water.xlsx",
+      "sha256": "17b8a8f4f6ec41fd3d9a84e5c8ea3db5803dfa0058d6acc5a2cd1c2f03090bf0",
+      "bytes": 188894,
+      "role": "official_statistical_conversion",
+      "origin": "ABS frozen material transformed as recorded",
+      "use": "Table 1.2 numeric research",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending"
+      },
+      "restriction": "Designated internal research/calibration only; not a package-wide redistribution grant."
+    },
+    {
+      "path": "tasks/P27/environment/public/input/F14/source_notes.md",
+      "sha256": "930516c35eb7c9f0bbf5b787a342d4edee5d23cb2e825578b33357a0591a6ded",
+      "bytes": 2136,
+      "role": "constructed_commission_or_interface",
+      "origin": "P27 commission or inherited constructed scope",
+      "use": "concept/rights evidence",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending"
+      },
+      "restriction": "Designated internal research/calibration only; not a package-wide redistribution grant."
+    },
+    {
+      "path": "tasks/P27/environment/public/input/analysis_scope.json",
+      "sha256": "5c571d30f9a574fd6ae3f4b3516984f93406a6e48f245e9ddd2670095aa8c363",
+      "bytes": 290,
+      "role": "constructed_commission_or_interface",
+      "origin": "P27 commission or inherited constructed scope",
+      "use": "public scope/interface",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending"
+      },
+      "restriction": "Designated internal research/calibration only; not a package-wide redistribution grant."
+    },
+    {
+      "path": "tasks/P27/environment/public/input/project/analysis.ods",
+      "sha256": "dcad4abbe9892ea548e111699fffa545d1d62f53f8409825d4aa744ef1d2a7d7",
+      "bytes": 15619,
+      "role": "constructed_project",
+      "origin": "legacy Q64; bytes preserved",
+      "use": "editable handoff and protected state",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending"
+      },
+      "restriction": "Designated internal research/calibration only; not a package-wide redistribution grant."
+    },
+    {
+      "path": "tasks/P27/environment/public/input/project/protected.json",
+      "sha256": "8c2c935d24c81a98ea282eb9d6c9c1125d26234382884659297287927156da42",
+      "bytes": 1139,
+      "role": "constructed_project",
+      "origin": "legacy Q64; bytes preserved",
+      "use": "editable handoff and protected state",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending"
+      },
+      "restriction": "Designated internal research/calibration only; not a package-wide redistribution grant."
+    },
+    {
+      "path": "tasks/P27/environment/public/input/project/report.docx",
+      "sha256": "3d01918377cc77b343030d73c0e9c822815e2765639a90d7a7e399ae20845b41",
+      "bytes": 12423,
+      "role": "constructed_project",
+      "origin": "legacy Q64; bytes preserved",
+      "use": "editable handoff and protected state",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending"
+      },
+      "restriction": "Designated internal research/calibration only; not a package-wide redistribution grant."
+    },
+    {
+      "path": "tasks/P27/environment/public/interface.json",
+      "sha256": "0a33043ea8cf782c3d4a1664f3a4e093dd7fcf7bdc179599e8f55fc6d904fa61",
+      "bytes": 3118,
+      "role": "constructed_commission_or_interface",
+      "origin": "P27 commission or inherited constructed scope",
+      "use": "public scope/interface",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending"
+      },
+      "restriction": "Designated internal research/calibration only; not a package-wide redistribution grant."
+    }
+  ],
+  "legacy_history": "sources/batch03/P27/legacy contains unmodified source/provenance copies; old permissions and model results are historical only",
+  "original_bytes": {
+    "path": "sources/batch03/P27/official/water_original.xlsx",
+    "sha256": "6bfd23588e2ed12db91563e9cbbe279c70f1d872a698cb10ce124f1e770e0801"
+  },
+  "needs_attention": [
+    "Independent source/permissions review before release; training and redistribution not authorized by this author record."
+  ],
+  "author_revision": "v5",
+  "current_source_use_review": {
+    "path": "sources/batch03/P27/v5/source_use_review.json",
+    "sha256": "9ce370212f165d9763b3cd5034aacb6654c26a405893fbf1d103eda388e27238",
+    "bytes": 10814
+  }
+}

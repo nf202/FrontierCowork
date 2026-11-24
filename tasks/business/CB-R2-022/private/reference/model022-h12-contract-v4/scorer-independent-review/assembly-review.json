@@ -1,0 +1,221 @@
+{
+  "checks": 5473,
+  "issues": [],
+  "controls": [
+    {
+      "case": "original-model2",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:ede5c531edc9db87cf7e58c4f3305f22b8cd02f5a2da25830a2c484d04bdba96",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-recalc/controls-recalc/original-model2"
+    },
+    {
+      "case": "original-model1",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:2d091cb1a5ddbd081015bb1cad3749c42802d41c36f0750cc40eaec53e184ed3",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-recalc/controls-recalc/original-model1"
+    },
+    {
+      "case": "original-model3",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:0b3ca5b3f568213b0e70a0bd7c26ab6c400f11c5d9ab05b616ae6a83ee078ec5",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/original-model3"
+    },
+    {
+      "case": "original-model6",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:5f30c2523a17de39ce578cb84a3d923c5afe0fe8cfb53a4e8fd1c3a297340e7d",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/original-model6"
+    },
+    {
+      "case": "model3",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:084caba499a92f55b0d5f73cc652c712bc4f79a1208618382560ca00ebb2288f",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/model3"
+    },
+    {
+      "case": "model4",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:194a5fba0afc72877c66c368b2eefac61806452024b012b8909b3d5595d61063",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/model4"
+    },
+    {
+      "case": "model5",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:be3aace3479eb9b336dc00a1c409da4330cde490d3bbeb387d035ec0f38ea58f",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/model5"
+    },
+    {
+      "case": "model6",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:c647952a4935cb778c1b447a3b5bd01fc47cf00614b4cdbd1a98c1418c8d2544",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/model6"
+    },
+    {
+      "case": "author3",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:084caba499a92f55b0d5f73cc652c712bc4f79a1208618382560ca00ebb2288f",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/author3"
+    },
+    {
+      "case": "author6",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:c647952a4935cb778c1b447a3b5bd01fc47cf00614b4cdbd1a98c1418c8d2544",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/author6"
+    },
+    {
+      "case": "nop6",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c647952a4935cb778c1b447a3b5bd01fc47cf00614b4cdbd1a98c1418c8d2544",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/nop6"
+    },
+    {
+      "case": "reset6",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:c647952a4935cb778c1b447a3b5bd01fc47cf00614b4cdbd1a98c1418c8d2544",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/reset6"
+    },
+    {
+      "case": "wrong_alias_count",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:084caba499a92f55b0d5f73cc652c712bc4f79a1208618382560ca00ebb2288f",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/wrong_alias_count"
+    },
+    {
+      "case": "state_arrays",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:194a5fba0afc72877c66c368b2eefac61806452024b012b8909b3d5595d61063",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/state_arrays"
+    },
+    {
+      "case": "boolean_alias_count",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:084caba499a92f55b0d5f73cc652c712bc4f79a1208618382560ca00ebb2288f",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/boolean_alias_count"
+    },
+    {
+      "case": "wrong_common_count",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:194a5fba0afc72877c66c368b2eefac61806452024b012b8909b3d5595d61063",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/wrong_common_count"
+    },
+    {
+      "case": "freeze_bridge_included",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c647952a4935cb778c1b447a3b5bd01fc47cf00614b4cdbd1a98c1418c8d2544",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/freeze_bridge_included"
+    },
+    {
+      "case": "freeze_bridge_amount",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c647952a4935cb778c1b447a3b5bd01fc47cf00614b4cdbd1a98c1418c8d2544",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/freeze_bridge_amount"
+    },
+    {
+      "case": "freeze_membership_common",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c647952a4935cb778c1b447a3b5bd01fc47cf00614b4cdbd1a98c1418c8d2544",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/freeze_membership_common"
+    },
+    {
+      "case": "freeze_sensitivity_total",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c647952a4935cb778c1b447a3b5bd01fc47cf00614b4cdbd1a98c1418c8d2544",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-initial/controls/freeze_sensitivity_total"
+    },
+    {
+      "case": "model1",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:7cbedd19c58b27f4221e64a94da452cbe32a5d25e9fbf83dff6915b9e2dcd9bd",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-recalc/controls-recalc/model1"
+    },
+    {
+      "case": "model2",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:e18bec2363796d52228b6a1a20db9e9d357358dd6e9e05ec9505446c17d64026",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-recalc/controls-recalc/model2"
+    },
+    {
+      "case": "styled_helper",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:7cbedd19c58b27f4221e64a94da452cbe32a5d25e9fbf83dff6915b9e2dcd9bd",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-recalc/controls-recalc/styled_helper"
+    },
+    {
+      "case": "author2",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:e18bec2363796d52228b6a1a20db9e9d357358dd6e9e05ec9505446c17d64026",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-recalc/controls-recalc/author2"
+    },
+    {
+      "case": "wrong_note",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:7cbedd19c58b27f4221e64a94da452cbe32a5d25e9fbf83dff6915b9e2dcd9bd",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-recalc/controls-recalc/wrong_note"
+    },
+    {
+      "case": "wrong_header",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:7cbedd19c58b27f4221e64a94da452cbe32a5d25e9fbf83dff6915b9e2dcd9bd",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-recalc/controls-recalc/wrong_header"
+    },
+    {
+      "case": "wrong_csv",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:7cbedd19c58b27f4221e64a94da452cbe32a5d25e9fbf83dff6915b9e2dcd9bd",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-recalc/controls-recalc/wrong_csv"
+    },
+    {
+      "case": "wrong_point_color",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:e18bec2363796d52228b6a1a20db9e9d357358dd6e9e05ec9505446c17d64026",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-colors/controls-colors/wrong_point_color"
+    },
+    {
+      "case": "two_gold",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:e18bec2363796d52228b6a1a20db9e9d357358dd6e9e05ec9505446c17d64026",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-colors/controls-colors/two_gold"
+    },
+    {
+      "case": "inherited_base",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:e18bec2363796d52228b6a1a20db9e9d357358dd6e9e05ec9505446c17d64026",
+      "evidence": "docs/research/20261030-real50-completion/model022-contract-v4/evidence-inherit/controls-inherit/inherited_base"
+    }
+  ],
+  "status": "pass",
+  "candidate_manifest_sha256": "ac32aa58341c5126fed1e435c25bcd985185c7ed53964a541ddf589d21eae185",
+  "execution_files": 131,
+  "changed_paths": 46,
+  "archive_members": 980
+}

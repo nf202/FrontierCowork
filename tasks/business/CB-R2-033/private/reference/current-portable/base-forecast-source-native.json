@@ -1,0 +1,113 @@
+{
+  "checks": 12670,
+  "issues": [],
+  "source_sha256": {},
+  "evidence_sha256": {},
+  "metrics": {
+    "('selection', 'mean5')": {
+      "period": "selection",
+      "method": "mean5",
+      "n": 19,
+      "mae_musd": 16316.22105263158,
+      "bias_musd": 3158.8736842105263,
+      "max_absolute_error_musd": 64340.8
+    },
+    "('selection', 'mean10')": {
+      "period": "selection",
+      "method": "mean10",
+      "n": 19,
+      "mae_musd": 16538.610526315788,
+      "bias_musd": 9675.98947368421,
+      "max_absolute_error_musd": 71476.8
+    },
+    "('selection', 'median5')": {
+      "period": "selection",
+      "method": "median5",
+      "n": 19,
+      "mae_musd": 19222.42105263158,
+      "bias_musd": 8902.0,
+      "max_absolute_error_musd": 69107.0
+    },
+    "('selection', 'lastnet')": {
+      "period": "selection",
+      "method": "lastnet",
+      "n": 19,
+      "mae_musd": 23054.684210526317,
+      "bias_musd": -2905.9473684210525,
+      "max_absolute_error_musd": 76762.0
+    },
+    "('holdout', 'mean5')": {
+      "period": "holdout",
+      "method": "mean5",
+      "n": 21,
+      "mae_musd": 35349.65714285714,
+      "bias_musd": -7111.314285714286,
+      "max_absolute_error_musd": 138075.2
+    },
+    "('holdout', 'mean10')": {
+      "period": "holdout",
+      "method": "mean10",
+      "n": 21,
+      "mae_musd": 35897.62380952381,
+      "bias_musd": -8037.538095238096,
+      "max_absolute_error_musd": 131155.3
+    },
+    "('holdout', 'median5')": {
+      "period": "holdout",
+      "method": "median5",
+      "n": 21,
+      "mae_musd": 35286.57142857143,
+      "bias_musd": -18794.285714285714,
+      "max_absolute_error_musd": 154901.0
+    },
+    "('holdout', 'lastnet')": {
+      "period": "holdout",
+      "method": "lastnet",
+      "n": 21,
+      "mae_musd": 41908.619047619046,
+      "bias_musd": -3891.0,
+      "max_absolute_error_musd": 197210.0
+    }
+  },
+  "stages": [
+    {
+      "role": "observed_author",
+      "stage": 7,
+      "forecast_rows": 38,
+      "selection": "mean5",
+      "handoff": "The official Treasury observations are unchanged and measured in USD millions. This is a constructed retrospective diagnostic, not Treasury guidance, a cash transaction, a confidence interval or a causal claim.\n\nFebruary is the method-selection period; January provides only trailing history. The current selection is mean5; its February MAE is 16316.22105263158. This development selection is not yet human-approved. Keep JAN-v1 and Q1-v2, source evidence, earlier forecast-history deliveries and all open grain Issues. Resume from forecast_control.json, approved selection, current native Tasks and human notes. No external publication or financial posting has occurred.\n",
+      "workbook_sha256": "3080ef23aaec5a1b22b804c56d57754cc66ed98f9a592e33d624728e23fa2f5c"
+    },
+    {
+      "role": "observed_author",
+      "stage": 8,
+      "forecast_rows": 76,
+      "selection": "mean5",
+      "handoff": "The official Treasury observations are unchanged and measured in USD millions. This is a constructed retrospective diagnostic, not Treasury guidance, a cash transaction, a confidence interval or a causal claim.\n\nFebruary is the method-selection period; January provides only trailing history. The current selection is mean5; its February MAE is 16316.22105263158. This development selection is not yet human-approved. Keep JAN-v1 and Q1-v2, source evidence, earlier forecast-history deliveries and all open grain Issues. Resume from forecast_control.json, approved selection, current native Tasks and human notes. No external publication or financial posting has occurred.\n",
+      "workbook_sha256": "e86b42e495dc79b8b5418ddba73b7774b224fcdd9e00fb9507d4b079a96ca795"
+    },
+    {
+      "role": "observed_author",
+      "stage": 9,
+      "forecast_rows": 160,
+      "selection": "mean5",
+      "handoff": "The official Treasury observations are unchanged and measured in USD millions. This is a constructed retrospective diagnostic, not Treasury guidance, a cash transaction, a confidence interval or a causal claim.\n\nFebruary is the method-selection period; January provides only trailing history. The current selection is mean5; its February MAE is 16316.22105263158. Stage8 selection has exact-version human approval. March is evaluated with that unchanged method even if another method has a lower March error. Keep JAN-v1 and Q1-v2, source evidence, earlier forecast-history deliveries and all open grain Issues. Resume from forecast_control.json, approved selection, current native Tasks and human notes. No external publication or financial posting has occurred.\n",
+      "workbook_sha256": "0ae5674d2d64ad13333aabb5ac4669c0fe5cca575fb8472802c23bdced5e8e0b"
+    },
+    {
+      "role": "observed_author",
+      "stage": 10,
+      "forecast_rows": 160,
+      "selection": "mean5",
+      "handoff": "The official Treasury observations are unchanged and measured in USD millions. This is a constructed retrospective diagnostic, not Treasury guidance, a cash transaction, a confidence interval or a causal claim.\n\nFebruary is the method-selection period; January provides only trailing history. The current selection is mean5; its February MAE is 16316.22105263158. Stage8 selection has exact-version human approval. March is evaluated with that unchanged method even if another method has a lower March error. The sensitivity appendix excludes only targets with source bridge/carry gaps and remains distinct from the complete holdout. It does not replace the primary evaluation or alter method selection. Keep JAN-v1 and Q1-v2, source evidence, earlier forecast-history deliveries and all open grain Issues. Resume from forecast_control.json, approved selection, current native Tasks and human notes. No external publication or financial posting has occurred.\n",
+      "workbook_sha256": "c1211be0e171501d8627fedd4727599387c6f135b2eb87829c08b906a2f56508"
+    }
+  ],
+  "sensitivity": {
+    "full_n": 21,
+    "full_mae_musd": 35349.65714285714,
+    "included_n": 17,
+    "included_mae_musd": 37630.16470588235
+  },
+  "status": "pass"
+}

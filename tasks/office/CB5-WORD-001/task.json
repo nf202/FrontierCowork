@@ -1,0 +1,68 @@
+{
+  "id": "CB5-WORD-001",
+  "title": "Maintain a native Word contract review edition across document updates",
+  "language": "en",
+  "source_group_id": "UK-Cabinet-Office-Short-Form-Contract",
+  "readiness": "construction_candidate_not_admitted",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "real_official_Office_template_and_guidance_with_authored_review_approval",
+    "real_user_request": false,
+    "authored_scope_disclosed": true
+  },
+  "proposed_features": {
+    "native_document_dependency_maintenance": true,
+    "version_and_approval_reconciliation": true,
+    "long_horizon": false,
+    "cross_application_consistency": false,
+    "multimodal_precision": false
+  },
+  "assets": [
+    {
+      "path": "environment/input/SOURCE_ATTRIBUTION.md",
+      "sha256": "399f31ec1da04ca29e4e78e18ac4b75ae1bc015f483b26eecb7f4c9dfa21427e",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/approval-final.eml",
+      "sha256": "a4a148ea59523acea909a5ab49ba033ccdb1f1578cbacf52b873f916d5d08cd1",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/approval-proposal.eml",
+      "sha256": "e7f3d0d0178a070b0778a87e607e16f99bf604c07cb4f50df339379545ade945",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/delivery.md",
+      "sha256": "d3dcb65f95501fbe96aaccc7e3133e916f170a1959a33a4d837fb5c2e0eabf24",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/official-buyer-guidance.pdf",
+      "sha256": "5ea4cb6d36dec57bede698577029724519d773641277ecf0eb38201a23ac7f6d",
+      "kind": "public_original",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/official-contract.docx",
+      "sha256": "88c177fe3a74dec53005df61a4aaecf163ed1c22731980fbefbd061da604e196",
+      "kind": "public_original",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/public-contract.json",
+      "sha256": "af473bef4a5f64ca97207744b187b1704292ca55ff3fc37f3e9ff134c24ded5c",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    }
+  ],
+  "rights": {
+    "source": "Crown copyright / Open Government Licence v3.0; originals unchanged and attributed",
+    "release_status": "internal construction candidate pending native controls and independent acceptance"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "CB-R2-040",
+  "candidate_manifest_sha256": "5e5ce863b906c0162a33f3df2cf33b9947c21daa20564726172642fc76f6ad87",
+  "status": "needs_metadata_fix_only",
+  "runtime_findings": [],
+  "findings": [
+    {
+      "id": "HANDOFF040-SOP-MAPPING-01",
+      "file": "SOP-MAPPING.md",
+      "actual": "\nCurrent nine-stage approval: private/reference/resilience-v3/. EXECUTION-FROZEN.json binds the reviewed runtime. Original native runs and frozen scorer regrades are distinguished in reset_report.json.\n",
+      "problem": "Current nine-stage wording and nonexistent private/reference/resilience-v3 directory do not describe complete14stage candidate.",
+      "requested_fix": "Map actual SOP source/context/rights/reset/review/manifest and reference/control evidence paths. Separate historical9stage and current14stage evidence."
+    },
+    {
+      "id": "HANDOFF040-REFERENCE-LOCATOR-01",
+      "file": "private/reference/README.md",
+      "actual": "Prior non-author source/native reference retained in original-task.tar.gz; current scoring correction requires independent limited review.\n",
+      "problem": "Prior scoring-only note does not locate current14stage reference/independent result evidence.",
+      "requested_fix": "State exact available current validation/reference locations, retain prior reports as historical and avoid claiming current model/long duration."
+    }
+  ],
+  "scope": "Metadata-only repair; no runtime/public/source/model/reset changes needed. Await corrected candidate manifest before final complete-candidate acceptance."
+}

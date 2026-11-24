@@ -1,0 +1,84 @@
+{
+  "status": "fresh_native_author_nop_reset_pass",
+  "stages": 10,
+  "author_rewards": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "nop_rewards": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "fresh_reset_rewards": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "additional_gate_control_stages": 10,
+  "uid1000_isolation_probes": 7,
+  "rejected_approval_proposals": 4,
+  "independent_review": "pass_composite",
+  "policy_v5": {
+    "frozen_model_regrades": 1,
+    "controls_total": 11,
+    "new_resets": 0,
+    "new_model_executions": 0,
+    "independent_review": "accepted_limited_scoring_revision"
+  },
+  "handoff_witness_v2": {
+    "new_native_root_reset_stages": 10,
+    "new_native_noop_stages": 10,
+    "frozen_regrade_stages": 20,
+    "original_protection_controls": 6,
+    "workspace_permission_checks": 7,
+    "new_model_calls": 0,
+    "original_v1_output_and_root_failure_preserved": true,
+    "execution_unchanged_from_native_candidate": true,
+    "independent_acceptance": "accepted",
+    "new_frozen_environment_model_measurement": "separate_measurement_required"
+  },
+  "historical_environment_model_feature_acceptance": {
+    "status": "independently_reviewed",
+    "long_horizon_accepted": true,
+    "observed_seconds": 2182.446827,
+    "whole_episode_pass": true,
+    "stage_passes": 10,
+    "stages": 10,
+    "original_machine_stage_rewards": [
+      1.0,
+      1.0,
+      0.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "scoring_revision_new_reset": false
+  }
+}

@@ -1,0 +1,161 @@
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : blockMesh
+Date   : Oct 11 2026
+Time   : 17:21:42
+Host   : 3117285c0950
+PID    : 30
+I/O    : uncollated
+Case   : /private/reference_submission/r0/thermal
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Creating block mesh from "system/blockMeshDict"
+Creating block edges
+No non-planar block faces defined
+Creating topology blocks
+Creating topology patches
+
+Creating block mesh topology
+
+Check topology
+
+	Basic statistics
+		Number of internal faces : 0
+		Number of boundary faces : 6
+		Number of defined boundary faces : 6
+		Number of undefined boundary faces : 0
+	Checking patch -> block consistency
+
+Creating block offsets
+Creating merge list...
+
+Creating polyMesh from blockMesh
+Creating points with scale 1
+    Block 0 cell size :
+        i : 0.009999999999999998 .. 0.01000000000000001
+        j : 0.009999999999999998 .. 0.01
+        k : 0.01 .. 0.01
+
+Creating cells
+Creating patches
+
+There are no merge patch pairs
+
+Writing polyMesh with 0 cellZones
+----------------
+Mesh Information
+----------------
+  boundingBox: (0 0 0) (0.12 0.06 0.02)
+  nPoints: 273
+  nCells: 144
+  nFaces: 540
+  nInternalFaces: 324
+----------------
+Patches
+----------------
+  patch 0 (start: 324 size: 12) name: inlet
+  patch 1 (start: 336 size: 12) name: outlet
+  patch 2 (start: 348 size: 192) name: walls
+
+End
+
+/*---------------------------------------------------------------------------*\
+| =========                 |                                                 |
+| \\      /  F ield         | OpenFOAM: The Open Source CFD Toolbox           |
+|  \\    /   O peration     | Version:                                        |
+|   \\  /    A nd           | Website:  www.openfoam.com                      |
+|    \\/     M anipulation  |                                                 |
+\*---------------------------------------------------------------------------*/
+Build  : OPENFOAM=1912 patch=200626
+Arch   : "LSB;label=32;scalar=64"
+Exec   : scalarTransportFoam
+Date   : Oct 11 2026
+Time   : 17:21:45
+Host   : 3117285c0950
+PID    : 31
+I/O    : uncollated
+Case   : /private/reference_submission/r0/thermal
+nProcs : 1
+trapFpe: Floating point exception trapping enabled (FOAM_SIGFPE).
+fileModificationChecking : Monitoring run-time modified files using timeStampMaster (fileModificationSkew 10)
+allowSystemOperations : Allowing user-supplied system call operations
+
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+Create time
+
+Create mesh for time = 0
+
+
+SIMPLE: no convergence criteria found. Calculations will run for 1.2 steps.
+
+Reading field T
+
+Reading field U
+
+Reading transportProperties
+
+Reading diffusivity DT
+
+Reading/calculating face flux field phi
+
+No finite volume options present
+
+Calculating scalar transport
+
+Courant Number mean: 0.2400000000000007 max: 0.2400000000000006
+Time = 0.1
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.9999999999999384, Final residual = 9.142017941003025e-14, No Iterations 3
+Time = 0.2
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.2265202995458098, Final residual = 2.00673575999935e-14, No Iterations 3
+Time = 0.3
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.1362476451726972, Final residual = 5.959483233542326e-12, No Iterations 2
+Time = 0.4
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.098570128696587, Final residual = 3.981034682066812e-12, No Iterations 2
+Time = 0.5
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.07829674528011139, Final residual = 3.046253171614339e-12, No Iterations 2
+Time = 0.6
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.06591644828189781, Final residual = 2.416119276355567e-12, No Iterations 2
+Time = 0.7
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.05721788270403751, Final residual = 1.953246708400059e-12, No Iterations 2
+Time = 0.8
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.05105259561099507, Final residual = 1.636979126048584e-12, No Iterations 2
+Time = 0.9
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.04661930895355777, Final residual = 1.400020270545628e-12, No Iterations 2
+Time = 1
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.04310847407840862, Final residual = 1.227675330151649e-12, No Iterations 2
+Time = 1.1
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.04036057929549808, Final residual = 1.104446054730318e-12, No Iterations 2
+Time = 1.2
+
+DILUPBiCGStab:  Solving for T, Initial residual = 0.03799892094347709, Final residual = 9.949965748645538e-13, No Iterations 2
+End
+
+--> FOAM IOWarning :
+    Found [v1012] 'convertToMeters' entry instead of 'scale' in dictionary "/private/reference_submission/r0/thermal/system/blockMeshDict" 
+
+    This keyword is deemed to be 108 months old.
+

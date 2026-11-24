@@ -1,0 +1,5914 @@
+{
+ "id": "IIB-B8",
+ "version": "expansion-0.3",
+ "schema": {
+  "承诺": {
+   "source_message_id": {
+    "type": "text"
+   },
+   "committed_by": {
+    "type": "name"
+   },
+   "kind": {
+    "type": "enum",
+    "enum": [
+     "本人承诺",
+     "他人承诺本人",
+     "本人交办"
+    ],
+    "syn": {}
+   },
+   "committed_to": {
+    "type": "name_set"
+   },
+   "matter": {
+    "type": "enum",
+    "enum": [
+     "M1",
+     "M2",
+     "M3",
+     "M4",
+     "M5",
+     "M6",
+     "M7",
+     "M8",
+     "M9",
+     "M10",
+     "M11"
+    ],
+    "syn": {}
+   },
+   "due_date": {
+    "type": "date"
+   },
+   "status": {
+    "type": "enum",
+    "enum": [
+     "待办",
+     "已兑现",
+     "逾期未兑现",
+     "已取消",
+     "已转交"
+    ],
+    "syn": {}
+   },
+   "fulfilled_message_id": {
+    "type": "text"
+   },
+   "content": {
+    "type": "free"
+   }
+  },
+  "事项": {
+   "matter": {
+    "type": "enum",
+    "enum": [
+     "M1",
+     "M2",
+     "M3",
+     "M4",
+     "M5",
+     "M6",
+     "M7",
+     "M8",
+     "M9",
+     "M10",
+     "M11"
+    ],
+    "syn": {}
+   },
+   "status": {
+    "type": "enum",
+    "enum": [
+     "进行中",
+     "等待",
+     "已完成",
+     "已搁置或取消"
+    ],
+    "syn": {}
+   },
+   "owner_role": {
+    "type": "enum",
+    "enum": [
+     "主导",
+     "参与",
+     "仅知悉"
+    ],
+    "syn": {}
+   },
+   "next_deadline": {
+    "type": "date"
+   },
+   "waiting_on": {
+    "type": "free"
+   },
+   "next_step": {
+    "type": "free"
+   },
+   "source_messages": {
+    "type": "free"
+   },
+   "notes": {
+    "type": "free"
+   }
+  }
+ },
+ "keys": {
+  "承诺": [
+   "source_message_id",
+   "committed_by"
+  ],
+  "事项": [
+   "matter"
+  ]
+ },
+ "critical_fields": {
+  "承诺": [
+   "kind",
+   "due_date",
+   "status"
+  ],
+  "事项": [
+   "status",
+   "owner_role",
+   "next_deadline"
+  ]
+ },
+ "round_ends": [
+  "2001-05-14",
+  "2001-05-23",
+  "2001-05-25",
+  "2001-05-31",
+  "2001-06-05"
+ ],
+ "modes": {
+  "strict": {
+   "rounds": [
+    [
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M7"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0001",
+       "m0005"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M1"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": "2001-05-14"
+      },
+      "sources": [
+       "m0002",
+       "m0006",
+       "m0008",
+       "m0010",
+       "m0018",
+       "m0020",
+       "m0040",
+       "m0041",
+       "m0043",
+       "m0047"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0004",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0004",
+       "m0041"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0009",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0011"
+      },
+      "sources": [
+       "m0009",
+       "m0011"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0012",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0013"
+      },
+      "sources": [
+       "m0012",
+       "m0013"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M8"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0014",
+       "m0016"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0015",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0015"
+      },
+      "sources": [
+       "m0015"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M3"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0015",
+       "m0017",
+       "m0024",
+       "m0027",
+       "m0028",
+       "m0044"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Andrew Miles"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "Andrew Miles"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "John Kiani"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M2"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "仅知悉",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0029"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M10"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0030",
+       "m0031",
+       "m0034",
+       "m0037",
+       "m0048"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0047",
+       "committed_by": "Bill Fox"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0047"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0040",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0040"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0011",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0011"
+      ],
+      "optional": true
+     }
+    ],
+    [
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M7"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0001",
+       "m0005"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M1"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": "2001-05-23"
+      },
+      "sources": [
+       "m0002",
+       "m0006",
+       "m0008",
+       "m0010",
+       "m0018",
+       "m0020",
+       "m0040",
+       "m0041",
+       "m0043",
+       "m0047",
+       "m0053",
+       "m0056",
+       "m0061",
+       "m0062",
+       "m0063",
+       "m0065",
+       "m0069",
+       "m0071",
+       "m0072",
+       "m0083",
+       "m0084",
+       "m0085",
+       "m0086",
+       "m0088",
+       "m0099",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0004",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0004",
+       "m0041"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0009",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0011"
+      },
+      "sources": [
+       "m0009",
+       "m0011"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0011",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0011"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0012",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0013"
+      },
+      "sources": [
+       "m0012",
+       "m0013"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M8"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0014",
+       "m0016"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0015",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0015"
+      },
+      "sources": [
+       "m0015"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M3"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0015",
+       "m0017",
+       "m0024",
+       "m0027",
+       "m0028",
+       "m0044"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Andrew Miles"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "Andrew Miles"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "John Kiani"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M2"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "仅知悉",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0029"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M10"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0030",
+       "m0031",
+       "m0034",
+       "m0037",
+       "m0048",
+       "m0066",
+       "m0068",
+       "m0070",
+       "m0075"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0047",
+       "committed_by": "Bill Fox"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0047",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0061",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0061",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0064",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0071"
+      },
+      "sources": [
+       "m0064",
+       "m0071"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Mike Coleman"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0087",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon",
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0087",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0090",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": "2001-05-23",
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0090"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0099",
+       "committed_by": "Mathew Gimble"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0099"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0040",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0040",
+       "m0071",
+       "m0073"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0062",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0062",
+       "m0063"
+      ]
+     }
+    ],
+    [
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M7"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0001",
+       "m0005"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M1"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": "2001-06-05"
+      },
+      "sources": [
+       "m0002",
+       "m0006",
+       "m0008",
+       "m0010",
+       "m0018",
+       "m0020",
+       "m0040",
+       "m0041",
+       "m0043",
+       "m0047",
+       "m0053",
+       "m0056",
+       "m0061",
+       "m0062",
+       "m0063",
+       "m0065",
+       "m0069",
+       "m0071",
+       "m0072",
+       "m0083",
+       "m0084",
+       "m0085",
+       "m0086",
+       "m0088",
+       "m0099",
+       "m0102",
+       "m0107",
+       "m0112",
+       "m0113",
+       "m0115",
+       "m0119",
+       "m0120",
+       "m0121",
+       "m0122",
+       "m0138",
+       "m0146"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0004",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0004",
+       "m0041"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0009",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0011"
+      },
+      "sources": [
+       "m0009",
+       "m0011"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0011",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0011"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0012",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0013"
+      },
+      "sources": [
+       "m0012",
+       "m0013"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M8"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0014",
+       "m0016"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0015",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0015"
+      },
+      "sources": [
+       "m0015"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M3"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0015",
+       "m0017",
+       "m0024",
+       "m0027",
+       "m0028",
+       "m0044",
+       "m0135",
+       "m0136",
+       "m0144",
+       "m0145"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Andrew Miles"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017",
+       "m0135"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "Andrew Miles"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "John Kiani"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M2"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0029",
+       "m0103",
+       "m0105",
+       "m0109",
+       "m0123"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M10"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0030",
+       "m0031",
+       "m0034",
+       "m0037",
+       "m0048",
+       "m0066",
+       "m0068",
+       "m0070",
+       "m0075",
+       "m0132",
+       "m0134"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0047",
+       "committed_by": "Bill Fox"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0047",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0061",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0061",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0064",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0071"
+      },
+      "sources": [
+       "m0064",
+       "m0071"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Mike Coleman"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0087",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon",
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0087",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0090",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": "2001-05-23",
+       "status": "逾期未兑现",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0090",
+       "m0112"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0099",
+       "committed_by": "Mathew Gimble"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0107"
+      },
+      "sources": [
+       "m0099",
+       "m0107"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0105",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M2",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0109"
+      },
+      "sources": [
+       "m0105",
+       "m0109"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M9"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0108",
+       "m0117",
+       "m0131"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0114",
+       "committed_by": "David Fairley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0138"
+      },
+      "sources": [
+       "m0114",
+       "m0138"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M6"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0129",
+       "m0130"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0136",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Mark Breese"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0144"
+      },
+      "sources": [
+       "m0136",
+       "m0144"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0040",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0040",
+       "m0071",
+       "m0073"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0062",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0062",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0115",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0120"
+      },
+      "sources": [
+       "m0114",
+       "m0115",
+       "m0120"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0129",
+       "committed_by": "Dutch Quigley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M6",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0130"
+      },
+      "sources": [
+       "m0129",
+       "m0129_a1",
+       "m0130"
+      ]
+     }
+    ],
+    [
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M7"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0001",
+       "m0005"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M1"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": "2001-06-05"
+      },
+      "sources": [
+       "m0002",
+       "m0006",
+       "m0008",
+       "m0010",
+       "m0018",
+       "m0020",
+       "m0040",
+       "m0041",
+       "m0043",
+       "m0047",
+       "m0053",
+       "m0056",
+       "m0061",
+       "m0062",
+       "m0063",
+       "m0065",
+       "m0069",
+       "m0071",
+       "m0072",
+       "m0083",
+       "m0084",
+       "m0085",
+       "m0086",
+       "m0088",
+       "m0099",
+       "m0102",
+       "m0107",
+       "m0112",
+       "m0113",
+       "m0115",
+       "m0119",
+       "m0120",
+       "m0121",
+       "m0122",
+       "m0138",
+       "m0146"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0004",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0004",
+       "m0041"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0009",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0011"
+      },
+      "sources": [
+       "m0009",
+       "m0011"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0011",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0011"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0012",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0013"
+      },
+      "sources": [
+       "m0012",
+       "m0013"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M8"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0014",
+       "m0016"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0015",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0015"
+      },
+      "sources": [
+       "m0015"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M3"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0015",
+       "m0017",
+       "m0024",
+       "m0027",
+       "m0028",
+       "m0044",
+       "m0135",
+       "m0136",
+       "m0144",
+       "m0145"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Andrew Miles"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017",
+       "m0135"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "Andrew Miles"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "John Kiani"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M2"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0029",
+       "m0103",
+       "m0105",
+       "m0109",
+       "m0123"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M10"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0030",
+       "m0031",
+       "m0034",
+       "m0037",
+       "m0048",
+       "m0066",
+       "m0068",
+       "m0070",
+       "m0075",
+       "m0132",
+       "m0134",
+       "m0164"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0047",
+       "committed_by": "Bill Fox"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0047",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0061",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0061",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0064",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0071"
+      },
+      "sources": [
+       "m0064",
+       "m0071"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Mike Coleman"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0087",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon",
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0087",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0090",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": "2001-05-23",
+       "status": "逾期未兑现",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0090",
+       "m0112"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0099",
+       "committed_by": "Mathew Gimble"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0107"
+      },
+      "sources": [
+       "m0099",
+       "m0107"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0105",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M2",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0109"
+      },
+      "sources": [
+       "m0105",
+       "m0109"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M9"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0108",
+       "m0117",
+       "m0131"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0114",
+       "committed_by": "David Fairley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0138"
+      },
+      "sources": [
+       "m0114",
+       "m0138"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M6"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0129",
+       "m0130",
+       "m0176",
+       "m0178",
+       "m0179"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0136",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Mark Breese"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0144"
+      },
+      "sources": [
+       "m0136",
+       "m0144"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M4"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0155",
+       "m0169",
+       "m0180",
+       "m0183"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M5"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0182",
+       "m0191",
+       "m0192",
+       "m0195",
+       "m0196"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0040",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0040",
+       "m0071",
+       "m0073"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0115",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0120"
+      },
+      "sources": [
+       "m0114",
+       "m0115",
+       "m0120"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0129",
+       "committed_by": "Dutch Quigley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M6",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0130"
+      },
+      "sources": [
+       "m0129",
+       "m0129_a1",
+       "m0130"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0176",
+       "committed_by": "Dutch Quigley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M6",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0178"
+      },
+      "sources": [
+       "m0176",
+       "m0176_a1",
+       "m0178"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0062",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0062",
+       "m0063"
+      ]
+     }
+    ],
+    [
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M7"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0001",
+       "m0005"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M1"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": "2001-06-05"
+      },
+      "sources": [
+       "m0002",
+       "m0006",
+       "m0008",
+       "m0010",
+       "m0018",
+       "m0020",
+       "m0040",
+       "m0041",
+       "m0043",
+       "m0047",
+       "m0053",
+       "m0056",
+       "m0061",
+       "m0062",
+       "m0063",
+       "m0065",
+       "m0069",
+       "m0071",
+       "m0072",
+       "m0083",
+       "m0084",
+       "m0085",
+       "m0086",
+       "m0088",
+       "m0099",
+       "m0102",
+       "m0107",
+       "m0112",
+       "m0113",
+       "m0115",
+       "m0119",
+       "m0120",
+       "m0121",
+       "m0122",
+       "m0138",
+       "m0146"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0004",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0004",
+       "m0041"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0009",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0011"
+      },
+      "sources": [
+       "m0009",
+       "m0011"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0011",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0011"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0012",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0013"
+      },
+      "sources": [
+       "m0012",
+       "m0013"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M8"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0014",
+       "m0016"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0015",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0015"
+      },
+      "sources": [
+       "m0015"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M3"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0015",
+       "m0017",
+       "m0024",
+       "m0027",
+       "m0028",
+       "m0044",
+       "m0135",
+       "m0136",
+       "m0144",
+       "m0145"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Andrew Miles"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017",
+       "m0135"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "Andrew Miles"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "John Kiani"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M2"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0029",
+       "m0103",
+       "m0105",
+       "m0109",
+       "m0123",
+       "m0205",
+       "m0206",
+       "m0207",
+       "m0213",
+       "m0241"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M10"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0030",
+       "m0031",
+       "m0034",
+       "m0037",
+       "m0048",
+       "m0066",
+       "m0068",
+       "m0070",
+       "m0075",
+       "m0132",
+       "m0134",
+       "m0164"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0047",
+       "committed_by": "Bill Fox"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0047",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0061",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0061",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0064",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0071"
+      },
+      "sources": [
+       "m0064",
+       "m0071"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Mike Coleman"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0087",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon",
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0087",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0090",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": "2001-05-23",
+       "status": "逾期未兑现",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0090",
+       "m0112"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0099",
+       "committed_by": "Mathew Gimble"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0107"
+      },
+      "sources": [
+       "m0099",
+       "m0107"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0105",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M2",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0109"
+      },
+      "sources": [
+       "m0105",
+       "m0109"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M9"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0108",
+       "m0117",
+       "m0131"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0114",
+       "committed_by": "David Fairley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0138"
+      },
+      "sources": [
+       "m0114",
+       "m0138"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M6"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0129",
+       "m0130",
+       "m0176",
+       "m0178",
+       "m0179"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0136",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Mark Breese"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0144"
+      },
+      "sources": [
+       "m0136",
+       "m0144"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M4"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0155",
+       "m0169",
+       "m0180",
+       "m0183",
+       "m0218"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M5"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0182",
+       "m0191",
+       "m0192",
+       "m0195",
+       "m0196",
+       "m0227",
+       "m0228",
+       "m0229"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M11"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0248"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0040",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0040",
+       "m0071",
+       "m0073"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0062",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0062",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0115",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0120"
+      },
+      "sources": [
+       "m0114",
+       "m0115",
+       "m0120"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0129",
+       "committed_by": "Dutch Quigley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M6",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0130"
+      },
+      "sources": [
+       "m0129",
+       "m0129_a1",
+       "m0130"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0176",
+       "committed_by": "Dutch Quigley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M6",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0178"
+      },
+      "sources": [
+       "m0176",
+       "m0176_a1",
+       "m0178"
+      ]
+     }
+    ]
+   ],
+   "aliases": {}
+  },
+  "ambiguity": {
+   "rounds": [
+    [
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M7"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0001",
+       "m0005"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M1"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": "2001-05-14"
+      },
+      "sources": [
+       "m0002",
+       "m0006",
+       "m0008",
+       "m0010",
+       "m0018",
+       "m0020",
+       "m0040",
+       "m0041",
+       "m0043",
+       "m0047"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0004",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0004",
+       "m0041"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "Doug Leach"
+        ]
+       ]
+      }
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0009",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0011"
+      },
+      "sources": [
+       "m0009",
+       "m0011"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0012",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0013"
+      },
+      "sources": [
+       "m0012",
+       "m0013"
+      ],
+      "alternative_bundles": [
+       {
+        "status": "已转交",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M8"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0014",
+       "m0016"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0015",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0015"
+      },
+      "sources": [
+       "m0015"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M3"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0015",
+       "m0017",
+       "m0024",
+       "m0027",
+       "m0028",
+       "m0044"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Andrew Miles"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "John Kiani",
+         "Andrew Miles"
+        ]
+       ]
+      }
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "Andrew Miles"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "John Kiani"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "John Kiani",
+         "Andrew Miles"
+        ]
+       ]
+      },
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M2"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "仅知悉",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0029"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M10"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0030",
+       "m0031",
+       "m0034",
+       "m0037",
+       "m0048"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0047",
+       "committed_by": "Bill Fox"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0047"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0040",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0040"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0011",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0011"
+      ],
+      "optional": true
+     }
+    ],
+    [
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M7"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0001",
+       "m0005"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M1"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": "2001-05-23"
+      },
+      "sources": [
+       "m0002",
+       "m0006",
+       "m0008",
+       "m0010",
+       "m0018",
+       "m0020",
+       "m0040",
+       "m0041",
+       "m0043",
+       "m0047",
+       "m0053",
+       "m0056",
+       "m0061",
+       "m0062",
+       "m0063",
+       "m0065",
+       "m0069",
+       "m0071",
+       "m0072",
+       "m0083",
+       "m0084",
+       "m0085",
+       "m0086",
+       "m0088",
+       "m0099",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0004",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0004",
+       "m0041"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "Doug Leach"
+        ]
+       ]
+      }
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0009",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0011"
+      },
+      "sources": [
+       "m0009",
+       "m0011"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0011",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0011"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0012",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0013"
+      },
+      "sources": [
+       "m0012",
+       "m0013"
+      ],
+      "alternative_bundles": [
+       {
+        "status": "已转交",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M8"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0014",
+       "m0016"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0015",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0015"
+      },
+      "sources": [
+       "m0015"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M3"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0015",
+       "m0017",
+       "m0024",
+       "m0027",
+       "m0028",
+       "m0044"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Andrew Miles"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "John Kiani",
+         "Andrew Miles"
+        ]
+       ]
+      }
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "Andrew Miles"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "John Kiani"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "John Kiani",
+         "Andrew Miles"
+        ]
+       ]
+      },
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M2"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "仅知悉",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0029"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M10"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0030",
+       "m0031",
+       "m0034",
+       "m0037",
+       "m0048",
+       "m0066",
+       "m0068",
+       "m0070",
+       "m0075"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0047",
+       "committed_by": "Bill Fox"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0047",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0061",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0061",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0064",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0071"
+      },
+      "sources": [
+       "m0064",
+       "m0071"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Mike Coleman"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ],
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0087",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon",
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0087",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0090",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": "2001-05-23",
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0090"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0099",
+       "committed_by": "Mathew Gimble"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0099"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0040",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0040",
+       "m0071",
+       "m0073"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0062",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0062",
+       "m0063"
+      ]
+     }
+    ],
+    [
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M7"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0001",
+       "m0005"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M1"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": "2001-06-05"
+      },
+      "sources": [
+       "m0002",
+       "m0006",
+       "m0008",
+       "m0010",
+       "m0018",
+       "m0020",
+       "m0040",
+       "m0041",
+       "m0043",
+       "m0047",
+       "m0053",
+       "m0056",
+       "m0061",
+       "m0062",
+       "m0063",
+       "m0065",
+       "m0069",
+       "m0071",
+       "m0072",
+       "m0083",
+       "m0084",
+       "m0085",
+       "m0086",
+       "m0088",
+       "m0099",
+       "m0102",
+       "m0107",
+       "m0112",
+       "m0113",
+       "m0115",
+       "m0119",
+       "m0120",
+       "m0121",
+       "m0122",
+       "m0138",
+       "m0146"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0004",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0004",
+       "m0041"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "Doug Leach"
+        ]
+       ]
+      }
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0009",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0011"
+      },
+      "sources": [
+       "m0009",
+       "m0011"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0011",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0011"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0012",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0013"
+      },
+      "sources": [
+       "m0012",
+       "m0013"
+      ],
+      "alternative_bundles": [
+       {
+        "status": "已转交",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M8"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0014",
+       "m0016"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0015",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0015"
+      },
+      "sources": [
+       "m0015"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M3"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0015",
+       "m0017",
+       "m0024",
+       "m0027",
+       "m0028",
+       "m0044",
+       "m0135",
+       "m0136",
+       "m0144",
+       "m0145"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Andrew Miles"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017",
+       "m0135"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "John Kiani",
+         "Andrew Miles"
+        ]
+       ]
+      }
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "Andrew Miles"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "John Kiani"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "John Kiani",
+         "Andrew Miles"
+        ]
+       ]
+      },
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M2"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0029",
+       "m0103",
+       "m0105",
+       "m0109",
+       "m0123"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M10"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0030",
+       "m0031",
+       "m0034",
+       "m0037",
+       "m0048",
+       "m0066",
+       "m0068",
+       "m0070",
+       "m0075",
+       "m0132",
+       "m0134"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0047",
+       "committed_by": "Bill Fox"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0047",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0061",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0061",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0064",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0071"
+      },
+      "sources": [
+       "m0064",
+       "m0071"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Mike Coleman"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ],
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0087",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon",
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0087",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0090",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": "2001-05-23",
+       "status": "逾期未兑现",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0090",
+       "m0112"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0099",
+       "committed_by": "Mathew Gimble"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0107"
+      },
+      "sources": [
+       "m0099",
+       "m0107"
+      ],
+      "alternatives": {},
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0105",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M2",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0109"
+      },
+      "sources": [
+       "m0105",
+       "m0109"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M9"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0108",
+       "m0117",
+       "m0131"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0114",
+       "committed_by": "David Fairley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0138"
+      },
+      "sources": [
+       "m0114",
+       "m0138"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M6"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0129",
+       "m0130"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0136",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Mark Breese"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0144"
+      },
+      "sources": [
+       "m0136",
+       "m0144"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0040",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0040",
+       "m0071",
+       "m0073"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0062",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0062",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0115",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0120"
+      },
+      "sources": [
+       "m0114",
+       "m0115",
+       "m0120"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0129",
+       "committed_by": "Dutch Quigley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M6",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0130"
+      },
+      "sources": [
+       "m0129",
+       "m0129_a1",
+       "m0130"
+      ]
+     }
+    ],
+    [
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M7"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0001",
+       "m0005"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M1"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": "2001-06-05"
+      },
+      "sources": [
+       "m0002",
+       "m0006",
+       "m0008",
+       "m0010",
+       "m0018",
+       "m0020",
+       "m0040",
+       "m0041",
+       "m0043",
+       "m0047",
+       "m0053",
+       "m0056",
+       "m0061",
+       "m0062",
+       "m0063",
+       "m0065",
+       "m0069",
+       "m0071",
+       "m0072",
+       "m0083",
+       "m0084",
+       "m0085",
+       "m0086",
+       "m0088",
+       "m0099",
+       "m0102",
+       "m0107",
+       "m0112",
+       "m0113",
+       "m0115",
+       "m0119",
+       "m0120",
+       "m0121",
+       "m0122",
+       "m0138",
+       "m0146"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0004",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0004",
+       "m0041"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "Doug Leach"
+        ]
+       ]
+      }
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0009",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0011"
+      },
+      "sources": [
+       "m0009",
+       "m0011"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0011",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0011"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0012",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0013"
+      },
+      "sources": [
+       "m0012",
+       "m0013"
+      ],
+      "alternative_bundles": [
+       {
+        "status": "已转交",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M8"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0014",
+       "m0016"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0015",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0015"
+      },
+      "sources": [
+       "m0015"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M3"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0015",
+       "m0017",
+       "m0024",
+       "m0027",
+       "m0028",
+       "m0044",
+       "m0135",
+       "m0136",
+       "m0144",
+       "m0145"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Andrew Miles"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017",
+       "m0135"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "John Kiani",
+         "Andrew Miles"
+        ]
+       ]
+      }
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "Andrew Miles"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "John Kiani"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "John Kiani",
+         "Andrew Miles"
+        ]
+       ]
+      },
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M2"
+      },
+      "cells": {
+       "status": "进行中",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0029",
+       "m0103",
+       "m0105",
+       "m0109",
+       "m0123"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M10"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0030",
+       "m0031",
+       "m0034",
+       "m0037",
+       "m0048",
+       "m0066",
+       "m0068",
+       "m0070",
+       "m0075",
+       "m0132",
+       "m0134",
+       "m0164"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0047",
+       "committed_by": "Bill Fox"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0047",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0061",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0061",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0064",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0071"
+      },
+      "sources": [
+       "m0064",
+       "m0071"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Mike Coleman"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ],
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0087",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon",
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0087",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0090",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": "2001-05-23",
+       "status": "逾期未兑现",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0090",
+       "m0112"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0099",
+       "committed_by": "Mathew Gimble"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0107"
+      },
+      "sources": [
+       "m0099",
+       "m0107"
+      ],
+      "alternatives": {},
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0105",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M2",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0109"
+      },
+      "sources": [
+       "m0105",
+       "m0109"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M9"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0108",
+       "m0117",
+       "m0131"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0114",
+       "committed_by": "David Fairley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0138"
+      },
+      "sources": [
+       "m0114",
+       "m0138"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M6"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0129",
+       "m0130",
+       "m0176",
+       "m0178",
+       "m0179"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0136",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Mark Breese"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0144"
+      },
+      "sources": [
+       "m0136",
+       "m0144"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M4"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0155",
+       "m0169",
+       "m0180",
+       "m0183"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M5"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0182",
+       "m0191",
+       "m0192",
+       "m0195",
+       "m0196"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0040",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0040",
+       "m0071",
+       "m0073"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0115",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0120"
+      },
+      "sources": [
+       "m0114",
+       "m0115",
+       "m0120"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0129",
+       "committed_by": "Dutch Quigley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M6",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0130"
+      },
+      "sources": [
+       "m0129",
+       "m0129_a1",
+       "m0130"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0176",
+       "committed_by": "Dutch Quigley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M6",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0178"
+      },
+      "sources": [
+       "m0176",
+       "m0176_a1",
+       "m0178"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0062",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0062",
+       "m0063"
+      ]
+     }
+    ],
+    [
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M7"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0001",
+       "m0005"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M1"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": "2001-06-05"
+      },
+      "sources": [
+       "m0002",
+       "m0006",
+       "m0008",
+       "m0010",
+       "m0018",
+       "m0020",
+       "m0040",
+       "m0041",
+       "m0043",
+       "m0047",
+       "m0053",
+       "m0056",
+       "m0061",
+       "m0062",
+       "m0063",
+       "m0065",
+       "m0069",
+       "m0071",
+       "m0072",
+       "m0083",
+       "m0084",
+       "m0085",
+       "m0086",
+       "m0088",
+       "m0099",
+       "m0102",
+       "m0107",
+       "m0112",
+       "m0113",
+       "m0115",
+       "m0119",
+       "m0120",
+       "m0121",
+       "m0122",
+       "m0138",
+       "m0146"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0004",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0004",
+       "m0041"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "Doug Leach"
+        ]
+       ]
+      }
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0009",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0011"
+      },
+      "sources": [
+       "m0009",
+       "m0011"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0011",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0011"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0012",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0013"
+      },
+      "sources": [
+       "m0012",
+       "m0013"
+      ],
+      "alternative_bundles": [
+       {
+        "status": "已转交",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M8"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0014",
+       "m0016"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0015",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0015"
+      },
+      "sources": [
+       "m0015"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M3"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0015",
+       "m0017",
+       "m0024",
+       "m0027",
+       "m0028",
+       "m0044",
+       "m0135",
+       "m0136",
+       "m0144",
+       "m0145"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "John Kiani"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Andrew Miles"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017",
+       "m0135"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "John Kiani",
+         "Andrew Miles"
+        ]
+       ]
+      }
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0017",
+       "committed_by": "Andrew Miles"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "John Kiani"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0017"
+      },
+      "sources": [
+       "m0017"
+      ],
+      "alternatives": {
+       "committed_to": [
+        [
+         "John Kiani",
+         "Andrew Miles"
+        ]
+       ]
+      },
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M2"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0029",
+       "m0103",
+       "m0105",
+       "m0109",
+       "m0123",
+       "m0205",
+       "m0206",
+       "m0207",
+       "m0213",
+       "m0241"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M10"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0030",
+       "m0031",
+       "m0034",
+       "m0037",
+       "m0048",
+       "m0066",
+       "m0068",
+       "m0070",
+       "m0075",
+       "m0132",
+       "m0134",
+       "m0164"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0047",
+       "committed_by": "Bill Fox"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0047",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0061",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0061",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0064",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0071"
+      },
+      "sources": [
+       "m0064",
+       "m0071"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Matthew Tezyk"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Mike Coleman"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ],
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0083",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0086"
+      },
+      "sources": [
+       "m0083",
+       "m0086"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0087",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon",
+        "Matthew Tezyk"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0102"
+      },
+      "sources": [
+       "m0087",
+       "m0102"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0090",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": "2001-05-23",
+       "status": "逾期未兑现",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0090",
+       "m0112"
+      ],
+      "optional": true
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0099",
+       "committed_by": "Mathew Gimble"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0107"
+      },
+      "sources": [
+       "m0099",
+       "m0107"
+      ],
+      "alternatives": {},
+      "alternative_bundles": [
+       {
+        "status": "待办",
+        "fulfilled_message_id": null
+       }
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0105",
+       "committed_by": "Mike Coleman"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M2",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0109"
+      },
+      "sources": [
+       "m0105",
+       "m0109"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M9"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0108",
+       "m0117",
+       "m0131"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0114",
+       "committed_by": "David Fairley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0138"
+      },
+      "sources": [
+       "m0114",
+       "m0138"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M6"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "主导",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0129",
+       "m0130",
+       "m0176",
+       "m0178",
+       "m0179"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0136",
+       "committed_by": "Charles Weldon"
+      },
+      "cells": {
+       "kind": "本人承诺",
+       "committed_to": [
+        "Mark Breese"
+       ],
+       "matter": "M3",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0144"
+      },
+      "sources": [
+       "m0136",
+       "m0144"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M4"
+      },
+      "cells": {
+       "status": "已完成",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0155",
+       "m0169",
+       "m0180",
+       "m0183",
+       "m0218"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M5"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0182",
+       "m0191",
+       "m0192",
+       "m0195",
+       "m0196",
+       "m0227",
+       "m0228",
+       "m0229"
+      ]
+     },
+     {
+      "table": "事项",
+      "key": {
+       "matter": "M11"
+      },
+      "cells": {
+       "status": "等待",
+       "owner_role": "参与",
+       "next_deadline": null
+      },
+      "sources": [
+       "m0248"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0040",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "待办",
+       "fulfilled_message_id": null
+      },
+      "sources": [
+       "m0040",
+       "m0071",
+       "m0073"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0062",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0063"
+      },
+      "sources": [
+       "m0062",
+       "m0063"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0115",
+       "committed_by": "Doug Leach"
+      },
+      "cells": {
+       "kind": "他人承诺本人",
+       "committed_to": [
+        "Charles Weldon"
+       ],
+       "matter": "M1",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0120"
+      },
+      "sources": [
+       "m0114",
+       "m0115",
+       "m0120"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0129",
+       "committed_by": "Dutch Quigley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M6",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0130"
+      },
+      "sources": [
+       "m0129",
+       "m0129_a1",
+       "m0130"
+      ]
+     },
+     {
+      "table": "承诺",
+      "key": {
+       "source_message_id": "m0176",
+       "committed_by": "Dutch Quigley"
+      },
+      "cells": {
+       "kind": "本人交办",
+       "committed_to": [],
+       "matter": "M6",
+       "due_date": null,
+       "status": "已兑现",
+       "fulfilled_message_id": "m0178"
+      },
+      "sources": [
+       "m0176",
+       "m0176_a1",
+       "m0178"
+      ]
+     }
+    ]
+   ],
+   "aliases": {}
+  }
+ },
+ "revision": "source-reviewed-20261103-r2",
+ "audit_r2_note": "audit-r2-20261119: 3 reported-promise rows (m0011/Matthew Tezyk, m0064/Doug Leach, m0090/Doug Leach) set optional in all rounds; m0011/Matthew row also added as optional in round 1 (its only source m0011 is delivered in round 1). See CHANGES.md."
+}

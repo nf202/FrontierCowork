@@ -1,0 +1,232 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": 1,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-01/inputs/2011-09.csv",
+        "checkpoints/stage-01/inputs/active_rules.json"
+      ],
+      "instruction": "checkpoints/stage-01/instruction.md",
+      "name": "stage-01",
+      "output_directory": "/workspace/output/reports/stage-01",
+      "state_rule": "Independent blank-built report; all public facts/policies available at opening. No prior output or old draft edits.",
+      "workbook": "sales_report.xlsx"
+    },
+    {
+      "checkpoint": 2,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-02/inputs/2011-09.csv",
+        "checkpoints/stage-02/inputs/2011-10.csv",
+        "checkpoints/stage-02/inputs/active_rules.json"
+      ],
+      "instruction": "checkpoints/stage-02/instruction.md",
+      "name": "stage-02",
+      "output_directory": "/workspace/output/reports/stage-02",
+      "state_rule": "Independent blank-built report; all public facts/policies available at opening. No prior output or old draft edits.",
+      "workbook": "sales_report.xlsx"
+    },
+    {
+      "checkpoint": 3,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-03/inputs/2011-09.csv",
+        "checkpoints/stage-03/inputs/2011-10.csv",
+        "checkpoints/stage-03/inputs/2011-11.csv",
+        "checkpoints/stage-03/inputs/active_rules.json"
+      ],
+      "instruction": "checkpoints/stage-03/instruction.md",
+      "name": "stage-03",
+      "output_directory": "/workspace/output/reports/stage-03",
+      "state_rule": "Independent blank-built report; all public facts/policies available at opening. No prior output or old draft edits.",
+      "workbook": "sales_report.xlsx"
+    },
+    {
+      "checkpoint": 4,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-04/inputs/2011-09.csv",
+        "checkpoints/stage-04/inputs/2011-10.csv",
+        "checkpoints/stage-04/inputs/2011-11.csv",
+        "checkpoints/stage-04/inputs/active_rules.json"
+      ],
+      "instruction": "checkpoints/stage-04/instruction.md",
+      "name": "stage-04",
+      "output_directory": "/workspace/output/reports/stage-04",
+      "state_rule": "Independent blank-built report; all public facts/policies available at opening. No prior output or old draft edits.",
+      "workbook": "sales_report.xlsx"
+    }
+  ],
+  "complete_public_materials_at_opening": true,
+  "conditional_initial_replies": "Not prefilled; initial request interface retained. Fixed views do not supply missing intent or invent absent evidence.",
+  "historical_events_readonly": [
+    {
+      "before_checkpoint": 3,
+      "operations": [
+        {
+          "cell": "B4",
+          "operation": "set_cell_if_workbook_exists",
+          "sheet": "Review",
+          "value": "November delivery accepted as evidence only; do not overwrite prior analyst notes.",
+          "workbook": "/workspace/output/sales_control.xlsx"
+        },
+        {
+          "key": [
+            "2011-09",
+            "565080",
+            "United Kingdom",
+            "13509"
+          ],
+          "key_column": 1,
+          "key_comparison": "parse JSON array in first column; match exact four strings",
+          "operation": "set_matching_row_if_workbook_exists",
+          "sheet": "Invoices",
+          "target_column": 12,
+          "value": "Reviewer: September source group retained; cancellation-to-original linkage remains unproven.",
+          "workbook": "/workspace/output/sales_control.xlsx"
+        }
+      ],
+      "origin": "disclosed_constructed_internal_event",
+      "source_path": "steps/stage-03/workdir/human_patch.py",
+      "source_sha256": "914f686e2941ac742b91cdfe1925a3546b02b876148ef02779c54258c9310c6d"
+    }
+  ],
+  "independent_blank_reports": true,
+  "initial_clarification_separate": false,
+  "later_unknown_commission": false,
+  "legacy_annotations_are_not_current_obligations": true,
+  "material_bindings": [
+    {
+      "archive_path": "initial/environment/input/2011-09.csv",
+      "bytes": 3187323,
+      "sha256": "7cd2dcd9ddda8c1cef673fe9babe05a4a6ec37bced6d6a20cf92af7115ed87fd",
+      "source_path": "environment/input/2011-09.csv"
+    },
+    {
+      "archive_path": "initial/environment/input/active_rules.json",
+      "bytes": 164,
+      "sha256": "681ebfbe776396204882fa903b01167541989ea6b8c7e56e9566ea5f1aa86023",
+      "source_path": "environment/input/active_rules.json"
+    },
+    {
+      "archive_path": "initial/environment/input/sales_control.xlsx",
+      "bytes": 8938,
+      "sha256": "49b33ec48dbfccc2e6d6b430fc890efe5b915364d7f33a50d4203c83e4913207",
+      "source_path": "environment/input/sales_control.xlsx"
+    },
+    {
+      "archive_path": "initial/environment/input/source_dictionary.json",
+      "bytes": 1159,
+      "sha256": "2c423dfedf114807a9b1919c6ad55325be0d62b075f9dadb9da6098b87d27dba",
+      "source_path": "environment/input/source_dictionary.json"
+    },
+    {
+      "archive_path": "initial/public/input/2011-09.csv",
+      "bytes": 3187323,
+      "sha256": "7cd2dcd9ddda8c1cef673fe9babe05a4a6ec37bced6d6a20cf92af7115ed87fd",
+      "source_path": "public/input/2011-09.csv"
+    },
+    {
+      "archive_path": "initial/public/input/active_rules.json",
+      "bytes": 164,
+      "sha256": "681ebfbe776396204882fa903b01167541989ea6b8c7e56e9566ea5f1aa86023",
+      "source_path": "public/input/active_rules.json"
+    },
+    {
+      "archive_path": "initial/public/input/sales_control.xlsx",
+      "bytes": 8938,
+      "sha256": "49b33ec48dbfccc2e6d6b430fc890efe5b915364d7f33a50d4203c83e4913207",
+      "source_path": "public/input/sales_control.xlsx"
+    },
+    {
+      "archive_path": "initial/public/input/source_dictionary.json",
+      "bytes": 1159,
+      "sha256": "2c423dfedf114807a9b1919c6ad55325be0d62b075f9dadb9da6098b87d27dba",
+      "source_path": "public/input/source_dictionary.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/2011-09.csv",
+      "bytes": 3187323,
+      "sha256": "7cd2dcd9ddda8c1cef673fe9babe05a4a6ec37bced6d6a20cf92af7115ed87fd",
+      "source_path": "steps/stage-01/workdir/2011-09.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/active_rules.json",
+      "bytes": 164,
+      "sha256": "681ebfbe776396204882fa903b01167541989ea6b8c7e56e9566ea5f1aa86023",
+      "source_path": "steps/stage-01/workdir/active_rules.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/2011-09.csv",
+      "bytes": 3187323,
+      "sha256": "7cd2dcd9ddda8c1cef673fe9babe05a4a6ec37bced6d6a20cf92af7115ed87fd",
+      "source_path": "steps/stage-02/workdir/2011-09.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/2011-10.csv",
+      "bytes": 3917035,
+      "sha256": "e9087877e36018b48e145fde16064f28ec65a91692be08bcf53954d0fe03e570",
+      "source_path": "steps/stage-02/workdir/2011-10.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/active_rules.json",
+      "bytes": 183,
+      "sha256": "bcd94b0b0d9b776a0add434c00a87cd8140f4f2f95e3c98d5e9638812f6540a4",
+      "source_path": "steps/stage-02/workdir/active_rules.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/2011-09.csv",
+      "bytes": 3187323,
+      "sha256": "7cd2dcd9ddda8c1cef673fe9babe05a4a6ec37bced6d6a20cf92af7115ed87fd",
+      "source_path": "steps/stage-03/workdir/2011-09.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/2011-10.csv",
+      "bytes": 3917035,
+      "sha256": "e9087877e36018b48e145fde16064f28ec65a91692be08bcf53954d0fe03e570",
+      "source_path": "steps/stage-03/workdir/2011-10.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/2011-11.csv",
+      "bytes": 5449271,
+      "sha256": "bdf2d88c79606b5d751947c422ec6359b4b55b38bedba6b4d5ad614acbfb8fbe",
+      "source_path": "steps/stage-03/workdir/2011-11.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/active_rules.json",
+      "bytes": 202,
+      "sha256": "cbf21c8db8696776b42b144c74e3ff461ac6ddc830c8073c3cb1068a7d0bd68e",
+      "source_path": "steps/stage-03/workdir/active_rules.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/2011-09.csv",
+      "bytes": 3187323,
+      "sha256": "7cd2dcd9ddda8c1cef673fe9babe05a4a6ec37bced6d6a20cf92af7115ed87fd",
+      "source_path": "steps/stage-04/workdir/2011-09.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/2011-10.csv",
+      "bytes": 3917035,
+      "sha256": "e9087877e36018b48e145fde16064f28ec65a91692be08bcf53954d0fe03e570",
+      "source_path": "steps/stage-04/workdir/2011-10.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/2011-11.csv",
+      "bytes": 5449271,
+      "sha256": "bdf2d88c79606b5d751947c422ec6359b4b55b38bedba6b4d5ad614acbfb8fbe",
+      "source_path": "steps/stage-04/workdir/2011-11.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/active_rules.json",
+      "bytes": 207,
+      "sha256": "8d47bd0031506f10ea7e900e678cecec620a58c51903c784ee62f2471fe7ffb4",
+      "source_path": "steps/stage-04/workdir/active_rules.json"
+    }
+  ],
+  "new_deliverable_required": true,
+  "original_source_dates_unchanged": true,
+  "schema": "fixed-opening-independent-report-programme-v1",
+  "source_values_and_scenarios_unchanged": true,
+  "task_id": "CB-R2-005"
+}

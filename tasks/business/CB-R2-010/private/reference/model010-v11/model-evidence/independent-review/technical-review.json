@@ -1,0 +1,65 @@
+{
+  "checks": 1086,
+  "issues": [],
+  "stages": [
+    {
+      "stage": 1,
+      "logical_requests": 13,
+      "actions": 12,
+      "raw_window": 192.195034,
+      "excluded": 0,
+      "adjusted": 192.195034
+    },
+    {
+      "stage": 2,
+      "logical_requests": 12,
+      "actions": 11,
+      "raw_window": 198.459467,
+      "excluded": 0,
+      "adjusted": 198.459467
+    },
+    {
+      "stage": 3,
+      "logical_requests": 6,
+      "actions": 5,
+      "raw_window": 106.056031,
+      "excluded": 0,
+      "adjusted": 106.056031
+    },
+    {
+      "stage": 4,
+      "logical_requests": 13,
+      "actions": 12,
+      "raw_window": 336.64153,
+      "excluded": 0,
+      "adjusted": 336.64153
+    },
+    {
+      "stage": 5,
+      "logical_requests": 7,
+      "actions": 6,
+      "raw_window": 212.685924,
+      "excluded": 0,
+      "adjusted": 212.685924
+    },
+    {
+      "stage": 6,
+      "logical_requests": 6,
+      "actions": 5,
+      "raw_window": 191.682052,
+      "excluded": 0,
+      "adjusted": 191.682052
+    }
+  ],
+  "corpus_snapshot_timing_note": "Task preregistration and corpus snapshot precede this trial; every execution file matches except independently reconstructed IPAM-only allocation.",
+  "status": "pass",
+  "responses": 57,
+  "actions": 51,
+  "http_attempts": 57,
+  "recoveries": 0,
+  "raw_seconds": 1237.720038,
+  "excluded_seconds": 0,
+  "adjusted_seconds": 1237.720038,
+  "tool_seconds": 111.63036800000002,
+  "interpretation": "Execution-window upper bound includes successful response/tool latency; not isolated active generation or intrinsic difficulty. Two disclosed 3-second LibreOffice startup waits; conservative window subtracts6 seconds. Single observation only."
+}

@@ -1,0 +1,475 @@
+{
+  "task_id": "P15",
+  "author_revision": "v3",
+  "decision": {
+    "path": "runs/workflow/quota_recovery_20261102T122009Z/P15_source_revision_v3/decision.json",
+    "sha256": "a91abaaf007edeaf40dd015f9e1d25b1916ac8cd29dfb72dc6154037c9e93b03"
+  },
+  "adoption": "candidate A adopted by responsible coordinator; new source and substantive business revision, not permission change for old IBM source",
+  "original_judge": {
+    "path": "runs/model_jobs/batch02-P15-judge-pre-v2/last_message.txt",
+    "sha256": "0c1ef9c7ac4e27a91d3d69882dadd407201355f954d0851a9b3961421636bf9a",
+    "decision": "needs_human_review",
+    "unchanged": true
+  },
+  "facts": "Official BIS original and BEIS corrected/current reports and genuine slips; DECC only BEIS re-presented column; author transcription/conversion independently checked",
+  "constructed": "Commission, flawed draft claims and maintenance scenarios are author-created, not client or government statements",
+  "adaptation": "Selected financial excerpts, plain-text extraction, CSV units conversion, Chinese methods and author Office artifacts",
+  "licence_scope": {
+    "assets": [
+      {
+        "asset": "bis_2016_pdf",
+        "raw_path": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/source_alternatives/financial_v1/bis_2016_pdf.hop0.body",
+        "raw_sha256": "2491e318eeeb11b719b48dc0dd2975d2cdcb328484bce06c7a06d19da31d2185",
+        "delivered": "environment/public/input/bis_2016_pdf_selected.pdf",
+        "delivered_sha256": "abf1a1e3df8e7d82178ba7c3d610d18af9ef2a126c6ceee85c75f4c4a9c8e411",
+        "regions": [
+          {
+            "original_pdf_page": 67,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 1,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 111,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 2,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 125,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 3,
+            "images_on_source_page": 0
+          }
+        ],
+        "purpose": "Original financial tables, complete relevant notes and budget/accounting definitions",
+        "licence": "publication-specific OGL v3.0",
+        "exclusions": "No cover, photographs, marks, personal records or independent audit opinion selected"
+      },
+      {
+        "asset": "beis_2017_pdf",
+        "raw_path": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/source_alternatives/financial_v1/beis_2017_pdf.hop0.body",
+        "raw_sha256": "89a39a7b25c16f3a4bc6d70a42aa9f4fcaed23cb1d558b356b5b81a5aeaa517d",
+        "delivered": "environment/public/input/beis_2017_pdf_selected.pdf",
+        "delivered_sha256": "f3c8ff2e772fd17eac92a34ca2d12a84f5d68eff055d74e64311e1a0fc1998e0",
+        "regions": [
+          {
+            "original_pdf_page": 34,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 1,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 35,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 2,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 36,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 3,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 99,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 4,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 100,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 5,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 107,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 6,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 120,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 7,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 121,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 8,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 130,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 9,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 159,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 10,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 208,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 11,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 209,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 12,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 210,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 13,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 211,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 14,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 247,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              226.8982391357422
+            ],
+            "excerpt_page": 15,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 251,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 16,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 252,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 17,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 253,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              841.8900146484375
+            ],
+            "excerpt_page": 18,
+            "images_on_source_page": 0
+          },
+          {
+            "original_pdf_page": 254,
+            "clip": [
+              0.0,
+              0.0,
+              595.2760009765625,
+              357.4974060058594
+            ],
+            "excerpt_page": 19,
+            "images_on_source_page": 0
+          }
+        ],
+        "purpose": "Original financial tables, complete relevant notes and budget/accounting definitions",
+        "licence": "publication-specific OGL v3.0",
+        "exclusions": "No cover, photographs, marks, personal records or independent audit opinion selected"
+      },
+      {
+        "asset": "bis_2016_correction",
+        "raw_path": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/source_alternatives/financial_v1/bis_2016_correction.hop0.body",
+        "raw_sha256": "5ed0bd6672198d942d2892e6b42a34124449ffda323fc46339ae14192297e222",
+        "delivered": "environment/public/input/bis_2016_correction.pdf",
+        "delivered_sha256": "5ed0bd6672198d942d2892e6b42a34124449ffda323fc46339ae14192297e222",
+        "purpose": "Genuine version/correction context; not a prior PDF vintage",
+        "licence": "Official correction text linked to publication HC/ISBN and Crown/OGL publication page; corroborated by GOV.UK terms",
+        "exceptions": "No images or individual-level personal data in slips; aggregate correction2 only establishes version history."
+      },
+      {
+        "asset": "beis_2017_correction1",
+        "raw_path": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/source_alternatives/financial_v1/beis_2017_correction1.hop0.body",
+        "raw_sha256": "9d8e9862a468659166f9d7005c9b2d63ace2330149642b649e81ff1f8d78a7d6",
+        "delivered": "environment/public/input/beis_2017_correction1.pdf",
+        "delivered_sha256": "9d8e9862a468659166f9d7005c9b2d63ace2330149642b649e81ff1f8d78a7d6",
+        "purpose": "Genuine version/correction context; not a prior PDF vintage",
+        "licence": "Official correction text linked to publication HC/ISBN and Crown/OGL publication page; corroborated by GOV.UK terms",
+        "exceptions": "No images or individual-level personal data in slips; aggregate correction2 only establishes version history."
+      },
+      {
+        "asset": "beis_2017_correction2",
+        "raw_path": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/source_alternatives/financial_v1/beis_2017_correction2.hop0.body",
+        "raw_sha256": "d97e6e158f14a165d32cd0c72b1391fdbd6d7ef179e744f618d4f5b06fb478e6",
+        "delivered": "environment/public/input/beis_2017_correction2.pdf",
+        "delivered_sha256": "d97e6e158f14a165d32cd0c72b1391fdbd6d7ef179e744f618d4f5b06fb478e6",
+        "purpose": "Genuine version/correction context; not a prior PDF vintage",
+        "licence": "Official correction text linked to publication HC/ISBN and Crown/OGL publication page; corroborated by GOV.UK terms",
+        "exceptions": "No images or individual-level personal data in slips; aggregate correction2 only establishes version history."
+      }
+    ],
+    "copyright_page_exact_comparison": [
+      {
+        "asset": "bis_2016_pdf",
+        "copyright_page": 3,
+        "copyright_line": "© Crown copyright 2016",
+        "grant_verbatim": "This publication is licensed under the terms of the Open Government Licence v3.0 except where otherwise \nstated.",
+        "exceptions_verbatim": "Where we have identified any third party copyright information you will need to obtain permission from the\ncopyright holders concerned.",
+        "original_copyright_text": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/batch02/P15/v3/bis_2016_pdf_copyright_verbatim.txt",
+        "notice": "BEIS does not contain the BIS generic third-party sentence; its actual specific photo exceptions are quoted."
+      },
+      {
+        "asset": "beis_2017_pdf",
+        "copyright_page": 5,
+        "copyright_line": "© Crown copyright 2017",
+        "grant_verbatim": "This publication is licensed under the terms of the Open Government\nLicence v3.0 except where otherwise stated.",
+        "exceptions_verbatim": "Cover Image: UK from the International Space Station at night © ESA/NASA\np246 Image: Visit England, p32 Image: © VisitBritain/Michael Turtle",
+        "original_copyright_text": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/batch02/P15/v3/beis_2017_pdf_copyright_verbatim.txt",
+        "notice": "BEIS does not contain the BIS generic third-party sentence; its actual specific photo exceptions are quoted."
+      }
+    ],
+    "uses": {
+      "selected_internal_evaluation": "allowed_subject_to_OGL_conditions",
+      "author_adaptation": "labelled separately",
+      "whole_package_training": "outside_scope_not_assessed",
+      "whole_package_public_release": "outside_scope_not_approved"
+    },
+    "policy_originals": [
+      {
+        "path": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/source_alternatives/financial_v1/ogl_v3.hop0.body",
+        "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5"
+      },
+      {
+        "path": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/source_alternatives/financial_v1/govuk_terms.hop0.body",
+        "sha256": "68b256e913f1bdc4fbf6df3ee9aaa1dc8b9b38f7752af38008cd6e18b349bfea"
+      }
+    ]
+  },
+  "source_manifest": {
+    "path": "sources/batch02/P15/v3/inherited_source_manifest.json",
+    "sha256": "674b2bb8014f6f268ce6991180a744d3a575a041a94fa355a5aabf9144df0546"
+  },
+  "public_asset_uses": [
+    {
+      "path": "environment/public/input/ATTRIBUTION_AND_RIGHTS.txt",
+      "sha256": "a64320fcae73295704f341d6cd672b4d797a4185faaed8c9a8883646ad4fdb9c",
+      "purpose": "Licence conditions, attribution and exact selected notices",
+      "origin": "original OGL policy / publication-specific text plus labelled author scope",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/OGL_v3.txt",
+      "sha256": "2596870317b332853f0e065198505095372804563ed9d1b6e5e38a2c013318bf",
+      "purpose": "Licence conditions, attribution and exact selected notices",
+      "origin": "original OGL policy / publication-specific text plus labelled author scope",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/beis_2017_correction1.pdf",
+      "sha256": "9d8e9862a468659166f9d7005c9b2d63ace2330149642b649e81ff1f8d78a7d6",
+      "purpose": "Genuine version context only, not unavailable prior PDF",
+      "origin": "official slip linked to publication and Crown/OGL landing terms",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/beis_2017_correction2.pdf",
+      "sha256": "d97e6e158f14a165d32cd0c72b1391fdbd6d7ef179e744f618d4f5b06fb478e6",
+      "purpose": "Genuine version context only, not unavailable prior PDF",
+      "origin": "official slip linked to publication and Crown/OGL landing terms",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/beis_2017_pdf_selected.pdf",
+      "sha256": "f3c8ff2e772fd17eac92a34ca2d12a84f5d68eff055d74e64311e1a0fc1998e0",
+      "purpose": "Necessary original financial tables, definitions and notes; extraction map in source_manifest",
+      "origin": "selected publication OGL content; no mixed-rights whole report",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/beis_2017_pdf_selected.txt",
+      "sha256": "48c526cd50404bab152751f491c49be0ee0f96afa1413387ea922ce68577d2a5",
+      "purpose": "Necessary original financial tables, definitions and notes; extraction map in source_manifest",
+      "origin": "selected publication OGL content; no mixed-rights whole report",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/bis_2016_correction.pdf",
+      "sha256": "5ed0bd6672198d942d2892e6b42a34124449ffda323fc46339ae14192297e222",
+      "purpose": "Genuine version context only, not unavailable prior PDF",
+      "origin": "official slip linked to publication and Crown/OGL landing terms",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/bis_2016_pdf_selected.pdf",
+      "sha256": "abf1a1e3df8e7d82178ba7c3d610d18af9ef2a126c6ceee85c75f4c4a9c8e411",
+      "purpose": "Necessary original financial tables, definitions and notes; extraction map in source_manifest",
+      "origin": "selected publication OGL content; no mixed-rights whole report",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/bis_2016_pdf_selected.txt",
+      "sha256": "3a657b7f01d62b242fd3cebe15a8a65232ddd4e3146ae1fcf3b6b2e34e5b39d5",
+      "purpose": "Necessary original financial tables, definitions and notes; extraction map in source_manifest",
+      "origin": "selected publication OGL content; no mixed-rights whole report",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/business_rubric.json",
+      "sha256": "2907c29a50f3bb50b050826a8c875d1b03d4723a98a3e8e3313338a4ade006da",
+      "purpose": "Author commission/methods/rubric or source navigation",
+      "origin": "author-created expression",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/commission.md",
+      "sha256": "582d7198588b59d97abbda047b34b116113edc0faffda27df328e4dc2cff4da5",
+      "purpose": "Author commission/methods/rubric or source navigation",
+      "origin": "author-created expression",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/disclosure_notes.md",
+      "sha256": "8dc916f92a1b3d6c04db5612d89d7ef34ac44f573e449cdfe4042c95130dc143",
+      "purpose": "Author commission/methods/rubric or source navigation",
+      "origin": "author-created expression",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/disclosures.csv",
+      "sha256": "6277cf9925f2e772dfa045507218f2268201b59a4a55cc41f75acfe0de7215af",
+      "purpose": "68 raw input facts and signed SoPS2 components, not solutions",
+      "origin": "author fact transcription and conversion from selected OGL financial tables",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    },
+    {
+      "path": "environment/public/input/source_manifest.json",
+      "sha256": "f4403267da405bcf72f887b6dcf7e0bb213dbf094088eab7d6d0729097d959ba",
+      "purpose": "Author commission/methods/rubric or source navigation",
+      "origin": "author-created expression",
+      "use": "internal research/evaluation preparation; selected source copy/adaptation under OGL conditions; constructed expression distinguished",
+      "excluded": "photos, standalone marks, individual personal data, unrelated audit opinion"
+    }
+  ],
+  "whole_package_training": "not_assessed_outside_scope",
+  "whole_package_public_release": "not_approved_outside_scope",
+  "old_records": "source_record_v1/v2 retained only as historical provenance; not active input/permission basis"
+}

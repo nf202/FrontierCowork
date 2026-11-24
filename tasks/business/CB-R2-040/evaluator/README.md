@@ -1,0 +1,3 @@
+# Evaluation entrypoints
+
+Harbor task.toml selects isolated steps/stage-XX/tests/test.sh. Stages 1–14 preserve the original native scheduling, authorization and continuity evaluators. Stages 15–16 additionally evaluate literal quarter observations, editable routing/rates/costs, tail aggregation, budgets, actual renewal feasibility, protected human notes and byte-preserved prior artifacts. Native backend snapshots are trusted separately from agent artifacts. Each stage emits evaluation.json and reward.txt; task.toml aggregates the stage mean. A malformed source population is rejected before dependent probes.

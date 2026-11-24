@@ -1,0 +1,45 @@
+{
+  "status": "candidate supervisor integration pending",
+  "max_cases": 6,
+  "per_case_seconds": 300,
+  "cpu": 2,
+  "memory_mb": 4096,
+  "operations": [
+    {
+      "name": "native_value_stale_display",
+      "change": "change generation office:value only",
+      "expected": "downstream numerical and semantic propagation; display not authoritative"
+    },
+    {
+      "name": "latest_missing",
+      "change": "remove one latest leaf office:value",
+      "expected": "dependent total/shares unknown; earlier common window survives"
+    },
+    {
+      "name": "containment_failure",
+      "change": "England>UK in a 2020 leaf",
+      "expected": "all geography audit rows share negative minimum; affected Rest unknown, independent UK/England estimates survive; ledger/report/figure hold only affected Rest changes/decomposition, preserve known endpoints/local facts and request source containment reconciliation"
+    },
+    {
+      "name": "control_total_only",
+      "change": "change Total row or Total column",
+      "expected": "audit residual changes, leaf denominator unchanged"
+    },
+    {
+      "name": "common_weight_change",
+      "change": "change UK2010 leaf input",
+      "expected": "weights and dependent cross-resource conclusions update"
+    },
+    {
+      "name": "zero_industry_denominator",
+      "change": "zero all leaves in one endpoint industry",
+      "expected": "rates unknown but computable aggregate retained"
+    }
+  ],
+  "source_native_values_always_preserved_in_production_inputs": true,
+  "do_not_execute_submission_in_host_checker": true,
+  "equivalence": "Evaluate values, semantics and rendered geometry within public tolerances; no byte-change gate",
+  "actual_offline_subset": "checks.json (3 source mutation cases); six-case supervisor source prepared, execution pending",
+  "implementation": "tests/replay.py; requires runtime-authenticated isolated verifier; never run on author host",
+  "exact_input_binding": "Every executed case records its own post-mutation input path and all input hashes, including timeouts and errors; ordinary input never stands in for a perturbation."
+}

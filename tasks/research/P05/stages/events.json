@@ -1,0 +1,18 @@
+{
+  "stages": [
+    {
+      "id": "whole",
+      "initial_inputs": "environment/public/input",
+      "work": "接手版本桥→存量/流量取证→主张及行动续改→同步交付",
+      "collect": [
+        "research.xlsx",
+        "differences.xlsx",
+        "memo.docx"
+      ]
+    }
+  ],
+  "events": [],
+  "future_payloads": [],
+  "dynamic_feature": false,
+  "note": "业务步骤有依赖但不是运行时动态事件；不拆两会话、不加延迟。"
+}

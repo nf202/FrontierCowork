@@ -1,0 +1,179 @@
+{
+  "id": "CB2-BD-011",
+  "title": "Repair the historical receipts close and affiliation reconciliation",
+  "author_id": "office-document-agent",
+  "primary_type": "spreadsheet",
+  "environment_track": "file_api",
+  "language": "en",
+  "source_group_id": "us-sba-receipts-size",
+  "request": {
+    "kind": "authored_request",
+    "evidence_refs": [
+      "environment/input/CB2-BD-011-cfr-original-1.pdf",
+      "environment/input/CB2-BD-011-cfr-original-2.pdf",
+      "environment/input/CB2-BD-011-cfr-121-104.xml"
+    ],
+    "adaptations": [
+      "Real English federal publications support an authored office-tool request.",
+      "Operational records and legacy workbook are authored fixtures, not actual agency data.",
+      "Public interchange interface and bounded completeness policy are authored acceptance requirements."
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/input/ACCOUNTING_SCOPE.md",
+      "kind": "author_generated",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "sha256": "6a688a31a7858876222b10006ad7446054445549835fe1db96380c3344959f2f"
+    },
+    {
+      "path": "environment/input/CB2-BD-011-cfr-121-104.xml",
+      "sha256": "f517d42c0d14c1147c46ab4c54d62cfb96180079ee07e50a1f2b0d4c3c1581a5",
+      "origin_url": "https://www.govinfo.gov/content/pkg/CFR-2025-title13-vol1/xml/CFR-2025-title13-vol1-sec121-104.xml",
+      "kind": "public_observation",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/CB2-BD-011-cfr-original-1.pdf",
+      "sha256": "53aa8ceffd33d6d2993f3f7abcc547ae00528ed2c2bf05ebcec5ea836a00882f",
+      "origin_url": "https://www.govinfo.gov/content/pkg/CFR-2025-title13-vol1/pdf/CFR-2025-title13-vol1-sec121-104.pdf",
+      "kind": "public_observation",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/PROVENANCE.md",
+      "sha256": "9ce27f24f323670cee747680ba9e85dfd13a43fa8199aee597edc8d92f4c84bc",
+      "origin_url": null,
+      "kind": "author_generated",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/interface.json",
+      "sha256": "20ec98d05e4955f06b4385916b7e9fcc53f4c13f2cf6d64851cf0a8c50404ad5",
+      "origin_url": null,
+      "kind": "author_generated",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "kind": "author_generated",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "sha256": "567ce661998d78f7ab9e8fef4095547a8f4eb40c9f364c06469c1f05b877a586"
+    }
+  ],
+  "delivery": [
+    {
+      "path": "/workspace/output/receipts_close.xlsx",
+      "media_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    }
+  ],
+  "features": {
+    "long_horizon": {
+      "applicability": "not_applicable",
+      "business_reason": "Not claimed by this static bounded task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "cross_app": {
+      "applicability": "not_applicable",
+      "business_reason": "Not claimed by this static bounded task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "editability": {
+      "applicability": "applicable",
+      "business_reason": "Entered data revisions and new supported records must propagate through native recalculation while approved manual material is preserved.",
+      "claim_status": "needs_revalidation",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BD-011/author-evidence/feature_editability.json"
+      ],
+      "historical_claim_status": "verified"
+    },
+    "professional_judgment": {
+      "applicability": "not_applicable",
+      "business_reason": "Not claimed by this static bounded task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "dynamic_collaboration": {
+      "applicability": "not_applicable",
+      "business_reason": "Not claimed by this static bounded task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "cross_session_proactive": {
+      "applicability": "not_applicable",
+      "business_reason": "Not claimed by this static bounded task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "version_adaptation": {
+      "applicability": "not_applicable",
+      "business_reason": "Not claimed by this static bounded task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "multimodal_precision": {
+      "applicability": "not_applicable",
+      "business_reason": "Not claimed by this static bounded task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    }
+  },
+  "rights": {
+    "internal_evaluation": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BD-011/author-evidence/rights_internal_evaluation.json",
+        "../../historical-metadata/CB2-BD-011/author-evidence/source-acquisition.json"
+      ],
+      "conditions": [
+        "Supplied US federal original agency text only (17 USC 105); exclude third-party works and logos, retain source attribution and authored fixture disclosure. Independent purpose-specific review receipt required for admission."
+      ]
+    },
+    "training": {
+      "status": "pending",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BD-011/author-evidence/rights-draft.json"
+      ]
+    },
+    "modification": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BD-011/author-evidence/rights_modification.json",
+        "../../historical-metadata/CB2-BD-011/author-evidence/source-acquisition.json"
+      ],
+      "conditions": [
+        "Supplied US federal original agency text only (17 USC 105); exclude third-party works and logos, retain source attribution and authored fixture disclosure. Independent purpose-specific review receipt required for admission."
+      ]
+    },
+    "redistribution": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BD-011/author-evidence/rights_redistribution.json",
+        "../../historical-metadata/CB2-BD-011/author-evidence/source-acquisition.json"
+      ],
+      "conditions": [
+        "Supplied US federal original agency text only (17 USC 105); exclude third-party works and logos, retain source attribution and authored fixture disclosure. Independent purpose-specific review receipt required for admission."
+      ]
+    }
+  },
+  "validation": {
+    "historical_evidence": "../../historical-metadata/CB2-BD-011",
+    "historical_model_scores_apply_to_this_revision": false,
+    "new_model_score": null,
+    "unavailable_historical_evidence": [
+      "../../historical-metadata/CB2-BD-011/author-evidence/feature_editability.json",
+      "../../historical-metadata/CB2-BD-011/author-evidence/rights-draft.json",
+      "../../historical-metadata/CB2-BD-011/author-evidence/rights_internal_evaluation.json",
+      "../../historical-metadata/CB2-BD-011/author-evidence/rights_modification.json",
+      "../../historical-metadata/CB2-BD-011/author-evidence/rights_redistribution.json",
+      "../../historical-metadata/CB2-BD-011/author-evidence/source-acquisition.json"
+    ]
+  },
+  "readiness": "requires_new_version_validation",
+  "protocol_revision": "office100-protocol-repair-20261012-v1",
+  "status": "revised_candidate_pending_validation"
+}

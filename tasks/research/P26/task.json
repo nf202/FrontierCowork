@@ -1,0 +1,191 @@
+{
+  "schema_version": "CoworkBench-task-v0.2",
+  "task_id": "P26",
+  "task_version": 1,
+  "author_revision": "v1",
+  "batch": 3,
+  "title": "季调政策变更后的旺季用工研究",
+  "family_id": "seasonal_staffing_scope_revision",
+  "instance_id": "P26-batch03-fixed-20250110",
+  "variant_id": "v1-quarter-window",
+  "prompt_path": "instruction.md",
+  "primary_scene": "research",
+  "features": [
+    "editability",
+    "professional_judgment",
+    "dynamic_collaboration"
+  ],
+  "research": {
+    "audit_features": {
+      "L": {
+        "status": "candidate_unconfirmed",
+        "support": "dependent source audit, initial SA research, event-based purpose/scope revision, cross-resource revision",
+        "gap": "No designated Sol valid >1200s episode; no length/difficulty claim"
+      },
+      "D": {
+        "status": "locally_calibrated_pending_formal_runtime_and_independent_review",
+        "support": "two stages; wrong readable draft still triggers root delivery; initial future absent; host/archive hash equality and protected receipt",
+        "evidence": "authoring/batch03/P26/v1/lifecycle/result.json",
+        "gap": "Harbor official host collection + budget logs + reviewed isolation binding still required"
+      },
+      "X": {
+        "status": "author_calibrated_pending_independent_review",
+        "support": "employment.xlsx formula/native-chart results -> independent research_note.md numeric table and conditional claims; changed upstream source verified downstream",
+        "evidence": "authoring/batch03/P26/v1/reference_current/propagation_numeric_check.json",
+        "gap": "Formal episode output and independent semantics still pending"
+      },
+      "R": {
+        "status": "not_claimed",
+        "reason": "Explicit approved scope correction, no negotiation mechanism"
+      },
+      "E": {
+        "status": "not_claimed",
+        "reason": "Agent creates own draft, not another person’s substantive work"
+      },
+      "M": {
+        "status": "not_claimed",
+        "reason": "No input visual relationship necessary; output chart usability is a general quality requirement"
+      }
+    }
+  },
+  "source": {
+    "type": "synthetic_anchored",
+    "request_authenticity": "constructed_request",
+    "source_pool": "S06",
+    "source_group": "BLS-CES-20250110",
+    "manifest": "provenance_manifest.json",
+    "rights": {
+      "view": "allowed",
+      "download": "allowed",
+      "internal_eval": "restricted",
+      "training": "pending",
+      "redistribution": "restricted"
+    }
+  },
+  "rights": {
+    "view": "allowed",
+    "download": "allowed",
+    "internal_eval": "restricted",
+    "training": "pending",
+    "redistribution": "restricted"
+  },
+  "apps": [
+    {
+      "id": "LibreOffice Calc",
+      "version": "LibreOffice 7.4.7.2 40(Build:2)",
+      "image": "coworkbench-research:20261031",
+      "image_id": "sha256:a26107e5bb02ad06e22351ad59c81ec1774d3620919f9e8a06c17cdfaca24541"
+    }
+  ],
+  "assets": [
+    {
+      "path": "tasks/P26/environment/public/input/bls_B1_20250110.html",
+      "sha256": "7cfb525a94e4cde2a3bed782358cc55260a98facbad44503631f16d19857a37e",
+      "bytes": 227750,
+      "role": "derived_official_research_copy",
+      "visibility": "agent_initial",
+      "use": "frozen statistical table with full header/footnote relationships",
+      "source_mapping": "sources/batch03/P26/v1/source_manifest.json",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "path": "tasks/P26/environment/public/input/bls_release_notes.txt",
+      "sha256": "795b78ae16bbf68165682cf418cc9587eaee86ddf4ddc6d260dd1da138710863",
+      "bytes": 26289,
+      "role": "derived_official_research_copy",
+      "visibility": "agent_initial",
+      "use": "methods and statistical scope",
+      "source_mapping": "sources/batch03/P26/v1/source_manifest.json",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "path": "tasks/P26/environment/public/input/business_rubric.md",
+      "sha256": "1601aaf62c91706123a9212901b55801502b9f4354b4fd1e6cde365d96fe8870",
+      "bytes": 2562,
+      "role": "constructed_task_rules",
+      "visibility": "agent_initial",
+      "use": "business commission and public evaluation contract",
+      "source_mapping": "locally authored; not official BLS requirement",
+      "rights": {
+        "internal_eval": "allowed",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "path": "tasks/P26/environment/public/input/common_rules.md",
+      "sha256": "570e1d003dd7a08e4f467f7ecaa68a237260b57f1428d020237475e40a973ae6",
+      "bytes": 2291,
+      "role": "constructed_task_rules",
+      "visibility": "agent_initial",
+      "use": "business commission and public evaluation contract",
+      "source_mapping": "locally authored; not official BLS requirement",
+      "rights": {
+        "internal_eval": "allowed",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "path": "tasks/P26/steps/revision/workdir/payload/revision.md",
+      "sha256": "95fa13e8b7aa85ab738bef8b272ef22b4ec8858fc6e834cb9b30373469448281",
+      "bytes": 1555,
+      "role": "constructed_business_event",
+      "visibility": "controller_only_until_revision",
+      "use": "switch primary purpose to NSA and correct approved customer proxy scope; not a BLS revision",
+      "rights": {
+        "internal_eval": "allowed",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "out/employment.xlsx",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "out/research_note.md",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "out/industry_mapping.csv",
+      "required": true,
+      "editable": true
+    }
+  ],
+  "execution": {
+    "mode": "tool_api",
+    "max_wall_seconds": 5400,
+    "max_actions": 600,
+    "budget_scope": "whole task across both stages; no reset; 600 allowed, 601 valid budget failure; missing telemetry infrastructure invalid",
+    "watchdog_seconds": 7200,
+    "network_policy": "no-network; inference only via existing runtime allowlist",
+    "official_entrypoints": [
+      "scripts/harbor_job.py",
+      "scripts/harbor_entry.py"
+    ],
+    "verifier_mode": "separate; fresh image COPY public input and artifact-handler copy of out/collected; verifier no-network",
+    "current_runtime_status": "pending_lead_isolation_binding_and_official_Harbor_reference",
+    "model_invocations_by_author": 0
+  },
+  "split_group": "BLS-CES-paired-20250110-shared-with-P06-initial",
+  "evaluator_ref": "steps/revision/tests/assertions.json",
+  "strict_pass": null,
+  "status": "author_complete_pending_independent_review_runtime_freeze_formal_sampling"
+}

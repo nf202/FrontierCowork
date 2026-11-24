@@ -1,0 +1,48 @@
+{
+  "schema": "task01-terminal-owner-handoff/v1",
+  "owner": "/root/manage01_delivery",
+  "root_adoption_status_at_handoff": "AWAITING_ROOT_CONFIRMATION",
+  "canonical_id": "SF5-01",
+  "source_identity_version": "SF5-01@sha256:7c1d340728278e59b35e116b4c4681a2adffe3e63de8b3698b8a2e17a0292862",
+  "version": "delivery-20261008-r1",
+  "manifest": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/admission_manifest_transport_v2.json",
+    "sha256": "6dafa629fa37389615b001fc54ab6c966725c0a7e3d4f265d814851a129ff884"
+  },
+  "public_digest": "5856cf968f8efaca0cb993616bc60b95733983079ffe6f18ed987ad204015b4e",
+  "evaluator_code_digest": "86baa6606258565bc7b8549da0c4a457580774fc681e16ec8a7ce884382e8b69",
+  "model_agent": "/root/blind_dispatch_coordinator/astra01_run01",
+  "model": "gpt-6-astra",
+  "fork_turns": "none",
+  "trial_nonce": "wave2-SF5-01-astra-run01-20261008",
+  "run_id": "candidate-02",
+  "container_id": "64e5957ad311d0515ac70dd6392883fece3941e9cee225bb8ce34973d6736f41",
+  "endpoint_sha256": "30ea01cc3e65f0ddf1d68f2bd0d84b717c22b9cdec5133dcc706857fec03c88f",
+  "engineering_status": "PASS",
+  "engineering_grade": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/evidence/astra01_run01_terminal_grade/grade.json",
+    "sha256": "414adf0174f22f34de01aaff380db2eb3649e03cdf0378a73f28a750356f4ccb"
+  },
+  "engineering_grade_seal": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/validator/evidence/astra01_run01_terminal_grade/grade.seal.json",
+    "sha256": "68aed9ff326943c8b9918acb8dd637fc4901984ce4c244c1ba860f978a004ba4"
+  },
+  "protocol_status": "OBSERVED_TRACE_CONFORMING",
+  "protocol_audit": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/blind_trace_audit_20261008/wave2_task01_run01_FINAL.md",
+    "sha256": "df075b79a302a0d656db18459fa81cd20d06281aa4f6d4593c7da859cc8f5f40"
+  },
+  "actual_trace_sha256": "dd827ae0228dc52ab2877859b7c03c01122c8dc2b919f6a0674135a23635fa08",
+  "excluded_operator_preflight": "1791455239967889000",
+  "external_evaluator_process_exit_code": 0,
+  "external_goal_satisfied": true,
+  "workspace_and_submission_unchanged_during_grade": true,
+  "private_ledger_unchanged_during_grade": true,
+  "native_attempt_counts": {"pnr": 2, "spice": 1, "cad": 1},
+  "hard_model_tool_confinement": false,
+  "initial_plaintext_policy_and_nonce": "Dispatcher-attested because actual initial message body is encrypted; model/fork/tool calls independently observed.",
+  "historical_author_native_evidence_is_model_result": false,
+  "historical_accepted12_ledger_modified": false,
+  "harbor_status": "SOURCE_ONLY_HOLD_NATIVE_BRIDGE",
+  "meaning": "Owner aggregation of separate sealed engineering grade and actual trace audit, not an independent regrade or root adoption. Preserves each evidence record and its timestamped caveats."
+}

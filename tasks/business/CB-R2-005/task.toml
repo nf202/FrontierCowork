@@ -1,0 +1,64 @@
+version = "1.0"
+multi_step_reward_strategy = "mean"
+artifacts = [{source="/workspace/output",service="main"},{source="/workspace/instruction.md",service="main"}]
+[metadata]
+name = "CB-R2-005"
+category = "business"
+[agent]
+[verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:16b931516484df8440ecfa093a268a98ec5a9f516c29eb52add23304dcd78e34"
+cpus = 2
+memory_mb = 4096
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:a912c730787c280c4d16a8e4a6d649bb15fddc5f2b6bc327ae731e49d954692f"
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+storage_mb = 16384
+
+[[steps]]
+name = "stage-01"
+[steps.agent]
+[steps.verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:a14dae9f05b4c0823059a9fba1642d661612bec8dbf0d8528465257099fad082"
+cpus = 2
+memory_mb = 4096
+
+[[steps]]
+name = "stage-02"
+[steps.agent]
+[steps.verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:4eff1ccf50ff98e4c0043fb903454ff420b9b096b15ac47f7a9842c393513c29"
+cpus = 2
+memory_mb = 4096
+
+[[steps]]
+name = "stage-03"
+[steps.agent]
+[steps.verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:3437a493571662974d9d295794cfd4cc33fe9017a126c3d122c74a593bc50228"
+cpus = 2
+memory_mb = 4096
+
+[[steps]]
+name = "stage-04"
+[steps.agent]
+[steps.verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:d4558900962e7ea076539245b4461b4fdde681b574fcfd8403931b36c124040d"
+cpus = 2
+memory_mb = 4096

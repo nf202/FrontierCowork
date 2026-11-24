@@ -1,0 +1,80 @@
+{
+  "origin": "reconstructed_complete_published_invoice_unit_not_original_document",
+  "source_dataset": "UCI Online Retail",
+  "source_family": "retail",
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "citation": "Daqing Chen, Online Retail, DOI10.24432/C5BW33, CC BY4.0",
+  "invoice_id": "541998",
+  "complete_in_published_table": true,
+  "line_count": 6,
+  "row_locator": "source_row is the 1-based logical CSV record ordinal including the header; embedded line breaks are not separate records.",
+  "limits": [
+    "No original invoice PDF or company ledger obtained.",
+    "No invented payment, refund, shipment, tax, stock or invoice-to-cancellation link.",
+    "Published missing values and duplicate-looking lines retained; product descriptions excluded under existing reviewed projection scope."
+  ],
+  "lines": [
+    {
+      "source_row": "70053",
+      "InvoiceNo": "541998",
+      "StockCode": "21980",
+      "Quantity": "144",
+      "InvoiceDate": "1/25/2011 10:42",
+      "UnitPrice": "0.29",
+      "CustomerID": "12348",
+      "Country": "Finland"
+    },
+    {
+      "source_row": "70054",
+      "InvoiceNo": "541998",
+      "StockCode": "21985",
+      "Quantity": "144",
+      "InvoiceDate": "1/25/2011 10:42",
+      "UnitPrice": "0.29",
+      "CustomerID": "12348",
+      "Country": "Finland"
+    },
+    {
+      "source_row": "70055",
+      "InvoiceNo": "541998",
+      "StockCode": "21726",
+      "Quantity": "24",
+      "InvoiceDate": "1/25/2011 10:42",
+      "UnitPrice": "0.85",
+      "CustomerID": "12348",
+      "Country": "Finland"
+    },
+    {
+      "source_row": "70056",
+      "InvoiceNo": "541998",
+      "StockCode": "21983",
+      "Quantity": "144",
+      "InvoiceDate": "1/25/2011 10:42",
+      "UnitPrice": "0.29",
+      "CustomerID": "12348",
+      "Country": "Finland"
+    },
+    {
+      "source_row": "70057",
+      "InvoiceNo": "541998",
+      "StockCode": "21967",
+      "Quantity": "144",
+      "InvoiceDate": "1/25/2011 10:42",
+      "UnitPrice": "0.29",
+      "CustomerID": "12348",
+      "Country": "Finland"
+    },
+    {
+      "source_row": "70058",
+      "InvoiceNo": "541998",
+      "StockCode": "POST",
+      "Quantity": "1",
+      "InvoiceDate": "1/25/2011 10:42",
+      "UnitPrice": "40",
+      "CustomerID": "12348",
+      "Country": "Finland"
+    }
+  ]
+}

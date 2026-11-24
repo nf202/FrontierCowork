@@ -1,0 +1,1 @@
+Prior independent references and source-derived controls are preserved in the validation archives. Current independent source, semantic and assembly review is supplied separately and must be bound before promotion.

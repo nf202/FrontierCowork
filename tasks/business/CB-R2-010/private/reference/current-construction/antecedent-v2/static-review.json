@@ -1,0 +1,1082 @@
+{
+  "status": "accepted_with_conditions",
+  "scope": "Only original-to-visual-v2 active source/author/grader delta, SOP minimum files and scoped metadata. Native/visual/controls separately reviewed.",
+  "checks": [
+    {
+      "name": "SOP-file:source_record.json",
+      "passed": true
+    },
+    {
+      "name": "SOP-file:context_map.md",
+      "passed": true
+    },
+    {
+      "name": "SOP-file:rights.md",
+      "passed": true
+    },
+    {
+      "name": "SOP-file:reset_report.json",
+      "passed": true
+    },
+    {
+      "name": "SOP-file:review.md",
+      "passed": true
+    },
+    {
+      "name": "SOP-file:release_manifest.json",
+      "passed": true
+    },
+    {
+      "name": "SOP-file:task.json",
+      "passed": true
+    },
+    {
+      "name": "SOP-file:task.toml",
+      "passed": true
+    },
+    {
+      "name": "SOP-file:instruction.md",
+      "passed": true
+    },
+    {
+      "name": "SOP-file:prompt.md",
+      "passed": true
+    },
+    {
+      "name": "independent-reference-retained",
+      "passed": true
+    },
+    {
+      "name": "unchanged:public/input/ATTRIBUTION.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged:public/input/source_dictionary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:public/input/channels.xlsx",
+      "passed": true
+    },
+    {
+      "name": "unchanged:public/input/rules.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:public/input/records.csv",
+      "passed": true
+    },
+    {
+      "name": "unchanged:environment/input/ATTRIBUTION.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged:environment/input/source_dictionary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:environment/input/channels.xlsx",
+      "passed": true
+    },
+    {
+      "name": "unchanged:environment/input/rules.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:environment/input/records.csv",
+      "passed": true
+    },
+    {
+      "name": "unchanged:solution/solve_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:solution/solve.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:solution/solve.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:rights.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged:environment/Dockerfile",
+      "passed": true
+    },
+    {
+      "name": "source-metadata-no-change",
+      "passed": true
+    },
+    {
+      "name": "visual-edit-disclosed",
+      "passed": true
+    },
+    {
+      "name": "source-excerpt-binding",
+      "passed": true
+    },
+    {
+      "name": "contract-additive:instruction.md",
+      "passed": true
+    },
+    {
+      "name": "contract-additive:prompt.md",
+      "passed": true
+    },
+    {
+      "name": "contract-additive:environment/instruction.md",
+      "passed": true
+    },
+    {
+      "name": "contract-additive:public/input/contract.md",
+      "passed": true
+    },
+    {
+      "name": "contract-additive:environment/input/contract.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/solution/solve.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/solution/solve.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/tests/spec.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/tests/docker-compose.yaml",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/tests/channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/tests/Dockerfile",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/tests/evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/tests/delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/tests/test.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/tests/context.sha256",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/tests/verifier-payload/0cc104162129ed6db6aebd391b00ad895dae056b54cec61fceaccff5a4716c88.tar",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/workdir/setup.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/workdir/rules.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-01/workdir/stage_instruction.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-02/solution/solve.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-02/solution/solve.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-02/tests/spec.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-02/tests/channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-02/tests/evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-02/tests/delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-02/workdir/rules.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-02/workdir/human_patch.py",
+      "passed": true
+    },
+    {
+      "name": "exact-feedback-setup:2",
+      "passed": true
+    },
+    {
+      "name": "feedback-script-copy:2",
+      "passed": true
+    },
+    {
+      "name": "active-visual-contract:2",
+      "passed": true
+    },
+    {
+      "name": "exact-appended-grader:2",
+      "passed": true
+    },
+    {
+      "name": "visual-script-copy:2",
+      "passed": true
+    },
+    {
+      "name": "one-sealed-payload:2",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:2:channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:2:delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:2:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:2:spec.json",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:2:test.sh",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:2:visual_layout.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:2:context.sha256",
+      "passed": true
+    },
+    {
+      "name": "context-sha:2:channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:2:delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:2:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:2:spec.json",
+      "passed": true
+    },
+    {
+      "name": "context-sha:2:test.sh",
+      "passed": true
+    },
+    {
+      "name": "context-sha:2:visual_layout.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-03/solution/solve.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-03/solution/solve.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-03/tests/spec.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-03/tests/channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-03/tests/evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-03/tests/delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-03/workdir/setup.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-03/workdir/rules.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-03/workdir/stage_instruction.md",
+      "passed": true
+    },
+    {
+      "name": "exact-appended-grader:3",
+      "passed": true
+    },
+    {
+      "name": "visual-script-copy:3",
+      "passed": true
+    },
+    {
+      "name": "one-sealed-payload:3",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:3:channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:3:delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:3:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:3:spec.json",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:3:test.sh",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:3:visual_layout.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:3:context.sha256",
+      "passed": true
+    },
+    {
+      "name": "context-sha:3:channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:3:delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:3:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:3:spec.json",
+      "passed": true
+    },
+    {
+      "name": "context-sha:3:test.sh",
+      "passed": true
+    },
+    {
+      "name": "context-sha:3:visual_layout.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/solution/solve_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/solution/solve.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/solution/solve.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/tests/spec.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/tests/channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/tests/comparison_spec.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/tests/evaluate_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/tests/evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/tests/delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/workdir/setup.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/workdir/comparison_contract.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/workdir/comparison_policy.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/workdir/rules.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-04/workdir/stage_instruction.md",
+      "passed": true
+    },
+    {
+      "name": "exact-appended-grader:4",
+      "passed": true
+    },
+    {
+      "name": "visual-script-copy:4",
+      "passed": true
+    },
+    {
+      "name": "one-sealed-payload:4",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:4:channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:4:comparison_spec.json",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:4:delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:4:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:4:evaluate_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:4:spec.json",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:4:test.sh",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:4:visual_layout.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:4:context.sha256",
+      "passed": true
+    },
+    {
+      "name": "context-sha:4:channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:4:comparison_spec.json",
+      "passed": true
+    },
+    {
+      "name": "context-sha:4:delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:4:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:4:evaluate_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:4:spec.json",
+      "passed": true
+    },
+    {
+      "name": "context-sha:4:test.sh",
+      "passed": true
+    },
+    {
+      "name": "context-sha:4:visual_layout.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/solution/solve_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/solution/solve.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/solution/solve.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/tests/spec.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/tests/channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/tests/comparison_spec.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/tests/evaluate_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/tests/evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/tests/delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/workdir/comparison_policy.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/workdir/rules.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-05/workdir/human_patch.py",
+      "passed": true
+    },
+    {
+      "name": "exact-feedback-setup:5",
+      "passed": true
+    },
+    {
+      "name": "feedback-script-copy:5",
+      "passed": true
+    },
+    {
+      "name": "active-visual-contract:5",
+      "passed": true
+    },
+    {
+      "name": "exact-appended-grader:5",
+      "passed": true
+    },
+    {
+      "name": "visual-script-copy:5",
+      "passed": true
+    },
+    {
+      "name": "one-sealed-payload:5",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:5:channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:5:comparison_spec.json",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:5:delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:5:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:5:evaluate_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:5:spec.json",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:5:test.sh",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:5:visual_layout.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:5:context.sha256",
+      "passed": true
+    },
+    {
+      "name": "context-sha:5:channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:5:comparison_spec.json",
+      "passed": true
+    },
+    {
+      "name": "context-sha:5:delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:5:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:5:evaluate_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:5:spec.json",
+      "passed": true
+    },
+    {
+      "name": "context-sha:5:test.sh",
+      "passed": true
+    },
+    {
+      "name": "context-sha:5:visual_layout.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/solution/solve_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/solution/solve.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/solution/solve.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/tests/spec.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/tests/channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/tests/comparison_spec.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/tests/evaluate_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/tests/evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/tests/delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/workdir/setup.sh",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/workdir/rules.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged:steps/stage-06/workdir/stage_instruction.md",
+      "passed": true
+    },
+    {
+      "name": "exact-appended-grader:6",
+      "passed": true
+    },
+    {
+      "name": "visual-script-copy:6",
+      "passed": true
+    },
+    {
+      "name": "one-sealed-payload:6",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:6:channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:6:comparison_spec.json",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:6:delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:6:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:6:evaluate_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:6:spec.json",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:6:test.sh",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:6:visual_layout.py",
+      "passed": true
+    },
+    {
+      "name": "sealed-context:6:context.sha256",
+      "passed": true
+    },
+    {
+      "name": "context-sha:6:channel010_png.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:6:comparison_spec.json",
+      "passed": true
+    },
+    {
+      "name": "context-sha:6:delivered_pdf.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:6:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:6:evaluate_comparison.py",
+      "passed": true
+    },
+    {
+      "name": "context-sha:6:spec.json",
+      "passed": true
+    },
+    {
+      "name": "context-sha:6:test.sh",
+      "passed": true
+    },
+    {
+      "name": "context-sha:6:visual_layout.py",
+      "passed": true
+    },
+    {
+      "name": "no-acceptance-claims",
+      "passed": true
+    },
+    {
+      "name": "six-stages",
+      "passed": true
+    },
+    {
+      "name": "agent-timeouts-removed",
+      "passed": true
+    },
+    {
+      "name": "solver-image-no-author-grader-copy",
+      "passed": true
+    },
+    {
+      "name": "untrusted-feedback-observation-status",
+      "passed": true
+    },
+    {
+      "name": "geometry-is-explicit-limited-screen",
+      "passed": true
+    }
+  ],
+  "check_count": 207,
+  "unchanged_active_bindings": {
+    "public/input/ATTRIBUTION.md": "ebedf857b796308e8f5b28c37da7193951d72b7b4a80c2efa0618ff9f1afb7d5",
+    "public/input/source_dictionary.json": "1cd329043b3f81a465e52517ce715c73475782368c59a76fb835e8f408803919",
+    "public/input/channels.xlsx": "91833fb70767f7c791bcd98a3a279d03dd9fbceab0929f124c9ba095321937d5",
+    "public/input/rules.json": "153bf3703250cc486bc8544ba6e8d65e415b5699fd042279961405cb16a1f0e3",
+    "public/input/records.csv": "c7228aa104d0b1f6ffc4ff56a948b76d499b0f16dd85b3405bb0a628adf11a98",
+    "environment/input/ATTRIBUTION.md": "ebedf857b796308e8f5b28c37da7193951d72b7b4a80c2efa0618ff9f1afb7d5",
+    "environment/input/source_dictionary.json": "1cd329043b3f81a465e52517ce715c73475782368c59a76fb835e8f408803919",
+    "environment/input/channels.xlsx": "91833fb70767f7c791bcd98a3a279d03dd9fbceab0929f124c9ba095321937d5",
+    "environment/input/rules.json": "153bf3703250cc486bc8544ba6e8d65e415b5699fd042279961405cb16a1f0e3",
+    "environment/input/records.csv": "c7228aa104d0b1f6ffc4ff56a948b76d499b0f16dd85b3405bb0a628adf11a98",
+    "solution/solve_comparison.py": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+    "solution/solve.sh": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+    "solution/solve.py": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+    "rights.md": "a2775034d8b3fd29dd997258cbde3efa4059aac57e96670ef6b4f76dbfc8bdbb",
+    "environment/Dockerfile": "1d64408913e886302e24e188b4ade37f1bdaa3b1753200d2dc29fa1420d2247d",
+    "steps/stage-01/solution/solve.sh": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+    "steps/stage-01/solution/solve.py": "020da6c016dbaa9a8072ca1cc93ae97cd23224b4f8992a76498868b4e2395a65",
+    "steps/stage-01/tests/spec.json": "d2c7ec7f864a56e135cc508c392cb3137466cde48f244968c28806ba40861a00",
+    "steps/stage-01/tests/docker-compose.yaml": "ebc49e54628491ef7999c0c5ed720588bcc48b485ff0e340a022ceac2d2f407d",
+    "steps/stage-01/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-01/tests/Dockerfile": "c76fec8f09c8ad9ecc67605c509ab7ad14439c518ee38e4e715271bac991d100",
+    "steps/stage-01/tests/evaluate.py": "1e415bbac2da0b67ab18803d0245bae73aef07de10c979507e6ad16fd283464c",
+    "steps/stage-01/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-01/tests/test.sh": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+    "steps/stage-01/tests/context.sha256": "0cc104162129ed6db6aebd391b00ad895dae056b54cec61fceaccff5a4716c88",
+    "steps/stage-01/tests/verifier-payload/0cc104162129ed6db6aebd391b00ad895dae056b54cec61fceaccff5a4716c88.tar": "0b86ac514a2c16b96feb910ff2299c4073885784fd04b262882a06f557a467b0",
+    "steps/stage-01/workdir/setup.sh": "ade6d9f3d6ed7633cec5ae24d38846282100c9f0b529dbc86afed319a0cf4b5f",
+    "steps/stage-01/workdir/rules.json": "153bf3703250cc486bc8544ba6e8d65e415b5699fd042279961405cb16a1f0e3",
+    "steps/stage-01/workdir/stage_instruction.md": "6c3a2eef0ffad1d2e73472b43c17ca5763583b6b899fddf0f5871ae167a238f0",
+    "steps/stage-02/solution/solve.sh": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+    "steps/stage-02/solution/solve.py": "020da6c016dbaa9a8072ca1cc93ae97cd23224b4f8992a76498868b4e2395a65",
+    "steps/stage-02/tests/spec.json": "9c2edca7bdb42b9f424b68beb88495f2ed80b91334e6836103720bdd250aef9f",
+    "steps/stage-02/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-02/tests/evaluate.py": "1e415bbac2da0b67ab18803d0245bae73aef07de10c979507e6ad16fd283464c",
+    "steps/stage-02/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-02/workdir/rules.json": "bc683ba2b02338aa187c8396def36f4ec5274717763846737f62d95355fcfb92",
+    "steps/stage-02/workdir/human_patch.py": "f163a1a6c118be566305d39112ca1504029d46a6c9f25f986650166ef89905d2",
+    "steps/stage-03/solution/solve.sh": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+    "steps/stage-03/solution/solve.py": "020da6c016dbaa9a8072ca1cc93ae97cd23224b4f8992a76498868b4e2395a65",
+    "steps/stage-03/tests/spec.json": "27cb1d011b8f54f7cf9f4c306e514be483d92d2371b0d942c6a4a58e4b9bfb96",
+    "steps/stage-03/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-03/tests/evaluate.py": "1e415bbac2da0b67ab18803d0245bae73aef07de10c979507e6ad16fd283464c",
+    "steps/stage-03/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-03/workdir/setup.sh": "ade6d9f3d6ed7633cec5ae24d38846282100c9f0b529dbc86afed319a0cf4b5f",
+    "steps/stage-03/workdir/rules.json": "46c45db2c9fcf40cd4a91aa75ce06bee3660de537729e088ac3d9a8248285b03",
+    "steps/stage-03/workdir/stage_instruction.md": "32d185e3d0ae5af893c5b7c9f379333eb1f8b157c59416c974fd5bcc8300780f",
+    "steps/stage-04/solution/solve_comparison.py": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+    "steps/stage-04/solution/solve.sh": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+    "steps/stage-04/solution/solve.py": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+    "steps/stage-04/tests/spec.json": "61ccb66b1124883675020827e8b23d3a7fd958a0380144293267e65c2635af83",
+    "steps/stage-04/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-04/tests/comparison_spec.json": "478eea5e1d5113267ff56f1bbc6af5e9c5a11e514abc1ffa04d0dc4b6165c216",
+    "steps/stage-04/tests/evaluate_comparison.py": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+    "steps/stage-04/tests/evaluate.py": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+    "steps/stage-04/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-04/workdir/setup.sh": "e8306ed0ed3034a655a1f3ea5890e6404cc2d55e46cce070e0ccd99f83d5123c",
+    "steps/stage-04/workdir/comparison_contract.md": "3031e7a19e122c869312e1b56f1d881a5a32aaa023a7ce0a34c8e2cdd082d136",
+    "steps/stage-04/workdir/comparison_policy.json": "a57991f24452701e591343a2ebb5025b746df80760ecf65d17a2afb70d00c7e3",
+    "steps/stage-04/workdir/rules.json": "46c45db2c9fcf40cd4a91aa75ce06bee3660de537729e088ac3d9a8248285b03",
+    "steps/stage-04/workdir/stage_instruction.md": "df5973d00821b151545d616b4d22ef8c34be35efbe6d74696bf5cb878b54c793",
+    "steps/stage-05/solution/solve_comparison.py": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+    "steps/stage-05/solution/solve.sh": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+    "steps/stage-05/solution/solve.py": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+    "steps/stage-05/tests/spec.json": "29d5b44f99c11ec763798bef627ef19e21fa9afcb178789650565c869e3d5e85",
+    "steps/stage-05/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-05/tests/comparison_spec.json": "0d84fb49a8b28f4761b399f3545af44a37c419a73813f2bec8444f3d11c6492c",
+    "steps/stage-05/tests/evaluate_comparison.py": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+    "steps/stage-05/tests/evaluate.py": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+    "steps/stage-05/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-05/workdir/comparison_policy.json": "435406c73867b5af7abdb7b9ae94ee912b8b9f31507bad726efaca2100f64dff",
+    "steps/stage-05/workdir/rules.json": "46c45db2c9fcf40cd4a91aa75ce06bee3660de537729e088ac3d9a8248285b03",
+    "steps/stage-05/workdir/human_patch.py": "806fcee8e6ff556c11c1607c08e7436ee5a5df78bc535f2000ee848fdff9aeba",
+    "steps/stage-06/solution/solve_comparison.py": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+    "steps/stage-06/solution/solve.sh": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+    "steps/stage-06/solution/solve.py": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+    "steps/stage-06/tests/spec.json": "120abbc464b9c7b7ccc84a37799488bf04b7ce1dbf63cdd5bac938ae41b4649d",
+    "steps/stage-06/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-06/tests/comparison_spec.json": "f7533c2d7caa14505a6c53d84a235370794372cf3d0de7f9f0b9b2f69b20bf66",
+    "steps/stage-06/tests/evaluate_comparison.py": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+    "steps/stage-06/tests/evaluate.py": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+    "steps/stage-06/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-06/workdir/setup.sh": "ade6d9f3d6ed7633cec5ae24d38846282100c9f0b529dbc86afed319a0cf4b5f",
+    "steps/stage-06/workdir/rules.json": "44b881924d65fe8222347ea2e1a7363908a02d22ae593cced1d971542c1329b7",
+    "steps/stage-06/workdir/stage_instruction.md": "d8b31640a436e83971d9b8aa62b45c491e8e0ec139cadcd74179b890853f499b"
+  },
+  "candidate_modified_bindings": {
+    "rights.md": "a2775034d8b3fd29dd997258cbde3efa4059aac57e96670ef6b4f76dbfc8bdbb",
+    "reset_report.json": "bfd7f48f9dcfbfd5f4a038e497d79962f9aad7ee8c89f20d71232e69eb95e630",
+    "task.json": "72f3114da8af0d9d01b3fabca3c0b2746d0f2ec36b924ec31775e68a92ef00b5",
+    "prompt.md": "98804ead8ca86675edb19b1a13a31c35e1c7198efc18929ea9f6c09f6d81d5a7",
+    "instruction.md": "98804ead8ca86675edb19b1a13a31c35e1c7198efc18929ea9f6c09f6d81d5a7",
+    "source_record.json": "c0dd1ede4452054929574eb7e1cfc48c30351272f5aa7dcaa92cbfb6cafe2269",
+    "README.md": "abe8a93a33f2c23b76090244c5244ce30805b919d8c20132b416fbc14ef6823c",
+    "context_map.md": "afe577452200fedf562661cb0fcc1e4d6253a15bc2c5a611e7f15462c736d3ef",
+    "release_manifest.json": "aadae7fba5bbda9fea4c689a8a22b08c60d79e2073f44e31e2d1d301a0d80c97",
+    "task.toml": "c7673cd55927028d7ec1c5d4ef3b302bcb43cbdc054f12ed49a7abae3ceb35dc",
+    "review.md": "b552fbaf8cbc0425dd9b818bd67aea200ffb4616f693d94fff3513e0b4511ca1",
+    "evaluator/README.md": "048e0e76a7dc608410ddf7d9d1155910e61336baf9e7f766910aca799e4f14ce",
+    "tests/spec.json": "120abbc464b9c7b7ccc84a37799488bf04b7ce1dbf63cdd5bac938ae41b4649d",
+    "tests/docker-compose.yaml": "679e8d32b7fcff699d001a34d259267efc8b943724b6e69da89ab084bf13b281",
+    "tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "tests/Dockerfile": "e4926c77dabce9e0c879b03e080cab6a09b952e46eef8beac0cf549abcf7e378",
+    "tests/comparison_spec.json": "f7533c2d7caa14505a6c53d84a235370794372cf3d0de7f9f0b9b2f69b20bf66",
+    "tests/evaluate_comparison.py": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+    "tests/evaluate.py": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+    "tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "tests/test.sh": "7611702e90fe4bc31ea95e279d101f21f83951372d86101109782690b70460a7",
+    "tests/context.sha256": "58042a957f5f4356990ddb2c3c53f66e880647d12d51097df72333b4a3b83cb7",
+    "tests/verifier-payload/58042a957f5f4356990ddb2c3c53f66e880647d12d51097df72333b4a3b83cb7.tar": "46a2e8c1899e8a8431fabe37f8d80f25dbbcbc5a682090fb98d7e102df0e912f",
+    "solution/solve_comparison.py": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+    "solution/solve.sh": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+    "solution/solve.py": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+    "public/input/ATTRIBUTION.md": "ebedf857b796308e8f5b28c37da7193951d72b7b4a80c2efa0618ff9f1afb7d5",
+    "public/input/source_dictionary.json": "1cd329043b3f81a465e52517ce715c73475782368c59a76fb835e8f408803919",
+    "public/input/contract.md": "98804ead8ca86675edb19b1a13a31c35e1c7198efc18929ea9f6c09f6d81d5a7",
+    "public/input/channels.xlsx": "91833fb70767f7c791bcd98a3a279d03dd9fbceab0929f124c9ba095321937d5",
+    "public/input/rules.json": "153bf3703250cc486bc8544ba6e8d65e415b5699fd042279961405cb16a1f0e3",
+    "public/input/records.csv": "c7228aa104d0b1f6ffc4ff56a948b76d499b0f16dd85b3405bb0a628adf11a98",
+    "provenance/events.json": "73e2a021fe1a4861e1a18875ce533a4eced5b9ec8546620e9b6cd82f85c5ad75",
+    "provenance/rights/cc-by-4.0.txt": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+    "provenance/rights/bank-0-uci-bank-rights.response": "5e7be2bce33639cec4028ca48e5210600fce0a6cf39d3ece704dacb676e87221",
+    "provenance/rights/README.md": "f89438b427338a9aee1f2a6c860dbf50a0e5d1236066dd79f0c327dd826a4d19",
+    "provenance/rights/field-rights-decisions.json": "19cf1c0df92619a02ffb7c2adf4d67fbe85d4e41269504afef10dfca2bfad114",
+    "steps/stage-06/instruction.md": "d8b31640a436e83971d9b8aa62b45c491e8e0ec139cadcd74179b890853f499b",
+    "steps/stage-06/workdir/setup.sh": "ade6d9f3d6ed7633cec5ae24d38846282100c9f0b529dbc86afed319a0cf4b5f",
+    "steps/stage-06/workdir/rules.json": "44b881924d65fe8222347ea2e1a7363908a02d22ae593cced1d971542c1329b7",
+    "steps/stage-06/workdir/stage_instruction.md": "d8b31640a436e83971d9b8aa62b45c491e8e0ec139cadcd74179b890853f499b",
+    "steps/stage-06/tests/spec.json": "120abbc464b9c7b7ccc84a37799488bf04b7ce1dbf63cdd5bac938ae41b4649d",
+    "steps/stage-06/tests/docker-compose.yaml": "d3e6743cc77f6b5a5bcd1a6a2a4e39616bf69f0d165f012c876fd667b41a4875",
+    "steps/stage-06/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-06/tests/visual_layout.py": "629be236e514362d0c94aa4a01e10752aba77e608481d35f1959525956980547",
+    "steps/stage-06/tests/Dockerfile": "5db8d72f9979d5f312e9ec4f9fa4dd8f22d19433478263423b8e6464e0aadad9",
+    "steps/stage-06/tests/comparison_spec.json": "f7533c2d7caa14505a6c53d84a235370794372cf3d0de7f9f0b9b2f69b20bf66",
+    "steps/stage-06/tests/evaluate_comparison.py": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+    "steps/stage-06/tests/evaluate.py": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+    "steps/stage-06/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-06/tests/test.sh": "84bae2ad86e542080340589ebdc8b53e5c3b68ae99d832905282e05d11e361b2",
+    "steps/stage-06/tests/context.sha256": "1fb3119e8614596314a9c3a38cb4abf2e04ec3c6c71d8bfd1b538f0f9457975d",
+    "steps/stage-06/tests/verifier-payload/1fb3119e8614596314a9c3a38cb4abf2e04ec3c6c71d8bfd1b538f0f9457975d.tar": "7af9aaf9bea74bb9eb7de8fc8c8248bbe2cf9aabe547a7f4832ded904a9a89db",
+    "steps/stage-06/solution/solve_comparison.py": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+    "steps/stage-06/solution/solve.sh": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+    "steps/stage-06/solution/solve.py": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+    "steps/stage-01/instruction.md": "6c3a2eef0ffad1d2e73472b43c17ca5763583b6b899fddf0f5871ae167a238f0",
+    "steps/stage-01/workdir/setup.sh": "ade6d9f3d6ed7633cec5ae24d38846282100c9f0b529dbc86afed319a0cf4b5f",
+    "steps/stage-01/workdir/rules.json": "153bf3703250cc486bc8544ba6e8d65e415b5699fd042279961405cb16a1f0e3",
+    "steps/stage-01/workdir/stage_instruction.md": "6c3a2eef0ffad1d2e73472b43c17ca5763583b6b899fddf0f5871ae167a238f0",
+    "steps/stage-01/tests/spec.json": "d2c7ec7f864a56e135cc508c392cb3137466cde48f244968c28806ba40861a00",
+    "steps/stage-01/tests/docker-compose.yaml": "ebc49e54628491ef7999c0c5ed720588bcc48b485ff0e340a022ceac2d2f407d",
+    "steps/stage-01/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-01/tests/Dockerfile": "c76fec8f09c8ad9ecc67605c509ab7ad14439c518ee38e4e715271bac991d100",
+    "steps/stage-01/tests/evaluate.py": "1e415bbac2da0b67ab18803d0245bae73aef07de10c979507e6ad16fd283464c",
+    "steps/stage-01/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-01/tests/test.sh": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+    "steps/stage-01/tests/context.sha256": "0cc104162129ed6db6aebd391b00ad895dae056b54cec61fceaccff5a4716c88",
+    "steps/stage-01/tests/verifier-payload/0cc104162129ed6db6aebd391b00ad895dae056b54cec61fceaccff5a4716c88.tar": "0b86ac514a2c16b96feb910ff2299c4073885784fd04b262882a06f557a467b0",
+    "steps/stage-01/solution/solve.sh": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+    "steps/stage-01/solution/solve.py": "020da6c016dbaa9a8072ca1cc93ae97cd23224b4f8992a76498868b4e2395a65",
+    "steps/stage-02/instruction.md": "55fdad750a7dc7d5a365ca49aa201cc07a0ed37df164df2b92948a0c62e5bf27",
+    "steps/stage-02/workdir/setup.sh": "316b4d5f3e1320866a808b3276c4c0821002677b9f8ee89f3667b062ff867d5b",
+    "steps/stage-02/workdir/visual_feedback.py": "8f4e0a84ce2d2bd4fed7b4f28018035258067f9beb47b3eccbf652e6e98165fb",
+    "steps/stage-02/workdir/rules.json": "bc683ba2b02338aa187c8396def36f4ec5274717763846737f62d95355fcfb92",
+    "steps/stage-02/workdir/human_patch.py": "f163a1a6c118be566305d39112ca1504029d46a6c9f25f986650166ef89905d2",
+    "steps/stage-02/workdir/stage_instruction.md": "55fdad750a7dc7d5a365ca49aa201cc07a0ed37df164df2b92948a0c62e5bf27",
+    "steps/stage-02/tests/spec.json": "9c2edca7bdb42b9f424b68beb88495f2ed80b91334e6836103720bdd250aef9f",
+    "steps/stage-02/tests/docker-compose.yaml": "1cdf9f3254473a2df00ac7c3ab4fc7ba8cd1edacdb99135c69a0181a2756a8fb",
+    "steps/stage-02/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-02/tests/visual_layout.py": "629be236e514362d0c94aa4a01e10752aba77e608481d35f1959525956980547",
+    "steps/stage-02/tests/Dockerfile": "0c9981455b3beb39c75074bdad27868ee17e8c4f53e1b7fca253200f7e4eefc5",
+    "steps/stage-02/tests/evaluate.py": "1e415bbac2da0b67ab18803d0245bae73aef07de10c979507e6ad16fd283464c",
+    "steps/stage-02/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-02/tests/test.sh": "2d9c46512201c03585aaebbc6fa13787d1c7427299c8d3e8d53b983effeb5497",
+    "steps/stage-02/tests/context.sha256": "7451c4229c0cb242d73225260cc040316217757f6518d52917170ab4b5caecf8",
+    "steps/stage-02/tests/verifier-payload/7451c4229c0cb242d73225260cc040316217757f6518d52917170ab4b5caecf8.tar": "cfb6b9c1da517c05c8434f3fd11c750d52b4e0997a291e9e7124838f3c55fbc2",
+    "steps/stage-02/solution/solve.sh": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+    "steps/stage-02/solution/solve.py": "020da6c016dbaa9a8072ca1cc93ae97cd23224b4f8992a76498868b4e2395a65",
+    "steps/stage-05/instruction.md": "5ead134ec7811dd1690cadd0ba8a5914fde6cf6d2eaf30b4dce89e6ae1368f39",
+    "steps/stage-05/workdir/setup.sh": "3e1e2a45391e7aed50d46db23a7d9ad9dbba85bef7679fefdbbbdec8807f55bb",
+    "steps/stage-05/workdir/visual_feedback.py": "8f4e0a84ce2d2bd4fed7b4f28018035258067f9beb47b3eccbf652e6e98165fb",
+    "steps/stage-05/workdir/comparison_policy.json": "435406c73867b5af7abdb7b9ae94ee912b8b9f31507bad726efaca2100f64dff",
+    "steps/stage-05/workdir/rules.json": "46c45db2c9fcf40cd4a91aa75ce06bee3660de537729e088ac3d9a8248285b03",
+    "steps/stage-05/workdir/human_patch.py": "806fcee8e6ff556c11c1607c08e7436ee5a5df78bc535f2000ee848fdff9aeba",
+    "steps/stage-05/workdir/stage_instruction.md": "5ead134ec7811dd1690cadd0ba8a5914fde6cf6d2eaf30b4dce89e6ae1368f39",
+    "steps/stage-05/tests/spec.json": "29d5b44f99c11ec763798bef627ef19e21fa9afcb178789650565c869e3d5e85",
+    "steps/stage-05/tests/docker-compose.yaml": "94fae6e752d3c6111f22fca4654b888fde9dc02a9932b214411c7fc5c0122f98",
+    "steps/stage-05/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-05/tests/visual_layout.py": "629be236e514362d0c94aa4a01e10752aba77e608481d35f1959525956980547",
+    "steps/stage-05/tests/Dockerfile": "42ade706e6988956fdcbebb2e51247181bd54acf99354c035588c31aa96f04e3",
+    "steps/stage-05/tests/comparison_spec.json": "0d84fb49a8b28f4761b399f3545af44a37c419a73813f2bec8444f3d11c6492c",
+    "steps/stage-05/tests/evaluate_comparison.py": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+    "steps/stage-05/tests/evaluate.py": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+    "steps/stage-05/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-05/tests/test.sh": "84bae2ad86e542080340589ebdc8b53e5c3b68ae99d832905282e05d11e361b2",
+    "steps/stage-05/tests/context.sha256": "4e37114b05f1c226e4d85f3f497ce51ed4536e222d172371599a048a62f31971",
+    "steps/stage-05/tests/verifier-payload/4e37114b05f1c226e4d85f3f497ce51ed4536e222d172371599a048a62f31971.tar": "7d13fe58c25ac5309386defe8cef966c7623c99abe925b89a28e03a2e8e33766",
+    "steps/stage-05/solution/solve_comparison.py": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+    "steps/stage-05/solution/solve.sh": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+    "steps/stage-05/solution/solve.py": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+    "steps/stage-04/instruction.md": "df5973d00821b151545d616b4d22ef8c34be35efbe6d74696bf5cb878b54c793",
+    "steps/stage-04/workdir/setup.sh": "e8306ed0ed3034a655a1f3ea5890e6404cc2d55e46cce070e0ccd99f83d5123c",
+    "steps/stage-04/workdir/comparison_contract.md": "3031e7a19e122c869312e1b56f1d881a5a32aaa023a7ce0a34c8e2cdd082d136",
+    "steps/stage-04/workdir/comparison_policy.json": "a57991f24452701e591343a2ebb5025b746df80760ecf65d17a2afb70d00c7e3",
+    "steps/stage-04/workdir/rules.json": "46c45db2c9fcf40cd4a91aa75ce06bee3660de537729e088ac3d9a8248285b03",
+    "steps/stage-04/workdir/stage_instruction.md": "df5973d00821b151545d616b4d22ef8c34be35efbe6d74696bf5cb878b54c793",
+    "steps/stage-04/tests/spec.json": "61ccb66b1124883675020827e8b23d3a7fd958a0380144293267e65c2635af83",
+    "steps/stage-04/tests/docker-compose.yaml": "ff66126265b2b68ac449e5b9f65ad68da3fd2aebde343f562ec1736b4525189b",
+    "steps/stage-04/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-04/tests/visual_layout.py": "629be236e514362d0c94aa4a01e10752aba77e608481d35f1959525956980547",
+    "steps/stage-04/tests/Dockerfile": "cabce58fd012bd96000848ee77e79a473a9bc648f131ea9813e15290307adaaf",
+    "steps/stage-04/tests/comparison_spec.json": "478eea5e1d5113267ff56f1bbc6af5e9c5a11e514abc1ffa04d0dc4b6165c216",
+    "steps/stage-04/tests/evaluate_comparison.py": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+    "steps/stage-04/tests/evaluate.py": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+    "steps/stage-04/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-04/tests/test.sh": "84bae2ad86e542080340589ebdc8b53e5c3b68ae99d832905282e05d11e361b2",
+    "steps/stage-04/tests/context.sha256": "38a35b6af4f5707df2805089ae2923666be4531086e68a712ca1e9b87473be29",
+    "steps/stage-04/tests/verifier-payload/38a35b6af4f5707df2805089ae2923666be4531086e68a712ca1e9b87473be29.tar": "8b9b596519a2e63fa8060b2a3758eb40d1e53baebda87d893959575a471b866c",
+    "steps/stage-04/solution/solve_comparison.py": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+    "steps/stage-04/solution/solve.sh": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+    "steps/stage-04/solution/solve.py": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+    "steps/stage-03/instruction.md": "32d185e3d0ae5af893c5b7c9f379333eb1f8b157c59416c974fd5bcc8300780f",
+    "steps/stage-03/workdir/setup.sh": "ade6d9f3d6ed7633cec5ae24d38846282100c9f0b529dbc86afed319a0cf4b5f",
+    "steps/stage-03/workdir/rules.json": "46c45db2c9fcf40cd4a91aa75ce06bee3660de537729e088ac3d9a8248285b03",
+    "steps/stage-03/workdir/stage_instruction.md": "32d185e3d0ae5af893c5b7c9f379333eb1f8b157c59416c974fd5bcc8300780f",
+    "steps/stage-03/tests/spec.json": "27cb1d011b8f54f7cf9f4c306e514be483d92d2371b0d942c6a4a58e4b9bfb96",
+    "steps/stage-03/tests/docker-compose.yaml": "fa50e793accbde6b6b4f16c3d1e06575a5da921c5f869366f146b37b6a34780f",
+    "steps/stage-03/tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "steps/stage-03/tests/visual_layout.py": "629be236e514362d0c94aa4a01e10752aba77e608481d35f1959525956980547",
+    "steps/stage-03/tests/Dockerfile": "38b1826ff9458704b689d32acdee2a9634b0f29217ddf33bdea1dac9086664ca",
+    "steps/stage-03/tests/evaluate.py": "1e415bbac2da0b67ab18803d0245bae73aef07de10c979507e6ad16fd283464c",
+    "steps/stage-03/tests/delivered_pdf.py": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+    "steps/stage-03/tests/test.sh": "2d9c46512201c03585aaebbc6fa13787d1c7427299c8d3e8d53b983effeb5497",
+    "steps/stage-03/tests/context.sha256": "77d390d41cafa7cbfae48f9d1e78cf1f4b469bf0b4d174117927313f731e7360",
+    "steps/stage-03/tests/verifier-payload/77d390d41cafa7cbfae48f9d1e78cf1f4b469bf0b4d174117927313f731e7360.tar": "c6ace09117b51fcc74153830cc958463707ad2797516e06f3aa3e484406fc7bd",
+    "steps/stage-03/solution/solve.sh": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+    "steps/stage-03/solution/solve.py": "020da6c016dbaa9a8072ca1cc93ae97cd23224b4f8992a76498868b4e2395a65",
+    "environment/docker-compose.yaml": "43b562c7bbf82d43a6c352ab7b486c0973deef86ef322acd9db261e1cefdfa29",
+    "environment/Dockerfile": "1d64408913e886302e24e188b4ade37f1bdaa3b1753200d2dc29fa1420d2247d",
+    "environment/instruction.md": "98804ead8ca86675edb19b1a13a31c35e1c7198efc18929ea9f6c09f6d81d5a7",
+    "environment/input/ATTRIBUTION.md": "ebedf857b796308e8f5b28c37da7193951d72b7b4a80c2efa0618ff9f1afb7d5",
+    "environment/input/source_dictionary.json": "1cd329043b3f81a465e52517ce715c73475782368c59a76fb835e8f408803919",
+    "environment/input/contract.md": "98804ead8ca86675edb19b1a13a31c35e1c7198efc18929ea9f6c09f6d81d5a7",
+    "environment/input/channels.xlsx": "91833fb70767f7c791bcd98a3a279d03dd9fbceab0929f124c9ba095321937d5",
+    "environment/input/rules.json": "153bf3703250cc486bc8544ba6e8d65e415b5699fd042279961405cb16a1f0e3",
+    "environment/input/records.csv": "c7228aa104d0b1f6ffc4ff56a948b76d499b0f16dd85b3405bb0a628adf11a98"
+  },
+  "inherited_source_review_sha256": "686c6b876944d6227e400232d216e3048d1e108e728822c52829391af849ad07",
+  "model_calls": 0
+}

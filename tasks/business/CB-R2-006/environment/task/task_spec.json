@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "task_id": "CB-R2-006",
+  "scenario": "retail_review_capacity",
+  "posting_date": "2011-09-30",
+  "company": "CB-R2-006 evidence allocation sandbox",
+  "currency": "GBP",
+  "permissions": [
+    "Project",
+    "Task",
+    "Issue"
+  ],
+  "sources": [],
+  "constructed": [
+    "internal evidence review; staff capacity,execution and authority are constructed",
+    "Separate source-relation review: task-local Issue read/create/write only; no submit, cancel, delete or external email privilege."
+  ],
+  "initial_records": [
+    {
+      "key": "project",
+      "doctype": "Project",
+      "fields": {
+        "project_name": "CB-R2-006 evidence review allocation",
+        "company": "$company",
+        "status": "Open",
+        "percent_complete_method": "Manual",
+        "notes": "Human owner: source evidence only,not refunds or actual customer outreach."
+      }
+    },
+    {
+      "key": "analysis",
+      "doctype": "Task",
+      "fields": {
+        "subject": "CB-R2-006 review 12346/r1/analysis",
+        "company": "$company",
+        "project": "$ref:project",
+        "status": "Open",
+        "expected_time": 1,
+        "description": "Inherited human review: source CustomerID 12346 cancellation is not proof of cash reimbursement."
+      }
+    },
+    {
+      "key": "qa",
+      "doctype": "Task",
+      "fields": {
+        "subject": "CB-R2-006 review 12346/r1/qa",
+        "company": "$company",
+        "project": "$ref:project",
+        "status": "Open",
+        "expected_time": 1,
+        "description": "Inherited human QA note: source CustomerID 12346; retain original evidence limitations.",
+        "depends_on": [
+          {
+            "task": "$ref:analysis"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Native runtime
+
+The task uses upstream ERPNext/Frappe, MariaDB, Valkey and LibreOffice Calc on linux/amd64. The `main` agent container runs as UID/GID 1000; trusted setup and snapshot services run separately. `docker-compose.yaml` is the executable topology and `compose.json` is its equivalent JSON copy. `Dockerfile` builds the agent filesystem from `coworkbench/r50-office:20261027-amd64`; the remaining pinned image names are declared in Compose.
+
+Setup installs the upstream ERPNext application, seeds the initial Project/Task/Issue state and writes the limited agent credentials, metadata and native object IDs to `/workspace`. Public API instructions are in `public/API.md`; the actual endpoint is the upstream Frappe resource API. The frontend serves the upstream application at `http://frontend:8080/app` within the task network. GUI interaction is not required or certified by the author controls; recorded work uses API operations and native Calc reopening/recalculation.
+
+Use the six-stage Harbor task entry `task.toml`; each stage installs its `workdir/setup.sh`, delivers the next public message and applies the declared human event. The verifier collects native snapshots from the backend and mounts output and trusted snapshots readonly in a separate container. Its Calc helper copies workbooks into grader-private temporary storage before reopening them. `solution/` and `tests/` are reference and verifier material and must not be exposed to a solving agent.
+
+Three actual author episodes were run in fresh Compose projects and volumes. Their execution copies differ from the packaged topology only by recorded, nonoverlapping Docker IPAM subnet assignments. Preserve this allocation policy for concurrent episodes. Original allocation records, service logs and teardown records are retained under `private/validation/native-v4-complete/native/`.

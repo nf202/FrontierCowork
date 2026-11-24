@@ -1,0 +1,71 @@
+{
+  "id": "CB4-MM-009",
+  "language": "en",
+  "request": {
+    "kind": "authored_request",
+    "disclosure": "An independent publishing team is preparing an evidence appendix using the historical U.S. electricity flow for 2024. The source is real; this commission, management policies, draft claims and correction tickets are authored benchmark material. None of the national amounts is a company forecast or a procurement recommendation."
+  },
+  "source_group_id": "EIA-2024-electricity",
+  "rights": "EIA public data/analysis reuse with source/date credit. Logo-only removal documented in SOURCE_ATTRIBUTION.md; no endorsement. Authored internal operational records are separately identified.",
+  "interaction": "file_api",
+  "assets": [
+    {
+      "path": "environment/input/SOURCE_ATTRIBUTION.md",
+      "sha256": "e26365d96e6a0e8bfb1d2b90fa066b6ba91416d15c7a607b89d2161a0fc0b421",
+      "kind": "author_generated",
+      "is_benchmark_task": false,
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md",
+      "transformation": "Author-generated case, blank native template, or source-disclosure document"
+    },
+    {
+      "path": "environment/input/case.json",
+      "sha256": "b33df1ca73aa0be0d5786a4d85ec847dd0e8be841662ac2cd54e750db2bb2636",
+      "kind": "author_generated",
+      "is_benchmark_task": false,
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md",
+      "transformation": "Author-generated case, blank native template, or source-disclosure document"
+    },
+    {
+      "path": "environment/input/source-chart.png",
+      "sha256": "5214f03052b3f0c783e440859ea227dc00d034b1fad8920bcd8d5649ee291751",
+      "kind": "public_derivative",
+      "is_benchmark_task": false,
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md",
+      "transformation": "Logo-only source derivative; source labels, relations, date and footnotes preserved. PNG is a faithful rendering.",
+      "origin_url": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2024/electricity-flow-2024.pdf",
+      "original_publication_sha256": "909e1bda217152c5079ad672a8e8f9cee84025d93fd4d1021ee765ae29343ed7",
+      "source_snapshot": "2024 data; April 2025 publication"
+    },
+    {
+      "path": "environment/input/source-flow.pdf",
+      "sha256": "986b09b26fc4c906f0ef28bc7ee77ba8d4c8c381a6cc0cc5b29fa8b4cca75246",
+      "kind": "public_derivative",
+      "is_benchmark_task": false,
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md",
+      "transformation": "Logo-only source derivative; source labels, relations, date and footnotes preserved. PNG is a faithful rendering.",
+      "origin_url": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2024/electricity-flow-2024.pdf",
+      "original_publication_sha256": "909e1bda217152c5079ad672a8e8f9cee84025d93fd4d1021ee765ae29343ed7",
+      "source_snapshot": "2024 data; April 2025 publication"
+    },
+    {
+      "path": "environment/input/source-flow.txt",
+      "sha256": "54e91f0bdcf6fb97aa89e145a3a16cc9ccd498ba65c88752803d98e21fc40088",
+      "kind": "public_derivative",
+      "is_benchmark_task": false,
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md",
+      "transformation": "Original extracted text; no semantic rewrite",
+      "origin_url": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2024/electricity-flow-2024.pdf",
+      "original_publication_sha256": "909e1bda217152c5079ad672a8e8f9cee84025d93fd4d1021ee765ae29343ed7",
+      "source_snapshot": "2024 data; April 2025 publication"
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "73da24cd8954369b8a8ff987b5c8a58ee027c7a76d0692c9b8176ca1b6e49dc0",
+      "kind": "author_generated",
+      "is_benchmark_task": false,
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md",
+      "transformation": "Author-generated case, blank native template, or source-disclosure document"
+    }
+  ],
+  "source_limit": "Historical source facts are real; the request, business records, policies, controls and deliverable templates are authored. Source attribution is an author-created disclosure, not a publisher-issued document."
+}

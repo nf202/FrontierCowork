@@ -1,0 +1,26 @@
+{
+  "schema": "sf5-09-runtime-performance-context-addendum/v1",
+  "prior_diagnosis": {
+    "path": "runtime_performance_diagnosis_r1.json",
+    "sha256": "6195b5d11900f9f50192a37f5ce58b6f59c6a83d8488727950297796a267217a"
+  },
+  "information_provenance": "Trusted manager collaboration message relaying runtime coordinator findings; this note is not exact task09 cgroup telemetry.",
+  "timeout_window_exact_task09_cgroup_cpu_history_available": false,
+  "context_only": {
+    "reported_active_workloads": "4-5",
+    "reported_aggregate_memory": "approximately 4.5 GiB",
+    "reported_other_task_pressure": "task05 r4 approximately 1 GiB memory pressure",
+    "contention_plausible": true,
+    "contention_causally_proven": false
+  },
+  "conclusion": "The actual 300-second worker deadline exhaustion is established. Why the unchanged geometry/media pipeline varied enough to exhaust it remains unresolved. No deterministic media or threading bug has been established.",
+  "future_evidence": "The separately authorized remaining-case runner will collect timing/resource telemetry for its own run; such future data must not be relabelled as measurements of this historical timeout.",
+  "known_pattern_triage": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/workforce60_20261008/queued_runtime_known_patterns_review/REVIEW.md",
+    "manager_reported_result": "No new task09 blocker from source-only triage",
+    "is_admission_evidence": false
+  },
+  "native_or_model_started": false,
+  "frozen_sources_changed": false,
+  "admission_claim": false
+}

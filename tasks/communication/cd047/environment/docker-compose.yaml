@@ -1,0 +1,20 @@
+services:
+  main:
+    build:
+      context: ${CONTEXT_DIR:-.}
+      dockerfile: Dockerfile
+    command: ["sleep", "infinity"]
+    depends_on:
+      workbench:
+        condition: service_healthy
+  workbench:
+    build:
+      context: ${CONTEXT_DIR:-.}
+      dockerfile: Dockerfile.workbench
+    healthcheck:
+      test: ["CMD", "python3", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/health')"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+    mem_limit: 1g
+    cpus: 1.0

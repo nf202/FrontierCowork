@@ -1,0 +1,33 @@
+{
+  "source_manifest_sha256": "ca0b504fa267d905431bb9414ca0f83d61d860ff5eec5be0f1814025c3a0c164",
+  "changed_execution_paths": [
+    "steps/stage-11/tests/Dockerfile",
+    "steps/stage-11/tests/context.sha256",
+    "steps/stage-11/tests/docker-compose.yaml",
+    "steps/stage-11/tests/evaluate.py",
+    "steps/stage-11/tests/verifier-payload/24b5821d9e29aae7084c9b366ea463471b9e1f2b32b4fc7ffeea2a9946b4d1d6.tar",
+    "steps/stage-11/tests/verifier-payload/b913bd937893d3d6ea11f268b1f7631ba429ce30d7ea7263d72e0295e39ce8bf.tar",
+    "steps/stage-12/tests/Dockerfile",
+    "steps/stage-12/tests/context.sha256",
+    "steps/stage-12/tests/docker-compose.yaml",
+    "steps/stage-12/tests/evaluate.py",
+    "steps/stage-12/tests/verifier-payload/b139364b8659757ec51903f583d267eb8d3c6f69800c0d8099d2ff5123e456b5.tar",
+    "steps/stage-12/tests/verifier-payload/dda6fc9d7556e53fc379c51a63fc9748b187f53a1e692eb3ffa4df5c6d053758.tar",
+    "steps/stage-13/tests/Dockerfile",
+    "steps/stage-13/tests/context.sha256",
+    "steps/stage-13/tests/docker-compose.yaml",
+    "steps/stage-13/tests/evaluate.py",
+    "steps/stage-13/tests/verifier-payload/388fb44ad18d58a54b1c4c342b56f116e1d855903dc5eaf76e3e40735b51dd79.tar",
+    "steps/stage-13/tests/verifier-payload/7fa75ef3150d94e188105d200dd5bd6b25ef5366841c5cee96266be216f77e8e.tar",
+    "steps/stage-14/tests/Dockerfile",
+    "steps/stage-14/tests/context.sha256",
+    "steps/stage-14/tests/docker-compose.yaml",
+    "steps/stage-14/tests/evaluate.py",
+    "steps/stage-14/tests/verifier-payload/2ed24921b5408ddd36271f263f02f346401e4faf76e2a624ed56fc75b1fc53c0.tar",
+    "steps/stage-14/tests/verifier-payload/418072d2d2c17bb6accbe4ff97843de61f4f0271fab35a070783c71b05ff2d89.tar"
+  ],
+  "scope": "Protect inherited Project business fields; allow native progress rollups and timestamps.",
+  "full_native_controls": "v2 author/nop/fresh-reset retained; v3 frozen-output regrades are not a new reset",
+  "original_counterexample": "Project.status Cancelled received 1 under v2; retain original result",
+  "model_calls": 0
+}

@@ -1,0 +1,33 @@
+{
+  "origin": "constructed_business_record_not_public_FSA_fact",
+  "authorizes_external_action": false,
+  "owner": "Analytical service finance approver",
+  "record_id": "FUND-037",
+  "lots": {
+    "LOT-A": {
+      "cap_gbp": 80,
+      "state": "reserved",
+      "eligible_labs": [
+        "LAB-X",
+        "LAB-Y"
+      ]
+    },
+    "LOT-B": {
+      "cap_gbp": 60,
+      "state": "reserved",
+      "eligible_labs": [
+        "LAB-X",
+        "LAB-Y"
+      ]
+    },
+    "LOT-C": {
+      "cap_gbp": 80,
+      "state": "reserved",
+      "eligible_labs": [
+        "LAB-X",
+        "LAB-Y"
+      ]
+    }
+  },
+  "boundary": "Independent conditional service budget reservation; no invoice/payment/purchase authority; no aggregated spend claim."
+}

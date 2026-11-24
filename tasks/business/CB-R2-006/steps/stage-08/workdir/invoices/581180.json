@@ -1,0 +1,130 @@
+{
+  "origin": "reconstructed_complete_published_invoice_unit_not_original_document",
+  "source_dataset": "UCI Online Retail",
+  "source_family": "retail",
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "citation": "Daqing Chen, Online Retail, DOI10.24432/C5BW33, CC BY4.0",
+  "invoice_id": "581180",
+  "complete_in_published_table": true,
+  "line_count": 11,
+  "row_locator": "source_row is the 1-based logical CSV record ordinal including the header; embedded line breaks are not separate records.",
+  "limits": [
+    "No original invoice PDF or company ledger obtained.",
+    "No invented payment, refund, shipment, tax, stock or invoice-to-cancellation link.",
+    "Published missing values and duplicate-looking lines retained; product descriptions excluded under existing reviewed projection scope."
+  ],
+  "lines": [
+    {
+      "source_row": "535006",
+      "InvoiceNo": "581180",
+      "StockCode": "23497",
+      "Quantity": "12",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "1.45",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "535007",
+      "InvoiceNo": "581180",
+      "StockCode": "23552",
+      "Quantity": "6",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "2.08",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "535008",
+      "InvoiceNo": "581180",
+      "StockCode": "21064",
+      "Quantity": "24",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "1.25",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "535009",
+      "InvoiceNo": "581180",
+      "StockCode": "84625A",
+      "Quantity": "24",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "0.85",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "535010",
+      "InvoiceNo": "581180",
+      "StockCode": "21731",
+      "Quantity": "24",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "1.65",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "535011",
+      "InvoiceNo": "581180",
+      "StockCode": "23084",
+      "Quantity": "24",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "1.79",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "535012",
+      "InvoiceNo": "581180",
+      "StockCode": "20719",
+      "Quantity": "10",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "0.85",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "535013",
+      "InvoiceNo": "581180",
+      "StockCode": "21265",
+      "Quantity": "12",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "1.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "535014",
+      "InvoiceNo": "581180",
+      "StockCode": "23271",
+      "Quantity": "16",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "0.83",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "535015",
+      "InvoiceNo": "581180",
+      "StockCode": "23506",
+      "Quantity": "20",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "0.42",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "535016",
+      "InvoiceNo": "581180",
+      "StockCode": "23508",
+      "Quantity": "20",
+      "InvoiceDate": "12/7/2011 15:52",
+      "UnitPrice": "0.42",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    }
+  ]
+}

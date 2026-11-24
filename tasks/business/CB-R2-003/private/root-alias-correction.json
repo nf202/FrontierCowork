@@ -1,0 +1,33 @@
+{
+  "finding": "PDF003-ROOT-ALIAS-01",
+  "base_manifest_sha256": "efd35798457d257d5e7ba4179225b7eb312b54f8d41973fcf4b0833c3f3bb1b0",
+  "changes": {
+    "tests/Dockerfile": {
+      "before": "292833c422147a8e41eea24bbfeab2229023deea3f48e7952c9945eb74b4cadc",
+      "after": "0b949994e4bfe0e1ac9941d435636a1cd93cce7cdab5d22e586e04e810837e3b"
+    },
+    "tests/context.sha256": {
+      "before": "d63418f3529a3c7c69e1cf3d0b9bf25a6a55bc586ebd284d0e941beaf180fe3c",
+      "after": "0ce80c9baa3a19f51c32b4b4f43abb7f071f4a6ed1c5b552258bfab66e24f7fd"
+    },
+    "tests/docker-compose.yaml": {
+      "before": "a7e31c5e986516b77bcdfd601deca214b07f4ad8a313d18c6ba6b2ab2c786513",
+      "after": "54eb4a242440bbb4927013691d421be7e78f744de86d958cee83f9cd3dcb3fb2"
+    },
+    "tests/spec.json": {
+      "before": "8410e2aec7bb1e45fef9ef332b927e6d51b12209d48855e07a7c2bd4b41ef393",
+      "after": "a9185cd952a26ee27cbd0f6ba0a6365dd43416b3e8f7d0ab2955bb5280a55f67"
+    },
+    "tests/verifier-payload/0ce80c9baa3a19f51c32b4b4f43abb7f071f4a6ed1c5b552258bfab66e24f7fd.tar": {
+      "before": null,
+      "after": "fe66dee284353e07b434d66f448922e1ff5e8dac1060edfbed42b04e4dd2df8a"
+    },
+    "tests/verifier-payload/d63418f3529a3c7c69e1cf3d0b9bf25a6a55bc586ebd284d0e941beaf180fe3c.tar": {
+      "before": "d8df53ebf1127be10a3959ab022892dfb91d2b160a710714bb969b14cef1073a",
+      "after": null
+    }
+  },
+  "scope": "Restore root tests to exact current stage1 scorer, preserving canonical stage1 root alias. All3stage-specific scoring/image bytes retain independent controls.",
+  "new_model_runs": 0,
+  "new_resets": 0
+}

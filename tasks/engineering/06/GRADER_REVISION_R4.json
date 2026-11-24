@@ -1,0 +1,14 @@
+{
+  "schema": "scientific-acceptance-revision/v1",
+  "revision": "20261030-r4-finite-workbook-data",
+  "parent_grader_sha256": "9c5c9e59a3c257ea9e273c9d33c9879976fa67e8032564a105b74dd3cdbc4aee",
+  "purpose": "Reject non-finite/malformed editable workbook numbers and hidden non-finite typed caches; bind all declared engineering numeric columns, including repair times/device rate/shed/tariff, to protected parameters and actual independent native outputs using original numeric comparison precision.",
+  "original_scientific_solver_modified": false,
+  "public_input_modified": false,
+  "r3_graph_and_interval_corrections_preserved": true,
+  "thresholds_relaxed": false,
+  "finite_equivalent_solutions_preserved": true,
+  "historical_grade_inherited": false,
+  "model_blind_results": "pending",
+  "evidence": "repair_extensions/reconstruct_five/grader_revision_r4/NUMERIC_BOUNDARY_REGRESSION.json"
+}

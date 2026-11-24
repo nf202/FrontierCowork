@@ -1,0 +1,28 @@
+{
+  "agent_version": "1.0.7-receipt-aware-bounded-recovery",
+  "model": "gpt-6-astra",
+  "budget": {
+    "max_requests": 80,
+    "wall_seconds": 3600,
+    "max_output_tokens": 8192,
+    "tool_timeout_seconds": 120,
+    "reasoning_effort": "medium"
+  },
+  "tools": [
+    "shell",
+    "view_image"
+  ],
+  "visual_output": "function_call_output.output/input_image; PNG/JPEG <=8 MiB from task container only",
+  "request_deadline_seconds": 900,
+  "response_idle_seconds": 600,
+  "source_sha256": {
+    "harbor/real50_agent.py": "4aecb2f55c84de6e6a6bd3550029f3bc2bee73d3c043c4c6ddd4a3d92799995f",
+    "runner/run.py": "4184a9577d470f3b251f1459f199036b2fb37a0a00f7b58db5941f993980c0b8",
+    "runner/dependencies/completed_items.py": "64b128f8a3eb9722b68808abad891e071ec76fd86bb4acedf3d3b9e6a18aab75",
+    "runner/dependencies/live_transport.py": "9fa04391f9b68a56a5ffdfebf72533a482191c1632a0ca2105c2d1407b8a39ca",
+    "runner/dependencies/model_connection.py": "1d16c6d75267a2208f6c9cbe508fa059fa81482f217081f624e5525169d432ff",
+    "runner/dependencies/model_transport.py": "2077f13f6017197a12ee9202961fedcd660e733b208630ba6b54d4701c81334c",
+    "runner/dependencies/request_recovery.py": "0e899af847cc1a5f9a80e740d9b51a28dec28feebc30c580f766ee7c3cc89828",
+    "runner/dependencies/run_state.py": "3b33f46128e03362a2c6813738b32411c66210e9c7a9da927979d15d81756ca9"
+  }
+}

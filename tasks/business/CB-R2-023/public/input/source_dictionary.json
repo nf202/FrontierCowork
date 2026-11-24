@@ -1,0 +1,22 @@
+{
+  "fields": [
+    "ocid",
+    "release_id",
+    "release_date",
+    "tag",
+    "section",
+    "object_id",
+    "source_pointer",
+    "status",
+    "relatedLots",
+    "awardID",
+    "dateSigned",
+    "value.amount",
+    "value.currency",
+    "period.durationInDays"
+  ],
+  "empty": "source field omitted, not zero/cancellation",
+  "structured_values": "value.*,relatedLots,tag retain JSON encoding from source projection",
+  "identity": "ocid/section/object_id",
+  "restrictions": "No same-key version changes present; no actual contract legal effects inferred."
+}

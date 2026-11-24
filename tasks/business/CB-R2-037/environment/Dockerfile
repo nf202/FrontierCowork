@@ -1,0 +1,8 @@
+FROM coworkbench/r50-office:20261027-amd64
+USER root
+RUN mkdir -p /workspace /solution /tests /logs/agent /logs/verifier && chown -R 1000:1000 /workspace /solution /tests /logs
+COPY native_calc_capture.py /native_calc_capture.py
+RUN echo "eb83c7418918eddcf7792527f8d23ed9d14ece09dec1f14675e217b624e5670c  /opt/r50-office/native_calc.py" | sha256sum --check - && cp /opt/r50-office/native_calc.py /opt/r50-office/native_calc.original-hash-contract.py && cp /native_calc_capture.py /opt/r50-office/native_calc.py
+ENV R50_CAPTURE_ROOT=/workspace/output/native-recalc
+WORKDIR /workspace
+USER 1000:1000

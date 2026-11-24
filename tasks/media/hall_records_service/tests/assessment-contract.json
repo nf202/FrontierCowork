@@ -1,0 +1,33 @@
+{
+  "task_id": "hall_records_service",
+  "scale": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "maximum": 15,
+  "exactly_one_factual": true,
+  "dimensions": [
+    {
+      "name": "A — Service encounter utility",
+      "factual": false
+    },
+    {
+      "name": "B — Visitor comprehension through the journey",
+      "factual": false
+    },
+    {
+      "name": "C — Spatial artistic expression and execution",
+      "factual": false
+    },
+    {
+      "name": "D — Native handoff and design review usefulness",
+      "factual": false
+    },
+    {
+      "name": "E — Factual and provenance integrity (the only factual dimension)",
+      "factual": true
+    }
+  ]
+}

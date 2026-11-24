@@ -1,0 +1,247 @@
+{
+  "schema": "sf5-09-runtime-successor-dependency-closure/v1",
+  "task": "SF5-09",
+  "delivery_version": "delivery-20261008-r2",
+  "source_identity_version": "SF5-09@sha256:a9c7e5b9ca91c3139e55edca73e9bc4e15d750786d73ba76b5d139eb010b6fe1",
+  "analysis": {
+    "kind": "read_only_source_hash_and_ast_comparison",
+    "executed": true,
+    "argv": [
+      "python3",
+      "-B",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/verify_runtime_successor_closure.py"
+    ],
+    "cwd": "/Users/mac/Documents/ChatGPT/COWORK",
+    "entrypoint": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/verify_runtime_successor_closure.py",
+      "sha256": "03fc2ce4329404451feec1e03d7466717b6d59ff8ad13e64bb2d0a3b5273136e"
+    },
+    "native_started": false,
+    "broker_imported": false
+  },
+  "predecessor_freeze": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime/freezes/09R2-798c29157749f85e2d2c2b7e284e5e7d55eecc76f8d377b3ef39cc8de54ebb14-runtime-1fb670ba9bdfb54c/freeze.json",
+    "sha256": "b69988dc0041bcf4a18a6aa63f620355d520662c4b276cf829ceacce34f7d0b9"
+  },
+  "successor_freeze": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime_r3/freezes/09R2-798c29157749f85e2d2c2b7e284e5e7d55eecc76f8d377b3ef39cc8de54ebb14-runtime-68fa7dd193f823b7/freeze.json",
+    "sha256": "6f233ebcd7910d03766be7b69525941bc345cb1cacd57966d91f0771493c3085"
+  },
+  "predecessor_runtime_code_digest": "1fb670ba9bdfb54cee5a75195121ff4250feafc0d60d9a2bfc681e321778a2fc",
+  "successor_runtime_code_digest": "68fa7dd193f823b7c4c951421670b2ef26aa446c246b59eb5ba4e243455991ed",
+  "public_digest": "798c29157749f85e2d2c2b7e284e5e7d55eecc76f8d377b3ef39cc8de54ebb14",
+  "public_file_count": 30,
+  "public_bytes_identical": true,
+  "public_inventories": [
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime/freezes/09R2-798c29157749f85e2d2c2b7e284e5e7d55eecc76f8d377b3ef39cc8de54ebb14-runtime-1fb670ba9bdfb54c/inventory.json",
+      "sha256": "295ffbd608e73b9cc76254cfb3ee9ad45e9fecf4592f8b92ba32b2902887cd20"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime_r3/freezes/09R2-798c29157749f85e2d2c2b7e284e5e7d55eecc76f8d377b3ef39cc8de54ebb14-runtime-68fa7dd193f823b7/inventory.json",
+      "sha256": "295ffbd608e73b9cc76254cfb3ee9ad45e9fecf4592f8b92ba32b2902887cd20"
+    }
+  ],
+  "evaluator_goal_ledger_bytes_identical": true,
+  "evaluator_code": [
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/operator/evaluate.py",
+      "sha256": "ba55168dec5462575fd42cb1acdb6087d03a9ef798ec159749e4895789dc5d59"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/operator/geometry_goal.py",
+      "sha256": "36886774c995d7c2f204344d16af96c72a70151136d480c1b27af898ea5a7122"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/operator/resource_ledger.py",
+      "sha256": "68858c42c5a0adf9d55bf0b309602feb25550a65a4870e713cd6f4d8450c2ac4"
+    }
+  ],
+  "native_worker_bytes_identical": true,
+  "native_worker": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime/native_worker.py",
+    "sha256": "fe30e407ab4426ebed60a2c80d7c8f60a4148326bd4ccc79ece4ea62b6416450"
+  },
+  "unchanged_shared_runtime_dependencies": [
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/runtime/broker.py",
+      "sha256": "224a6266ce5cd8e232bfc3adeaacada1a5e56b04ca7e4b0bc43764962b8179d1"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/runtime/native_mount_guard.py",
+      "sha256": "03b5deb7454210965967245bade944547834fbba9b66419cee2c1bf9a9ddb386"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime/native_worker.py",
+      "sha256": "fe30e407ab4426ebed60a2c80d7c8f60a4148326bd4ccc79ece4ea62b6416450"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/package333840_delivery_20261008/sandbox.py",
+      "sha256": "76f36068f327d2cd463df761eb6d5649f549abc22f981831792bcc9668a9091b"
+    }
+  ],
+  "predecessor_broker": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime/broker.py",
+    "sha256": "44e611380aca7156137bf5d987a3ab82d895292c720cc5641251acbcad87ed91"
+  },
+  "successor_broker": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime_r3/broker.py",
+    "sha256": "2443dd07979eef35007e6edf34f6b2c296115925c0feb8c8509fb933492fe805"
+  },
+  "new_cleanup_module": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/runtime/same_uid_cleanup.py",
+    "sha256": "fbd9942110995773a7d90fa5d96042f0a8f71fc66733cb5c304455ce261261a2"
+  },
+  "broker_function_ast_comparison": [
+    {
+      "name": "_checked_session",
+      "old_ast_sha256": "ee10f16b54420f52bb724b4bc82e5fa1b4e5140e77329b8e25eff0e2a04a02ce",
+      "new_ast_sha256": "7d5264e8e5c808d3398227fff31660e54fa57dbab1cbaf154df360bfd32f9cd6",
+      "ast_identical": false
+    },
+    {
+      "name": "_ledger",
+      "old_ast_sha256": "8e67959854bc4e9d8dd82a3ed81c9b405eadf79036becaecfdbd95559c7c8e77",
+      "new_ast_sha256": "8e67959854bc4e9d8dd82a3ed81c9b405eadf79036becaecfdbd95559c7c8e77",
+      "ast_identical": true
+    },
+    {
+      "name": "_native_action",
+      "old_ast_sha256": "714205dfb0d26b81c2c3d9f7cf4cd1cb4aa68da3f60002d7a075416e0b7799e9",
+      "new_ast_sha256": "714205dfb0d26b81c2c3d9f7cf4cd1cb4aa68da3f60002d7a075416e0b7799e9",
+      "ast_identical": true
+    },
+    {
+      "name": "_publish_native",
+      "old_ast_sha256": "384757c7c8d557d2a15945286dbbf7e586d8b555656f1300a5b79bd38df0c887",
+      "new_ast_sha256": "384757c7c8d557d2a15945286dbbf7e586d8b555656f1300a5b79bd38df0c887",
+      "ast_identical": true
+    },
+    {
+      "name": "_snapshot",
+      "old_ast_sha256": "245704503c24b9cb4173f9d8d4d1eb18a0fa42c8e154623f499a96cf39d47564",
+      "new_ast_sha256": "245704503c24b9cb4173f9d8d4d1eb18a0fa42c8e154623f499a96cf39d47564",
+      "ast_identical": true
+    },
+    {
+      "name": "allocate_blank",
+      "old_ast_sha256": "12c9b2663eff80f6453b7ecb24f1c134ef0f0a669704255caf0542f0565bf091",
+      "new_ast_sha256": "12c9b2663eff80f6453b7ecb24f1c134ef0f0a669704255caf0542f0565bf091",
+      "ast_identical": true
+    },
+    {
+      "name": "checkpoint_r0",
+      "old_ast_sha256": "6d5a226f9bdd1b6693cfbaf2062a41f92e2c37c8f1b0a936a9dc080a270536bc",
+      "new_ast_sha256": "6d5a226f9bdd1b6693cfbaf2062a41f92e2c37c8f1b0a936a9dc080a270536bc",
+      "ast_identical": true
+    },
+    {
+      "name": "code_binding",
+      "old_ast_sha256": "f9914fbaf224643cbcee55d17629331caf3c1aa246add36f90b2dcb3858d030f",
+      "new_ast_sha256": "9b016c9ce33c6a75fcd14ad3e274d06e331bcd77206cc52af28b442e3f49c60d",
+      "ast_identical": false
+    },
+    {
+      "name": "create",
+      "old_ast_sha256": "68879112119fb2beed2aaad6ff1908f4a9a984c9c3f72ec18081971a076294e0",
+      "new_ast_sha256": "68879112119fb2beed2aaad6ff1908f4a9a984c9c3f72ec18081971a076294e0",
+      "ast_identical": true
+    },
+    {
+      "name": "evaluate",
+      "old_ast_sha256": "ee04de348446c13390121cbe590aea86e20f3898893e96dda4797e690d3847fb",
+      "new_ast_sha256": "ee04de348446c13390121cbe590aea86e20f3898893e96dda4797e690d3847fb",
+      "ast_identical": true
+    },
+    {
+      "name": "evaluator_binding",
+      "old_ast_sha256": "a2dbc50ebc8f36f855879fe1906418dd18096624a265830a6614cf07b5580a95",
+      "new_ast_sha256": "a2dbc50ebc8f36f855879fe1906418dd18096624a265830a6614cf07b5580a95",
+      "ast_identical": true
+    },
+    {
+      "name": "execute",
+      "old_ast_sha256": "ad020fa4304617e6812bcbb7e6dcd4bfe0057bc413c22950e636f0f5bcc1e831",
+      "new_ast_sha256": "ad020fa4304617e6812bcbb7e6dcd4bfe0057bc413c22950e636f0f5bcc1e831",
+      "ast_identical": true
+    },
+    {
+      "name": "export_revision",
+      "old_ast_sha256": "492a70ecb8044dcb2c4e555cb74e95404e39bcf9a2824be7a73a52e588cf1d8e",
+      "new_ast_sha256": "492a70ecb8044dcb2c4e555cb74e95404e39bcf9a2824be7a73a52e588cf1d8e",
+      "ast_identical": true
+    },
+    {
+      "name": "freeze",
+      "old_ast_sha256": "a5eda3f037acc4ffe56ac6ca5f6ecb557cdba5c25ed19464e0d20dfa3b36f4f5",
+      "new_ast_sha256": "a5eda3f037acc4ffe56ac6ca5f6ecb557cdba5c25ed19464e0d20dfa3b36f4f5",
+      "ast_identical": true
+    },
+    {
+      "name": "main",
+      "old_ast_sha256": "ca19a2ba78fd362339cccf618e91e3984e1935698eabda67b37deb42eea4d692",
+      "new_ast_sha256": "ca19a2ba78fd362339cccf618e91e3984e1935698eabda67b37deb42eea4d692",
+      "ast_identical": true
+    },
+    {
+      "name": "run_path",
+      "old_ast_sha256": "2827c620a59672673e3a6832015feaa76e458b1b0050939444bb24c8c140b978",
+      "new_ast_sha256": "2827c620a59672673e3a6832015feaa76e458b1b0050939444bb24c8c140b978",
+      "ast_identical": true
+    }
+  ],
+  "identical_function_count": 14,
+  "changed_functions": [
+    "_checked_session",
+    "code_binding"
+  ],
+  "whole_module_ast_equal_after_exact_allowlisted_wiring_normalization": true,
+  "allowlisted_deltas": [
+    "Module docstring identifies successor runtime.",
+    "WORKER now resolves from PACKAGE to the same preserved native_worker.py bytes because broker moved under runtime_r3.",
+    "Load the new same-UID cleanup module; replace core cleanup and bounded execute; wire engine.execute to it.",
+    "code_binding adds the cleanup module; resolved self path binds the new broker. Other dependency bytes stay identical.",
+    "_checked_session rejects an existing operator/cleanup-blocked.json before any session use.",
+    "Module HERE is the successor path, so freeze/session roots are separate; task/version/public/evaluator semantics remain unchanged."
+  ],
+  "new_cleanup_semantics_not_claimed_as_executed_here": [
+    "Cleanup executes as UID65534 with isolated Python; cap-drop ALL remains unchanged.",
+    "Bounded repeated process scans kill live same-UID descendants, excluding PID1/self/zombies, and verify no live residuals or scan/kill errors.",
+    "Unknown cleanup creates terminal HOLD and attempts exact-owned-container closure; session reuse is denied.",
+    "Host docker-exec client kill/reap is handled independently before cleanup and recorded."
+  ],
+  "preserved_engineering_full_task_evidence": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/evidence/affected_flow_r1/native_full_task.json",
+    "sha256": "654e942bde8e4f4d7c6a65d4c9fb3543e28472a8ffe6563ab1a34db212b3369c"
+  },
+  "preserved_engineering_artifact_refs_rehashed": 35,
+  "preserved_failed_runtime_review": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/review/v2_native_run_r1/review_result.json",
+    "sha256": "8f9f370963d06396028bb02dcf4775a21e82e6d9f4c492a0e82e83e96e84e700"
+  },
+  "reuse_boundary": {
+    "engineering_predicates_unchanged": true,
+    "eligible_for_root_considered_reuse": [
+      "Unchanged public engineering assets and full-task predicate definitions",
+      "Preserved private construction witness and actual CAD/cutter/media feasibility evidence",
+      "Unchanged private geometry, resource-ledger and controller source semantics"
+    ],
+    "not_reusable_as_successor_acceptance": [
+      "Failed predecessor lifecycle/isolation/reset evidence",
+      "Old session identity, private resource ledger/key/head, charged-action receipts, checkpoint seal or event receipts",
+      "Claims that old native workers executed under the successor runtime code binding"
+    ],
+    "old_authority_receipts_may_be_rebound_or_copied": false,
+    "reason": "Ledger/checkpoint bindings include exact session, public/image/evaluator/runtime-code identities. The successor runtime digest differs. New sessions require their own fresh authority, actions, event and seals; copying or relabeling prior receipts is not valid.",
+    "fresh_successor_evidence_required": [
+      "Actual successor cleanup/persistence/reset and public-only runtime review",
+      "Independent required boundary/native negative cases on the selected successor",
+      "Any successor-authority or fullflow coverage required by root's final evidence-reuse decision"
+    ]
+  },
+  "acceptance_judgment": null,
+  "root_decides_fullflow_evidence_reuse": true,
+  "successor_runtime_admitted": false,
+  "model_scored": false,
+  "note": "This source comparison preserves, rather than rewrites, prior evidence. It does not assert successor native execution or final admission."
+}

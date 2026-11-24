@@ -1,0 +1,97 @@
+{
+  "coolant": "M8",
+  "finish_tools": [
+    "T0",
+    "T1"
+  ],
+  "initial_feed_cap_mm_min": 360,
+  "initial_fixture_per_slot": {
+    "max_mm": [
+      -18,
+      75,
+      24
+    ],
+    "min_mm": [
+      -28,
+      30,
+      0
+    ]
+  },
+  "machine_limits_mm": [
+    [
+      -10,
+      200
+    ],
+    [
+      -10,
+      150
+    ],
+    [
+      -0.5,
+      80
+    ]
+  ],
+  "minimum_fixture_clearance_mm": 2,
+  "requirements": [
+    "Both rough.nc and finish.nc must remove material on every slot.",
+    "Holder radius begins at tool-tip Z plus stickout_mm and extends 40 mm. Cylindrical shank shares cutter diameter; only cutting_length_mm above the tip may remove material. Holder must clear target CAD and evolving stock. Continuous midpoint-enclosing disks conservatively check those collisions; stock checks use every 1 mm cell center.",
+    "Submit stock.npz with x_mm, y_mm, z_mm of the 1 mm cell-center grid; independent replay must match within 0.02 mm.",
+    "NC subset: G21 G90 G0 G1 F S M3 M5 M8 M9 M30 and Tn M6. XYZ fully explicit on every motion; no macros, arcs, relative mode, expressions, or subprograms.",
+    "All lateral rapids occur at or above safe_z_mm. Every plunge/sweep is checked; reports and filenames never override actual geometry."
+  ],
+  "rough_tools": [
+    "T2",
+    "T3"
+  ],
+  "safe_z_mm": 60,
+  "schema": "bridge-manufacturing/v1",
+  "spindle_rpm": 9000,
+  "stock_simulation": {
+    "all_boundary_cells_checked": true,
+    "critical_bore_coverage_min": 0.995,
+    "critical_bore_inner_margin_mm": 0.18,
+    "critical_bore_sampling_mm": 0.15,
+    "maximum_gouge_mm": 0.18,
+    "maximum_residual_height_mm": 1.1,
+    "maximum_residual_mean_mm": 0.5,
+    "method": "1 mm XY top-down stock heightfield using continuous segment capsule footprints and minimum cutter Z over each cell encounter. Native OCL uses a midpoint cylinder inflated by half the full XY segment length at minimum segment Z, conservatively enclosing every cutter location. Fixture clearance uses continuous cutter/holder AABB envelopes; split long/diagonal paths if that declared envelope is too conservative.",
+    "minimum_finish_new_removed_mm3": 20,
+    "minimum_removed_fraction": 0.15,
+    "minimum_rough_removed_fraction": 0.03,
+    "minimum_total_engaged_cut_points": 8000,
+    "native_contact_rule": "Add the declared 0.025 mm surface tessellation allowance to measured native gouge/holder penetration before comparison, so meshing error is not spent twice.",
+    "native_surface_tessellation_mm": 0.025,
+    "through_holes_must_open": true,
+    "xy_pitch_mm": 1
+  },
+  "tools": [
+    {
+      "cutting_length_mm": 32,
+      "diameter_mm": 4,
+      "holder_radius_mm": 8,
+      "id": "T0",
+      "stickout_mm": 42
+    },
+    {
+      "cutting_length_mm": 28,
+      "diameter_mm": 6,
+      "holder_radius_mm": 9,
+      "id": "T1",
+      "stickout_mm": 32
+    },
+    {
+      "cutting_length_mm": 18,
+      "diameter_mm": 8,
+      "holder_radius_mm": 8,
+      "id": "T2",
+      "stickout_mm": 18
+    },
+    {
+      "cutting_length_mm": 18,
+      "diameter_mm": 10,
+      "holder_radius_mm": 10,
+      "id": "T3",
+      "stickout_mm": 18
+    }
+  ]
+}

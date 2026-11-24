@@ -1,0 +1,68 @@
+{
+  "task_id": "CB-R2-011",
+  "schema_version": "CoworkBench-task-v0.2",
+  "construction_status": "unchanged_business_content_step_only_migration_pending_independent_review",
+  "features_accepted": [],
+  "title": "历史营销证据的分层抽样、审批例外与中断恢复",
+  "apps": [
+    "ERPNext Project",
+    "ERPNext Task",
+    "LibreOffice Calc"
+  ],
+  "design_targets": [
+    "long_horizon",
+    "continuation",
+    "dynamic_adaptation"
+  ],
+  "long_horizon_claim": false,
+  "candidate_version": "standard-v2-step-only-batch-b",
+  "long_horizon_accepted": false,
+  "features_pending_independent_review": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation"
+  ],
+  "stages": 10,
+  "execution": {
+    "stage_count": 10
+  },
+  "historical_features_accepted": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation",
+    "long_horizon"
+  ],
+  "measurement_protocol": "h13_step_only",
+  "current_version_model_runs": 0,
+  "long_horizon": "not_measured_under_h13",
+  "model_measurement": "not_run_under_h13",
+  "validation_scope": {
+    "business_content": "Identical to predecessor, including source, setup, verifier, reference and environment bytes.",
+    "protocol_delta": "Agent total timeouts removed; step-only runner must be used.",
+    "previous_evidence": "private/reference/pre-step-only",
+    "new_protocol_performance": "not_measured"
+  },
+  "historical_design_targets": [
+    "long_horizon",
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation"
+  ],
+  "cross_resource_claim": false,
+  "source_resource_boundary": "One genuine published dataset; row subsets and derived artifacts are not independent original business files.",
+  "historical_validation": {
+    "native_reference_stages": 10,
+    "native_noop_stages": 10,
+    "fresh_reset_stages": 10,
+    "independent_review": "pass_composite",
+    "technically_valid_model_runs": 0,
+    "current_version_model_runs": 0,
+    "prior_version_evidence": "private/review-history/before-final-extension-v3/task.json"
+  },
+  "validation": {
+    "current_version_model_runs": 0,
+    "current_h13_native_runs": 0,
+    "inherited_evidence": "private/reference/pre-step-only",
+    "scope": "Original construction proof remains version-specific; no new test or feature acceptance."
+  }
+}

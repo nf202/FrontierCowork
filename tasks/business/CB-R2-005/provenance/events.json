@@ -1,0 +1,43 @@
+[
+  {
+    "stage": 1,
+    "message": "Stage 1: September close is handed over with an unfinished workbook. Reconcile all delivered observed records and repair the workbook dependencies.",
+    "origin": "constructed_internal_handoff",
+    "delivered_files": [
+      "2011-09.csv",
+      "active_rules.json"
+    ]
+  },
+  {
+    "stage": 2,
+    "message": "Stage 2: October has arrived. Extend the same close; September remains in scope with its prior notes. Use both visible batches exactly once.",
+    "origin": "constructed_internal_handoff",
+    "delivered_files": [
+      "2011-09.csv",
+      "2011-10.csv",
+      "active_rules.json"
+    ]
+  },
+  {
+    "stage": 3,
+    "message": "Stage 3: November has arrived. A reviewer has added a signed scope note to the workbook and annotated a previously reviewed September invoice. Preserve both while extending the same close through November.",
+    "origin": "constructed_internal_handoff",
+    "delivered_files": [
+      "2011-09.csv",
+      "2011-10.csv",
+      "2011-11.csv",
+      "active_rules.json"
+    ]
+  },
+  {
+    "stage": 4,
+    "message": "Stage 4: Continue from the saved workbook and handoff. Management changes the review threshold from 2000 to 1200 GBP and the management view to eligible known-customer positive net. Retain full-population totals, prior source evidence and reviewer notes. The last November delivery is repeated for confirmation, not another set of sales.",
+    "origin": "constructed_internal_handoff",
+    "delivered_files": [
+      "2011-09.csv",
+      "2011-10.csv",
+      "2011-11.csv",
+      "active_rules.json"
+    ]
+  }
+]

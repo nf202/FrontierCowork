@@ -1,0 +1,104 @@
+{
+  "schema_version": "CoworkBench-task-v0.2",
+  "task_id": "P43",
+  "family_id": "sf311_maintenance_scope_change",
+  "instance_id": "jan2024_two_neighborhoods_retrieved20261102",
+  "variant_id": "local_drainage_scope_v2",
+  "author_revision": "v5",
+  "primary_scene": "research",
+  "source": {
+    "type": "synthetic_anchored",
+    "source_group_id": "DataSF-311-PDDL-v1",
+    "dataset_id": "vw6y-z8j6",
+    "request_authenticity": "constructed_request"
+  },
+  "rights": {
+    "internal_eval": "PDDL 1.0 specific selected data/schema; not a whole-task license",
+    "training": "PDDL 1.0 specific selected data/schema; not a whole-task license",
+    "redistribution": "PDDL 1.0 specific selected data/schema; not a whole-task license"
+  },
+  "apps": [
+    {
+      "id": "LibreOffice",
+      "version_ref": "coworkbench-research:20261031",
+      "image_digest": "sha256:a26107e5bb02ad06e22351ad59c81ec1774d3620919f9e8a06c17cdfaca24541"
+    }
+  ],
+  "features": [
+    "dynamic_collaboration",
+    "cross_app",
+    "editability"
+  ],
+  "research": {
+    "audit_features": {
+      "L": {
+        "status": "candidate",
+        "gap": "Requires valid GPT-6.1-Sol/medium episode >1200 actual execution seconds; author/local script time not eligible"
+      },
+      "D": {
+        "status": "local_calibrated_not_formal",
+        "mechanism": "readable draft archived before local 311 scope/route event and exact resends",
+        "evidence": "authoring/batch05/P43/v4/calibration_index.json"
+      },
+      "X": {
+        "status": "local_calibrated_not_formal",
+        "mechanism": "research workbook status/closed-only calendar intervals propagate into independent report and figures/tables",
+        "evidence": "authoring/batch05/P43/v4/author_calibration_review.json"
+      },
+      "R": {
+        "status": "not_claimed"
+      },
+      "E": {
+        "status": "not_claimed"
+      },
+      "M": {
+        "status": "not_claimed",
+        "reason": "Charts are outputs; no input visual relation is necessary"
+      }
+    }
+  },
+  "deliverables": [
+    {
+      "path": "/work/out/response_analysis.xlsx",
+      "format": "xlsx",
+      "editable": true,
+      "accepted_equivalent": "response_analysis.ods"
+    },
+    {
+      "path": "/work/out/process_report.docx",
+      "format": "docx",
+      "editable": true,
+      "accepted_equivalent": "process_report.odt"
+    },
+    {
+      "path": "/work/out/process_report.pdf",
+      "format": "pdf",
+      "editable": false
+    }
+  ],
+  "execution": {
+    "mode": "Hybrid",
+    "agent_actual_seconds": 5400,
+    "distinct_tools_across_stages": 600,
+    "network": "no-network with controller-managed inference exception",
+    "verifier": "separate no-network container with copied artifacts",
+    "trigger": "readable workbook and report only; incorrect draft allowed",
+    "replay": "one business version for repeated event identity"
+  },
+  "quality": {
+    "technical_reward": "technical_diagnostic",
+    "strict_pass": null,
+    "rubric": "environment/public/input/rubric.md",
+    "minimum_each_applicable": 2,
+    "scale": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "vetoes_override": true,
+    "equivalent_solutions": "scientifically justified methods, unit/alias/layout alternatives and conservative recommendations accepted"
+  },
+  "status": "private_reward_adapter_complete_pending_fresh_review_and_runtime",
+  "title": "研究范围变更后的维护工单流程调查"
+}

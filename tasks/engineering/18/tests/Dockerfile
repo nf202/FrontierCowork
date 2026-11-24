@@ -1,0 +1,1 @@
+FROM registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:89409af9fbbd02654fc1226ed05da4aaf35aa4dea25f9e4772279dc8c3bfc8b7

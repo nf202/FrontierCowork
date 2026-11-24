@@ -1,0 +1,51 @@
+{
+  "decision": "Preserve machine_A datums and B1/R1. Confirmed scan residuals localize the repair to P1; ambiguous adjacent residuals do not justify shifting the datum or cutting the rib. Replace the mislabeled positive starter features with an actual pocket and through bore; apply the signed depth and frame interval as a separate revision.",
+  "export_attempts_used": 2,
+  "path_runs_used": 2,
+  "rerun_commands": [
+    "python3 starter/tools/run_native.py --revision output/r0 --stage r0",
+    "python3 starter/tools/run_native.py --revision output/r1 --stage r1"
+  ],
+  "revision_hashes": {
+    "r0/collision_ledger.csv": "2c0c790849a635d90e3bd279f1b02ee9685973273352eb5ed7bde7d2d91afda6",
+    "r0/finish.ngc": "632f15f931c5cf83d7dc9d344f9effbc20b746e10f7a540c5e7d321554e6baff",
+    "r0/masks.csv": "0dc5528d933d8fd1005d2a7b9cbd4c766ffe5b453b00daddae63597973be0939",
+    "r0/rough.ngc": "fcd14737738705d79e4dda5ccacff2ad8eddf09a83079c290d187a723d4bf1f3",
+    "r0/timeline.csv": "ca1c8e5bb5c1d33fe3d74b1041f3413a323313e50f63fba524331a1ea534c3e9",
+    "r0/workpiece.FCStd": "7422d03f7f72ecab353cbf1e14b952dc445971aa8fc2cebecf8c549bf2395dde",
+    "r0/workpiece.obj": "862f764efdbc8915a5fec0fcd5402550c2c84ca7584dac0f68e5207408cfd1b5",
+    "r0/workpiece.step": "68abf3d50f6db5f8c9abe778e3a9fc14a202cf611f90ac68a9fe370ab6b04716",
+    "r1/collision_ledger.csv": "2c0c790849a635d90e3bd279f1b02ee9685973273352eb5ed7bde7d2d91afda6",
+    "r1/finish.ngc": "e485f8984f05473e5c32addd272e7ab87f7e512c23329943ea181addfa4aaf4a",
+    "r1/masks.csv": "b07c67c593e94a171e6a014b8a6b5f90e03fa5dddcc12c244879ab2c0eeb2115",
+    "r1/rough.ngc": "30a58497f925b49d2f7e17500f47912a681a577f1446040ab467ad0e239cd10b",
+    "r1/timeline.csv": "0c442567cabf55d10c124481543853ee27343974702ae098856ed6d2a06ddbb4",
+    "r1/workpiece.FCStd": "4626bf7f6107a7a5946c1bb46ac956a2b520a474864876d63c41708fcc2a076e",
+    "r1/workpiece.obj": "f52411667b9e8fd87099f9ae35f61cd28e432c67b6b82e017529330367341704",
+    "r1/workpiece.step": "d8c049239b3d9d48c3bb3f6df99ba9928eb7b369e80e010479da1137493ce1a3"
+  },
+  "source_hashes": {
+    "camera_calibration.yaml": "85956b0178cfe84a80f14afe45dded231055d01c1ced0dc0e47264b83e860096",
+    "collision_ledger.csv": "2c0c790849a635d90e3bd279f1b02ee9685973273352eb5ed7bde7d2d91afda6",
+    "drawing_notes.txt": "a62386378760acf74a5b14f1d7b27b699ba65592363ca2978d112350bf7c211a",
+    "fixture.stl": "893d120c22e702eb8efd6eb1d8a98302d13d725976276388d7b9629b169e4942",
+    "geometry_contract.yaml": "3a4e9d09398c30f3daa957255a21c8fa583c2fd71bb4c7d41739be59930ddb67",
+    "holder_limits.yaml": "88d87d85e0d7f8b78d6f54645d7332c4eb0667e7ade27b34f18c357c44a90e91",
+    "inspection_clip.mp4": "142b8bc30dcae08496d56dee1090c42b534eb97aced54ba9a79ad696fd252023",
+    "inspection_frame_000.ppm": "6f2e7d229381d713819c5eb2e52bacba55a0d14a5b02d598131cc38939f49759",
+    "inspection_timeline.csv": "dccb8ffe8c077dc0e7153f894092d3d1c08f7cb02943490672050217f6481a35",
+    "part_mesh.stl": "9f322f98f79d70644ab47c5234f9c891cad1eec1383058166cd82087ac5296ee",
+    "process_spec.yaml": "3541d969aac689e8ea1f21e33f418f8055c6bd69754acb6a8b56a9cc03059511",
+    "rough.ngc": "5948d2932c002f5082ab06dc6d8ddec921694d8089779b72b207a6be2e1aaf4d",
+    "sample_path.gcode": "a42bb9e4f974203ec85b2d8f211db299f2761985325cd9734bb38482d111a0db",
+    "scan_profile.csv": "2e4675c6444e9239d86eab11cc845bb7d3f611a9819244835c0ffa869c86b5ab",
+    "scan_v1.csv": "0408dc109baa9f56a9a43c2ad7a3181ab4cb17d3a7a4a80ff8b1760814953924",
+    "spindle_temperature.csv": "91bd7548e7ec49997970c9be72643565c464cf7f496ffcd8669fcf68674d99f9",
+    "stock_blank.stl": "9f9d2fd9a5cb9fb0615727051b893fa5136c97556b696b65ab88d309cbfa6af6",
+    "temperature_trace.csv": "3dd7b4cbae17360578ccec849212603f0ccbfc58cc70d349ce2ddc8bc0d651d6",
+    "tools.yaml": "dfefafc034ebe50d88bec852f072312fdf33bc6c45d58b3aec47d1f80f8f03e3",
+    "workpiece.FCStd": "a2a855d96387a5b24a210367c31eaeecea2bcf6113efb4efd120b16c3c4fe8ce",
+    "workpiece.step": "67b37a755b95afab24e21884ce91a0e0c39cfdf48d1f4d534356b8ca51a2dea6"
+  },
+  "stock_blanks_used": 2
+}

@@ -1,0 +1,31 @@
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 517B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/coworkbench/r50-office:20261027-amd64
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B 0.0s done
+#3 DONE 0.0s
+
+#4 [1/3] FROM docker.io/coworkbench/r50-office:20261027-amd64
+#4 DONE 0.0s
+
+#5 [internal] load build context
+#5 transferring context: 194.76kB 0.1s done
+#5 DONE 0.1s
+
+#6 [2/3] COPY verifier-payload/45b3a8992c3e245eb5576fac993c79517c4da7c1aa4e3aba18e39b75fa044e34.tar /tmp/verifier-payload.tar
+#6 CACHED
+
+#7 [3/3] RUN mkdir -p /tests && tar -xf /tmp/verifier-payload.tar -C /tests && rm /tmp/verifier-payload.tar && cd /tests && sha256sum --check context.sha256 && chmod +x /tests/test.sh && mkdir -p /logs/verifier
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 writing image sha256:a7975e72487e44973f8c224c1cd5f3a36fddc45f690d20f32de4f48f840ac291 done
+#8 naming to docker.io/coworkbench/cb-r2-022-verifier-s6:45b3a8992c3e245eb557-tar1-independent done
+#8 DONE 0.0s

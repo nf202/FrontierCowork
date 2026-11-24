@@ -1,0 +1,4964 @@
+{
+  "task_id": "CB-R2-040",
+  "stage": 8,
+  "reward": 1,
+  "checks": [
+    {
+      "name": "source_policy_binding",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_submitted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline_from_actual_prior",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "received:capacity_plan.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "received:handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "received:planning_changes.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline_immutable",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-29-2019:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-29-2019:project_name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-29-2019:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-29-2019:notes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_open:fsa-prin-29-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-29-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-29-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-29-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-29-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-29-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-29-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-29-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-29-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-29-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-36-2019:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-36-2019:project_name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-36-2019:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-36-2019:notes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_open:fsa-prin-36-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-36-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-36-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-36-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-36-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-36-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-36-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-36-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-36-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-36-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-38-2019:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-38-2019:project_name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-38-2019:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-38-2019:notes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_open:fsa-prin-38-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-38-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-38-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-38-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-38-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-38-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-38-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-38-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-38-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-38-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-39-2019:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-39-2019:project_name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-39-2019:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-39-2019:notes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_open:fsa-prin-39-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-39-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-39-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-39-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-39-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-39-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-39-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-39-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-39-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-39-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:source_sha256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:scenarios_sha256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:baseline_sha256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:selected_scenario",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:implemented",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:restoration_is_executed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "feasible:current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lawful:current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "objective_actual:current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "optimal:current",
+      "passed": true,
+      "detail": {
+        "actual": [
+          0,
+          0
+        ],
+        "best": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "feasible:warehouse_outage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "infeasible_no_plan:warehouse_outage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "feasible:extended_day",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lawful:extended_day",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "objective_actual:extended_day",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "optimal:extended_day",
+      "passed": true,
+      "detail": {
+        "actual": [
+          2,
+          2
+        ],
+        "best": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "name": "feasible:extra_warehouse_cover",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lawful:extra_warehouse_cover",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "objective_actual:extra_warehouse_cover",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "optimal:extra_warehouse_cover",
+      "passed": true,
+      "detail": {
+        "actual": [
+          1,
+          2
+        ],
+        "best": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "feasible:approval_deadline_conflict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "infeasible_no_plan:approval_deadline_conflict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "feasible:warehouse_outage_and_late_comms",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "infeasible_no_plan:warehouse_outage_and_late_comms",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "feasible:two_slot_extension",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lawful:two_slot_extension",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "objective_actual:two_slot_extension",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "optimal:two_slot_extension",
+      "passed": true,
+      "detail": {
+        "actual": [
+          2,
+          3
+        ],
+        "best": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "approved_plan_retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_implemented_selected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_dates:fsa-prin-29-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_dates:fsa-prin-36-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_dates:fsa-prin-38-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_dates:fsa-prin-39-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "complete_actual_delta",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_early_restoration",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "state",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:4:resilience.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:4:decisions.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:4:resilience_state.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:4:resilience_handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:4:resilience_baseline.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:5:resilience.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:5:decisions.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:5:resilience_state.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:5:resilience_handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:5:resilience_baseline.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:6:resilience.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:6:decisions.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:6:resilience_state.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:6:resilience_handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:6:resilience_baseline.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:7:resilience.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:7:decisions.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:7:resilience_state.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:7:resilience_handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:7:resilience_baseline.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:8:resilience.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:8:decisions.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:8:resilience_state.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:8:resilience_handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:8:resilience_baseline.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:8:capacity_plan.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "archive:8:planning_changes.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "source_rows",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "SourceBridge:unique:('fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-29-2019Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-29-2019W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-29-2019C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-36-2019Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-36-2019W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-36-2019C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-38-2019Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-38-2019W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-38-2019C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-39-2019Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-39-2019W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "bridge:fsa-prin-39-2019C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Baseline:unique:('fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan_population:Baseline",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Baseline('fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan_population:ScenarioPlan",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('current', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extended_day', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('extra_warehouse_cover', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:ScenarioPlan('two_slot_extension', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Implemented:unique:('fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan_population:Implemented",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "plan:Implemented('fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Baseline13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:ScenarioPlan49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:formulas:Implemented13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('current',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('warehouse_outage',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('extended_day',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('extra_warehouse_cover',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('approval_deadline_conflict',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('warehouse_outage_and_late_comms',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('two_slot_extension',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:summary_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:summary:current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:summary:warehouse_outage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:summary:extended_day",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:summary:extra_warehouse_cover",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:summary:approval_deadline_conflict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:summary:warehouse_outage_and_late_comms",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "base:summary:two_slot_extension",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Baseline13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:ScenarioPlan49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:formulas:Implemented13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('current',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('warehouse_outage',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('extended_day',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('extra_warehouse_cover',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('approval_deadline_conflict',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('warehouse_outage_and_late_comms',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('two_slot_extension',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:summary_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:summary:current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:summary:warehouse_outage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:summary:extended_day",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:summary:extra_warehouse_cover",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:summary:approval_deadline_conflict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:summary:warehouse_outage_and_late_comms",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_equal:summary:two_slot_extension",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Baseline13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:ScenarioPlan49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:formulas:Implemented13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('current',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('warehouse_outage',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('extended_day',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('extra_warehouse_cover',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('approval_deadline_conflict',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('warehouse_outage_and_late_comms',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('two_slot_extension',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:summary_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:summary:current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:summary:warehouse_outage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:summary:extended_day",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:summary:extra_warehouse_cover",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:summary:approval_deadline_conflict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:summary:warehouse_outage_and_late_comms",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "start_shift:summary:two_slot_extension",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Baseline13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan14",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan15",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan16",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan17",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan18",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan19",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan20",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan21",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan22",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan23",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan24",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan25",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan26",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan27",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan28",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan29",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan30",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan31",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan32",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan33",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan34",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan35",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan36",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan37",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan38",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan39",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan40",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan41",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan42",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan43",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan44",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan45",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan46",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan47",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan48",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:ScenarioPlan49",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:formulas:Implemented13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('current',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('warehouse_outage',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('extended_day',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('extra_warehouse_cover',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('approval_deadline_conflict',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('warehouse_outage_and_late_comms',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioSummary:unique:('two_slot_extension',)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:summary_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('current', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extended_day', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('extra_warehouse_cover', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ScenarioPlan:unique:('two_slot_extension', 'fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:summary:current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:summary:warehouse_outage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:summary:extended_day",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:summary:extra_warehouse_cover",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:summary:approval_deadline_conflict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:summary:warehouse_outage_and_late_comms",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "duration_shift:summary:two_slot_extension",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "human_note:B1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "human_note:B2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:headers",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-29-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-29-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-29-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-36-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-36-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-36-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-38-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-38-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-38-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-39-2019', 'Q')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-39-2019', 'W')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Plan:unique:('fsa-prin-39-2019', 'C')",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-29-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-29-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-29-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-36-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-36-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-36-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-38-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-38-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-38-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-39-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-39-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_native:fsa-prin-39-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_human:B1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_human:B2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:start13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration2",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration3",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration4",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration5",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration6",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration7",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration8",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration9",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration10",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration11",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration12",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_formula:duration13",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "capacity_source",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "handoff_present",
+      "passed": true,
+      "detail": null
+    }
+  ],
+  "semantic_review": "non_author_required"
+}

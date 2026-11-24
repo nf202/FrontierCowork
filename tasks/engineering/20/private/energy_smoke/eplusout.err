@@ -1,0 +1,14 @@
+Program Version,EnergyPlus, Version 22.1.0-ed759b17ee, YMD=2026.10.11 17:17,
+   ** Severe  ** <root>[DesignSpecification:OutdoorAir][SZ DSOA RIVERBEND][outdoor_air_flow_per_zone] - Value type "string" for input "None" not permitted by 'type' constraint.
+   ** Severe  ** <root>[DesignSpecification:OutdoorAir][SZ DSOA RIVERBEND][outdoor_air_method] - "0" - Failed to match against any enum values.
+   ** Severe  ** <root>[ZoneHVAC:IdealLoadsAirSystem][RIVERBEND Ideal Loads Air System][heat_recovery_type] - "0.65" - Failed to match against any enum values.
+   ** Severe  ** <root>[ZoneHVAC:IdealLoadsAirSystem][RIVERBEND Ideal Loads Air System][outdoor_air_economizer_type] - "0.7" - Failed to match against any enum values.
+   **  Fatal  ** Errors occurred on processing input file. Preceding condition(s) cause termination.
+   ...Summary of Errors that led to program termination:
+   ..... Reference severe error count=4
+   ..... Last severe error=<root>[ZoneHVAC:IdealLoadsAirSystem][RIVERBEND Ideal Loads Air System][outdoor_air_economizer_type] - "0.7" - Failed to match against any enum values.
+   ************* Warning:  Node connection errors not checked - most system input has not been read (see previous warning).
+   ************* Fatal error -- final processing.  Program exited before simulations began.  See previous error messages.
+   ************* EnergyPlus Warmup Error Summary. During Warmup: 0 Warning; 0 Severe Errors.
+   ************* EnergyPlus Sizing Error Summary. During Sizing: 0 Warning; 0 Severe Errors.
+   ************* EnergyPlus Terminated--Fatal Error Detected. 0 Warning; 4 Severe Errors; Elapsed Time=00hr 00min  1.69sec

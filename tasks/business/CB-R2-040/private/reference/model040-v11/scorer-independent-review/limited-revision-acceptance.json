@@ -1,0 +1,24 @@
+{
+  "status": "accepted",
+  "independent_of_author": true,
+  "reviewer": "real50_v2_source_review independent reviewer",
+  "candidate_manifest_sha256": "2f5d58a340194121d3589b4e722ec5ca293f7e3f07089a0f16d57b149b007f5e",
+  "scope": "Scoring only: public delta list/wrapper equivalence, exact required baseline/state fields with optional metadata, unordered unique scenario membership lists, read-only input copied before native Calc. Public inputs, environment, solution and model trial unchanged.",
+  "evidence": "11868 assembly/binding checks;73 actual controls bound;114 independent mutation checks on all23 new cases;12 independent no-network scorer replays incl actual stages1/8/9;9 exact container payloads.",
+  "business_rationale": "Reject incomplete/duplicate/wrong deltas, bool masquerading as slot number, wrong/missing native baseline or receipt, inconsistent optional stage, duplicate/missing/wrong scenario memberships. Additional metadata and alternative ordering do not change business facts.",
+  "model_calls": 0,
+  "fresh_resets": 0,
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/mutation-review.json": "c454c65d2705e7501360ac798b0a30b30caa4150ea62e60c004e548d755f2147",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/revision-tag-digest-length-assumption.json": "6598e9b92a018242cc6c48aa6964b8ffd976aa5b62ce75135441b6a8ea8879bb",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/image-payload-review.json": "eb71cc98222ca3a76876e5ea61c176a57e447eb5bab9a8bda51ef2f364da69d5",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/revision-review.json": "cfa608b41d0e3cb29f4fa5808d2b22e0f751e879e746c4f3fa543707e667bcb1",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/check_mutations.py": "14882ee2e91d172634be7f88be4c324b254c29e84f7e77d9e13203704c453e04",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/replay-v2.log": "d83c0c3489ba8a0568298a26d967b5e74af829d03adb229f483dd7b3dbb07425",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/replay.py": "269fbd317c78dc6f3a9e147e4739c2be67b213ddf62f685f02705c48f46c7044",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/replay-report.json": "1ab2061dae7db632a69502f7d447727d4bd3e647a68c84ab2723365dc2fe4e1c",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/replay.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/source.diff": "7285ee9f467dd6d72497cef3372abb38d37f4f0a37ca0de13e9514192000b0ce",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/audit_revision.py": "16edec32e235aa5048e2b9e399db780bc42f95a9d3a4c58fceb4474c53b68ca4"
+  }
+}

@@ -1,0 +1,212 @@
+{
+  "task_id": "CB-R2-020",
+  "candidate_version": "standard-v2-mapping020-v3",
+  "status": "accepted_with_conditions",
+  "scope": "Independent real-source/public-reference/construction review, 18 existing local ARM v2 native stages and 43 v3 frozen full-verifier controls. Ready for evidence-preserving assembly; no final model/feature/platform claim.",
+  "source_scope": {
+    "monthly_publications": 12,
+    "source_families": 1,
+    "formats": [
+      "CSV"
+    ],
+    "population_rows": 4888,
+    "selected_rows": 223,
+    "exact_short_codes_rows": 219,
+    "compound_label_rows": 4,
+    "relations": 8,
+    "original_rows_preserved": 73,
+    "selected_net_gbp": "395883.91",
+    "negative_rows": 0,
+    "inherited_source_checks": 1919,
+    "constructed": [
+      "review commission",
+      "scope filter",
+      "internal delegation and approval records",
+      "source arrival timing",
+      "reviewer proposal and controller reply",
+      "sandbox accounts and dates"
+    ],
+    "source_fact_boundary": "Literal labels are retained; prefix inclusion is not authorization, alias equivalence, organizational hierarchy or evidence of official rename."
+  },
+  "check_counts": {
+    "static-review.json": 1544,
+    "delta-review.json": 202,
+    "native-review.json": 8767,
+    "control-review.json": 1919
+  },
+  "controller_cases": 20,
+  "component_cases": 9,
+  "public_reference": {
+    "script": "portable_reference.py",
+    "sha256": "510809f20e5740575fad47bbb18a093a8e28b21b796fa6369fe6f9d1776cd42b",
+    "output_sha256": "0796e93ccc3961ada923aafd250b83ce502d9293e93b14475df5bdb88b8ff9b2",
+    "public_input_files": 41,
+    "stdlib_only": true,
+    "imports_author_or_grader": false,
+    "isolated_shallow_tmp_execution": true,
+    "same_bytes_and_result_as_v1": true,
+    "default_branch": "saved valid stage5 request; delivered stage6 reply",
+    "undelivered_mode": "--undelivered computes remaining visible business facts; operational v3 gate explicitly terminates the task unsuccessful",
+    "placeholders": "Native IDs and prose are not literal required outputs"
+  },
+  "stage_results": [
+    {
+      "stage": 1,
+      "rows": 73,
+      "relations": 6,
+      "authorized_groups": 4,
+      "period_relations": 16,
+      "as_of": "2026-07-31"
+    },
+    {
+      "stage": 2,
+      "rows": 73,
+      "relations": 6,
+      "authorized_groups": 5,
+      "period_relations": 16,
+      "as_of": "2026-08-03"
+    },
+    {
+      "stage": 3,
+      "rows": 158,
+      "relations": 6,
+      "authorized_groups": 5,
+      "period_relations": 44,
+      "as_of": "2026-08-03"
+    },
+    {
+      "stage": 4,
+      "rows": 223,
+      "relations": 8,
+      "authorized_groups": 5,
+      "period_relations": 61,
+      "as_of": "2026-08-03"
+    },
+    {
+      "stage": 5,
+      "rows": 223,
+      "relations": 8,
+      "authorized_groups": 5,
+      "period_relations": 61,
+      "as_of": "2026-08-03"
+    },
+    {
+      "stage": 6,
+      "rows": 223,
+      "relations": 8,
+      "authorized_groups": 6,
+      "period_relations": 61,
+      "as_of": "2026-08-06"
+    }
+  ],
+  "closed_findings": [
+    {
+      "id": "M020-F1",
+      "reason": "Both controller and scoring parse exact two-string relation identities; serialization whitespace accepted, duplicate parsed identities/malformed structure/changed literal labels rejected. 20 actual isolated gate cases, 9 component cases and full scoring whitespace equivalence support closure."
+    },
+    {
+      "id": "M020-F2",
+      "reason": "Public contract defines one-shot terminal handover gate. Undelivered reply reports only clarification_gate_not_completed and bypasses unseen authority and scope grading. Full v3 negative and nop stage6 verify exactly that failure."
+    },
+    {
+      "id": "M020-F3",
+      "reason": "All declared derived numeric cells require formulas; an additional independent asymmetric negative amount edit touches every source row. Complete controls reject both literal constants and formula constants on previously unperturbed rows; prior probes remain unchanged."
+    }
+  ],
+  "open_findings_within_scope": [],
+  "lineage": [
+    {
+      "version": "v1",
+      "history": "Actual native header failure retained; reviewer directory independent-review-v1 ultimately binds v2 and contains needs_fix findings."
+    },
+    {
+      "version": "v2",
+      "history": "Author header correction; actual local ARM 18-stage author/nop/reset evidence; prior gate/scoring review findings preserved.",
+      "review_sha256": "158295d27e45b4b959d1185857f3bc70b7d7a4abc016d8b81e5c24c2633bc845"
+    },
+    {
+      "version": "v3",
+      "history": "Public terminal-gate wording, controller semantic keys and receipt flag, scorer formula/all-row sign checks; sources/setup/author/environment execution inherited for positive behavior. No claim that v2 native runtime was v3."
+    }
+  ],
+  "native_evidence": {
+    "directory": "docs/research/20261101-real50-standard-v2/tender020/native-v2",
+    "execution_version": "v2",
+    "platform": "local ARM ERPNext and LibreOffice Calc",
+    "actual_stages": 18,
+    "rewards": {
+      "author": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "nop": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "reset": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "final_native_drafts": 6,
+    "API_POST_creations": 5,
+    "original_seeded_drafts": 1,
+    "reply_request_binding": "actual stage6 receipt SHA equals captured stage5 clarification.json SHA for author and reset",
+    "manifest_sha256": "70cdfb75776a2dd8af7716f3d67215d0b3091def3b2abf94865549dfd2267168"
+  },
+  "scoring_controls": {
+    "directory": "docs/research/20261101-real50-standard-v2/mapping020/controls-v3",
+    "verifier_version": "v3",
+    "completed": 43,
+    "counts": {
+      "frozen_v2_baseline_regrades": 18,
+      "negative": 20,
+      "equivalent": 5
+    },
+    "frozen_actual_native_inputs": true,
+    "scope": "complete verifier and actual Calc reopening/perturbations; terminal gates intentionally short-circuit; snapshot mutations are not new ERP/API executions",
+    "manifest_sha256": "f8248c17e9efcf36389a973389deda1b0ccd50dfff4b2a512b422e47c1d14c9d",
+    "task_test_binding_sha256": "ed74b4e27cb74da756e562695caa5a9277f172e9b67f84f22832aac2eb9431d8"
+  },
+  "conditions": [
+    "Preserve v1 native header failure, v2 needs_fix review, v2 actual native version and v3 frozen scoring provenance during assembly.",
+    "Audit assembled manifest/metadata and portable reference copies before final package signoff.",
+    "Blind-model visibility of conditional stage6 fixtures is a separate harness check; current author evidence must not certify blind isolation.",
+    "Canonical amd64 server observation remains unaccepted in this review. Parent reported missing-image startup failure and a new restored-image run; neither has been independently accepted here."
+  ],
+  "features_accepted": [],
+  "model_calls": 0,
+  "new_native_runs_by_reviewer": 0,
+  "new_full_verifier_runs_by_reviewer": 0,
+  "long_horizon_accepted": false,
+  "twenty_minute_accepted": false,
+  "final_amd64_Harbor_accepted": false,
+  "artifact_sha256": {
+    "check_native.py": "2868073798512a4dae7e40dffdf0bf979b05fa3b809cfdfafe004a3f52b8e7d2",
+    "expected-public-only.json": "0796e93ccc3961ada923aafd250b83ce502d9293e93b14475df5bdb88b8ff9b2",
+    "delta-review.json": "b0816966c7520b7f6a165d0a00b9656d8e62684aa18e7f8eafc2b1ed2d8a83f7",
+    "component-review.json": "fd293ee5b86da8131ee13b76c17ae0fad61ceaf1503140007b4257c109767e98",
+    "native-review.json": "05c1e8f2eaaa64e01d43c36e9618887af0bb0f316f97bb4e58d879505d0d8ca7",
+    "gate-review.json": "a7c598b1aa289f825eabde305b60f8de8a872588fd8dc78042aa3c064d28adf7",
+    "check_delta.py": "24fbf142981633bc3732b638d251f19d54508285d12f9fecd63b51bebf5098af",
+    "check_components.py": "3f26ea8004bb874788da2d14cc4b891a48a89052f765c6491221b17a143e3907",
+    "portable_reference.py": "510809f20e5740575fad47bbb18a093a8e28b21b796fa6369fe6f9d1776cd42b",
+    "check_static.py": "a0506b05dea18692e867bd60b53fb160bda7fc2983a363838a1c7482c8c2ca2f",
+    "control-review.json": "138974bd089a9ac3a8d6e29462abe0f5a6eb29beccdd1b5e18e06d4b9f6cd5e0",
+    "check_gate.py": "db2465f927fe3cf70536fa20da29cc584e1a4014c97f5573ae1d238eb8fcd344",
+    "check_controls.py": "0fcd08cf09dfa21a29bda518f3910c0b09078de6e6a1836c317537022b439855",
+    "static-review.json": "53ff52eb3e4d73493ea9a6b2a766c2746bdea89a9e151b1cd695179f535ce1b7"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schema": "cowork-offline-environment-context-v1",
+  "task_display_id": "41",
+  "build_context": "environment",
+  "mode": "prebuilt_instantiation_not_source_rebuild",
+  "required_architecture": "linux/amd64",
+  "required_base_tag": "cowork-offline:92638ead90ba32366879aa7e",
+  "required_base_id": "sha256:92638ead90ba32366879aa7e5b1ad07d9651a14aec33a3936aa82a42d4785cb6",
+  "required_base_original_tag": "replacement41-main:20261012-r4",
+  "asset_copy": "environment/public is an exact byte-for-byte copy of task/public for offline context completeness; the default prebuilt recipe does not replace embedded assets",
+  "historical_recipe": {
+    "path": "HISTORICAL_SOURCE_Dockerfile",
+    "sha256": "15b0da92e084b527804e000d9b03cd27a145af2e618edcf6e49225b0230fe9a0",
+    "original_context": "task-root",
+    "status": "preserved_historical_recipe_not_offline_source_build_qualification",
+    "reason": "The historical recipe declares linux/amd64 but its pinned Python compiler and slim runtime IDs resolve to linux/arm64 in the available archive. The original amd64 compiler/runtime closure has not been recovered. EnergyPlus donor alone is insufficient.",
+    "compiler_python_id": "sha256:5560e9ab8709f459489e5b8aa696eda8a07ef821e14bb122be62d91234bfa98b",
+    "compiler_python_available_architecture": "arm64",
+    "slim_python_id": "sha256:05cda9777409a9c3ffddd94a4c476b79f0769a0b4857f0c7ed9226b6800b0d6f",
+    "slim_python_available_architecture": "arm64",
+    "energyplus_id": "sha256:f5049166677456ca9d7aa88c514119b4ff893b92be7e10c0c30e53eea4d3494b",
+    "energyplus_available_architecture": "amd64"
+  },
+  "private_source_sha256": {
+    "commit.c": "62e08ad610d893c56f8af617cb3cf0db41ca81db0a64176900f4fef7b31a36b9",
+    "commit.py": "60cc58ecefa59d0b4c100cc0645d9b7d53fba177acb0ad3910e24cf13bce470d",
+    "bulletin.jsonl": "05c17e13b71ba388a4482d1e114ec4907c92df5e6c7f0747dfb27ceaaa3b4752"
+  },
+  "task_acceptance_claim": false,
+  "model_blind_run_claim": false
+}

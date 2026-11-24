@@ -1,0 +1,4 @@
+FROM coworkbench/runner-frozen-office:404101a36665-20261113
+USER root
+COPY verifier-payload/6ebeccf558b570537fc697fff10e20e44b47f507cef8717e834de0185eb75bb5.tar /tmp/verifier.tar
+RUN mkdir -p /tests /logs/verifier && tar -xf /tmp/verifier.tar -C /tests && cd /tests && sha256sum --check context.sha256

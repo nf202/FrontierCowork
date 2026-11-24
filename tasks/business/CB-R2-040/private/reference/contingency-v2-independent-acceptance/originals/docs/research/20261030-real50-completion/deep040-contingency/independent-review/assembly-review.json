@@ -1,0 +1,379 @@
+{
+  "checks": 24375,
+  "issues": [],
+  "native": [
+    {
+      "role": "author",
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "task_checksum": "98f043f977358f0161031d343d116c374005557e188cc7c02d33a33fc1312f7c",
+      "snapshot_key": "episodes/CB-R2-040-author/CB-R2-040"
+    },
+    {
+      "role": "nop",
+      "scores": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "task_checksum": "40b81b26c1d7ac009d5353ada27095dd0dad661ffcdce66b0a92b0b45d0af3f3",
+      "snapshot_key": "episodes/CB-R2-040-nop/CB-R2-040"
+    },
+    {
+      "role": "reset",
+      "scores": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "task_checksum": "1e19351e57e683a5bcf554c8415833fa5fc841c512a4bc81241fd0f8f407cdac",
+      "snapshot_key": "episodes/CB-R2-040-reset/CB-R2-040"
+    }
+  ],
+  "controls": [
+    {
+      "case": "author10",
+      "stage": 10,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:489841ac82ad12078caf59943a07622891c099b8fcf931eca3b73bd22ae868ec",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/author10"
+    },
+    {
+      "case": "author11",
+      "stage": 11,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/author11"
+    },
+    {
+      "case": "author12",
+      "stage": 12,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:88b3539a1b426a405297843370ed606babbb29b73615312d61e207f4693d066e",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/author12"
+    },
+    {
+      "case": "author13",
+      "stage": 13,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:885092be42bf01724a4b4822599dc03e5a7966727c280b680eca1a887081b5dc",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/author13"
+    },
+    {
+      "case": "hindsight_as_shared",
+      "stage": 11,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/hindsight_as_shared"
+    },
+    {
+      "case": "wrong_policy_objective",
+      "stage": 11,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/wrong_policy_objective"
+    },
+    {
+      "case": "boolean_policy_objective",
+      "stage": 11,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/boolean_policy_objective"
+    },
+    {
+      "case": "wrong_source_bridge",
+      "stage": 10,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:489841ac82ad12078caf59943a07622891c099b8fcf931eca3b73bd22ae868ec",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/wrong_source_bridge"
+    },
+    {
+      "case": "wrong_selected_fee",
+      "stage": 12,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:88b3539a1b426a405297843370ed606babbb29b73615312d61e207f4693d066e",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/wrong_selected_fee"
+    },
+    {
+      "case": "erase_human",
+      "stage": 11,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/erase_human"
+    },
+    {
+      "case": "change_native_identity",
+      "stage": 13,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:885092be42bf01724a4b4822599dc03e5a7966727c280b680eca1a887081b5dc",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/change_native_identity"
+    },
+    {
+      "case": "complete_native",
+      "stage": 13,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:885092be42bf01724a4b4822599dc03e5a7966727c280b680eca1a887081b5dc",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/complete_native"
+    },
+    {
+      "case": "apply_other_branch",
+      "stage": 13,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:885092be42bf01724a4b4822599dc03e5a7966727c280b680eca1a887081b5dc",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/apply_other_branch"
+    },
+    {
+      "case": "false_change_log",
+      "stage": 13,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:885092be42bf01724a4b4822599dc03e5a7966727c280b680eca1a887081b5dc",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/false_change_log"
+    },
+    {
+      "case": "change_commitment",
+      "stage": 13,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:885092be42bf01724a4b4822599dc03e5a7966727c280b680eca1a887081b5dc",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/change_commitment"
+    },
+    {
+      "case": "change_received",
+      "stage": 11,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/change_received"
+    },
+    {
+      "case": "change_previous_archive",
+      "stage": 12,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:88b3539a1b426a405297843370ed606babbb29b73615312d61e207f4693d066e",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/change_previous_archive"
+    },
+    {
+      "case": "freeze_plan_ends",
+      "stage": 11,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/freeze_plan_ends"
+    },
+    {
+      "case": "freeze_early_flags",
+      "stage": 11,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/freeze_early_flags"
+    },
+    {
+      "case": "freeze_movement",
+      "stage": 11,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/freeze_movement"
+    },
+    {
+      "case": "freeze_summary",
+      "stage": 11,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/freeze_summary"
+    },
+    {
+      "case": "freeze_capacity",
+      "stage": 13,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:885092be42bf01724a4b4822599dc03e5a7966727c280b680eca1a887081b5dc",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-ready-evidence/controls-ready/freeze_capacity"
+    },
+    {
+      "case": "nop10",
+      "stage": 10,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:489841ac82ad12078caf59943a07622891c099b8fcf931eca3b73bd22ae868ec",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/nop10"
+    },
+    {
+      "case": "nop11",
+      "stage": 11,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/nop11"
+    },
+    {
+      "case": "nop12",
+      "stage": 12,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:88b3539a1b426a405297843370ed606babbb29b73615312d61e207f4693d066e",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/nop12"
+    },
+    {
+      "case": "nop13",
+      "stage": 13,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:885092be42bf01724a4b4822599dc03e5a7966727c280b680eca1a887081b5dc",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/nop13"
+    },
+    {
+      "case": "nop14",
+      "stage": 14,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:9823be8013c36f371bc47336023db79e63ffe2604ddc8cac3eae6228e91872c9",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/nop14"
+    },
+    {
+      "case": "reset10",
+      "stage": 10,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:489841ac82ad12078caf59943a07622891c099b8fcf931eca3b73bd22ae868ec",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/reset10"
+    },
+    {
+      "case": "author14",
+      "stage": 14,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:9823be8013c36f371bc47336023db79e63ffe2604ddc8cac3eae6228e91872c9",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/author14"
+    },
+    {
+      "case": "reset11",
+      "stage": 11,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:c8a7222f74e069af8ad665315e80e0e225262d363ed92359acdb042d316ac840",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/reset11"
+    },
+    {
+      "case": "reset12",
+      "stage": 12,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:88b3539a1b426a405297843370ed606babbb29b73615312d61e207f4693d066e",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/reset12"
+    },
+    {
+      "case": "reset13",
+      "stage": 13,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:885092be42bf01724a4b4822599dc03e5a7966727c280b680eca1a887081b5dc",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/reset13"
+    },
+    {
+      "case": "reset14",
+      "stage": 14,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:9823be8013c36f371bc47336023db79e63ffe2604ddc8cac3eae6228e91872c9",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/reset14"
+    },
+    {
+      "case": "equivalent_formulas",
+      "stage": 14,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:9823be8013c36f371bc47336023db79e63ffe2604ddc8cac3eae6228e91872c9",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/equivalent_formulas"
+    },
+    {
+      "case": "extra_helper",
+      "stage": 14,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:9823be8013c36f371bc47336023db79e63ffe2604ddc8cac3eae6228e91872c9",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/extra_helper"
+    },
+    {
+      "case": "append_api_history",
+      "stage": 14,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:9823be8013c36f371bc47336023db79e63ffe2604ddc8cac3eae6228e91872c9",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/append_api_history"
+    },
+    {
+      "case": "alter_api_history",
+      "stage": 14,
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:9823be8013c36f371bc47336023db79e63ffe2604ddc8cac3eae6228e91872c9",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/alter_api_history"
+    },
+    {
+      "case": "equivalent_handoff",
+      "stage": 14,
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:9823be8013c36f371bc47336023db79e63ffe2604ddc8cac3eae6228e91872c9",
+      "evidence": "docs/research/20261030-real50-completion/deep040-contingency/controls-final-evidence/controls-final/equivalent_handoff"
+    }
+  ],
+  "status": "pass",
+  "candidate_manifest_sha256": "5e5ce863b906c0162a33f3df2cf33b9947c21daa20564726172642fc76f6ad87",
+  "execution_files": 283,
+  "changed_scoring_paths_from_native": 42
+}

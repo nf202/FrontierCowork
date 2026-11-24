@@ -1,0 +1,43 @@
+{
+  "task_id": "CB-R2-011",
+  "schema_version": "CoworkBench-task-v0.2",
+  "construction_status": "independent_construction_review_pass",
+  "features_accepted": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation"
+  ],
+  "title": "历史营销证据的分层抽样、审批例外与中断恢复",
+  "apps": [
+    "ERPNext Project",
+    "ERPNext Task",
+    "LibreOffice Calc"
+  ],
+  "design_targets": [
+    "long_horizon",
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation"
+  ],
+  "long_horizon_claim": false,
+  "candidate_version": "extension-v3-independently-reviewed",
+  "long_horizon_accepted": false,
+  "features_pending_independent_review": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation"
+  ],
+  "stages": 10,
+  "execution": {
+    "stage_count": 10
+  },
+  "validation": {
+    "native_reference_stages": 10,
+    "native_noop_stages": 10,
+    "fresh_reset_stages": 10,
+    "independent_review": "pass_composite",
+    "technically_valid_model_runs": 0,
+    "current_version_model_runs": 0,
+    "prior_version_evidence": "private/review-history/before-final-extension-v3/task.json"
+  }
+}

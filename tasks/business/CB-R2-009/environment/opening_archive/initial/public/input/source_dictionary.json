@@ -1,0 +1,59 @@
+{
+  "source_family": "bank",
+  "original_source": {
+    "id": "bank",
+    "rows": 45211,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/bank.csv",
+    "sha256": "adefe4b8cb0fdc7ec0e3e5f6594035d60d6b2065ac37f7d4aa34a50162c27daf",
+    "fields": [
+      "source_row",
+      "contact",
+      "month",
+      "duration",
+      "campaign",
+      "pdays",
+      "previous",
+      "poutcome",
+      "y",
+      "last_contact_day_of_month"
+    ],
+    "scope": "Real contact observations, not unique customer master. Demographics and balances removed. UCI CSV day_of_week renamed last_contact_day_of_month based on the original day variable description; raw value preserved, no weekday or calendar year inferred. duration/y are outcomes, not pre-contact predictors.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/uci-bank-data.response",
+        "url": "https://archive.ics.uci.edu/static/public/222/data.csv",
+        "sha256": "94a5cb4b7d461dab12f7f6123723054911fbdd28d84a2c4ec92378af019be686"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "selected_source_scope": "pdays=-1与previous=0等真实组合",
+  "real_fields": [
+    "source_row",
+    "contact",
+    "month",
+    "duration",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "y",
+    "last_contact_day_of_month"
+  ],
+  "rows": 45211,
+  "derived": [
+    "source projection grouping/aggregation and stable group locators"
+  ],
+  "constructed": [
+    "commission",
+    "inherited errors",
+    "policies",
+    "native ERP review issues if present",
+    "review notes and delivery timing"
+  ],
+  "limits": "Rows are contact observations, not unique customers. month has no usable year; pdays=-1 is a no-previous-contact sentinel, not minus one day. y and duration are observed outcomes, not predictors or causal effects. NaN remains literal unknown.",
+  "licence": "CC BY 4.0",
+  "no_real_internal_commission": true
+}

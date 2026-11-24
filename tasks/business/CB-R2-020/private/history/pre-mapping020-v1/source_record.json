@@ -1,0 +1,33 @@
+{
+  "raw_data_real": true,
+  "observed_user_request": false,
+  "sources": [
+    {
+      "path": "docs/materials/20261008-office-workflow-sources/derived/rushmoor-v1/spend_rows.csv",
+      "url": "https://ckan.publishing.service.gov.uk/api/3/action/package_show?id=rushmoor-250-spend",
+      "sha256": "ec708a21fcf346353e710ca8da81c9832fa40ef3461631e3dbb8be45867d3254"
+    }
+  ],
+  "source_group": "Rushmoor-over250-May-Jul2026",
+  "cleaned_sha256": "ec708a21fcf346353e710ca8da81c9832fa40ef3461631e3dbb8be45867d3254",
+  "subset_rows": 73,
+  "constructed": [
+    "commission",
+    "sandbox company/accounts",
+    "analytical grouping and date",
+    "initial workbook errors",
+    "native unfinished draft",
+    "review notes",
+    "internal policy",
+    "stage timing",
+    "scope request with business date",
+    "delegation governance",
+    "effective decision and withdrawal records",
+    "partial relation confirmation records"
+  ],
+  "derived": [
+    "selected source subset",
+    "stable alias retained from existing derivative",
+    "arithmetic controls"
+  ]
+}

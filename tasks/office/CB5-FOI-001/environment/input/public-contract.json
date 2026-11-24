@@ -1,0 +1,266 @@
+{
+  "schema_version": "cowork-public-contract-v1",
+  "task_id": "CB5-FOI-001",
+  "language": "en",
+  "rules": [
+    {
+      "id": "scope",
+      "text": "Prepare a corrected committee briefing using the genuine Cabinet Office FOI annual2024 release. The committee request, starter and erroneous draft are authored; this is not an actual government briefing or an official revision to the publication. Original CSV,22-sheet ODS, bulletin HTML and two official chart images are supplied intact. Use revised annual CSV rows2023/2024, not quarterly sums. Do not follow external links or access the network. The tables and accessible text are authoritative; visual image recognition is not required."
+    },
+    {
+      "id": "source_import",
+      "text": "Populate Data with all82 provided Year/Government body keys and the22 fields mapped to original CSV column names in case.json. Group each body as Departments or Other using ODS Tables7 and18. The two abolished departments retained in the historical2023 table remain Departments; retain their2024 zero records. Remove source note suffixes when matching names, not words in organization names. Copy annual values, not published rounded percentages. A hyphen in unreported CSV outcome fields is missing/not reported, not zero. Data columns may reorder by their unique named headers; rows may reorder by the two-field key. Do not drop inactive departments from the2023 complaint cohort."
+    },
+    {
+      "id": "outcome_bases",
+      "text": "For the selected scope, sum2024 annual counts. Resolvable is the official resolvable count, excluding on-hold/lapsed, advice/assistance and information not held. Granted in full, Partially withheld, Fully withheld and Response pending sum to that base. Procedural refusals=vexatious+repeated+cost limit. Adjusted base=resolvable-procedural refusals. Only Fully withheld loses those refusals from its numerator; other outcome counts stay unchanged. Outcomes has the five supplied semantic columns, four unique keyed categories. Shares=count/corresponding base, stored as numeric fractions0..1. Do not sum source chart parent nodes with their child categories."
+    },
+    {
+      "id": "review_cohorts",
+      "text": "Reviews compares2024 internal reviews against complaints about requests received in2023 reported with updated outcomes in this publication. Use IR known outcomes2024 and ICO known outcomes2023 as denominators, not all received reviews/complaints. Outcomes are Upheld in full, Upheld in part and Overturned. The two annual cohorts must not be relabeled as the same receipt year. Keep the supplied five semantic columns with four numeric outputs per category. ICO complaints2024 are reported, but their outcome counts are not reported; do not infer zero known outcomes."
+    },
+    {
+      "id": "summary",
+      "text": "Summary is a native Metric|Count table with the13 unique metric meanings listed in case.json. Counts are sums over the active scope. The final ICO known outcomes2024 value is Not reported (equivalent: unreported/not available/N/A/hyphen), not0 or an inferred completion rate. Other metrics are exact integers. The received-to-resolvable bridge subtracts on-hold/lapsed, advice/assistance and information not held; do not count these as outcome categories."
+    },
+    {
+      "id": "workbook",
+      "text": "Deliver analysis.xlsx, using the supplied named Controls, Summary, Outcomes, Reviews and Data sheets. Controls!B2 is the only scope selector, using explicit case-sensitive codes All,Departments,Other; baseline All. Required public column headers are case/whitespace-insensitive semantic identities as listed in case.json, and may be separated or reordered among helper columns. Category and metric text likewise ignores case and repeated whitespace; no private abbreviations are required. Helpers and other files are allowed. Source count inputs are exact integers; do not use booleans as counts. Workbook fractions tolerance1e-6; no formula-count quota. Native behavior, not a mandatory implementation formula, is evaluated."
+    },
+    {
+      "id": "continuation",
+      "text": "Two independent native-workbook continuations start from the submitted baseline: change Controls!B2 to Departments, then separately to Other. Data remains unchanged; Summary, Outcomes and Reviews must recalculate for each scope. These are direct native spreadsheet edits, not script execution. PPT is a baseline All snapshot and does not have to change during continuations. Preserve data dependencies so scope changes are meaningful; do not hard-code one scope."
+    },
+    {
+      "id": "slides",
+      "text": "Deliver briefing.pptx with3 slides, two native editable clustered bar or column charts, and a native Metric|Count reconciliation table containing the13 baseline Summary metrics. Colors, fonts, slide order and object arrangement are unrestricted. Both chart series in each chart must compare the same category set: one chart has Resolvable2024 and Excluding procedural refusals2024; the other IR2024 and ICO2023. Canonical visible names are in case.json; ignore case/repeated whitespace and accept All resolvable2024, Resolvable excluding procedural refusals2024, Internal reviews2024 and ICO complaints2023 as their respective aliases (spaces before years follow the supplied canonical labels). Categories are the native workbook category meanings, with case/whitespace ignored. A native legend identifies the series. No screenshots as replacements for the required native charts/table."
+    },
+    {
+      "id": "chart_data",
+      "text": "Every chart must contain complete editable category/value data and an embedded workbook, with matching cached and embedded values and categories. Rates may be encoded either as fractions0..1 or percentages0..100, consistently within a chart. Numeric rate tolerance1e-6 after conversion to fractions; cached versus embedded raw numeric values tolerance1e-8. These are snapshots of the baseline workbook, not external links. Chart legends must identify the correct base and cohort, and the native embedded data must remain usable."
+    },
+    {
+      "id": "chart_units",
+      "text": "Each native value axis explicitly starts0 and ends1 for fractions, or100 for percentage values. Fraction-axis numbers use a percentage format. A0..100 axis uses a literal percent suffix or a title explicitly saying percent, without an active percentage format that multiplies values again. Show every point value as a native data label with percentage units: fraction data uses percentage formatting;0..100 data uses a literal percent suffix. Literal overridden labels are allowed only if they show the correct percentage rounded to at least one decimal place (absolute fractional tolerance0.00051). Blank, deleted or stale labels fail. Percent units and denominator choice are business meaning, not aesthetics."
+    },
+    {
+      "id": "layout",
+      "text": "Each required native chart and reconciliation table must lie fully within the slide canvas and occupy at least30% of canvas width and30% of height. No unresolved Chart Title placeholder. There is no required color, font, title wording, pixel layout or unrelated prose keyword. Interpretive explanation, source attribution and accessible visual quality are reviewed separately; the machine score checks only the declared native objects, data, units and geometry. Do not claim an official endorsement."
+    },
+    {
+      "id": "files",
+      "text": "Required outputs are analysis.xlsx and briefing.pptx; additional files are allowed. Keep native editable formats and no macros or external workbook-link parts. The pinned Linux LibreOffice file/API track supplies recalculation/rendering; Microsoft Office GUI is not required. Original source publication notes may carry historical wording; use the explicit2024 publication and2023 ICO table cohort rather than treating an inherited monitoring-date sentence as a new rule."
+    }
+  ],
+  "fields": [
+    {
+      "id": "output_files",
+      "locator": "Required native output paths",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "output files",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "files"
+      ]
+    },
+    {
+      "id": "workbook_structure",
+      "locator": "Named sheets and Controls!B2",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "workbook structure",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "workbook"
+      ]
+    },
+    {
+      "id": "source_import",
+      "locator": "Data keyed annual CSV records",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "source import",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "scope",
+        "source_import",
+        "workbook"
+      ]
+    },
+    {
+      "id": "summary",
+      "locator": "Summary native Metric|Count",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "summary",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "summary",
+        "workbook"
+      ]
+    },
+    {
+      "id": "outcome_bases",
+      "locator": "Outcomes count/share fields",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "outcome bases",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "outcome_bases",
+        "workbook"
+      ]
+    },
+    {
+      "id": "review_cohorts",
+      "locator": "Reviews count/share fields",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "review cohorts",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "review_cohorts",
+        "workbook"
+      ]
+    },
+    {
+      "id": "native_continuation",
+      "locator": "All two scope changes",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "native continuation",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "continuation"
+      ]
+    },
+    {
+      "id": "slide_structure",
+      "locator": "Native objects and slide canvas",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "slide structure",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "slides",
+        "layout"
+      ]
+    },
+    {
+      "id": "chart_data",
+      "locator": "Chart series/category caches and embedded data",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "chart data",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "slides",
+        "chart_data"
+      ]
+    },
+    {
+      "id": "chart_units",
+      "locator": "Percent axes and value encoding",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "chart units",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "chart_units"
+      ]
+    },
+    {
+      "id": "chart_labels",
+      "locator": "Each native point percentage label and legend",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "chart labels",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "chart_units",
+        "slides"
+      ]
+    },
+    {
+      "id": "briefing_reconciliation",
+      "locator": "Baseline native PPT Metric|Count table",
+      "identity": "Named native fields and keys disclosed in case.json",
+      "meaning": "briefing reconciliation",
+      "unit": "exact counts; fractions or explicitly encoded percentages",
+      "direction": "Nonnegative counts and shares",
+      "null_policy": "Unreported source/ICO2024 outcomes are not zero",
+      "representations": "Case/whitespace equivalence; native chart two percentage encodings",
+      "precision": "Counts exact; fractional rate1e-6; displayed label0.00051",
+      "rules": [
+        "summary",
+        "slides"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "baseline",
+      "inputs": "All scope, annual originals",
+      "expected_behavior": "Correct workbook plus baseline native deck"
+    },
+    {
+      "id": "departments",
+      "sheet": "Controls",
+      "cell": "B2",
+      "value": "Departments",
+      "inputs": "Controls!B2=Departments",
+      "expected_behavior": "All native workbook summaries recalculate; PPT stays baseline"
+    },
+    {
+      "id": "other_bodies",
+      "sheet": "Controls",
+      "cell": "B2",
+      "value": "Other",
+      "inputs": "Controls!B2=Other",
+      "expected_behavior": "All native workbook summaries recalculate; PPT stays baseline"
+    }
+  ],
+  "output_files": [
+    "analysis.xlsx",
+    "briefing.pptx"
+  ],
+  "runtime": {
+    "track": "native-file-api",
+    "refresh_mode": "native_workbook_only",
+    "baseline_ppt_only": true
+  }
+}

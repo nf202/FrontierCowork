@@ -1,0 +1,971 @@
+[
+  [
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M7",
+          "status": "等待",
+          "owner_role": "参与",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0001",
+          "m0005"
+        ]
+      },
+      "result_id": "g001"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M1",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": "2001-05-14"
+        },
+        "evidence": [
+          "m0002",
+          "m0006",
+          "m0008",
+          "m0010",
+          "m0018",
+          "m0020",
+          "m0040",
+          "m0041",
+          "m0043",
+          "m0047"
+        ]
+      },
+      "result_id": "g002"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0004",
+          "committed_by": "Doug Leach",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M1",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0004",
+          "m0041"
+        ]
+      },
+      "result_id": "g003"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0009",
+          "committed_by": "Charles Weldon",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Matthew Tezyk"
+          ],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0011"
+        },
+        "evidence": [
+          "m0009",
+          "m0011"
+        ]
+      },
+      "result_id": "g004"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0012",
+          "committed_by": "Doug Leach",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0013"
+        },
+        "evidence": [
+          "m0012",
+          "m0013"
+        ]
+      },
+      "result_id": "g005"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M8",
+          "status": "已完成",
+          "owner_role": "参与",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0014",
+          "m0016"
+        ]
+      },
+      "result_id": "g006"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0015",
+          "committed_by": "John Kiani",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Charles Weldon"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0015"
+        },
+        "evidence": [
+          "m0015"
+        ]
+      },
+      "result_id": "g007"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M3",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0015",
+          "m0017",
+          "m0024",
+          "m0027",
+          "m0028",
+          "m0044"
+        ]
+      },
+      "result_id": "g008"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0017",
+          "committed_by": "John Kiani",
+          "kind": "本人交办",
+          "committed_to": [
+            "Andrew Miles"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0017"
+        },
+        "evidence": [
+          "m0017"
+        ]
+      },
+      "result_id": "g009"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0017",
+          "committed_by": "Andrew Miles",
+          "kind": "本人交办",
+          "committed_to": [
+            "John Kiani"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0017"
+        },
+        "evidence": [
+          "m0017"
+        ]
+      },
+      "result_id": "g010"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M2",
+          "status": "进行中",
+          "owner_role": "仅知悉",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0029"
+        ]
+      },
+      "result_id": "g011"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M10",
+          "status": "进行中",
+          "owner_role": "参与",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0030",
+          "m0031",
+          "m0034",
+          "m0037",
+          "m0048"
+        ]
+      },
+      "result_id": "g012"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0047",
+          "committed_by": "Bill Fox",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M1",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0047"
+        ]
+      },
+      "result_id": "g013"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0040",
+          "committed_by": "Doug Leach",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M1",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0040"
+        ]
+      },
+      "result_id": "g014"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 1."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g002",
+        "changes": {
+          "next_deadline": "2001-05-23"
+        },
+        "evidence": [
+          "m0002",
+          "m0006",
+          "m0008",
+          "m0010",
+          "m0018",
+          "m0020",
+          "m0040",
+          "m0041",
+          "m0043",
+          "m0047",
+          "m0053",
+          "m0056",
+          "m0061",
+          "m0062",
+          "m0063",
+          "m0065",
+          "m0069",
+          "m0071",
+          "m0072",
+          "m0083",
+          "m0084",
+          "m0085",
+          "m0086",
+          "m0088",
+          "m0099",
+          "m0102"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0011",
+          "committed_by": "Matthew Tezyk",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Charles Weldon"
+          ],
+          "matter": "M1",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0011"
+        ]
+      },
+      "result_id": "g015"
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g013",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0102"
+        },
+        "evidence": [
+          "m0047",
+          "m0102"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0061",
+          "committed_by": "Doug Leach",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Charles Weldon"
+          ],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0063"
+        },
+        "evidence": [
+          "m0061",
+          "m0063"
+        ]
+      },
+      "result_id": "g016"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0064",
+          "committed_by": "Doug Leach",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Charles Weldon"
+          ],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0071"
+        },
+        "evidence": [
+          "m0064",
+          "m0071"
+        ]
+      },
+      "result_id": "g017"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0083",
+          "committed_by": "Matthew Tezyk",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mike Coleman"
+          ],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0086"
+        },
+        "evidence": [
+          "m0083",
+          "m0086"
+        ]
+      },
+      "result_id": "g018"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0083",
+          "committed_by": "Mike Coleman",
+          "kind": "本人交办",
+          "committed_to": [
+            "Matthew Tezyk"
+          ],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0086"
+        },
+        "evidence": [
+          "m0083",
+          "m0086"
+        ]
+      },
+      "result_id": "g019"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0087",
+          "committed_by": "Mike Coleman",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Charles Weldon",
+            "Matthew Tezyk"
+          ],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0102"
+        },
+        "evidence": [
+          "m0087",
+          "m0102"
+        ]
+      },
+      "result_id": "g020"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0090",
+          "committed_by": "Doug Leach",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Charles Weldon"
+          ],
+          "matter": "M1",
+          "due_date": "2001-05-23",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0090"
+        ]
+      },
+      "result_id": "g021"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0099",
+          "committed_by": "Mathew Gimble",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M1",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0099"
+        ]
+      },
+      "result_id": "g022"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0062",
+          "committed_by": "Doug Leach",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0063"
+        },
+        "evidence": [
+          "m0062",
+          "m0063"
+        ]
+      },
+      "result_id": "g023"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 2."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g002",
+        "changes": {
+          "next_deadline": "2001-06-05"
+        },
+        "evidence": [
+          "m0002",
+          "m0006",
+          "m0008",
+          "m0010",
+          "m0018",
+          "m0020",
+          "m0040",
+          "m0041",
+          "m0043",
+          "m0047",
+          "m0053",
+          "m0056",
+          "m0061",
+          "m0062",
+          "m0063",
+          "m0065",
+          "m0069",
+          "m0071",
+          "m0072",
+          "m0083",
+          "m0084",
+          "m0085",
+          "m0086",
+          "m0088",
+          "m0099",
+          "m0102",
+          "m0107",
+          "m0112",
+          "m0113",
+          "m0115",
+          "m0119",
+          "m0120",
+          "m0121",
+          "m0122",
+          "m0138",
+          "m0146"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g011",
+        "changes": {
+          "owner_role": "主导"
+        },
+        "evidence": [
+          "m0029",
+          "m0103",
+          "m0105",
+          "m0109",
+          "m0123"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g012",
+        "changes": {
+          "status": "等待"
+        },
+        "evidence": [
+          "m0030",
+          "m0031",
+          "m0034",
+          "m0037",
+          "m0048",
+          "m0066",
+          "m0068",
+          "m0070",
+          "m0075",
+          "m0132",
+          "m0134"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g021",
+        "changes": {
+          "status": "逾期未兑现"
+        },
+        "evidence": [
+          "m0090",
+          "m0112"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g022",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0107"
+        },
+        "evidence": [
+          "m0099",
+          "m0107"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0105",
+          "committed_by": "Mike Coleman",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M2",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0109"
+        },
+        "evidence": [
+          "m0105",
+          "m0109"
+        ]
+      },
+      "result_id": "g024"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M9",
+          "status": "已完成",
+          "owner_role": "参与",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0108",
+          "m0117",
+          "m0131"
+        ]
+      },
+      "result_id": "g025"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0114",
+          "committed_by": "David Fairley",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0138"
+        },
+        "evidence": [
+          "m0114",
+          "m0138"
+        ]
+      },
+      "result_id": "g026"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M6",
+          "status": "已完成",
+          "owner_role": "主导",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0129",
+          "m0130"
+        ]
+      },
+      "result_id": "g027"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0136",
+          "committed_by": "Charles Weldon",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Mark Breese"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0144"
+        },
+        "evidence": [
+          "m0136",
+          "m0144"
+        ]
+      },
+      "result_id": "g028"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0115",
+          "committed_by": "Doug Leach",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Charles Weldon"
+          ],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0120"
+        },
+        "evidence": [
+          "m0114",
+          "m0115",
+          "m0120"
+        ]
+      },
+      "result_id": "g029"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0129",
+          "committed_by": "Dutch Quigley",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M6",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0130"
+        },
+        "evidence": [
+          "m0129",
+          "m0130"
+        ]
+      },
+      "result_id": "g030"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 3."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M4",
+          "status": "等待",
+          "owner_role": "参与",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0155",
+          "m0169",
+          "m0180",
+          "m0183"
+        ]
+      },
+      "result_id": "g031"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M5",
+          "status": "等待",
+          "owner_role": "参与",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0182",
+          "m0191",
+          "m0192",
+          "m0195",
+          "m0196"
+        ]
+      },
+      "result_id": "g032"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0176",
+          "committed_by": "Dutch Quigley",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M6",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0178"
+        },
+        "evidence": [
+          "m0176",
+          "m0178"
+        ]
+      },
+      "result_id": "g033"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 4."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g011",
+        "changes": {
+          "status": "等待"
+        },
+        "evidence": [
+          "m0029",
+          "m0103",
+          "m0105",
+          "m0109",
+          "m0123",
+          "m0205",
+          "m0206",
+          "m0207",
+          "m0213",
+          "m0241"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g031",
+        "changes": {
+          "status": "已完成"
+        },
+        "evidence": [
+          "m0155",
+          "m0169",
+          "m0180",
+          "m0183",
+          "m0218"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M11",
+          "status": "等待",
+          "owner_role": "参与",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0248"
+        ]
+      },
+      "result_id": "g034"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 5."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ]
+]

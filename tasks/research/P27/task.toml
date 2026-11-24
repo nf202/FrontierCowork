@@ -1,0 +1,26 @@
+schema_version = "1.4"
+artifacts = ["/work/out"]
+[task]
+name = "research50/p27"
+version = "1.0.0-author-v4"
+[metadata]
+primary_scene = "research"
+reward_scope = "technical_diagnostic_only"
+author_name = "CoworkBench P27 author"
+category = "research"
+tags = ["research", "X", "Q64-retain"]
+[agent]
+timeout_sec = 5400
+[environment]
+build_timeout_sec = 900
+network_mode = "no-network"
+workdir = "/work"
+cpus = 2
+memory_mb = 4096
+[verifier]
+environment_mode = "separate"
+timeout_sec = 1200
+[verifier.environment]
+cpus = 2
+memory_mb = 4096
+network_mode = "no-network"

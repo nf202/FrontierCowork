@@ -1,0 +1,2 @@
+The incoming manager needs a cross-resource audit and complete editable handover. Reconcile source bases, historic completions, permission gates, native assignment history and the maintained directory with both saved workbooks and handoff exports. Report unresolved cases without inventing local stock or notification facts.
+Persistent public contract: /workspace/contract.md. Read received events and maintained native/output state.

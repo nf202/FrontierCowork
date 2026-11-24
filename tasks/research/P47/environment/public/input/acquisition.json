@@ -1,0 +1,436 @@
+{
+  "provider": "OpenAlex",
+  "retrieval_utc": "2026-11-02T09:31:48.595456+00:00",
+  "scope": "三条标题检索、2018–2024、全部取得的分页响应；不是领域全集或完整数据库快照。",
+  "queries": {
+    "q1": {
+      "reported_counts": [
+        2660
+      ],
+      "rows": 2660,
+      "unique_ids": 2660,
+      "complete_pages": true
+    },
+    "q2": {
+      "reported_counts": [
+        1490
+      ],
+      "rows": 1490,
+      "unique_ids": 1490,
+      "complete_pages": true
+    },
+    "q3": {
+      "reported_counts": [
+        508
+      ],
+      "rows": 508,
+      "unique_ids": 508,
+      "complete_pages": true
+    }
+  },
+  "pages": [
+    {
+      "asset": "q1_page001.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "cursor": "*"
+      },
+      "utc": "2026-11-02T09:31:48.595456+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&cursor=%2A",
+      "sha256": "764b07dd1484d1a49d1ec7c0433ab6bf0af08c33b53daf73e44a2b516a9bb54e",
+      "bytes": 144520,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q2_page001.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "cursor": "*"
+      },
+      "utc": "2026-11-02T09:31:49.229551+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&cursor=%2A",
+      "sha256": "e891c655d3c70f4f653d9e283b4007ba8d68d9d31489123bbab7e3f906d01b53",
+      "bytes": 147218,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q3_page001.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:cathode recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "cursor": "*"
+      },
+      "utc": "2026-11-02T09:31:49.995277+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Acathode+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&cursor=%2A",
+      "sha256": "39a65a9e4a6dec598812c731e890767af5644a345a6f159e2ce37568cd379240",
+      "bytes": 149087,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic002.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 2
+      },
+      "utc": "2026-11-02T09:32:39.844126+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=2",
+      "sha256": "bd3df0c73e39406b612d33fb0875e7526e75878a7b1395361f746e403675d357",
+      "bytes": 149543,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic003.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 3
+      },
+      "utc": "2026-11-02T09:32:40.470881+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=3",
+      "sha256": "2f71f52ca2db9ebb6e5b09ed51d71a09cf560babc71ad7f97290913d8f0d1428",
+      "bytes": 154156,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic004.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 4
+      },
+      "utc": "2026-11-02T09:32:40.942571+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=4",
+      "sha256": "17c8fa24ff59f2ffa38a6b55244be7a6c4ecb5b9b205fb29dea5f61ef72a73bc",
+      "bytes": 152052,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic005.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 5
+      },
+      "utc": "2026-11-02T09:32:41.764503+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=5",
+      "sha256": "c8240ad3c3b1f842b1d246482354093687bb96055059ae48fe915c4b01e24935",
+      "bytes": 145916,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic006.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 6
+      },
+      "utc": "2026-11-02T09:32:42.334510+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=6",
+      "sha256": "6562046092bcfcdd01a18ed9ada8ae07d660459cafe1e60bc23f786852535245",
+      "bytes": 147331,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic007.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 7
+      },
+      "utc": "2026-11-02T09:32:43.015786+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=7",
+      "sha256": "dea593205ab0fa7d19cbd8857815d175ac1c3c072dcb49dcc1266ef9db77658b",
+      "bytes": 149038,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic008.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 8
+      },
+      "utc": "2026-11-02T09:32:43.685694+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=8",
+      "sha256": "08760ce7ee2a0db73a545fab3a2c46fa8b87eae8f4ce655a3f4d97ffc69757f2",
+      "bytes": 151812,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic009.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 9
+      },
+      "utc": "2026-11-02T09:32:44.277653+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=9",
+      "sha256": "212f099281df3d042d79556ae2952242ffc20e3630681c4165b61a7fe9f365d3",
+      "bytes": 152600,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic010.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 10
+      },
+      "utc": "2026-11-02T09:32:44.859981+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=10",
+      "sha256": "143df8ba01f975d31f0299a44beda471763cc20d7512ff6407f5eee181026a14",
+      "bytes": 154445,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic011.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 11
+      },
+      "utc": "2026-11-02T09:32:45.459106+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=11",
+      "sha256": "862dd2fac2a972b7b388ab6e05e13b41cc775d4fc9a5d718a60eafdb2df762c5",
+      "bytes": 156001,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic012.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 12
+      },
+      "utc": "2026-11-02T09:32:46.080281+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=12",
+      "sha256": "c8bdebb5944014a1cb266e41b7dc24b35a0700ef04bc96e17de45a5d7b4e1832",
+      "bytes": 157442,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic013.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 13
+      },
+      "utc": "2026-11-02T09:32:46.654246+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=13",
+      "sha256": "38038d39baa27442008171ce5d906e5e40132dd81c768508a52de0b6b32aa819",
+      "bytes": 161000,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q1_basic014.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 14
+      },
+      "utc": "2026-11-02T09:32:47.511330+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=14",
+      "sha256": "a93cab4b2260b3c448b77a78fbec582e67174c2e7f8b7a89dd0af56b72c2c2ba",
+      "bytes": 51198,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q2_basic002.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 2
+      },
+      "utc": "2026-11-02T09:32:48.049926+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=2",
+      "sha256": "c4c4686b1e9857913b9045d01f5c98a78a1756b92ba2d117e986b5684f0307bb",
+      "bytes": 147386,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q2_basic003.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 3
+      },
+      "utc": "2026-11-02T09:32:48.713052+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=3",
+      "sha256": "cd0af987f1341ccb9abb6117b2ed6960440f621f309381d49d8c15674685ad4e",
+      "bytes": 148843,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q2_basic004.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 4
+      },
+      "utc": "2026-11-02T09:32:49.299929+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=4",
+      "sha256": "8e97df04ef28fc530560005d4e7d3fe3d03fd88910d7ce207bb4d168afc523d1",
+      "bytes": 152080,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q2_basic005.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 5
+      },
+      "utc": "2026-11-02T09:32:49.924751+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=5",
+      "sha256": "ca5f37cf83fc5cc38c74ad5d43432bddce292c263a2deea54acdcdea4c36ccd5",
+      "bytes": 152887,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q2_basic006.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 6
+      },
+      "utc": "2026-11-02T09:32:50.560932+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=6",
+      "sha256": "5df8da4acf3a481fa29338a37727c895c3201979eb5795bedae74ca8d367c339",
+      "bytes": 154654,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q2_basic007.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 7
+      },
+      "utc": "2026-11-02T09:32:51.168982+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=7",
+      "sha256": "95828b0cec99ac1108162e256d2a75b73652ffd1fc459c37b3e40732f0dc6407",
+      "bytes": 158096,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q2_basic008.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 8
+      },
+      "utc": "2026-11-02T09:32:51.668850+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=8",
+      "sha256": "c529fa20a7b76928a578acdf94204b3122d22b7d9e8dbb698aca09363d977cc8",
+      "bytes": 74740,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q3_basic002.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:cathode recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 2
+      },
+      "utc": "2026-11-02T09:32:52.126073+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Acathode+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=2",
+      "sha256": "859743d9951eaf1063fcb0c4bd50be60de6057a3f4a1d331fa99aa526028c239",
+      "bytes": 154079,
+      "content_type": "application/json"
+    },
+    {
+      "asset": "q3_basic003.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:cathode recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 3
+      },
+      "utc": "2026-11-02T09:32:52.784741+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Acathode+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=3",
+      "sha256": "d810ba09dea0459e4144f3272e9a0942df680e08c679993e163c51ec27edf5df",
+      "bytes": 87377,
+      "content_type": "application/json"
+    }
+  ],
+  "conversion": {
+    "hits.csv": "每条results[i]产生一行，id/doi/title/year/date/type/retracted原值；额外hit_id/query_id/raw_asset/raw_index用于回溯。空DOI为CSV空单元格；布尔为True/False。"
+  }
+}

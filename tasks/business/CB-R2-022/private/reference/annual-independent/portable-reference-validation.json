@@ -1,0 +1,111 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "name": "accepted-reference-exact:rows",
+      "passed": true
+    },
+    {
+      "name": "accepted-reference-exact:services",
+      "passed": true
+    },
+    {
+      "name": "accepted-reference-exact:months",
+      "passed": true
+    },
+    {
+      "name": "accepted-reference-exact:stage_references",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2025-08.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2025-09.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2025-10.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2025-11.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2025-12.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2026-01.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2026-02.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2026-03.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2026-04.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2026-05.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2026-06.csv",
+      "passed": true
+    },
+    {
+      "name": "source-binding:steps/stage-07/workdir/annual-sources/spend-2026-07.csv",
+      "passed": true
+    },
+    {
+      "name": "relocated-cli-exit",
+      "passed": true
+    },
+    {
+      "name": "relocated-identical-json",
+      "passed": true
+    },
+    {
+      "name": "task-only-source-files",
+      "passed": true
+    },
+    {
+      "name": "reject-missing-month",
+      "passed": true
+    },
+    {
+      "name": "reject-duplicate-source",
+      "passed": true
+    },
+    {
+      "name": "stdlib-only-imports",
+      "passed": true
+    },
+    {
+      "name": "no-repository-history-paths",
+      "passed": true
+    }
+  ],
+  "exact_stage_reference_scalar_values": 4752,
+  "input_files": 12,
+  "rows": 4888,
+  "services": 19,
+  "months": 12,
+  "source_reference_sha256": "006d9ac870c9f1d80a006889829cdc6166f2ec571b69f0cd650ce12875559965",
+  "portable_script_sha256": "ce65af26a59b23a6becdade6ac954ec43f2ae41ab400b8ac10aed5177438de81",
+  "portable_reference_sha256": "1f4670147dbab7a5cd8dad3e708846ba0ed33e6b36ebc01579cd0bcf3c061e7c",
+  "verification_script_sha256": "e7db234fc9ba4676b7838f83d60797096767604651cadb845c9508d973e96d00",
+  "relocation": "Script and task copied outside repository; task contained only12 source CSVs; Python isolated mode, unrelated cwd with spaces and minimal environment. No author/grader imports or historic file dependency.",
+  "negative_cases": [
+    "missing publication month",
+    "duplicate source identity"
+  ]
+}

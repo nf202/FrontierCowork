@@ -1,0 +1,187 @@
+{
+  "created_utc": "2026-11-02T09:55:19.979633+00:00",
+  "assets": [
+    {
+      "path": "sources/batch03/P26/v1/raw/bls_copyright.html",
+      "sha256": "d4a48029c079b280819b7f53e70b522af20ad2058a61b7892bc4aa30a0c4de94",
+      "bytes": 1325,
+      "receipt": {
+        "path": "sources/batch03/P26/v1/bls_copyright.receipt.json",
+        "sha256": "73e874c933e6b3b6b137be1c373419eb9589880ea19593fb6c0b08f41c7bb15c",
+        "bytes": 490
+      },
+      "http_status": 403,
+      "role": "failed_http_response",
+      "use": "failure audit only; excluded from facts and licensing",
+      "note": "current acquisition",
+      "visibility": "author_only",
+      "rights": {
+        "evidence_usable": false
+      }
+    },
+    {
+      "path": "sources/batch03/P26/v1/raw/ces_methods.html",
+      "sha256": "85e2290e30026b4c47f2e885b83e78255dca932ecd2b172c62397a03b5a777e9",
+      "bytes": 1325,
+      "receipt": {
+        "path": "sources/batch03/P26/v1/ces_methods.receipt.json",
+        "sha256": "f31e32d1cf897414ca17031dc028c288980203b0f2ad7c92e986f1bc59db78e2",
+        "bytes": 492
+      },
+      "http_status": 403,
+      "role": "failed_http_response",
+      "use": "failure audit only; excluded from facts and licensing",
+      "note": "current acquisition",
+      "visibility": "author_only",
+      "rights": {
+        "evidence_usable": false
+      }
+    },
+    {
+      "path": "sources/batch03/P26/v1/raw/dol_copyright.html",
+      "sha256": "a00efea54015817188706e69c88bd17fd4536400d9aee3cbc2786732b343ca57",
+      "bytes": 67900,
+      "receipt": {
+        "path": "sources/batch03/P26/v1/dol_copyright.receipt.json",
+        "sha256": "9247870690b1dc7453b5c83d1f24b2e0054866f47cd4ddd3bc5dce92f54f0357",
+        "bytes": 524
+      },
+      "http_status": 200,
+      "role": "official_policy_original",
+      "use": "scoped rights evidence",
+      "note": "current acquisition",
+      "visibility": "author_only",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "path": "sources/batch03/P26/v1/raw/release_20250110.html",
+      "sha256": "5216b5f49a2515a0ec3ba676d51520b5d4839f0c949bb73ce69d6bb37b752d23",
+      "bytes": 1325,
+      "receipt": {
+        "path": "sources/batch03/P26/v1/release_20250110.receipt.json",
+        "sha256": "85ce9b506d96ed7575afb75272579e7fbc6262e3d87a819f7090514897963f5d",
+        "bytes": 544
+      },
+      "http_status": 403,
+      "role": "failed_http_response",
+      "use": "failure audit only; excluded from facts and licensing",
+      "note": "current acquisition",
+      "visibility": "author_only",
+      "rights": {
+        "evidence_usable": false
+      }
+    },
+    {
+      "path": "sources/batch03/P26/v1/raw/reused_release_20250110.html",
+      "sha256": "696ad6dd62fb4666a2333386ca09e81e5096ddf612d32c4d2ffd716ce796084c",
+      "bytes": 1129278,
+      "receipt": {
+        "path": "sources/batch03/P26/v1/reused_release.receipt.json",
+        "sha256": "26a2be9a70246383053c4bd6be29c1ee5bc176fcbe6c40584f76c24f3274db1c",
+        "bytes": 289
+      },
+      "http_status": 200,
+      "role": "official_original_reused",
+      "use": "B-1 paired levels, hierarchy, technical note",
+      "note": "2026-10-31 successful acquisition reused byte-identically, not a new successful HTTP fetch",
+      "visibility": "author_only",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "path": "tasks/P26/environment/public/input/bls_B1_20250110.html",
+      "sha256": "7cfb525a94e4cde2a3bed782358cc55260a98facbad44503631f16d19857a37e",
+      "bytes": 227750,
+      "role": "derived_official_research_copy",
+      "visibility": "agent_initial",
+      "use": "frozen statistical table with full header/footnote relationships",
+      "source_mapping": "sources/batch03/P26/v1/source_manifest.json",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "path": "tasks/P26/environment/public/input/bls_release_notes.txt",
+      "sha256": "795b78ae16bbf68165682cf418cc9587eaee86ddf4ddc6d260dd1da138710863",
+      "bytes": 26289,
+      "role": "derived_official_research_copy",
+      "visibility": "agent_initial",
+      "use": "methods and statistical scope",
+      "source_mapping": "sources/batch03/P26/v1/source_manifest.json",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "path": "tasks/P26/environment/public/input/business_rubric.md",
+      "sha256": "1601aaf62c91706123a9212901b55801502b9f4354b4fd1e6cde365d96fe8870",
+      "bytes": 2562,
+      "role": "constructed_task_rules",
+      "visibility": "agent_initial",
+      "use": "business commission and public evaluation contract",
+      "source_mapping": "locally authored; not official BLS requirement",
+      "rights": {
+        "internal_eval": "allowed",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "path": "tasks/P26/environment/public/input/common_rules.md",
+      "sha256": "570e1d003dd7a08e4f467f7ecaa68a237260b57f1428d020237475e40a973ae6",
+      "bytes": 2291,
+      "role": "constructed_task_rules",
+      "visibility": "agent_initial",
+      "use": "business commission and public evaluation contract",
+      "source_mapping": "locally authored; not official BLS requirement",
+      "rights": {
+        "internal_eval": "allowed",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    },
+    {
+      "path": "tasks/P26/steps/revision/workdir/payload/revision.md",
+      "sha256": "95fa13e8b7aa85ab738bef8b272ef22b4ec8858fc6e834cb9b30373469448281",
+      "bytes": 1555,
+      "role": "constructed_business_event",
+      "visibility": "controller_only_until_revision",
+      "use": "switch primary purpose to NSA and correct approved customer proxy scope; not a BLS revision",
+      "rights": {
+        "internal_eval": "allowed",
+        "training": "pending",
+        "redistribution": "restricted"
+      }
+    }
+  ],
+  "permissions_scope": "DOL public-domain text permits uses of federal-created works, with third-party and seal exclusions. BLS attribution verified in Technical Note; only government statistical text/table/footnotes delivered. Internal research restriction is not training/package publication clearance.",
+  "government_work_basis": {
+    "official_author": "U.S. Bureau of Labor Statistics",
+    "location": "release Technical Note: BLS collects establishment payroll data; B-table statistical release",
+    "policy": {
+      "path": "sources/batch03/P26/v1/raw/dol_copyright.html",
+      "sha256": "a00efea54015817188706e69c88bd17fd4536400d9aee3cbc2786732b343ca57",
+      "bytes": 67900
+    }
+  },
+  "policy_fetch_failures_not_used": true
+}

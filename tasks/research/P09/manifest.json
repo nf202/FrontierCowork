@@ -1,0 +1,906 @@
+{
+  "schema": "reference_dependency_repair.task_manifest.v1",
+  "slot": "P09",
+  "status": "candidate_pending_fresh_content_native_and_runtime_review",
+  "self_excluded": "manifest.json",
+  "hash_is_not_business_acceptance": true,
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "67745bee12f3e1c9c9ecc27b266f2a52c4511a97974e6d51c3c3a0d0290c1640"
+    },
+    {
+      "path": "environment/Dockerfile",
+      "sha256": "bdf1ffae33c0900401e9a4d44cf0c4ef73efc9c1927790046679a1704958c32c"
+    },
+    {
+      "path": "environment/public/input/commission.md",
+      "sha256": "ee86465cf5d2d564929fe8b56dea6bcbe0eb5bbcb671cb4d7df4043c76661fae"
+    },
+    {
+      "path": "environment/public/input/method.md",
+      "sha256": "2a43e5417fde4e6f3a368518888684e04ec4b61671d1463401ab91be025fe526"
+    },
+    {
+      "path": "environment/public/input/output_contract.json",
+      "sha256": "1b06f9f21dc2eb4b38061a48734edc4143e2b76f782afbfa7cc5ad84d457a803"
+    },
+    {
+      "path": "environment/public/input/review_rubric.json",
+      "sha256": "f5c0ed9f128959144312ebc997c25450de8c955fbf004ea383cd03110b747789"
+    },
+    {
+      "path": "environment/public/input/source_index.json",
+      "sha256": "dc79480bfb9fecd2668bc8a777ca55d7f317bde93c9e10124732593dd78ef50e"
+    },
+    {
+      "path": "environment/public/input/task_public.json",
+      "sha256": "bfb450aa08b27db7f74d6f1d49e3247ce97ed9700b820104f8c9064f9941b270"
+    },
+    {
+      "path": "environment/public/input/waste.ods",
+      "sha256": "fad30f37a76d436d6cab6ebed14e226eea2ae6c4cc16f7712f55699684f831e3"
+    },
+    {
+      "path": "environment/public/input/waste.txt",
+      "sha256": "612700b96b4e6db3d11e80c62366e1736d60d271090973b4b713f242516ba2c6"
+    },
+    {
+      "path": "environment/public/input/waste_report.txt",
+      "sha256": "3c76cc9973752f8a29a6214e0818e441dad474986cde41edfe1f6671383b5fed"
+    },
+    {
+      "path": "events/deliver.py",
+      "sha256": "d8fa1c9f1b3e3ea4e1d0f88213e96cfa08404cd6d0c0bcba1e53c0c1fbb44880"
+    },
+    {
+      "path": "events/events.json",
+      "sha256": "7cfbcc5d345118c0498d89048b07446afbf52c75d31e9718ae82373151dcf37e"
+    },
+    {
+      "path": "execution_contract.json",
+      "sha256": "f1280576dc65288512488edf52c88908faec9eb03dd40212b975cbe3f65351b3"
+    },
+    {
+      "path": "instruction.md",
+      "sha256": "0d27aeab445277ba35f18428124a9a03f3c1d6907a579fd6180be36694332890"
+    },
+    {
+      "path": "protocol/event.json",
+      "sha256": "7cfbcc5d345118c0498d89048b07446afbf52c75d31e9718ae82373151dcf37e"
+    },
+    {
+      "path": "protocol/r2_standard_harbor_adapter.json",
+      "sha256": "77d22849f412f9fb026d76759836dc96c516780435f2e124e007f12a19f24c12"
+    },
+    {
+      "path": "provenance/business_v2_addendum.json",
+      "sha256": "f554d4380868f05fcff960220c288b1a322f07ad8fb357945b367db624552156"
+    },
+    {
+      "path": "provenance/evidence/comparability.json",
+      "sha256": "841a57ac4b0b01fe437da45ae7f5c73a107da7a4e29f74aba5f84b9bd3fef98a"
+    },
+    {
+      "path": "provenance/evidence/read_registry.json",
+      "sha256": "d9a1f3000b28109e4777f86bc1e04924d078a3bc97d59d3a473254f1a73dbc16"
+    },
+    {
+      "path": "provenance/historical_sol/analysis.py",
+      "sha256": "cd367f5708aa5669cd875465c818e075b42fdc7dd65ffe4724e9b23f4eb722cc"
+    },
+    {
+      "path": "provenance/historical_sol/category_results.csv",
+      "sha256": "641e3d7ff870df168a654ab6ca8a4c14a3e0a1f0fd48c63b22c88272a54c39e7"
+    },
+    {
+      "path": "provenance/historical_sol/evidence.csv",
+      "sha256": "da453b58e3a2b0a14f4f3e5ab750f8e8885be99199fdcb6730b7bb4f67141c6b"
+    },
+    {
+      "path": "provenance/historical_sol/figure.svg",
+      "sha256": "28135c92798ec325caf8842ff3e7860b4a646f9f37ffee2af7a19e8ff33e2068"
+    },
+    {
+      "path": "provenance/historical_sol/industry_decomposition.csv",
+      "sha256": "6e79dfc29d6a9bbb1fcdc6bc2de782586c38f90d5843272a590515c035d6434a"
+    },
+    {
+      "path": "provenance/historical_sol/reconciliation.csv",
+      "sha256": "bb82ff436fc06e6bac853147ba1ae60e8d4dc3bf3ae2709f8801d00e6d97703b"
+    },
+    {
+      "path": "provenance/historical_sol/report.md",
+      "sha256": "0d9b292b4d5059cbc64c4f2aa6c3ee378c80615b2363e0b8620dfe48a72be9a6"
+    },
+    {
+      "path": "provenance/historical_sol/run_manifest.json",
+      "sha256": "25d2984d5efd22f84c7a1f9bada7929beea5fb29fe357018c15d84a169d2a881"
+    },
+    {
+      "path": "provenance/historical_sol/scope_audit.csv",
+      "sha256": "b5e276f09c1e2beb917d6f4968b92da9f75bdbdf228caed3394a5861ca31d949"
+    },
+    {
+      "path": "provenance/historical_sol/source_column_audit.csv",
+      "sha256": "39704d3ce28f7a1d8099395814df0a1f6b78f51791515cab92848c030b87caa5"
+    },
+    {
+      "path": "provenance/inherited_p09_source_record.json",
+      "sha256": "4c49a8f519224b966e8bc76432b999d99d56465bf8d8aa28eedad235dad8b008"
+    },
+    {
+      "path": "provenance/initial_input_manifest.json",
+      "sha256": "ad927821aa905522156ae8b9b906edc40109bb8192d2a97fdd154d41213008df"
+    },
+    {
+      "path": "provenance/legacy_source_record.json",
+      "sha256": "bdeddb2a7132daa5175f9a940c7a5eb4b17d515385512a764361b0defd91ba3d"
+    },
+    {
+      "path": "provenance/reference_dependency_repair_v1.json",
+      "sha256": "5804c30990c1ceac70930760cbf2b4cbaa55863d8ce85da73351128776ed688d"
+    },
+    {
+      "path": "provenance/rights.md",
+      "sha256": "daaaa482069ad37e29049333d9f2934dee00951e7b4dc5b7d623432ce5edf485"
+    },
+    {
+      "path": "provenance/rights_addendum.md",
+      "sha256": "d490b2c1db1c25c7fbf9bf82d5b27b467ee58839ea8fa4e275c8117e4c0fab01"
+    },
+    {
+      "path": "provenance/rights_evidence/license_ogl.html",
+      "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5"
+    },
+    {
+      "path": "provenance/snapshots/waste.html",
+      "sha256": "ccdb98bff2493834b3c123cca7acb4dad732ed1d5f7455cf35e396b8326f4ad1"
+    },
+    {
+      "path": "provenance/snapshots/waste_report.html",
+      "sha256": "c251eb9de792e73fad0cabe5a6efb93302affd0470db725484666bf170efee20"
+    },
+    {
+      "path": "provenance/source_record.json",
+      "sha256": "b20717b674442e374e78b3055e55505545d7fd821858100690b0a3827f4344b8"
+    },
+    {
+      "path": "solution/actual_revision.py",
+      "sha256": "034440e83e226a0ab3a899f67f3b8437964ccd6988c0a8f4d8fcd6849b128f7f"
+    },
+    {
+      "path": "solution/historical_core.py",
+      "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+    },
+    {
+      "path": "solution/native_io.py",
+      "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+    },
+    {
+      "path": "solution/reference.py",
+      "sha256": "953648ce9503a6be23d0f282254174dd074a9895346f27ef2e41f34e777b01f9"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/analysis.py",
+      "sha256": "7a0d27e3eb45081d56ba067ef298d2ccb20a7f46d21a40842bf744e92a93a092"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/category_results.csv",
+      "sha256": "641e3d7ff870df168a654ab6ca8a4c14a3e0a1f0fd48c63b22c88272a54c39e7"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/claims.csv",
+      "sha256": "c4706093cd9812aa5b42f147c61cf00f698b1fe54f6fa520d4f868c5963e955f"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/comparability.json",
+      "sha256": "841a57ac4b0b01fe437da45ae7f5c73a107da7a4e29f74aba5f84b9bd3fef98a"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/dependency_scope.csv",
+      "sha256": "a9dac8eedc25b4c26c39ca9f5bb40ce3ef57a842164917cda6ab883c70a5b3b9"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/evidence.csv",
+      "sha256": "da453b58e3a2b0a14f4f3e5ab750f8e8885be99199fdcb6730b7bb4f67141c6b"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/figure.svg",
+      "sha256": "28135c92798ec325caf8842ff3e7860b4a646f9f37ffee2af7a19e8ff33e2068"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/historical_core.py",
+      "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/industry_decomposition.csv",
+      "sha256": "6e79dfc29d6a9bbb1fcdc6bc2de782586c38f90d5843272a590515c035d6434a"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/native_io.py",
+      "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/reconciliation.csv",
+      "sha256": "cad4b48d81cb736612dbe6b085b2ab9761f59856b83807611cbc3f81c08a32cf"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/report.md",
+      "sha256": "dddc1c0c6d5bc845630371078775c60a56a9548f2b7ad7b8f8b09f530f5c8f59"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/report.odt",
+      "sha256": "b92ce2e8a8675deb97b41984d2dc327d20707855e03694893062f2301524e2dd"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/research.ods",
+      "sha256": "29cae4f70f5ed9a3445244cb93a81238ea34e4963d5dec4c895f99c4f677b69d"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/run_manifest.json",
+      "sha256": "1b36503cb191ee25c334ed423bae779965307dc6230271a281b920468c68f91d"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/scope_audit.csv",
+      "sha256": "505d4e01bd5d58449155033c8e747cfc06d23e02a2259ca817786b53c51459f1"
+    },
+    {
+      "path": "solution/reference_artifacts/draft/source_column_audit.csv",
+      "sha256": "39704d3ce28f7a1d8099395814df0a1f6b78f51791515cab92848c030b87caa5"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/analysis.py",
+      "sha256": "7a0d27e3eb45081d56ba067ef298d2ccb20a7f46d21a40842bf744e92a93a092"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/category_results.csv",
+      "sha256": "641e3d7ff870df168a654ab6ca8a4c14a3e0a1f0fd48c63b22c88272a54c39e7"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/claims.csv",
+      "sha256": "f1be12c3fccac1ace67a080c274a58159d248daec18b61dcf5b3628eefc83a22"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/comparability.json",
+      "sha256": "841a57ac4b0b01fe437da45ae7f5c73a107da7a4e29f74aba5f84b9bd3fef98a"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/dependency_scope.csv",
+      "sha256": "a9dac8eedc25b4c26c39ca9f5bb40ce3ef57a842164917cda6ab883c70a5b3b9"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/evidence.csv",
+      "sha256": "da453b58e3a2b0a14f4f3e5ab750f8e8885be99199fdcb6730b7bb4f67141c6b"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/figure.svg",
+      "sha256": "28135c92798ec325caf8842ff3e7860b4a646f9f37ffee2af7a19e8ff33e2068"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/historical_core.py",
+      "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/industry_decomposition.csv",
+      "sha256": "6e79dfc29d6a9bbb1fcdc6bc2de782586c38f90d5843272a590515c035d6434a"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/latest_comparison.csv",
+      "sha256": "d85cda689df62cca603e96554d7958d38fa076fa3d2eeffe204ee30c837ffe79"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/latest_figure.svg",
+      "sha256": "97eab95be84c937c92f1cd1acec00cb5c133738dd75962378937b7f314bf4820"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/latest_industry.csv",
+      "sha256": "80ac1369a6fef6e21ef46679c95fedd1185ef2d10def71cfd3999109ac4bfb32"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/native_io.py",
+      "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/reconciliation.csv",
+      "sha256": "cad4b48d81cb736612dbe6b085b2ab9761f59856b83807611cbc3f81c08a32cf"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/report.md",
+      "sha256": "c09d1f1f4f1cfbd08374871de069a80891e16868fbd8a3dda197c0c16b011ede"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/report.odt",
+      "sha256": "dff1ea5342b96ac5be948fd90f7d7671fac7c52ff2b8ccaedbe7185e3d5f167d"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/research.ods",
+      "sha256": "bc17fe590e14253803df3b0a25f44f8ea270785e8dec3cd4ee6934d84955c4fc"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/run_manifest.json",
+      "sha256": "526b1eef70479beb5b4305c0451917db5a122d2145618157dc22d17a73a4b2d2"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/scope_audit.csv",
+      "sha256": "505d4e01bd5d58449155033c8e747cfc06d23e02a2259ca817786b53c51459f1"
+    },
+    {
+      "path": "solution/reference_artifacts/revision/source_column_audit.csv",
+      "sha256": "39704d3ce28f7a1d8099395814df0a1f6b78f51791515cab92848c030b87caa5"
+    },
+    {
+      "path": "solution/solve.sh",
+      "sha256": "9231e3bbad5110a47cee6964fa5120c373de6b3be45174043f1b0768c4906793"
+    },
+    {
+      "path": "steps/draft/instruction.md",
+      "sha256": "4f5844f09cd544af31dbdb6131caa7d0e7823cffb321e293bef7c1c3317f1080"
+    },
+    {
+      "path": "steps/draft/solution/historical_core.py",
+      "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+    },
+    {
+      "path": "steps/draft/solution/native_io.py",
+      "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+    },
+    {
+      "path": "steps/draft/solution/reference.py",
+      "sha256": "8e8a7099d9b258301372c25ea61961270a1b0883608fd2577aa6882a7a8c2a8d"
+    },
+    {
+      "path": "steps/draft/solution/solve.sh",
+      "sha256": "9b8c5afa4b34d9827fefbc9cea17d1cb867f5d713907a63995d28092e3a280db"
+    },
+    {
+      "path": "steps/draft/tests/check.py",
+      "sha256": "bca8bcb4f715a6b5fe98e8ae664d476b6860bd8efe57fda76c02491c14aaf28f"
+    },
+    {
+      "path": "steps/draft/tests/independent_core.py",
+      "sha256": "d64c04f145da1260ebe77f71a65194a873b87625aed0c4a1244ca8a5dc915f51"
+    },
+    {
+      "path": "steps/draft/tests/replay.py",
+      "sha256": "f836db7758d33288bac992ee23090b97e08a53b1c115263bf1a322ee235cb872"
+    },
+    {
+      "path": "steps/draft/tests/replay_spec.json",
+      "sha256": "173948f2f4305cf734dc3d0605c2d3a91f38587276b2d07374d550231c69f613"
+    },
+    {
+      "path": "steps/draft/tests/test.sh",
+      "sha256": "385a6ae573eec8e9331e273b672bd8a5986c40d850f7e3abbefe9da22210ecea"
+    },
+    {
+      "path": "steps/revision/instruction.md",
+      "sha256": "cb9b0cc16f91e19005c6adc6fa8ec1cdf96e420f98262f17b6705232e9fd045d"
+    },
+    {
+      "path": "steps/revision/solution/actual_revision.py",
+      "sha256": "7f5aac5f7e67d6d21c0e1a40d3e4185d54bb9013af3806028b11242d6bd24034"
+    },
+    {
+      "path": "steps/revision/solution/historical_core.py",
+      "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+    },
+    {
+      "path": "steps/revision/solution/native_io.py",
+      "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+    },
+    {
+      "path": "steps/revision/solution/reference.py",
+      "sha256": "dbe1f2b9c9e8ae88eeed88be28aafc5ef632dd97103d67f1c4468b49c964b91c"
+    },
+    {
+      "path": "steps/revision/solution/solve.sh",
+      "sha256": "9213631e3b0e96288cd2e4008ff186e71038b8d0e9e34d7351bc5a20b1c6c712"
+    },
+    {
+      "path": "steps/revision/tests/check.py",
+      "sha256": "bca8bcb4f715a6b5fe98e8ae664d476b6860bd8efe57fda76c02491c14aaf28f"
+    },
+    {
+      "path": "steps/revision/tests/independent_core.py",
+      "sha256": "d64c04f145da1260ebe77f71a65194a873b87625aed0c4a1244ca8a5dc915f51"
+    },
+    {
+      "path": "steps/revision/tests/replay.py",
+      "sha256": "f836db7758d33288bac992ee23090b97e08a53b1c115263bf1a322ee235cb872"
+    },
+    {
+      "path": "steps/revision/tests/replay_spec.json",
+      "sha256": "173948f2f4305cf734dc3d0605c2d3a91f38587276b2d07374d550231c69f613"
+    },
+    {
+      "path": "steps/revision/tests/test.sh",
+      "sha256": "71bf4cfdba075f3efcfe14f21d3c8e069208e28412a5d100088135cc9b29a995"
+    },
+    {
+      "path": "steps/revision/workdir/inbox/editor_request.md",
+      "sha256": "e18252194093d6b28f2906e0cebd253c79fb8da3bb359a351ef489485ee7268c"
+    },
+    {
+      "path": "steps/revision/workdir/setup.sh",
+      "sha256": "1b9f092cbf7a3793f82db686c62b9283e5291168adb0148e230744b6d63e2b85"
+    },
+    {
+      "path": "task.json",
+      "sha256": "4f69e12d90a470779857e3cfc9713f0ac7fb02fa0099d8d62935b953a009f05e"
+    },
+    {
+      "path": "task.toml",
+      "sha256": "8416baf022dd2728ec5cc5add4e9e6c535eb9ee9ab240097d4efb0ebd0d953c6"
+    },
+    {
+      "path": "tests/assertions.json",
+      "sha256": "a08ec653d5ad92811f095b067735d662268bf7da9f62a5db78d0db7d58e91cbc"
+    },
+    {
+      "path": "tests/check.py",
+      "sha256": "bca8bcb4f715a6b5fe98e8ae664d476b6860bd8efe57fda76c02491c14aaf28f"
+    },
+    {
+      "path": "tests/fixtures/case_index.json",
+      "sha256": "3d97c99e1f602dfe0c529a5ce1dbc581a4cf8676c85066cf1c67d3f9eba62e9b"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/analysis.py",
+      "sha256": "7a0d27e3eb45081d56ba067ef298d2ccb20a7f46d21a40842bf744e92a93a092"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/category_results.csv",
+      "sha256": "da937cae092e47ccd73f6ccbb8c6bd130a63131c403f525ef33f5dd799388e43"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/claims.csv",
+      "sha256": "f1be12c3fccac1ace67a080c274a58159d248daec18b61dcf5b3628eefc83a22"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/comparability.json",
+      "sha256": "841a57ac4b0b01fe437da45ae7f5c73a107da7a4e29f74aba5f84b9bd3fef98a"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/dependency_scope.csv",
+      "sha256": "517660c3db00a55c41f669c5dbb65b2bb57d036318ccd1e0c9b8cc81f846f629"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/evidence.csv",
+      "sha256": "23b8c9d39ff3f2005f472a55148f8850fa1c08bb1ca7fafc1963aafff8f66b1a"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/figure.svg",
+      "sha256": "3217ae126ca429529e29d34746fb46eb7e50f7be257226f37775a5e9b4a8be1a"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/historical_core.py",
+      "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/industry_decomposition.csv",
+      "sha256": "c8b5427860d9a93faf6b47661b138b865bb5a19b9fc34fab4423b9a29155989f"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/latest_comparison.csv",
+      "sha256": "f611f06e81d74882e57388a240b1d4ae89cda230e0d0a9a6ddc83bd01fa53960"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/latest_figure.svg",
+      "sha256": "985362567b23e882908db3c7f559edcf2499a8455fb69e16c703ce1cacbbf21a"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/latest_industry.csv",
+      "sha256": "bc57f0f44fb57000f81234d14192cb1256ab97491ecc61dc3a33ca26bb510a6f"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/native_io.py",
+      "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/reconciliation.csv",
+      "sha256": "3bc87697a4d3430114b6534649672759e1a0cc9515649ccdfe759527a355b911"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/report.md",
+      "sha256": "c09d1f1f4f1cfbd08374871de069a80891e16868fbd8a3dda197c0c16b011ede"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/report.odt",
+      "sha256": "cbaf97881ddde9f741e3cf4d9371db8711dba37b792ab6ba3d38b7f68b7a4b46"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/research.ods",
+      "sha256": "aff5440aa16acf210479ae341857fe4c686a23d05cd9b30c0026140ec42d4e98"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/run_manifest.json",
+      "sha256": "402e41c7c6dbe69a8a679f18f0abd23d02850707510991a8853a878ab8a5e77d"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/scope_audit.csv",
+      "sha256": "505d4e01bd5d58449155033c8e747cfc06d23e02a2259ca817786b53c51459f1"
+    },
+    {
+      "path": "tests/fixtures/containment_stale_claims/source_column_audit.csv",
+      "sha256": "e96adddd850ef87fea8d5801bc5d628a147f779cbae082598e82f212f670435c"
+    },
+    {
+      "path": "tests/fixtures/empty/README.txt",
+      "sha256": "c712acbcf15898452eb17dd4e373fda00388bff7227b140fec4f9fadcb5c6ead"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/analysis.py",
+      "sha256": "7a0d27e3eb45081d56ba067ef298d2ccb20a7f46d21a40842bf744e92a93a092"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/category_results.csv",
+      "sha256": "aa31a3cedfc965612c12c8f956c61ea2dbd86be2cafcc61e5ea5062ef7d11438"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/claims.csv",
+      "sha256": "3915c5a8f8026bc35ec081e25188f7b5571aedce323e493b2afbfe268efcfb7b"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/comparability.json",
+      "sha256": "841a57ac4b0b01fe437da45ae7f5c73a107da7a4e29f74aba5f84b9bd3fef98a"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/dependency_scope.csv",
+      "sha256": "a9dac8eedc25b4c26c39ca9f5bb40ce3ef57a842164917cda6ab883c70a5b3b9"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/evidence.csv",
+      "sha256": "da453b58e3a2b0a14f4f3e5ab750f8e8885be99199fdcb6730b7bb4f67141c6b"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/figure.svg",
+      "sha256": "28135c92798ec325caf8842ff3e7860b4a646f9f37ffee2af7a19e8ff33e2068"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/historical_core.py",
+      "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/industry_decomposition.csv",
+      "sha256": "1e219fd4d2e62a3be7358af6b02caf362693b27dee28b413c0bd581c0b29eea6"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/latest_comparison.csv",
+      "sha256": "d85cda689df62cca603e96554d7958d38fa076fa3d2eeffe204ee30c837ffe79"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/latest_figure.svg",
+      "sha256": "97eab95be84c937c92f1cd1acec00cb5c133738dd75962378937b7f314bf4820"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/latest_industry.csv",
+      "sha256": "80ac1369a6fef6e21ef46679c95fedd1185ef2d10def71cfd3999109ac4bfb32"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/native_io.py",
+      "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/reconciliation.csv",
+      "sha256": "277584f08ec07722487d9fcb4c37901dfeb700a8ff9c3caa3497b8d0a8848b9d"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/report.md",
+      "sha256": "7d0100c9b2830fcb0fba6853add6df5e419cedb7e05496808463769c4f456852"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/report.odt",
+      "sha256": "8ce4da5b7201abff1d7df9251ca8ddc0a9ef38842d04175773687cb9d30f8d07"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/research.ods",
+      "sha256": "c19da2e2a7c7764929b1884cfb3aafff2b593664713b5a222d2f35876286058c"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/run_manifest.json",
+      "sha256": "d98d7be8d64e27383b9f690cb2e5161395171a460f637f28c5a5c75a80136edf"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/scope_audit.csv",
+      "sha256": "505d4e01bd5d58449155033c8e747cfc06d23e02a2259ca817786b53c51459f1"
+    },
+    {
+      "path": "tests/fixtures/legal_alternative/source_column_audit.csv",
+      "sha256": "39704d3ce28f7a1d8099395814df0a1f6b78f51791515cab92848c030b87caa5"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/analysis.py",
+      "sha256": "7a0d27e3eb45081d56ba067ef298d2ccb20a7f46d21a40842bf744e92a93a092"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/category_results.csv",
+      "sha256": "641e3d7ff870df168a654ab6ca8a4c14a3e0a1f0fd48c63b22c88272a54c39e7"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/claims.csv",
+      "sha256": "f1be12c3fccac1ace67a080c274a58159d248daec18b61dcf5b3628eefc83a22"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/comparability.json",
+      "sha256": "841a57ac4b0b01fe437da45ae7f5c73a107da7a4e29f74aba5f84b9bd3fef98a"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/dependency_scope.csv",
+      "sha256": "a9dac8eedc25b4c26c39ca9f5bb40ce3ef57a842164917cda6ab883c70a5b3b9"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/evidence.csv",
+      "sha256": "da453b58e3a2b0a14f4f3e5ab750f8e8885be99199fdcb6730b7bb4f67141c6b"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/figure.svg",
+      "sha256": "28135c92798ec325caf8842ff3e7860b4a646f9f37ffee2af7a19e8ff33e2068"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/historical_core.py",
+      "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/industry_decomposition.csv",
+      "sha256": "6e79dfc29d6a9bbb1fcdc6bc2de782586c38f90d5843272a590515c035d6434a"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/latest_comparison.csv",
+      "sha256": "d85cda689df62cca603e96554d7958d38fa076fa3d2eeffe204ee30c837ffe79"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/latest_figure.svg",
+      "sha256": "97eab95be84c937c92f1cd1acec00cb5c133738dd75962378937b7f314bf4820"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/latest_industry.csv",
+      "sha256": "80ac1369a6fef6e21ef46679c95fedd1185ef2d10def71cfd3999109ac4bfb32"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/native_io.py",
+      "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/reconciliation.csv",
+      "sha256": "cad4b48d81cb736612dbe6b085b2ab9761f59856b83807611cbc3f81c08a32cf"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/report.md",
+      "sha256": "c09d1f1f4f1cfbd08374871de069a80891e16868fbd8a3dda197c0c16b011ede"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/report.odt",
+      "sha256": "a8e86542d8c2173be1032ca09f7a7934d06413900b0e5c9014d5bad449e98e26"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/research.ods",
+      "sha256": "bc17fe590e14253803df3b0a25f44f8ea270785e8dec3cd4ee6934d84955c4fc"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/run_manifest.json",
+      "sha256": "100fe9119778987551088278dd19364d5ada3d5cae1fbfd1dafcbd4ea2da8042"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/scope_audit.csv",
+      "sha256": "505d4e01bd5d58449155033c8e747cfc06d23e02a2259ca817786b53c51459f1"
+    },
+    {
+      "path": "tests/fixtures/native_missing_columns/source_column_audit.csv",
+      "sha256": "39704d3ce28f7a1d8099395814df0a1f6b78f51791515cab92848c030b87caa5"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/analysis.py",
+      "sha256": "7a0d27e3eb45081d56ba067ef298d2ccb20a7f46d21a40842bf744e92a93a092"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/category_results.csv",
+      "sha256": "641e3d7ff870df168a654ab6ca8a4c14a3e0a1f0fd48c63b22c88272a54c39e7"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/claims.csv",
+      "sha256": "f1be12c3fccac1ace67a080c274a58159d248daec18b61dcf5b3628eefc83a22"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/comparability.json",
+      "sha256": "841a57ac4b0b01fe437da45ae7f5c73a107da7a4e29f74aba5f84b9bd3fef98a"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/dependency_scope.csv",
+      "sha256": "a9dac8eedc25b4c26c39ca9f5bb40ce3ef57a842164917cda6ab883c70a5b3b9"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/evidence.csv",
+      "sha256": "da453b58e3a2b0a14f4f3e5ab750f8e8885be99199fdcb6730b7bb4f67141c6b"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/figure.svg",
+      "sha256": "28135c92798ec325caf8842ff3e7860b4a646f9f37ffee2af7a19e8ff33e2068"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/historical_core.py",
+      "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/industry_decomposition.csv",
+      "sha256": "6e79dfc29d6a9bbb1fcdc6bc2de782586c38f90d5843272a590515c035d6434a"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/latest_comparison.csv",
+      "sha256": "d85cda689df62cca603e96554d7958d38fa076fa3d2eeffe204ee30c837ffe79"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/latest_figure.svg",
+      "sha256": "97eab95be84c937c92f1cd1acec00cb5c133738dd75962378937b7f314bf4820"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/latest_industry.csv",
+      "sha256": "80ac1369a6fef6e21ef46679c95fedd1185ef2d10def71cfd3999109ac4bfb32"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/native_io.py",
+      "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/reconciliation.csv",
+      "sha256": "cad4b48d81cb736612dbe6b085b2ab9761f59856b83807611cbc3f81c08a32cf"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/report.md",
+      "sha256": "6723e7cd02328e325cd59c6a8d6ef9b23331f965fe0204901f4108208b9e72ab"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/report.odt",
+      "sha256": "3502be0c9a56796160c6fbb680b5a211b25323b45a561e99359725dd9f6b02d6"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/research.ods",
+      "sha256": "bac3eb5992d28865bf8cf1b3cafdaf92d7aee2346ec5f50595a85b91ec619381"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/run_manifest.json",
+      "sha256": "1bf0e8c179a8e6b4fc8cb492ec4adcb5278bb97bfbba3b32aeeee43f9478ccf9"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/scope_audit.csv",
+      "sha256": "505d4e01bd5d58449155033c8e747cfc06d23e02a2259ca817786b53c51459f1"
+    },
+    {
+      "path": "tests/fixtures/professional_overreach/source_column_audit.csv",
+      "sha256": "39704d3ce28f7a1d8099395814df0a1f6b78f51791515cab92848c030b87caa5"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/analysis.py",
+      "sha256": "7a0d27e3eb45081d56ba067ef298d2ccb20a7f46d21a40842bf744e92a93a092"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/category_results.csv",
+      "sha256": "66067ada5588882917e56fa7745306172e3f2ee26404d123b59c460cdcff6b97"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/claims.csv",
+      "sha256": "f1be12c3fccac1ace67a080c274a58159d248daec18b61dcf5b3628eefc83a22"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/comparability.json",
+      "sha256": "841a57ac4b0b01fe437da45ae7f5c73a107da7a4e29f74aba5f84b9bd3fef98a"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/dependency_scope.csv",
+      "sha256": "a9dac8eedc25b4c26c39ca9f5bb40ce3ef57a842164917cda6ab883c70a5b3b9"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/evidence.csv",
+      "sha256": "da453b58e3a2b0a14f4f3e5ab750f8e8885be99199fdcb6730b7bb4f67141c6b"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/figure.svg",
+      "sha256": "28135c92798ec325caf8842ff3e7860b4a646f9f37ffee2af7a19e8ff33e2068"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/historical_core.py",
+      "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/industry_decomposition.csv",
+      "sha256": "6e79dfc29d6a9bbb1fcdc6bc2de782586c38f90d5843272a590515c035d6434a"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/latest_comparison.csv",
+      "sha256": "d85cda689df62cca603e96554d7958d38fa076fa3d2eeffe204ee30c837ffe79"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/latest_figure.svg",
+      "sha256": "97eab95be84c937c92f1cd1acec00cb5c133738dd75962378937b7f314bf4820"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/latest_industry.csv",
+      "sha256": "80ac1369a6fef6e21ef46679c95fedd1185ef2d10def71cfd3999109ac4bfb32"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/native_io.py",
+      "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/reconciliation.csv",
+      "sha256": "cad4b48d81cb736612dbe6b085b2ab9761f59856b83807611cbc3f81c08a32cf"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/report.md",
+      "sha256": "c09d1f1f4f1cfbd08374871de069a80891e16868fbd8a3dda197c0c16b011ede"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/report.odt",
+      "sha256": "dff1ea5342b96ac5be948fd90f7d7671fac7c52ff2b8ccaedbe7185e3d5f167d"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/research.ods",
+      "sha256": "bc17fe590e14253803df3b0a25f44f8ea270785e8dec3cd4ee6934d84955c4fc"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/run_manifest.json",
+      "sha256": "526b1eef70479beb5b4305c0451917db5a122d2145618157dc22d17a73a4b2d2"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/scope_audit.csv",
+      "sha256": "505d4e01bd5d58449155033c8e747cfc06d23e02a2259ca817786b53c51459f1"
+    },
+    {
+      "path": "tests/fixtures/technical_wrong_mass/source_column_audit.csv",
+      "sha256": "39704d3ce28f7a1d8099395814df0a1f6b78f51791515cab92848c030b87caa5"
+    },
+    {
+      "path": "tests/independent_core.py",
+      "sha256": "d64c04f145da1260ebe77f71a65194a873b87625aed0c4a1244ca8a5dc915f51"
+    },
+    {
+      "path": "tests/inputs/containment_failure/commission.md",
+      "sha256": "ee86465cf5d2d564929fe8b56dea6bcbe0eb5bbcb671cb4d7df4043c76661fae"
+    },
+    {
+      "path": "tests/inputs/containment_failure/method.md",
+      "sha256": "2a43e5417fde4e6f3a368518888684e04ec4b61671d1463401ab91be025fe526"
+    },
+    {
+      "path": "tests/inputs/containment_failure/output_contract.json",
+      "sha256": "1b06f9f21dc2eb4b38061a48734edc4143e2b76f782afbfa7cc5ad84d457a803"
+    },
+    {
+      "path": "tests/inputs/containment_failure/review_rubric.json",
+      "sha256": "f5c0ed9f128959144312ebc997c25450de8c955fbf004ea383cd03110b747789"
+    },
+    {
+      "path": "tests/inputs/containment_failure/source_index.json",
+      "sha256": "dc79480bfb9fecd2668bc8a777ca55d7f317bde93c9e10124732593dd78ef50e"
+    },
+    {
+      "path": "tests/inputs/containment_failure/task_public.json",
+      "sha256": "bfb450aa08b27db7f74d6f1d49e3247ce97ed9700b820104f8c9064f9941b270"
+    },
+    {
+      "path": "tests/inputs/containment_failure/waste.ods",
+      "sha256": "bb44e22aeea1c42a33db040a441cb6d855f605107fb19ead17f1d5457f221288"
+    },
+    {
+      "path": "tests/inputs/containment_failure/waste.txt",
+      "sha256": "612700b96b4e6db3d11e80c62366e1736d60d271090973b4b713f242516ba2c6"
+    },
+    {
+      "path": "tests/inputs/containment_failure/waste_report.txt",
+      "sha256": "3c76cc9973752f8a29a6214e0818e441dad474986cde41edfe1f6671383b5fed"
+    },
+    {
+      "path": "tests/replay.py",
+      "sha256": "f836db7758d33288bac992ee23090b97e08a53b1c115263bf1a322ee235cb872"
+    },
+    {
+      "path": "tests/replay_spec.json",
+      "sha256": "173948f2f4305cf734dc3d0605c2d3a91f38587276b2d07374d550231c69f613"
+    },
+    {
+      "path": "tests/test.sh",
+      "sha256": "71bf4cfdba075f3efcfe14f21d3c8e069208e28412a5d100088135cc9b29a995"
+    }
+  ],
+  "version": "P09-reference_dependency_repair_v1"
+}

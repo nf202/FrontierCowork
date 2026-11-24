@@ -1,0 +1,94 @@
+{
+  "raw_data_real": true,
+  "observed_user_request": false,
+  "sources": [
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2025-08.csv",
+      "original_sha256": "a354fb454b31d838772d10934aee023200bd4d1bd37aa8349c1e06b562d4d3f1",
+      "projection_sha256": "8c2f30b63554b88d8f13f399a9c0f68636b698aee38ae7f3d4f8ffd86b2280db"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2025-09.csv",
+      "original_sha256": "726273c91a791434ab7ca2d449458702bef4c74a9982a9dde5d9086f159812a4",
+      "projection_sha256": "5be0800d42de7a4484430d1156e0601b317583d20bc567d2245ffa6f1cc7c208"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2025-10.csv",
+      "original_sha256": "33bd620235268e51a17820c29f81d5a21b402709c488c7b26e2a4fd388549f80",
+      "projection_sha256": "d373000321b2ab9b1ae45c63f5a23503499fae52694fe21a7be2d1056a198227"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2025-11.csv",
+      "original_sha256": "890032df8167290b0d044e28b5ebe367c084c7ded91813a47582da4f40f44dcf",
+      "projection_sha256": "d5c8699693d1f689de3897acbc29eb79caa28ec579d7813a7c9e37ead4a666b9"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2025-12.csv",
+      "original_sha256": "b9716bb43266edd689cb3295ca1627128dfd3fb26a8f434e9613ea4405b3c102",
+      "projection_sha256": "841a2ee7e9a6589a4025d67a6266f3f9fda55869441cc682afb51777ecb63d57"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-01.csv",
+      "original_sha256": "165350564e1a5d1e46c824ae31c1a24dd004f96812ad5199d843002b796f462f",
+      "projection_sha256": "614f2a338904cbe60eb95627c1cafa401a738cee64abdada95da2340b2fca375"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-02.csv",
+      "original_sha256": "e091e4320ec49cac4e2b12c16e9a642b6c6f46cbd18b4717b6432392c66bdc84",
+      "projection_sha256": "65b9ce5408ec123036c3e800f59ec4d115eb1bcb996d4558997413f9eb35012f"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-03.csv",
+      "original_sha256": "919413cef6f93481993b7be540880fc0f3a7bb6cbc6ffc35fa10e893766a5e0c",
+      "projection_sha256": "a21c8678a742a09b329206d9f003cb0d85a9afc92ece8158830c2be3b6188bc0"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-04.csv",
+      "original_sha256": "46919293ff59633f7fd73cbb069715b249a66fc235be82d0c74baf2661ad8e01",
+      "projection_sha256": "5e53dacb712ad564fb388b39396b4c52fa3c14a27a63735a9a436a77aeccefae"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-05.csv",
+      "original_sha256": "2790571c8a774f15d9ec6944216e3a2a68849c6cf9735ac34dd0d39f9a792bd4",
+      "projection_sha256": "d562d29015b51874fa8451a367ef4f7e783bf273a7c13a039adae4feaeeddea0"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-06.csv",
+      "original_sha256": "d9f1d7624f6e82c58950249d529a73e0e194c81ff1bdc85022930668205ab574",
+      "projection_sha256": "07c7b163c48b30c5734ea76a88570db2ae13e4758888778e004b86aea42e5534"
+    },
+    {
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-07.csv",
+      "original_sha256": "b93b44b7c799aaf60d6e4b0fe393bc5a282cdd60498f9988642602c8d5a6757b",
+      "projection_sha256": "6f9c018ca2e0a7ebf5211b4212a9a71879005edf6d7beb143ca51a4b10904cec"
+    }
+  ],
+  "source_group": "Rushmoor-over250-Aug2025-Jul2026",
+  "cleaned_sha256": "03331c881ad7628da1d25c9b776b0c292a5859b8f4e221fab759370e6dc43506",
+  "subset_rows": 348,
+  "constructed": [
+    "commission",
+    "sandbox company/accounts",
+    "analytical grouping and date",
+    "initial workbook errors",
+    "native unfinished draft",
+    "review notes",
+    "internal policy",
+    "stage timing",
+    "scope request with business date",
+    "delegation governance",
+    "effective decision and withdrawal records",
+    "committee expense classification",
+    "fixed inherited supplier alias cohort",
+    "committee period exposure and HHI request",
+    "source delivery schedule"
+  ],
+  "derived": [
+    "selected source subset",
+    "stable alias retained from existing derivative",
+    "arithmetic controls"
+  ],
+  "independent_monthly_publications": 12,
+  "source_families": 1,
+  "source_manifest": "provenance/monthly-source-manifest.json"
+}

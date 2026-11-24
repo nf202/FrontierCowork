@@ -1,0 +1,221 @@
+{
+  "networks": {
+    "agent": {
+      "internal": true
+    },
+    "business": {
+      "internal": true
+    }
+  },
+  "services": {
+    "backend": {
+      "command": [
+        "/home/frappe/frappe-bench/env/bin/gunicorn",
+        "--bind=0.0.0.0:8000",
+        "--workers=1",
+        "--threads=2",
+        "--timeout=180",
+        "frappe.app:application"
+      ],
+      "cpus": 2,
+      "depends_on": {
+        "setup": {
+          "condition": "service_completed_successfully"
+        }
+      },
+      "healthcheck": {
+        "interval": "3s",
+        "retries": 60,
+        "test": [
+          "CMD",
+          "curl",
+          "-fsS",
+          "-H",
+          "Host: business.real50.localhost",
+          "http://localhost:8000/api/method/ping"
+        ]
+      },
+      "image": "coworkbench/real50-erp:20261012-amd64",
+      "mem_limit": "4g",
+      "memswap_limit": "4g",
+      "networks": [
+        "business",
+        "agent"
+      ],
+      "pids_limit": 1024,
+      "pull_policy": "never",
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "user": "frappe",
+      "volumes": [
+        "sites:/home/frappe/frappe-bench/sites",
+        "logs:/home/frappe/frappe-bench/logs",
+        "./bootstrap:/runtime:ro",
+        "state:/trusted-state",
+        "workspace:/model-workspace:ro",
+        "workspace:/bridge-public"
+      ],
+      "working_dir": "/home/frappe/frappe-bench/sites"
+    },
+    "db": {
+      "command": [
+        "--character-set-server=utf8mb4",
+        "--collation-server=utf8mb4_unicode_ci"
+      ],
+      "cpus": 2,
+      "depends_on": {
+        "secrets": {
+          "condition": "service_completed_successfully"
+        }
+      },
+      "environment": {
+        "MARIADB_ROOT_PASSWORD_FILE": "/run/secrets/db_password"
+      },
+      "healthcheck": {
+        "interval": "3s",
+        "retries": 60,
+        "test": [
+          "CMD",
+          "healthcheck.sh",
+          "--connect",
+          "--innodb_initialized"
+        ]
+      },
+      "image": "coworkbench/real50-db:20261012-amd64",
+      "mem_limit": "4g",
+      "memswap_limit": "4g",
+      "networks": [
+        "business"
+      ],
+      "pids_limit": 1024,
+      "pull_policy": "never",
+      "volumes": [
+        "secrets:/run/secrets:ro",
+        "database:/var/lib/mysql"
+      ]
+    },
+    "main": {
+      "build": {
+        "context": "."
+      },
+      "cap_add": [
+        "CHOWN"
+      ],
+      "cap_drop": [
+        "ALL"
+      ],
+      "cpus": 2,
+      "depends_on": {
+        "backend": {
+          "condition": "service_healthy"
+        }
+      },
+      "environment": {
+        "MAX_CONCURRENCY": "2",
+        "SAL_DISABLE_OPENCL": "1"
+      },
+      "image": "coworkbench/cb-r2-037-fixed-opening:e40426a1efd1a8d34bf7",
+      "mem_limit": "4g",
+      "memswap_limit": "4g",
+      "networks": [
+        "agent"
+      ],
+      "pids_limit": 1024,
+      "privileged": false,
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "user": "1000:1000",
+      "volumes": [
+        "workspace:/workspace",
+        "./opening_archive:/workspace/input/checkpoints:ro"
+      ],
+      "working_dir": "/workspace"
+    },
+    "redis": {
+      "cpus": 2,
+      "image": "coworkbench/real50-valkey:20261012-amd64",
+      "mem_limit": "4g",
+      "memswap_limit": "4g",
+      "networks": [
+        "business"
+      ],
+      "pids_limit": 1024,
+      "pull_policy": "never",
+      "volumes": [
+        "redis-data:/data"
+      ]
+    },
+    "secrets": {
+      "cpus": 2,
+      "entrypoint": [
+        "python3",
+        "/generate_secrets.py"
+      ],
+      "image": "coworkbench/real50-build:20261012-amd64",
+      "mem_limit": "4g",
+      "memswap_limit": "4g",
+      "network_mode": "none",
+      "pids_limit": 1024,
+      "pull_policy": "never",
+      "user": "0:0",
+      "volumes": [
+        "secrets:/run/episode-secrets",
+        "./bootstrap/generate_secrets.py:/generate_secrets.py:ro",
+        "init-logs:/home/frappe/frappe-bench/logs",
+        "init-sites:/home/frappe/frappe-bench/sites"
+      ]
+    },
+    "setup": {
+      "cpus": 2,
+      "depends_on": {
+        "db": {
+          "condition": "service_healthy"
+        },
+        "redis": {
+          "condition": "service_started"
+        }
+      },
+      "entrypoint": [
+        "/home/frappe/frappe-bench/env/bin/python",
+        "-B",
+        "/runtime/setup.py"
+      ],
+      "image": "coworkbench/real50-erp:20261012-amd64",
+      "mem_limit": "4g",
+      "memswap_limit": "4g",
+      "networks": [
+        "business"
+      ],
+      "pids_limit": 1024,
+      "pull_policy": "never",
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "user": "root",
+      "volumes": [
+        "sites:/home/frappe/frappe-bench/sites",
+        "logs:/home/frappe/frappe-bench/logs",
+        "./bootstrap:/runtime:ro",
+        "./task:/task:ro",
+        "./public:/public:ro",
+        "secrets:/run/secrets:ro",
+        "workspace:/workspace",
+        "state:/trusted-state"
+      ],
+      "working_dir": "/home/frappe/frappe-bench"
+    }
+  },
+  "volumes": {
+    "database": {},
+    "init-logs": {},
+    "init-sites": {},
+    "logs": {},
+    "redis-data": {},
+    "secrets": {},
+    "sites": {},
+    "state": {},
+    "workspace": {}
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "cross": false,
+  "erp": false,
+  "headers": [
+    "group_key",
+    "contact",
+    "month",
+    "observations",
+    "duration_seconds",
+    "actual_hours",
+    "mean_seconds",
+    "scenario_observations",
+    "time_share",
+    "review_note"
+  ],
+  "limitations": "Rows are contact observations, not unique customers. month has no usable year; pdays=-1 is a no-previous-contact sentinel, not minus one day. y and duration are observed outcomes, not predictors or causal effects. NaN remains literal unknown.",
+  "mode": "capacity",
+  "new_report": true,
+  "source_columns": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "table": "Evidence",
+  "task_id": "CB-R2-012",
+  "visual": false
+}

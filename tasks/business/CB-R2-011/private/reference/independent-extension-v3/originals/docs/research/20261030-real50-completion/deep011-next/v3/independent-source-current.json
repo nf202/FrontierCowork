@@ -1,0 +1,84 @@
+{
+  "scope": "non-author public source derivation and author native output cross-check; not overall acceptance",
+  "status": "pass_numerical_scope",
+  "checks": 367439,
+  "failures": [],
+  "author": "/root/real50_v2_source_review",
+  "reviewer": "/root",
+  "independent_of_author": true,
+  "source_rows": 45211,
+  "source_sha256": "94a5cb4b7d461dab12f7f6123723054911fbdd28d84a2c4ec92378af019be686",
+  "base_primary": 212,
+  "published_union": 221,
+  "candidate_count": 52,
+  "stages": [
+    {
+      "stage": 7,
+      "selected": [],
+      "completed": [],
+      "research": 0,
+      "qa": 0,
+      "cash": 0,
+      "remaining_gap": 52
+    },
+    {
+      "stage": 8,
+      "selected": [
+        "cellular|mar",
+        "telephone|aug",
+        "telephone|feb",
+        "telephone|jul",
+        "telephone|may",
+        "telephone|nov"
+      ],
+      "completed": [],
+      "research": 12,
+      "qa": 6,
+      "cash": 930,
+      "remaining_gap": 52
+    },
+    {
+      "stage": 9,
+      "selected": [
+        "cellular|dec",
+        "telephone|aug",
+        "telephone|feb",
+        "telephone|jul",
+        "telephone|may"
+      ],
+      "completed": [
+        "telephone|jul",
+        "telephone|may"
+      ],
+      "research": 9,
+      "qa": 5,
+      "cash": 730,
+      "remaining_gap": 46
+    },
+    {
+      "stage": 10,
+      "selected": [
+        "cellular|mar",
+        "telephone|apr",
+        "telephone|aug",
+        "telephone|feb",
+        "telephone|jul",
+        "telephone|may",
+        "telephone|oct"
+      ],
+      "completed": [
+        "telephone|jul",
+        "telephone|may"
+      ],
+      "research": 14,
+      "qa": 7,
+      "cash": 1085,
+      "remaining_gap": 46
+    }
+  ],
+  "candidate": "bench/business-real50-v2/construction/candidates/root011-extension-v3/CB-R2-011",
+  "evidence": "docs/research/20261030-real50-completion/deep011-next/v1-author",
+  "evidence_manifest_sha256": "d3335401cabd105eb9743e53a9e2a16d1eb73615c30564f4159745e5e33b5473",
+  "independent_reference_sha256": "c067145cbc19d0efedc1527a72989e43b0f4d3981a5a84e7866e1e70c2f76e9f",
+  "remaining": "Public base_stage6/base_stage mismatch and editable-dependency controls must be resolved separately; no long-horizon acceptance."
+}

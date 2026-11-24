@@ -1,0 +1,44 @@
+[
+  {
+    "file": "baseline.sh",
+    "timeout_sec": 600,
+    "uploads": [
+      {
+        "file": "make_witness.py",
+        "target": "/workspace/.author-make.py"
+      },
+      {
+        "file": "amend.py",
+        "target": "/workspace/.author-amend.py"
+      }
+    ]
+  },
+  {
+    "file": "advance.sh",
+    "timeout_sec": 30
+  },
+  {
+    "file": "r1.sh",
+    "timeout_sec": 600
+  },
+  {
+    "file": "advance.sh",
+    "timeout_sec": 30
+  },
+  {
+    "file": "advance.sh",
+    "timeout_sec": 30
+  },
+  {
+    "file": "advance.sh",
+    "timeout_sec": 30
+  },
+  {
+    "file": "r2.sh",
+    "timeout_sec": 600
+  },
+  {
+    "file": "release.sh",
+    "timeout_sec": 30
+  }
+]

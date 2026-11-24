@@ -1,0 +1,90 @@
+{
+  "status": "accepted",
+  "scope": "022 v6 construction, independent reference and native scoring acceptance; excludes model performance and long-horizon acceptance",
+  "findings": [
+    {
+      "id": "AR022-CSV-01",
+      "static_status": "resolved",
+      "reason": "Decisions col7 is required and compared with actual workbook freeform notes; equivalent nonempty notes remain allowed.",
+      "native_status": "resolved_with_actual_negative_and_equivalence_controls"
+    },
+    {
+      "id": "AR022-SCOPE-02",
+      "static_status": "resolved",
+      "reason": "Checks Scope headers, complete19-service key set, uniqueness, included state and authority. Recalculation now flips excluded Holding (stage9) or Control (stage8) back in, beyond original Community perturbation; keyed row order accepted.",
+      "native_status": "resolved_with_actual_negative_and_equivalence_controls"
+    },
+    {
+      "id": "AR022-COMMENT-03",
+      "static_status": "resolved",
+      "reason": "Protected original comment is exact, replacing substring-only validation.",
+      "native_status": "resolved_with_actual_negative_and_equivalence_controls"
+    },
+    {
+      "id": "AR022-PROSE-04",
+      "static_status": "resolved",
+      "reason": "Handoff must be nonempty; unannounced100-character threshold removed. Semantic completeness remains independent review.",
+      "native_status": "resolved_with_actual_negative_and_equivalence_controls"
+    }
+  ],
+  "checks_passed": 2050,
+  "native_v4_files_verified": 804,
+  "native_v4_observed": {
+    "author": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "nop": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reset": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "independent_numeric_comparisons_v4_author_reset": 9390,
+  "pending": [
+    "New h13 model measurement, actual >=20-minute duration and cross-step memory evaluation are separate; no old model score transfer.",
+    "Actual per-stage observer input manifests remain a separate runtime protocol obligation."
+  ],
+  "evidence": {
+    "static_and_native_binding_sha256": "6956fc7da2db382c94e18dcb75885c9366cb980d179602c592f121dcb99274ba",
+    "check_revision_sha256": "e632d9d92588921944673f4e1b0c232e87e26b2e66cf2219def62ef5403dd562",
+    "controls_acceptance_sha256": "849fbd3fc370f07a2258e0b5def58b59a736332885ca4ffd2b9f9f94cc64de53",
+    "remote_mutation_inputs_sha256": "82dab91b2ce175f6968caaccb71d78214852e54b71455357b1358b68c5df75c0",
+    "check_controls_sha256": "4e1df01c59bc6835834c69e42ee9970df21fa88ddee86d36ef47ea8855a1e6a1"
+  },
+  "reviewer_note": "Initial reviewer allowlist omitted manifest replacement and deletion of obsolete verifier payload; corrected reviewer-only assumptions archived. No candidate changes.",
+  "native_v6_controls": {
+    "cases": 31,
+    "frozen_native_regrades": 9,
+    "negative_controls": 16,
+    "equivalence_controls": 6,
+    "independent_checks": 695,
+    "direct_remote_files_verified": 1561,
+    "sealed_evaluator_sha256": "edcc87b4760c7fa4e6e99908c8b3cc38ba7d8273c602afd0acc00b83db6ca500",
+    "details": "Actual mutated XLSX ZIP contents and CSV notes checked for five reviewer cases, excluded-scope freeze and three added equivalence cases. Correct failure prefixes; no evaluator-exception proxy for non-nop controls. Original native outputs and copied control input files remain bound."
+  }
+}

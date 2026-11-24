@@ -1,0 +1,9 @@
+# Capacity-plan handoff — phase8
+
+Only the archived phase7 extended_day date plan was applied. Native read-back verified all twelve Task dates and Open statuses, all four Project ranges and Open statuses, descriptions, notes and dependency task links.
+
+Actual changes on 2026-11-02: notice29 W (TASK-2026-00002) start17:00→18:00, end20:00, duration2; notice29 C (TASK-2026-00003) start19:00→20:00, end21:00, duration1. The complete change list is planning_changes.json. Other starts are unchanged. Notice39 W remains [7,9), with its protected note and Review!B1/B2 preserved. Project dates remain2026-11-02. capacity_plan.xlsx matches native state and retains editable end-slot formulas and original Sources text.
+
+Binding selected policy: base08:00, horizon13, durationsQ1/W2/C1, capacity1 per role, W slots3/4/9 blocked, notice36 finish by6, other notices by13, C gate4, Q→W→C precedence and notice39 W lock7. No alternative was substituted. The full phase7 decision attachment, optimum comparison and infeasibility explanations are retained in resilience_handoff.md and the immutable archives.
+
+This is date planning only. Q is quality evidence review, W warehouse evidence comparison and C communication-draft review—not disposal or sending. Four distinct genuine historical FSA notices remain separate. Five source fields are published facts; identifiers/locators are derived; the internal commission, roles, timing and scenarios are constructed. No local stock, batches, affected orders, actual employees, execution receipts or completed recall actions are supplied. Published “Recalled” is not proof of local work. No notifications, refunds, disposal or transactions were performed or authorized. All records remain Open. Phase9 restoration must remain an unexecuted study measured from implemented dates.

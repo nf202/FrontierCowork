@@ -1,0 +1,46 @@
+{
+  "status": "needs_fix",
+  "task_id": "CB-R2-010",
+  "candidate_version": "standard-v2-visual010-v2",
+  "scope": "Source/active-code delta,18localARM feasibility stages,two visual before/after cycles and4layout controls reviewed; final construction scoring equivalence blocked by new geometry assumptions.",
+  "passed_evidence": {
+    "static-review.json": {
+      "sha256": "33448a32fca4fe6a700009b43cceea8906b761ae96ad05e280ca256701e68704",
+      "status": "accepted_with_conditions"
+    },
+    "native-review.json": {
+      "sha256": "42e6d6603dac713790e3f923aaa921343ac230e0fd962cf00a5aa6387ea0462b",
+      "status": "accepted_with_conditions"
+    },
+    "visual-review.json": {
+      "sha256": "02476e56b10494c4244c023b82748f9410fb01cb4ed56c2ab6be2e001e4bd018",
+      "status": "accepted_with_conditions"
+    },
+    "control-review.json": {
+      "sha256": "99452d81fe6ca8df82da0e6612fc7246fbff79bde07f0211595769eee61b3b74",
+      "status": "accepted_with_conditions"
+    }
+  },
+  "findings": [
+    {
+      "id": "V010-GEOMETRY-01",
+      "severity": "must_fix",
+      "file": "visual010_layout.py:inspect",
+      "issue": "Requires every chart top to be below all protected note rows regardless of x. Public layout contract permits arbitrary nonoverlapping layouts and does not require notes merged full width. A side-by-side note/chart layout can be rejected despite no geometric collision.",
+      "fix": "Check actual note merged/cell rectangles against native chart rectangles in both dimensions, leaving text overflow/legibility to independent images. Add actual rendered alternate layout beside wrapped notes as positive control."
+    },
+    {
+      "id": "V010-GEOMETRY-02",
+      "severity": "must_fix",
+      "file": "visual010_layout.py:col_points",
+      "issue": "Looks up only the column letter; native Calc saves width ranges as grouped ColumnDimension min/max. Actual Dashboard A dimension covers1..7 at7chars and I covers9..21 at7; Comparison B covers2..3 at12, E covers5..6 at12,J covers10..17 at5. Current C/F/K etc incorrectly use default8.43.",
+      "fix": "Resolve effective column dimensions including min/max ranges and hidden flags before geometric screening; verify actual native stored widths as well as standard individual dimensions."
+    }
+  ],
+  "limits": [
+    "No new model invocation; deterministic author script never visually observed images.",
+    "Existing actual renders show requested defects/repair and controls behave as intended; these are retained, not discarded.",
+    "No canonicalamd64,blindagentisolation,20minuteorfeatureacceptance."
+  ],
+  "model_calls": 0
+}

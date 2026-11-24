@@ -1,0 +1,159 @@
+{
+  "ocid": "ocds-h6vhtk-0426a5",
+  "id": "037202-2023",
+  "date": "2023-12-18T18:53:40Z",
+  "tag": [
+    "tender"
+  ],
+  "initiationType": "tender",
+  "tender": {
+    "id": "Arch 1 and 2",
+    "legalBasis": {
+      "id": "32014L0024",
+      "scheme": "CELEX"
+    },
+    "title": "Architectural Services Appointment",
+    "status": "active",
+    "classification": {
+      "scheme": "CPV",
+      "id": "71220000",
+      "description": "Architectural design services"
+    },
+    "mainProcurementCategory": "services",
+    "description": "Architectural Services RIBA Stages 1-7 and acting as Lead Designer",
+    "value": {
+      "amount": 7645000,
+      "currency": "GBP"
+    },
+    "lotDetails": {
+      "maximumLotsBidPerSupplier": null,
+      "awardCriteriaDetails": "Architect appointment 1 and Architect appointment 2"
+    },
+    "lots": [
+      {
+        "id": "1",
+        "title": "Architect Appointment 1",
+        "description": "Architectural Services and Lead Designer role for workstreams  CH1 / CH2 / CH3 / BP1 / FLD1 (which are 5 workstreams out of an anticipated 15nr workstreams for the capital programme) Additional information: The workstreams are subject to funding being secured along with planning permission and listed building consent being obtained. The works will be signed off to proceed at each RIBA works stage subject to these variables.",
+        "value": {
+          "amount": 5310364,
+          "currency": "GBP"
+        },
+        "contractPeriod": {
+          "startDate": "2024-04-01T00:00:00+01:00",
+          "endDate": "2026-05-30T23:59:59+01:00"
+        },
+        "hasRenewal": false,
+        "submissionTerms": {
+          "variantPolicy": "notAllowed"
+        },
+        "hasOptions": false,
+        "status": "active"
+      },
+      {
+        "id": "2",
+        "title": "Architect Appointment 2",
+        "description": "Architectural Services and Lead Designer role for workstreams  FLD2 / HR1 / HR2 / AC1  / AC2 / AC3 / AD1 / AD2 (which are 8 workstreams out of an anticipated 15nr workstreams for the capital programme) Additional information: The workstreams are subject to funding being secured along with planning permission and listed building consent being obtained. The works will be signed off to proceed at each RIBA works stage subject to these variables.",
+        "value": {
+          "amount": 2038269,
+          "currency": "GBP"
+        },
+        "contractPeriod": {
+          "startDate": "2024-04-01T00:00:00+01:00",
+          "endDate": "2026-04-30T23:59:59+01:00"
+        },
+        "hasRenewal": false,
+        "submissionTerms": {
+          "variantPolicy": "notAllowed",
+          "electronicCataloguePolicy": "required"
+        },
+        "hasOptions": false,
+        "status": "active"
+      }
+    ],
+    "items": [
+      {
+        "id": "1",
+        "additionalClassifications": [
+          {
+            "scheme": "CPV",
+            "id": "71200000",
+            "description": "Architectural and related services"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "region": "UKH1"
+          }
+        ],
+        "deliveryLocation": {
+          "description": "Snape Maltings, Snape IP17 1SP"
+        },
+        "relatedLot": "1"
+      },
+      {
+        "id": "2",
+        "additionalClassifications": [
+          {
+            "scheme": "CPV",
+            "id": "71200000",
+            "description": "Architectural and related services"
+          }
+        ],
+        "deliveryAddresses": [
+          {
+            "region": "UKH1"
+          }
+        ],
+        "deliveryLocation": {
+          "description": "Snape Maltings, Snape IP17 1SP"
+        },
+        "relatedLot": "2"
+      }
+    ],
+    "submissionMethod": [
+      "electronicSubmission"
+    ],
+    "submissionMethodDetails": "http://www.brittenpearsarts.org",
+    "documents": [
+      {
+        "documentType": "economicSelectionCriteria",
+        "id": "economic1"
+      },
+      {
+        "documentType": "technicalSelectionCriteria",
+        "id": "technical1"
+      }
+    ],
+    "otherRequirements": {
+      "requiresStaffNamesAndQualifications": true
+    },
+    "procurementMethod": "open",
+    "procurementMethodDetails": "Open procedure",
+    "tenderPeriod": {
+      "endDate": "2024-01-22"
+    },
+    "submissionTerms": {
+      "languages": [
+        "en"
+      ]
+    },
+    "awardPeriod": {
+      "startDate": "2024-01-23T12:00:00Z"
+    },
+    "bidOpening": {
+      "date": "2024-01-23T12:00:00Z"
+    },
+    "hasRecurrence": false
+  },
+  "language": "en",
+  "buyer": {
+    "name": "Britten Pears Arts"
+  },
+  "source_url": "https://www.find-tender.service.gov.uk/Notice/037202-2023",
+  "attribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: Cabinet Office / Find a Tender; notice issued by Britten Pears Arts.",
+  "projection_notes": [
+    "Parties and personal contact information removed; buyer identifiers omitted because inconsistent between releases; no identity resolution implied.",
+    "Original non-standard JSON Infinity at tender.lotDetails.maximumLotsBidPerSupplier normalized to null; original bytes retained in restricted source archive.",
+    "Linked external ITT/DRM/Appendix H documents have not been fetched; links are source context, not additional supplied evidence."
+  ]
+}

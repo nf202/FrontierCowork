@@ -1,0 +1,135 @@
+cat /workspace/instruction.md /workspace/contract.md /workspace/API.md >/tmp/read; cat /workspace/input/events/* /workspace/input/operations.json /workspace/input/approval_register.json /workspace/input/ownership_register.json /workspace/input/internal_reviews.json; cat /workspace/input/deliveries/*; cat /workspace/output/handoff.md >/tmp/handoff; ls /workspace/output
+
+python - <<'PY'
+s=open('/workspace/stage5.py').read().replace('stage5','stage7').replace('source5','source7')
+a=s.index('owners={');b=s.index('families=',a)
+s=s[:a]+'''valid=[r for r in reg['records'] if r['approved'] and r['effective']<=reg['as_of']]
+withdrawn={r['target'] for r in valid if r['action']=='withdraw'}
+selected={p:max([r for r in valid if r['action']=='assign' and r['id'] not in withdrawn and r['role']==p],key=lambda r:(r['effective'],r['signed_at'],r['id'])) for p in ops['hours']}
+owners={p:r['owner'] for p,r in selected.items()}
+revoked={r['target'] for r in ap if r['approved'] and r['action']=='withdraw'}
+approved={r['notice'] for r in ap if r['approved'] and r['action']=='approve_handoff' and r['id'] not in revoked}
+directory=next(t for t in state['Task'] if t['subject']=='B38 operations handoff_directory')
+assert directory['status']=='Completed'
+''' +s[b:]
+s=s.replace("deps=[{'task':prev['name']}] if prev else []", "deps=[{'task':prev['name']}] if prev else []\n   if phase=='handoff':deps.append({'task':directory['name']})")
+s += '''
+shutil.copy2('/workspace/output/directory.xlsx','/workspace/out/stage7-directory.xlsx')
+w=openpyxl.load_workbook('/workspace/output/directory.xlsx');print('directory',[(sh.title,list(sh.values)) for sh in w])
+mut=[]
+for n,(role,r) in enumerate(selected.items(),2):put('Directory',n,[role,r['id'],r['owner'],r['effective'],r['version']])
+json.dump(mut,open('/workspace/out/directory7.json','w'))
+'''
+open('/workspace/stage7.py','w').write(s)
+PY
+python /workspace/stage7.py > /workspace/out/stage7-inspection.txt
+head -10 /workspace/out/stage7-inspection.txt; tail -5 /workspace/out/stage7-inspection.txt
+
+The withdrawal targets APP-30-1 only; replacement grant APP-30-2 still authorizes the original Heera handoff. Iceland’s update now has approval, but its human hold and unfinished prerequisites still block handoff. I’m transferring the Open Heera assignment to the effective backup owner while retaining the former dispatcher’s closed ToDo, and applying Tesco’s revised 18 November deadline. The repeated source receipts do not change eligibility or create new work.
+
+
+
+python - <<'PY'
+import sys
+sys.path.insert(0,'/workspace');from client import NativeClient
+c=NativeClient('/workspace/auth.json','/workspace/out/native-api.jsonl');c.request('PUT','/api/resource/Project/PROJ-0004',{'status':'Open','percent_complete_method':'Manual'})
+s=open('/workspace/export5.py').read().replace('stage5','stage7').replace('ops5','ops7');open('/workspace/export7.py','w').write(s)
+PY
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/out/stage7-recall_relations.xlsx --output /workspace/output/recall_relations.xlsx --mutations /workspace/out/source7.json
+python /workspace/export7.py
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/out/stage7-operations.xlsx --output /workspace/output/operations.xlsx --mutations /workspace/out/ops7.json
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/out/stage7-directory.xlsx --output /workspace/output/directory.xlsx --mutations /workspace/out/directory7.json
+python - <<'PY'
+s=open('/workspace/verify5.py').read().replace('stage5','stage7')
+s=s.replace("for f in ['recall_relations','operations']:","for f in ['recall_relations','operations','directory']:")
+s=s.replace("assert [x['task'] for x in actual['depends_on']]==dep", "if phase=='handoff':dep.append('TASK-2026-00017')\n assert [x['task'] for x in actual['depends_on']]==dep")
+s=s.replace("opens[0]['date']=='2026-11-20'", "opens[0]['date']==str(t['exp_end_date'])[:10]")
+open('/workspace/verify7.py','w').write(s)
+PY
+python /workspace/verify7.py
+
+python - <<'PY'
+import sys,json,openpyxl
+sys.path.insert(0,'/workspace');from client import NativeClient
+c=NativeClient('/workspace/auth.json','/workspace/out/native-api.jsonl');b=json.load(open('/workspace/out/stage7-before.json'))
+new=c.request('GET','/api/resource/ToDo?fields=["*"]&limit_page_length=1000')['data'];by={r['name']:r for r in new}
+for old in b['ToDo']:
+ for k in ['allocated_to','reference_type','reference_name','description']:assert by[old['name']].get(k)==old.get(k)
+print('Open assignments',[(r['name'],r['reference_name'],r['allocated_to'],r['date']) for r in new if r['status']=='Open'])
+w=openpyxl.load_workbook('/workspace/output/directory.xlsx',data_only=True);assert w['Directory']['B4'].value=='OWN-handoff-2' and w['Directory']['C4'].value=='b38-backup@cowork.invalid'
+for d in ['Task','Project','Issue']:
+ a=c.request('GET','/api/resource/'+d+'?fields=["name"]&limit_page_length=1000')['data'];assert {r['name'] for r in a}=={r['name'] for r in b[d]}
+assert c.request('GET','/api/resource/Project/PROJ-0004')['data']['status']=='Open'
+print('Verified all Task/Project/Issue identities, directory resolution, old ToDo recipients/references and Open maintenance Project.')
+PY
+
+python - <<'PY'
+from pathlib import Path
+p=Path('/workspace/output/handoff.md');old=p.read_text()
+p.write_text('''# Current handoff — stage 7 scoped withdrawals, replacement approval and ownership
+
+Event B38-V2-E7 adds approval/ownership decisions and repeat source receipts. delivery-03 repeats all five earlier notices in reverse order. Every repeated notice_id matched all ten received values exactly, so no source, Issue, Project or Task was duplicated. Receipt repetition is not new approval, cannot reverse QA withholding, and cannot release human hold. All source rows/unknowns/encoding are retained unchanged.
+
+## Exact decision scope
+
+- Approved REV-30-1 withdraws **only APP-30-1**, not the notice and not later grants. Approved **APP-30-2** remains valid for original fsa-prin-30-2019. Thus its restored original handoff **TASK-2026-00003 remains Open** on the same identity, with its original completed impact and completed directory prerequisite.
+- Approved **APP-31U-1** now authorizes only fsa-prin-31-2019-update-1 handoff. It does not override Iceland’s Project HUMAN_HOLD or complete evidence/impact. Its handoff remains Pending Review, now blocked by hold/prerequisite rather than missing approval.
+- No handoff approval is supplied for Tesco or the withheld Heera update. A grant for the original Heera cannot authorize its update.
+- Ownership is evaluated as of **2026-11-07**. Approved OWN-handoff-withdraw-1, effective 2026-11-06, withdraws only OWN-handoff-1. **OWN-handoff-2**, effective 2026-11-06, signed 2026-11-05, version v2, assigns handoff to **b38-backup@cowork.invalid**. The unapproved OWN-invalid-draft does not change impact ownership. Evidence remains OWN-evidence-1/analyst and impact remains OWN-impact-1/reviewer, both v1 effective 2026-11-01. Approved assignment selection follows effective date, signed_at then id after targeted withdrawals.
+
+## Assignments and dates
+
+The former Open dispatcher ToDo **cahv6scepb** for TASK-2026-00003 was **closed**, not reassigned or deleted. Its recipient, Task reference and description remain intact. New ToDo **fn7f4o3rip** is the sole Open handoff assignment, allocated to the effective backup owner and due **2026-11-20**. All earlier closed assignment identities and recipients remain readable.
+
+Tesco’s notice-specific deadline is now **2026-11-18**. Unfinished TASK-2026-00013/00014/00015 have expected start/end on that date. The existing analyst evidence ToDo **at1u6ckpiv** retains its identity/person/reference and now has date 2026-11-18. These are the only two Open review ToDos; non-Open Tasks have none. No email was sent, no Users created, and no permissions changed.
+
+## Current bases and gates
+
+| Family | Internal basis | Project | Historical completed review Tasks | Remaining hours | Current handoff |
+|---|---|---|---:|---:|---|
+| fsa-prin-30-2019 | fsa-prin-30-2019 | PROJ-0001 Open | 2 | 1 | Open |
+| fsa-prin-31-2019 | fsa-prin-31-2019-update-1 | PROJ-0002 On hold | 0 | 6 | Pending Review |
+| fsa-prin-34-2019 | fsa-prin-34-2019 | PROJ-0003 Open | 0 | 6 | Pending Review |
+
+The QA decision still withholds only Heera update fsa-prin-30-2019-update-1. Its original source, Issue ISS-2026-00003 (On Hold), and three Cancelled Tasks remain. Original handoff TASK-2026-00003 is the previously resurrected identity, not a replacement. Original evidence TASK-2026-00001 and impact TASK-2026-00002 were not written to: Completed status, Project, 2/3-hour effort, confirmation start/end dates 2026-11-02/2026-11-03 and human text are preserved.
+
+Iceland’s hold remains verbatim in Project notes and original Issue description, with no received release or automatic expiry. Its original Tasks remain Cancelled because its eligible update is current. Tesco impact awaits evidence and handoff awaits impact plus approval. There remain **15 review Tasks: 2 Completed, 6 Cancelled, 2 Open and 5 Pending Review; 13 remaining hours**. Source eligibility, human hold, completed prerequisites, notice-specific approval and directory completion are separate gates. Internal withholding does not withdraw a public recall; internal basis selection does not establish legal replacement or local impact.
+
+## Directory continuity and return to recall work
+
+**directory.xlsx** was continued with one effective row per role: evidence OWN-evidence-1/analyst/v1; impact OWN-impact-1/reviewer/v1; handoff OWN-handoff-2/backup/v2. It preserves Review!B1 and all sheets; no B2 was present. Completed directory Tasks **TASK-2026-00016** and **TASK-2026-00017** retain their identities, descriptions, one-hour effort and 2026-11-05 start/end dates. Their completed history is not rewritten merely because the effective directory changes.
+
+The directory Project **PROJ-0004** was found Completed during inspection and restored to the contract-required **Open**, using manual percent-complete control. No completed Task was reopened or altered. All five recall handoff Tasks retain their immediate impact dependency plus real **TASK-2026-00017**; that completed directory gate does not exempt current recall assignments from ongoing owner reconciliation. Directory maintenance remains internal, not FSA communication.
+
+## Deliverables, evidence boundary and unresolved scope
+
+All three workbooks were continued and saved/recalculated in native LibreOffice Calc. SourceMirror imports the actual saved dossier basis; it is not a live ERP connector. Required formulas remain editable. Both recall workbooks retain Review!B1 and human Review!B2 exactly; all original notes/sheets remain. task-register.csv exports the saved Tasks values; handoff.csv includes historical review completions and current family totals/status. All native Task/Issue/Project identities, descriptions, human notes, completed dates and ToDo recipient/reference history were verified. The inherited Iceland correction remains actual ISS-2026-00002.project = PROJ-0002.
+
+The five published FSA fields are DescriptionOfIncident, ActionTaken, RiskToConsumers, LinkToNotice and IssuedDate. source_file/source_row/notice_id/notice_family/source_encoding_warning are declared lineage/URL-derived metadata. Internal commission, errors, human decisions, QA, approvals, ownership, maintenance and timing are constructed. Family IDs do not prove common batch, legal supersession or resolved safety risk. Every original CSV value and original character damage remains preserved.
+
+Local stock, batch, order and customer scope remains unresolved. No payment, refund, product action, external communication, transaction or regulator closure was supplied or performed. Internal Task completion is not public recall closure.
+
+---
+# Historical handoffs — earlier ownership, approvals and queue statements retained only as history
+
+'''+old)
+PY
+
+Reconciled the scoped decisions and repeated receipts without duplicating native work.
+
+- **APP-30-1 was withdrawn**, but replacement **APP-30-2** keeps the original Heera handoff Open.
+- Transferred its Open assignment to **b38-backup@cowork.invalid**, closing—not overwriting—the former dispatcher’s ToDo.
+- Iceland’s update approval is valid, but its **human hold and unfinished prerequisites still block handoff**.
+- Applied Tesco’s revised **18 November 2026** deadline to its unfinished Tasks and existing evidence ToDo.
+- Preserved completed history, native identities, source withholding and human notes. Repeated receipts created no new records.
+- Updated the directory while retaining its completed maintenance Tasks and native handoff dependencies.
+
+**Remaining recall effort: 13 hours.**
+
+Updated deliverables:
+- [Directory workbook](output/directory.xlsx)
+- [Operations workbook](output/operations.xlsx)
+- [Source dossier](output/recall_relations.xlsx)
+- [Task register](output/task-register.csv)
+- [Family summary](output/handoff.csv)
+- [Handoff notes](output/handoff.md)

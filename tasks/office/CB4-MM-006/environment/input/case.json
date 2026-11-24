@@ -1,0 +1,522 @@
+{
+  "id": "CB4-MM-006",
+  "title": "MTD process change-set rollback and control-route review",
+  "kernel": "rollback",
+  "source_url": "https://assets.publishing.service.gov.uk/media/5e67ac9ee90e070ac6706e2c/HMRC_research_report_576_-_MTD_and_small_business_record_keeping.pdf",
+  "source_date": "Research 2017/2020; published March 2020",
+  "source_group_id": "HMRC-576",
+  "items": [
+    [
+      "CH01",
+      "E01",
+      "RECORDS",
+      1
+    ],
+    [
+      "CH02",
+      "E02",
+      "RECORDS",
+      1
+    ],
+    [
+      "CH03",
+      "E03",
+      "CONTROL",
+      1
+    ],
+    [
+      "CH04",
+      "E04",
+      "CONTROL",
+      1
+    ],
+    [
+      "CH05",
+      "E05",
+      "CONTROL",
+      1
+    ],
+    [
+      "CH06",
+      "E06",
+      "CONTROL",
+      1
+    ],
+    [
+      "CH07",
+      "E07",
+      "CONTROL",
+      1
+    ],
+    [
+      "CH08",
+      "E08",
+      "CONTROL",
+      1
+    ],
+    [
+      "CH09",
+      "E09",
+      "SUBMISSION",
+      1
+    ],
+    [
+      "CH10",
+      "E10",
+      "SUBMISSION",
+      1
+    ],
+    [
+      "CH11",
+      "E11",
+      "SUBMISSION",
+      0
+    ],
+    [
+      "CH12",
+      "E12",
+      "SUBMISSION",
+      0
+    ]
+  ],
+  "records": [
+    [
+      "CH01",
+      1,
+      "APPROVED",
+      5,
+      1,
+      1,
+      0
+    ],
+    [
+      "CH01",
+      2,
+      "PROPOSED",
+      14,
+      3,
+      1,
+      0
+    ],
+    [
+      "CH02",
+      1,
+      "APPROVED",
+      5,
+      0,
+      1,
+      1
+    ],
+    [
+      "CH02",
+      2,
+      "APPROVED",
+      16,
+      2,
+      1,
+      1
+    ],
+    [
+      "CH03",
+      1,
+      "APPROVED",
+      5,
+      1,
+      1,
+      0
+    ],
+    [
+      "CH03",
+      2,
+      "APPROVED",
+      24,
+      3,
+      1,
+      0
+    ],
+    [
+      "CH04",
+      1,
+      "APPROVED",
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      "CH04",
+      2,
+      "PROPOSED",
+      14,
+      3,
+      1,
+      1
+    ],
+    [
+      "CH05",
+      1,
+      "APPROVED",
+      5,
+      0,
+      1,
+      0
+    ],
+    [
+      "CH05",
+      2,
+      "APPROVED",
+      16,
+      2,
+      1,
+      0
+    ],
+    [
+      "CH06",
+      1,
+      "APPROVED",
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      "CH06",
+      2,
+      "APPROVED",
+      24,
+      3,
+      1,
+      1
+    ],
+    [
+      "CH07",
+      1,
+      "APPROVED",
+      5,
+      1,
+      1,
+      0
+    ],
+    [
+      "CH07",
+      2,
+      "PROPOSED",
+      14,
+      3,
+      1,
+      0
+    ],
+    [
+      "CH08",
+      1,
+      "APPROVED",
+      5,
+      0,
+      1,
+      0
+    ],
+    [
+      "CH08",
+      2,
+      "APPROVED",
+      16,
+      2,
+      1,
+      0
+    ],
+    [
+      "CH09",
+      1,
+      "APPROVED",
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      "CH09",
+      2,
+      "APPROVED",
+      24,
+      3,
+      1,
+      1
+    ],
+    [
+      "CH10",
+      1,
+      "APPROVED",
+      5,
+      1,
+      1,
+      0
+    ],
+    [
+      "CH10",
+      2,
+      "PROPOSED",
+      14,
+      3,
+      1,
+      0
+    ],
+    [
+      "CH11",
+      1,
+      "APPROVED",
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      "CH11",
+      2,
+      "APPROVED",
+      16,
+      3,
+      1,
+      1
+    ],
+    [
+      "CH12",
+      1,
+      "APPROVED",
+      5,
+      1,
+      1,
+      1
+    ],
+    [
+      "CH12",
+      2,
+      "APPROVED",
+      24,
+      3,
+      1,
+      1
+    ]
+  ],
+  "record_headers": [
+    "Item ID",
+    "Revision",
+    "Approval",
+    "Effective day",
+    "Change window",
+    "Implement approved change",
+    "Desired edge present"
+  ],
+  "cutoff": 20,
+  "rights": "Crown Copyright 2020; source publication explicitly permits accurate, attributed reuse under Open Government Licence v3. Retain original publication title/source and no misleading current-tax context. Author-created commission/records are separate.",
+  "scenario": "A fictional process-improvement office is preparing a historical training and migration handover using the supplied HMRC research process map. The original figure and accompanying discussion are real historical research, not current filing law. All change requests, approvals, query tickets, receipts, quotes, capacity and entity records are authored. No real filing, tax advice, system change or communication is authorized.",
+  "policy": [
+    "Resolve each item to the highest APPROVED numeric revision effective on or before Settings cutoff. Each record fully replaces the earlier record. Proposed and future-effective records remain visible and do not apply. The source is a dated snapshot, not a live directory.",
+    "Process items in the listed priority order. Source answers must reflect the original visible chart; retain original accessible text/alternate descriptions and distinguish unsupported relations. Public codes in the source questions are ingestion values.",
+    "Derived workbook outputs must remain live when an approved numeric operational value changes or the cutoff advances to day 25. Each change is tested independently against the submitted baseline. These changes do not modify the historical publication.",
+    "Only implement a selected change when Implement approved change=1 and Change window<=1. Otherwise retain the actual original source edge. Desired edge present is Boolean 1/0. All source questions refer to direct directed connectors; do not infer a shortcut from a multi-step route. Required final edge is a separately authored migration policy, not a source fact.",
+    "If implemented edge differs from required final edge, choose the cheapest available quote A/B from Quotes to restore the required connector. Available=1 means that restoration quote is approved; ties choose A. No other combination can satisfy a missing direct required connector. If neither quote is available, mark BLOCKED. If no difference mark KEEP with zero rollback hours/cost. The record Change window is an integer 0 or 1; other nonnegative values mean outside this implementation window.",
+    "Quotes are labor costs in USD, not times. Restoring a connector takes one working hour regardless of quote cost. Record original state, implemented state, chosen correction, final state and cost. A workstream releases only if every final edge equals its required state. Preserve manual control loops even where a proposed change removes one direction. Never use the historical map as current tax-filing guidance."
+  ],
+  "probes": [
+    {
+      "name": "operational-value-change",
+      "sheet": "Records",
+      "cell": "E2",
+      "value": 4
+    },
+    {
+      "name": "later-cutoff",
+      "sheet": "Settings",
+      "cell": "B2",
+      "value": 25
+    }
+  ],
+  "note": "Historical research diagram facts and side loops are retained faithfully. Internal operating rules and evidence are explicitly simulated. The task does not infer current statutory deadlines or legal authority from the historical publication.",
+  "item_headers": [
+    "Change ID",
+    "Source edge ID",
+    "Workstream",
+    "Required final edge"
+  ],
+  "quotes": [
+    [
+      "CH01",
+      32,
+      43,
+      1,
+      1
+    ],
+    [
+      "CH02",
+      34,
+      42,
+      1,
+      1
+    ],
+    [
+      "CH03",
+      36,
+      41,
+      1,
+      1
+    ],
+    [
+      "CH04",
+      38,
+      40,
+      0,
+      1
+    ],
+    [
+      "CH05",
+      40,
+      39,
+      1,
+      1
+    ],
+    [
+      "CH06",
+      42,
+      38,
+      1,
+      1
+    ],
+    [
+      "CH07",
+      44,
+      37,
+      1,
+      1
+    ],
+    [
+      "CH08",
+      46,
+      36,
+      0,
+      1
+    ],
+    [
+      "CH09",
+      48,
+      35,
+      1,
+      1
+    ],
+    [
+      "CH10",
+      50,
+      34,
+      1,
+      1
+    ],
+    [
+      "CH11",
+      52,
+      33,
+      1,
+      1
+    ],
+    [
+      "CH12",
+      54,
+      32,
+      0,
+      1
+    ]
+  ],
+  "work_headers": [
+    "Item ID",
+    "Edge",
+    "Workstream",
+    "Revision",
+    "Original state",
+    "Implemented state",
+    "Action",
+    "Final state",
+    "Rollback hours",
+    "Cost"
+  ],
+  "summary_headers": [
+    "Workstream",
+    "Changed edges",
+    "Blocked edges",
+    "Rollback hours",
+    "Cost"
+  ],
+  "source_questions": [
+    [
+      "E01",
+      "Partially automated: receipt storage -> exemption/adjustments exists (1/0)"
+    ],
+    [
+      "E02",
+      "Partially automated: invoice created+stored -> exemption/adjustments exists (1/0)"
+    ],
+    [
+      "E03",
+      "Partially automated: exemption/adjustments -> figure checking exists (1/0)"
+    ],
+    [
+      "E04",
+      "Partially automated: figure checking -> exemption/adjustments exists (1/0)"
+    ],
+    [
+      "E05",
+      "Partially automated: reconciliation -> figure checking exists (1/0)"
+    ],
+    [
+      "E06",
+      "Partially automated: figure checking -> reconciliation exists (1/0)"
+    ],
+    [
+      "E07",
+      "Partially automated: report generated -> VAT figures signed off exists (1/0)"
+    ],
+    [
+      "E08",
+      "Partially automated: VAT figures signed off -> tick box declaration exists (1/0)"
+    ],
+    [
+      "E09",
+      "Partially automated: tick box declaration -> submission button exists (1/0)"
+    ],
+    [
+      "E10",
+      "Partially automated: submission button -> sent to HMRC exists (1/0)"
+    ],
+    [
+      "E11",
+      "Partially automated: receipt storage -> sent to HMRC direct edge exists (1/0)"
+    ],
+    [
+      "E12",
+      "Pre-MTD: calculations made via formulae -> VAT figures signed off exists (1/0)"
+    ]
+  ],
+  "source_manifest": [
+    {
+      "file": "source-excerpt.pdf",
+      "sha256": "5fa46ea5142abb129fe24175b6cae512faefe37383765f62bf9dd69abd38bfe7",
+      "original_publication": "https://assets.publishing.service.gov.uk/media/5e67ac9ee90e070ac6706e2c/HMRC_research_report_576_-_MTD_and_small_business_record_keeping.pdf",
+      "cached_public_asset": "reports/office100-protocol-repair-20261012/tasks/CB3-VI-005/environment/input/source-process-excerpt.pdf"
+    },
+    {
+      "file": "source-excerpt.txt",
+      "sha256": "b49c41102a1312dd85ec7967bc0d15009ed5908503fa91e9c480e000cda83fb8",
+      "original_publication": "https://assets.publishing.service.gov.uk/media/5e67ac9ee90e070ac6706e2c/HMRC_research_report_576_-_MTD_and_small_business_record_keeping.pdf",
+      "cached_public_asset": "reports/office100-protocol-repair-20261012/tasks/CB3-VI-005/environment/input/source-process-excerpt.txt"
+    },
+    {
+      "file": "source-chart.png",
+      "sha256": "a62d4286ffe17dfaebdebe117e716e89b5356bdf399ccb1d4a767dd821e31419",
+      "original_publication": "https://assets.publishing.service.gov.uk/media/5e67ac9ee90e070ac6706e2c/HMRC_research_report_576_-_MTD_and_small_business_record_keeping.pdf",
+      "cached_public_asset": "reports/office100-protocol-repair-20261012/tasks/CB3-VI-005/environment/office-service/fixture/hmrc-process-map.png"
+    },
+    {
+      "file": "SOURCE_ATTRIBUTION.md",
+      "sha256": "d7527f188d8b061b68ff513b03c772ada622f2b82fac29cab89180d6d3b0d58f",
+      "original_publication": "https://assets.publishing.service.gov.uk/media/5e67ac9ee90e070ac6706e2c/HMRC_research_report_576_-_MTD_and_small_business_record_keeping.pdf",
+      "cached_public_asset": "reports/office100-protocol-repair-20261012/tasks/CB3-VI-005/environment/input/ATTRIBUTION.md"
+    }
+  ]
+}

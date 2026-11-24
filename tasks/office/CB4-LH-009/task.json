@@ -1,0 +1,112 @@
+{
+  "id": "CB4-LH-009",
+  "language": "en",
+  "title": "Reopen and settle a fleet workshop programme",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "authored_request",
+    "real_user_request": false
+  },
+  "source_group_id": "nhtsa-real-campaign-facts",
+  "features": {
+    "multi_source_reconciliation": {
+      "claim_status": "candidate",
+      "mechanism": "Campaign facts vs owner determinations, scope revisions, prior accepted/reopened events and actual receipts."
+    },
+    "cross_artifact_consistency": {
+      "claim_status": "candidate",
+      "mechanism": "Baseline/change/actual/reopening and cash state match Word handoff tables."
+    },
+    "long_horizon": {
+      "claim_status": "candidate",
+      "mechanism": "Day0 scope baseline -> actual day1 costs locked -> startday2 cancellation/reopening -> constrained remaining appointments -> deposit/refund/balance settlement; branch controls for reopening and actual-history preservation. Not counted merely by files."
+    },
+    "multimodal_precision": {
+      "claim_status": "not_covered"
+    }
+  },
+  "rights": {
+    "internal_evaluation": "candidate subject to source conditions",
+    "redistribution": "pending independent rights review",
+    "training": "pending"
+  },
+  "validation": {
+    "model_score": null,
+    "native_controls": "pending"
+  },
+  "assets": [
+    {
+      "path": "environment/input/PROVENANCE.md",
+      "sha256": "a74fccf9c2f81eef331af04f2892f766603eef252793dac065044e781656a0bb",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/case.json",
+      "sha256": "3ee6633394a1e58103f939d7d8b7881fbc89a593ce046eb3730d2cd35ccbabda",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/contract.md",
+      "sha256": "3b492bf0975a4a169361842f2a57a5eaacd478cc31fff7f9ee709626e943c929",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/CB2-BD-016-facts-chevrolet-express-2020.json",
+      "sha256": "677c957b3ba68cb16c70468116d808799373f04232f98c8142ba277a0c8f18be",
+      "origin_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=CHEVROLET&model=EXPRESS&modelYear=2020",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_observation",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/CB2-BD-016-facts-ford-transit-2020.json",
+      "sha256": "629ec31a910629297347e2480fbe6344026bc27ef625040100e6136efaf8db17",
+      "origin_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=FORD&model=TRANSIT&modelYear=2020",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_observation",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/CB2-BD-016-facts-ford-transit-2021.json",
+      "sha256": "14436ec838682449acdf17b3216e09079d09a2968d8f044e81c53f7b7377f79b",
+      "origin_url": "https://api.nhtsa.gov/recalls/recallsByVehicle?make=FORD&model=TRANSIT&modelYear=2021",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_observation",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/ORIGINAL_SOURCE_NOTICE.md",
+      "sha256": "926829c49266f607d45635da19ec6fc5a2ac73270aea7980e1d394e13f0b401d",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter-descriptor.json",
+      "sha256": "3402b62db00e5ebcb41ee5dc98d3f72ee7c5f79056a7feec1e05781f827695f3",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "25f8bbf57fc7e5bdf8ffb77bca6047c22e395768948a685ba78d4db7bfde7b28",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    }
+  ],
+  "readiness": "candidate_pending_independent_validation"
+}

@@ -1,0 +1,71 @@
+{
+  "status": "pass",
+  "scope": "Independent review of root-authored v3 correction plus package assembly; excludes re-signing original reviewer-authored v1/v2 design and source/native semantics separately reviewed by root.",
+  "reviewer": "/root/real50_v2_source_review",
+  "assembly_author": "/root",
+  "independent_of_author_for_this_scope": true,
+  "candidate": "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011",
+  "created_at": "2026-10-30T17:11:42.477829+00:00",
+  "blocking_findings": [],
+  "verification": {
+    "assembly_checks": 33573,
+    "portable_reference_checks": 370598,
+    "portable_reference_failures": 0,
+    "execution_files_unchanged": 197,
+    "original_six_stage_files_unchanged": true,
+    "signed_evidence_path_mapping": "all current original signed evidence paths mapped and SHA-identical",
+    "archives": [
+      {
+        "name": "base-six-stage",
+        "members": 6500
+      },
+      {
+        "name": "native-v1",
+        "members": 3628
+      },
+      {
+        "name": "scorer-v2",
+        "members": 4274
+      },
+      {
+        "name": "scorer-v3",
+        "members": 1181
+      },
+      {
+        "name": "independent-scorer",
+        "members": 334
+      }
+    ],
+    "source_original_sha256": "94a5cb4b7d461dab12f7f6123723054911fbdd28d84a2c4ec92378af019be686",
+    "portable_execution": "Actual script executed from a separate temporary cwd with extracted bundled native-v1 archive and explicit task/source paths; no workspace-relative fallback used."
+  },
+  "feature_metadata": "Continuation/cross_resource/dynamic_adaptation design_targets retained, ten stages recorded; final accepted labels remain pending root final release action. No long_horizon overclaim.",
+  "nonblocking_navigation_notes": [
+    "private/reference/README.md still uses an old pending-scorer sentence; point to independent-extension-v3 README and separate signed records.",
+    "SOP-MAPPING.md generic pending-reference sentence should link portable reference, original-path-map and archive-bindings for reviewer navigation."
+  ],
+  "long_horizon_accepted": false,
+  "canonical_modified": false,
+  "external_model_calls": 0,
+  "evidence_root": "workspace",
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/deep011-next/v3/READY-FOR-ASSEMBLY-REVIEW.json": "689023cb50d97145902c63839f7d60292372369e0e7a447254492b6f9d8f7a20",
+    "docs/research/20261030-real50-completion/deep011-next/v3/verify_assembly_independent.py": "74a18bed2b74fef0e12474251c337f34ee15dc3635774676f03fdcd88ab2dd79",
+    "docs/research/20261030-real50-completion/deep011-next/v3/assembly-checks-independent.json": "1b11784f0527bf5954c2cde437930a1dfdcfccc91fa28b0e70f262c8b7e019c1",
+    "docs/research/20261030-real50-completion/deep011-next/v3/independent-portable-replay.json": "dedfc873069e21909ac3094a4f601d9f8c21091b60892672b1e5f5a3b866f62e",
+    "docs/research/20261030-real50-completion/deep011-next/v3/independent-portable-replay.log": "73cea5c1b4c643b98addc5a1a65df7fd3c3cc78878578830c76e3adb986a0bf6",
+    "docs/research/20261030-real50-completion/deep011-next/v3/independent-scorer-review.json": "285496fad55fb627fcf71beeb005440e29364315ebd546a0c1a20d3c0ac07513",
+    "docs/research/20261030-real50-completion/deep011-next/v3/non-author-source-review.json": "9e5207e4eb39db32b8aca195feb74adb3eeb622734fa96e9ae998805fe391326",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/release_manifest.json": "826d174d25d1146d7c92dad9351113d7c5a1465a37698e05b8c18a161a96da05",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/task.json": "f7da3359391599e56c45a6626254cb3832a29a5e7a0ec4b51a8babd82e51676d",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/reset_report.json": "f256ab6510e0f8bd9ae936dea5abe1be9ba55b9d88d9e923e24d7c2eabffc635",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/SOP-MAPPING.md": "88213605849ce5dbf83faeaec7585d708d18928e8001d9d49e1b18a9389093cd",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/review.md": "728c737a81cefcf26723e2a71c2ea0aa885a40fef5cbf9f3946ed77738e6ec57",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/private/reference/README.md": "f295fb96d0c9c7348a820444688fa8c5a44b433ee448ca7a9bafc4ab958bdef6",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/private/reference/independent-extension-v3/original-path-map.json": "3f2c0dd0a5226d936369a710b0d27a499a7bfd1f634cda0596260a3344a2c1e2",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/private/reference/independent-extension-v3/README.md": "a97316782c2a29904a5a1cc833d983c14869728f9fc250167eba2893ac456a91",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/private/reference/independent-extension-v3/verify_source.py": "e4a8236bbe92932fb2ce67365cf0243fe7fdb2e6f2d567214d24bf427a9c3ceb",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/private/reference/independent-extension-v3/raw-source.csv": "94a5cb4b7d461dab12f7f6123723054911fbdd28d84a2c4ec92378af019be686",
+    "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011/private/validation/extension-v3/archive-bindings.json": "2d630878b6017513e61ba9048973242dc197bbd0638e0dee50e096fa30c011d1"
+  }
+}

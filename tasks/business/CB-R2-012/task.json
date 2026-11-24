@@ -1,0 +1,40 @@
+{
+  "assembly_review": "private/reference/protocol-inheritance/assembly-review.json",
+  "candidate_version": "fixed-opening-batch19-v1",
+  "construction_inheritance": {
+    "business_content": "identical",
+    "migration_review": "private/reference/protocol-inheritance/task-migration-review.json",
+    "new_runtime_or_model_claim": false,
+    "protocol": "remove_total_agent_deadlines_only",
+    "source": "bench/business-real50-v2/construction/candidates/standard-v2-step-only-batch-a/CB-R2-012",
+    "source_native_scoring_reference": "retained_original_version_evidence"
+  },
+  "construction_status": "needs_scorer_change",
+  "current_version_model_runs": 0,
+  "deliverables": [
+    "analysis.xlsx",
+    "handoff.md"
+  ],
+  "design_targets": [],
+  "features_accepted": [],
+  "historical_features_accepted": [],
+  "long_horizon": "not_measured_under_h13",
+  "long_horizon_accepted": false,
+  "long_horizon_claim": false,
+  "measurement_protocol": "h13_step_only",
+  "model_measurement": "not_run_under_h13",
+  "previous_acceptance_is_historical": true,
+  "schema_version": "CoworkBench-task-v0.2",
+  "software": [
+    "LibreOffice Calc"
+  ],
+  "source_group": "bank",
+  "task_id": "CB-R2-012",
+  "title": "活动效果的受限运力方案",
+  "validation_scope": {
+    "business_content": "Identical to predecessor, including source, setup, verifier, reference and environment bytes.",
+    "new_protocol_performance": "not_measured",
+    "previous_evidence": "private/reference/pre-step-only",
+    "protocol_delta": "Agent total timeouts removed; step-only runner must be used."
+  }
+}

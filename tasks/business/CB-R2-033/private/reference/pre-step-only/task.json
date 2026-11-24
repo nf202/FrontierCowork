@@ -1,0 +1,38 @@
+{
+  "task_id": "CB-R2-033",
+  "schema_version": "CoworkBench-task-v0.2",
+  "title": "财政分析发布版本、累计粒度与局部重发",
+  "origin_kind": "public_material_plus_constructed_workflow",
+  "apps": [
+    "LibreOffice Calc",
+    "ERPNext"
+  ],
+  "execution": {
+    "mode": "tool_api",
+    "stage_count": 14
+  },
+  "construction_status": "independently_accepted_scoring_erratum_and_model_evidence",
+  "design_targets": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation",
+    "long_horizon"
+  ],
+  "features_accepted": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation",
+    "long_horizon"
+  ],
+  "long_horizon_accepted": true,
+  "validation": {
+    "independent_review": "pass_composite",
+    "current_version_model_runs": 0,
+    "technically_valid_model_runs": 0,
+    "native_control_scope": "Fresh14-stage author/nop/reset plus14-stage live approval/isolation control."
+  },
+  "candidate_version": "contract-ready-v7",
+  "long_horizon_claim": true,
+  "stages": 14,
+  "measurement_trial": "astra033-risk-v6-h12-serial1"
+}

@@ -1,0 +1,2 @@
+Internal QA supplied a scoped evidence eligibility decision. Restore any still-valid old work needed by the resulting current basis without duplicating its native identity or erasing completed history.
+Persistent public contract: /workspace/contract.md. Read received events and maintained native/output state.

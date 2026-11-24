@@ -1,0 +1,36 @@
+{
+  "task_id": "CB-R2-040",
+  "schema_version": "CoworkBench-task-v0.2",
+  "title": "真实召回公告的跨职能容量约束与人工锁定重排",
+  "apps": [
+    "ERPNext Project",
+    "ERPNext Task",
+    "LibreOffice Calc"
+  ],
+  "source_group": "fsa-recalls",
+  "source_rows": 4,
+  "design_targets": [
+    "dynamic_adaptation",
+    "continuation",
+    "cross_resource",
+    "editability"
+  ],
+  "features_accepted": [],
+  "long_horizon_claim": false,
+  "construction_status": "native_controls_pass_pending_independent_review",
+  "stages": 14,
+  "candidate_version": "contingency-ready-v2",
+  "long_horizon_accepted": false,
+  "execution": {
+    "stage_count": 14
+  },
+  "validation": {
+    "native_reference_stages": 14,
+    "native_noop_stages": 14,
+    "fresh_reset_stages": 14,
+    "frozen_native_regrades": 15,
+    "wrong_equivalent_controls": 23,
+    "current_version_model_runs": 0,
+    "independent_review": "required"
+  }
+}

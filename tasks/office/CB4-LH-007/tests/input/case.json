@@ -1,0 +1,662 @@
+{
+  "districts": [
+    {
+      "id": "E06000047",
+      "name": "County Durham",
+      "source_row": 10,
+      "opening_uncommitted": 2200
+    },
+    {
+      "id": "E06000005",
+      "name": "Darlington",
+      "source_row": 11,
+      "opening_uncommitted": 2500
+    },
+    {
+      "id": "E06000001",
+      "name": "Hartlepool",
+      "source_row": 12,
+      "opening_uncommitted": 2800
+    },
+    {
+      "id": "E06000002",
+      "name": "Middlesbrough",
+      "source_row": 13,
+      "opening_uncommitted": 3100
+    },
+    {
+      "id": "E06000057",
+      "name": "Northumberland",
+      "source_row": 14,
+      "opening_uncommitted": 3400
+    }
+  ],
+  "awards": [
+    {
+      "id": "B01",
+      "district": "E06000047",
+      "advance": 6000.0,
+      "approved_original": 8000
+    },
+    {
+      "id": "B02",
+      "district": "E06000047",
+      "advance": 6750.0,
+      "approved_original": 9000
+    },
+    {
+      "id": "B03",
+      "district": "E06000005",
+      "advance": 6375.0,
+      "approved_original": 8500
+    },
+    {
+      "id": "B04",
+      "district": "E06000005",
+      "advance": 7125.0,
+      "approved_original": 9500
+    },
+    {
+      "id": "B05",
+      "district": "E06000001",
+      "advance": 6750.0,
+      "approved_original": 9000
+    },
+    {
+      "id": "B06",
+      "district": "E06000001",
+      "advance": 7500.0,
+      "approved_original": 10000
+    },
+    {
+      "id": "B07",
+      "district": "E06000002",
+      "advance": 7125.0,
+      "approved_original": 9500
+    },
+    {
+      "id": "B08",
+      "district": "E06000002",
+      "advance": 7875.0,
+      "approved_original": 10500
+    },
+    {
+      "id": "B09",
+      "district": "E06000057",
+      "advance": 7500.0,
+      "approved_original": 10000
+    },
+    {
+      "id": "B10",
+      "district": "E06000057",
+      "advance": 8250.0,
+      "approved_original": 11000
+    }
+  ],
+  "award_versions": [
+    {
+      "record": "B01-A1",
+      "business": "B01",
+      "version": 1,
+      "approval": "approved",
+      "cap": 8000
+    },
+    {
+      "record": "B02-A1",
+      "business": "B02",
+      "version": 1,
+      "approval": "approved",
+      "cap": 9000
+    },
+    {
+      "record": "B02-A2",
+      "business": "B02",
+      "version": 2,
+      "approval": "approved",
+      "cap": 6500
+    },
+    {
+      "record": "B02-A3",
+      "business": "B02",
+      "version": 3,
+      "approval": "draft",
+      "cap": 12000
+    },
+    {
+      "record": "B03-A1",
+      "business": "B03",
+      "version": 1,
+      "approval": "approved",
+      "cap": 8500
+    },
+    {
+      "record": "B04-A1",
+      "business": "B04",
+      "version": 1,
+      "approval": "approved",
+      "cap": 9500
+    },
+    {
+      "record": "B04-A3",
+      "business": "B04",
+      "version": 3,
+      "approval": "draft",
+      "cap": 12500
+    },
+    {
+      "record": "B05-A1",
+      "business": "B05",
+      "version": 1,
+      "approval": "approved",
+      "cap": 9000
+    },
+    {
+      "record": "B05-A2",
+      "business": "B05",
+      "version": 2,
+      "approval": "approved",
+      "cap": 6500
+    },
+    {
+      "record": "B06-A1",
+      "business": "B06",
+      "version": 1,
+      "approval": "approved",
+      "cap": 10000
+    },
+    {
+      "record": "B07-A1",
+      "business": "B07",
+      "version": 1,
+      "approval": "approved",
+      "cap": 9500
+    },
+    {
+      "record": "B08-A1",
+      "business": "B08",
+      "version": 1,
+      "approval": "approved",
+      "cap": 10500
+    },
+    {
+      "record": "B08-A2",
+      "business": "B08",
+      "version": 2,
+      "approval": "approved",
+      "cap": 8000
+    },
+    {
+      "record": "B08-A3",
+      "business": "B08",
+      "version": 3,
+      "approval": "draft",
+      "cap": 13500
+    },
+    {
+      "record": "B09-A1",
+      "business": "B09",
+      "version": 1,
+      "approval": "approved",
+      "cap": 10000
+    },
+    {
+      "record": "B10-A1",
+      "business": "B10",
+      "version": 1,
+      "approval": "approved",
+      "cap": 11000
+    }
+  ],
+  "invoices": [
+    {
+      "record": "B01-I1-v1",
+      "invoice": "B01-I1",
+      "business": "B01",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 5000
+    },
+    {
+      "record": "B01-I2-v1",
+      "invoice": "B01-I2",
+      "business": "B01",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 7500
+    },
+    {
+      "record": "B01-I2-v2",
+      "invoice": "B01-I2",
+      "business": "B01",
+      "version": 2,
+      "approval": "draft",
+      "paid": true,
+      "eligible": true,
+      "amount": 15000
+    },
+    {
+      "record": "B02-I1-v1",
+      "invoice": "B02-I1",
+      "business": "B02",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 6500
+    },
+    {
+      "record": "B02-I2-v1",
+      "invoice": "B02-I2",
+      "business": "B02",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 9000
+    },
+    {
+      "record": "B02-I1-v2",
+      "invoice": "B02-I1",
+      "business": "B02",
+      "version": 2,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 3000
+    },
+    {
+      "record": "B03-I1-v1",
+      "invoice": "B03-I1",
+      "business": "B03",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 6000
+    },
+    {
+      "record": "B03-I2-v1",
+      "invoice": "B03-I2",
+      "business": "B03",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": false,
+      "amount": 8500
+    },
+    {
+      "record": "B04-I1-v1",
+      "invoice": "B04-I1",
+      "business": "B04",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": false,
+      "amount": 7500
+    },
+    {
+      "record": "B04-I2-v1",
+      "invoice": "B04-I2",
+      "business": "B04",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 10000
+    },
+    {
+      "record": "B05-I1-v1",
+      "invoice": "B05-I1",
+      "business": "B05",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 7000
+    },
+    {
+      "record": "B05-I2-v1",
+      "invoice": "B05-I2",
+      "business": "B05",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 9500
+    },
+    {
+      "record": "B06-I1-v1",
+      "invoice": "B06-I1",
+      "business": "B06",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 8500
+    },
+    {
+      "record": "B06-I2-v1",
+      "invoice": "B06-I2",
+      "business": "B06",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 11000
+    },
+    {
+      "record": "B06-I1-v2",
+      "invoice": "B06-I1",
+      "business": "B06",
+      "version": 2,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 3000
+    },
+    {
+      "record": "B06-I2-v2",
+      "invoice": "B06-I2",
+      "business": "B06",
+      "version": 2,
+      "approval": "draft",
+      "paid": true,
+      "eligible": true,
+      "amount": 15000
+    },
+    {
+      "record": "B07-I1-v1",
+      "invoice": "B07-I1",
+      "business": "B07",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 8000
+    },
+    {
+      "record": "B07-I2-v1",
+      "invoice": "B07-I2",
+      "business": "B07",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": false,
+      "amount": 10500
+    },
+    {
+      "record": "B08-I1-v1",
+      "invoice": "B08-I1",
+      "business": "B08",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": false,
+      "amount": 9500
+    },
+    {
+      "record": "B08-I2-v1",
+      "invoice": "B08-I2",
+      "business": "B08",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 12000
+    },
+    {
+      "record": "B09-I1-v1",
+      "invoice": "B09-I1",
+      "business": "B09",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 9000
+    },
+    {
+      "record": "B09-I2-v1",
+      "invoice": "B09-I2",
+      "business": "B09",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 11500
+    },
+    {
+      "record": "B09-I2-v2",
+      "invoice": "B09-I2",
+      "business": "B09",
+      "version": 2,
+      "approval": "draft",
+      "paid": true,
+      "eligible": true,
+      "amount": 15000
+    },
+    {
+      "record": "B10-I1-v1",
+      "invoice": "B10-I1",
+      "business": "B10",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 10500
+    },
+    {
+      "record": "B10-I2-v1",
+      "invoice": "B10-I2",
+      "business": "B10",
+      "version": 1,
+      "approval": "approved",
+      "paid": true,
+      "eligible": true,
+      "amount": 13000
+    }
+  ],
+  "recoveries": [
+    {
+      "id": "R01",
+      "business": "B01",
+      "amount": 0,
+      "status": "received"
+    },
+    {
+      "id": "P01",
+      "business": "B01",
+      "amount": 750,
+      "status": "promised"
+    },
+    {
+      "id": "R02",
+      "business": "B02",
+      "amount": 500,
+      "status": "received"
+    },
+    {
+      "id": "P02",
+      "business": "B02",
+      "amount": 750,
+      "status": "promised"
+    },
+    {
+      "id": "R03",
+      "business": "B03",
+      "amount": 0,
+      "status": "received"
+    },
+    {
+      "id": "P03",
+      "business": "B03",
+      "amount": 750,
+      "status": "promised"
+    },
+    {
+      "id": "R04",
+      "business": "B04",
+      "amount": 0,
+      "status": "received"
+    },
+    {
+      "id": "P04",
+      "business": "B04",
+      "amount": 750,
+      "status": "promised"
+    },
+    {
+      "id": "R05",
+      "business": "B05",
+      "amount": 500,
+      "status": "received"
+    },
+    {
+      "id": "P05",
+      "business": "B05",
+      "amount": 750,
+      "status": "promised"
+    },
+    {
+      "id": "R06",
+      "business": "B06",
+      "amount": 0,
+      "status": "received"
+    },
+    {
+      "id": "P06",
+      "business": "B06",
+      "amount": 750,
+      "status": "promised"
+    },
+    {
+      "id": "R07",
+      "business": "B07",
+      "amount": 0,
+      "status": "received"
+    },
+    {
+      "id": "P07",
+      "business": "B07",
+      "amount": 750,
+      "status": "promised"
+    },
+    {
+      "id": "R08",
+      "business": "B08",
+      "amount": 500,
+      "status": "received"
+    },
+    {
+      "id": "P08",
+      "business": "B08",
+      "amount": 750,
+      "status": "promised"
+    },
+    {
+      "id": "R09",
+      "business": "B09",
+      "amount": 0,
+      "status": "received"
+    },
+    {
+      "id": "P09",
+      "business": "B09",
+      "amount": 750,
+      "status": "promised"
+    },
+    {
+      "id": "R10",
+      "business": "B10",
+      "amount": 0,
+      "status": "received"
+    },
+    {
+      "id": "P10",
+      "business": "B10",
+      "amount": 750,
+      "status": "promised"
+    }
+  ],
+  "waitlist": [
+    {
+      "id": "W11",
+      "district": "E06000047",
+      "grant": 1800,
+      "match_confirmed": false,
+      "rank": 1
+    },
+    {
+      "id": "W12",
+      "district": "E06000047",
+      "grant": 2400,
+      "match_confirmed": true,
+      "rank": 2
+    },
+    {
+      "id": "W21",
+      "district": "E06000005",
+      "grant": 2000,
+      "match_confirmed": true,
+      "rank": 1
+    },
+    {
+      "id": "W22",
+      "district": "E06000005",
+      "grant": 2600,
+      "match_confirmed": true,
+      "rank": 2
+    },
+    {
+      "id": "W31",
+      "district": "E06000001",
+      "grant": 2200,
+      "match_confirmed": true,
+      "rank": 1
+    },
+    {
+      "id": "W32",
+      "district": "E06000001",
+      "grant": 2800,
+      "match_confirmed": false,
+      "rank": 2
+    },
+    {
+      "id": "W41",
+      "district": "E06000002",
+      "grant": 2400,
+      "match_confirmed": false,
+      "rank": 1
+    },
+    {
+      "id": "W42",
+      "district": "E06000002",
+      "grant": 3000,
+      "match_confirmed": true,
+      "rank": 2
+    },
+    {
+      "id": "W51",
+      "district": "E06000057",
+      "grant": 2600,
+      "match_confirmed": true,
+      "rank": 1
+    },
+    {
+      "id": "W52",
+      "district": "E06000057",
+      "grant": 3200,
+      "match_confirmed": true,
+      "rank": 2
+    }
+  ],
+  "grant_share": 0.45,
+  "retention": 0.1,
+  "continuation": {
+    "grant_share": 0.35,
+    "retention": 0.2
+  }
+}

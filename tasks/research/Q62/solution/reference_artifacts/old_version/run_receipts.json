@@ -1,0 +1,92 @@
+{
+  "runs": [
+    {
+      "time": "2026-10-09T20:43:04.684170Z",
+      "operation": "initialize",
+      "sqlalchemy_version": "1.4.54",
+      "python": "/opt/sqlalchemy14/bin/python",
+      "input_dir": "/work/input",
+      "output_dir": "/work/out/old_version"
+    },
+    {
+      "time": "2026-10-09T20:43:04.863184Z",
+      "operation": "apply",
+      "sqlalchemy_version": "1.4.54",
+      "python": "/opt/sqlalchemy14/bin/python",
+      "input_dir": "/work/input",
+      "output_dir": "/work/out/old_version",
+      "batch_index": 0,
+      "status": "committed"
+    },
+    {
+      "time": "2026-10-09T20:43:05.070527Z",
+      "operation": "apply",
+      "sqlalchemy_version": "2.0.36",
+      "python": "/opt/sqlalchemy20/bin/python",
+      "input_dir": "/work/input",
+      "output_dir": "/work/out/old_version",
+      "batch_index": 1,
+      "status": "rejected_rolled_back"
+    },
+    {
+      "time": "2026-10-09T20:43:05.285466Z",
+      "operation": "apply",
+      "sqlalchemy_version": "2.0.36",
+      "python": "/opt/sqlalchemy20/bin/python",
+      "input_dir": "/work/input",
+      "output_dir": "/work/out/old_version",
+      "batch_index": 2,
+      "status": "committed"
+    },
+    {
+      "time": "2026-10-09T20:43:05.488649Z",
+      "operation": "apply",
+      "sqlalchemy_version": "2.0.36",
+      "python": "/opt/sqlalchemy20/bin/python",
+      "input_dir": "/work/input",
+      "output_dir": "/work/out/old_version",
+      "batch_index": 3,
+      "status": "duplicate_noop"
+    },
+    {
+      "time": "2026-10-09T20:43:08.227674Z",
+      "operation": "export",
+      "sqlalchemy_version": "2.0.36",
+      "python": "/opt/sqlalchemy20/bin/python",
+      "input_dir": "/work/input",
+      "output_dir": "/work/out/old_version"
+    },
+    {
+      "time": "2026-10-09T20:44:15.322885Z",
+      "operation": "export",
+      "sqlalchemy_version": "2.0.36",
+      "python": "/opt/sqlalchemy20/bin/python",
+      "input_dir": "/work/input",
+      "output_dir": "/work/out/old_version"
+    },
+    {
+      "time": "2026-10-09T20:44:52.192980Z",
+      "operation": "export",
+      "sqlalchemy_version": "2.0.36",
+      "python": "/opt/sqlalchemy20/bin/python",
+      "input_dir": "/work/input",
+      "output_dir": "/work/out/old_version"
+    },
+    {
+      "time": "2026-10-09T20:46:16.626803Z",
+      "operation": "export",
+      "sqlalchemy_version": "2.0.36",
+      "python": "/opt/sqlalchemy20/bin/python",
+      "input_dir": "/work/input",
+      "output_dir": "/work/out/old_version"
+    },
+    {
+      "time": "2026-10-09T20:46:40.632419Z",
+      "operation": "export",
+      "sqlalchemy_version": "2.0.36",
+      "python": "/opt/sqlalchemy20/bin/python",
+      "input_dir": "/work/input",
+      "output_dir": "/work/out/old_version"
+    }
+  ]
+}

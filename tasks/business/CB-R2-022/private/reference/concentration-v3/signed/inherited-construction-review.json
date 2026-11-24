@@ -1,0 +1,51 @@
+{
+  "status": "pass",
+  "reviewer": "independent group B",
+  "independent_of_author": true,
+  "scope": "Construction and visual-input acceptance of isolated enhanced candidate. Baseline task not replaced.",
+  "evidence_sha256": {
+    "private/reference/independent-visual-source/expected.json": "37b442a69a815dad2b717f8ca731d903e94a70491c4b7bf82d98b39d26e6e333",
+    "private/reference/independent-visual-source/review.py": "ccdd9d30c635fa2d0043df42988bb3f76ab4a15ab7f20f43c88f9cc16a5b7a3d",
+    "private/reference/independent-visual-source/README.md": "7408741e3e3a7ab40c4627af66c9f81fc87f2fad61d286350865c48176ac1345",
+    "private/reference/independent-visual-source/artifact-review.json": "2fcbd832087c56287d5c76bc8aee233f37abf4d02212abfc47a1008789fd7df5",
+    "private/reference/independent-visual-source/freeze.json": "4a75ca7221b0c4552352cb249a56098262980ca53b6dcb4409661e8b1c6f2a11",
+    "instruction.md": "37eb54028680a0df5437bea458782aa9b52efd26f15d190952ad7961703c39f0",
+    "reset_report.json": "e6758d5401f5e9fbe48d6d557f33fc091fee4ed20f98f0a3eac07cd0f937cd6c",
+    "private/validation/visual-counterexamples-v2/results.json": "4a185721d9588d03f29e4bd99f34964bcca2a87b22bbb045a8dd29a479fbd204",
+    "environment/input/review-card.png": "9914bb1e9d130a93d42db959b39114403c32a0da65e5f76cadf6d25e347bfb64",
+    "steps/stage-02/workdir/review-card.png": "58686ca0caf3b4f884a7011d9eb0882d188a0895c173837785665316bacdf44b",
+    "tests/channel010_png.py": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+    "tests/focus_verify.py": "86f09eddd89d9b4cefc400c64992e2b1bf5042dc5e88019444c88d6c2a4a2098",
+    "tests/dashboard_checks.py": "1fc9c5217bf605b63aef01599a8265aba737a9f4331bca9abd9f5010e338e1f9",
+    "tests/evaluate.py": "779f7100573a6033fa5ed81786edbe00278d05159273721ea0f6f07788351ac3",
+    "private/construction-review-evidence/annotation-equivalence-independent-review.json": "b72a0a6fff2851cf141d704931505d7e4020ac66f0c80de83b327d20d1d1781a",
+    "private/validation/annotation-equivalence-v1/receipts.json": "4d062742adfdf366156961c2b921914ceb7e13f2c0439354a39d41288bf0eb96",
+    "private/validation/annotation-equivalence-v1/sha256.json": "7e68c6653efb7082954ef4aeb9ed736ab92d6c5ea783ac03c57792d68cf1b3b2"
+  },
+  "accepted_features": {
+    "long_horizon": false,
+    "clarification": false,
+    "multimodal": true,
+    "dynamic_adaptation": true,
+    "continuation": true,
+    "cross_resource": true
+  },
+  "blocking_findings": [],
+  "long_horizon_evidence": null,
+  "feature_basis": {
+    "multimodal": "The selected service/component is only conveyed by a red box in the public image; both independent image interpretation and native point style/render agree.",
+    "dynamic_adaptation": "The second image changes the selection and requires reversing the prior native highlight while keeping source/notes intact."
+  },
+  "limits": [
+    "No 20-minute or target-model success claim.",
+    "Raw facts are authentic; internal commission and red-box annotations are disclosed constructed materials.",
+    "Verifier-only correction does not add a native reset or target-model run."
+  ],
+  "pending_regrade_evidence": "private/validation/annotation-equivalence-v1/receipts.json",
+  "reviewed_revision": {
+    "status": "pass",
+    "evidence": "private/construction-review-evidence/annotation-equivalence-independent-review.json",
+    "review_report": "docs/research/20261030-real50-completion/group-b/annotation-equivalence-review/review.json",
+    "kind": "verifier_only_regrade_not_new_reset"
+  }
+}

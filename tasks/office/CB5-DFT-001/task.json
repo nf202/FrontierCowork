@@ -1,0 +1,60 @@
+{
+  "id": "CB5-DFT-001",
+  "title": "Reconcile approved procurement and funding into the official Greener Bus model",
+  "language": "en",
+  "source_group_id": "DfT-Greener-Bus-public-model",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "authored_simulation",
+    "real_user_request": false
+  },
+  "readiness": "engineering_controls_pending_not_measured",
+  "features": {
+    "native_workbook_maintenance": true,
+    "cross_application_consistency": true,
+    "multi_source_reconciliation": true,
+    "long_horizon": false,
+    "multimodal_precision": false
+  },
+  "oracle_scope": "Independent procurement/funding policy, plus conformance to the openly supplied official economic calculator. No claim to independently reimplement the economic methodology.",
+  "rights": {
+    "source": "Government publication; OGL page terms subject to third-party and logo exclusions",
+    "release_status": "internal_candidate_pending_source_specific_release_review",
+    "operating_case": "authored"
+  },
+  "assets": [
+    {
+      "path": "environment/input/PROVENANCE.md",
+      "sha256": "b3a72e6ecfdcd2f76e655ad388d2642df12e402524b35d6818b084e71072556f",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/case.json",
+      "sha256": "c372c991d25a41d47aa0000bcafd51fa3bf7b1fb14a118ea70e55b599f738e56",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/known-source-errors.json",
+      "sha256": "5d5a67d46dec6e64012ae922e6c9c0c5e318ec38a912a45411265eaa96e2cf75",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/public-contract.json",
+      "sha256": "8576b9b3dec33d4c96754856e73f547b3d77a786c1877c384232c2d05635d281",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "d88a849a5f30f439019ef40091f0bc83da0e264798472fc2169db48ee13ec3ad",
+      "kind": "public_derivative",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/69a81745a2495f2d259f1437/greener-bus-tool.xlsm",
+      "original_sha256": "94d68c95bdc90bc069c95ff151f8e92e1bcd8903af27976c644f42fa1c98eff5",
+      "transform": "LibreOffice XLSM to XLSX without VBA; only LabelInfo.xml content-type declaration repaired. Original economic formula expressions retained. Original XLSM separately archived in research source-probes."
+    }
+  ]
+}

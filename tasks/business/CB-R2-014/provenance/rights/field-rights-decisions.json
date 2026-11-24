@@ -1,0 +1,78 @@
+{
+  "scope": "Only listed source fields; does not certify new fields, software/image redistribution or final task acceptance.",
+  "sources": [
+    {
+      "source_id": "wholesale",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "CC-BY-4.0",
+      "evidence": [
+        {
+          "path": "provenance/rights/wholesale-0-uci-wholesale-rights.response",
+          "url": "https://archive.ics.uci.edu/dataset/292/",
+          "sha256": "4721d9fce84a9748e9ccfecc74172b2fb5f28526c3f9ea9df4bdd6d15754b157"
+        }
+      ],
+      "reviewed_cleaned_sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "public_release_fields": [
+        "source_row",
+        "Channel",
+        "Region",
+        "Fresh",
+        "Milk",
+        "Grocery",
+        "Frozen",
+        "Detergents_Paper",
+        "Delicassen"
+      ],
+      "training_fields": [
+        "source_row",
+        "Channel",
+        "Region",
+        "Fresh",
+        "Milk",
+        "Grocery",
+        "Frozen",
+        "Detergents_Paper",
+        "Delicassen"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "Channel",
+        "Region",
+        "Fresh",
+        "Milk",
+        "Grocery",
+        "Frozen",
+        "Detergents_Paper",
+        "Delicassen"
+      ],
+      "excluded_fields": [
+        "Invented company identity or transaction date presented as original"
+      ],
+      "semantic_limits": [
+        "Six category amounts are annual spending in monetary units (m.u.), not EUR/GBP, stock quantities or revenue.",
+        "source_row is derived surrogate; no original company identity, invoice, date or profit."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review.",
+        "Attribute dataset creator and DOI, link CC BY 4.0 and indicate modifications."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      },
+      "license_text": {
+        "path": "provenance/rights/cc-by-4.0.txt",
+        "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      }
+    }
+  ]
+}

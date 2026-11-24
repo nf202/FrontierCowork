@@ -1,0 +1,371 @@
+{
+  "task_id": "CB4-LH-009",
+  "vehicles": [
+    {
+      "vehicle": "F01",
+      "make": "FORD",
+      "model": "TRANSIT",
+      "year": 2020,
+      "rental_daily": 110
+    },
+    {
+      "vehicle": "F02",
+      "make": "FORD",
+      "model": "TRANSIT",
+      "year": 2020,
+      "rental_daily": 95
+    },
+    {
+      "vehicle": "F03",
+      "make": "FORD",
+      "model": "TRANSIT",
+      "year": 2020,
+      "rental_daily": 120
+    },
+    {
+      "vehicle": "F04",
+      "make": "FORD",
+      "model": "TRANSIT",
+      "year": 2021,
+      "rental_daily": 105
+    },
+    {
+      "vehicle": "F05",
+      "make": "FORD",
+      "model": "TRANSIT",
+      "year": 2021,
+      "rental_daily": 90
+    },
+    {
+      "vehicle": "F06",
+      "make": "CHEVROLET",
+      "model": "EXPRESS",
+      "year": 2020,
+      "rental_daily": 115
+    }
+  ],
+  "bookings": [
+    {
+      "job": "J01",
+      "vehicle": "F01",
+      "campaign": "21V978000",
+      "approved_day": 1,
+      "vendor": "North",
+      "transport_price": 120,
+      "deposit": 40,
+      "booking_id": "B-J01"
+    },
+    {
+      "job": "J02",
+      "vehicle": "F02",
+      "campaign": "20V415000",
+      "approved_day": 1,
+      "vendor": "South",
+      "transport_price": 100,
+      "deposit": 40,
+      "booking_id": "B-J02"
+    },
+    {
+      "job": "J03",
+      "vehicle": "F03",
+      "campaign": "20V575000",
+      "approved_day": 2,
+      "vendor": "North",
+      "transport_price": 130,
+      "deposit": 40,
+      "booking_id": "B-J03"
+    },
+    {
+      "job": "J04",
+      "vehicle": "F04",
+      "campaign": "21V592000",
+      "approved_day": 2,
+      "vendor": "South",
+      "transport_price": 100,
+      "deposit": 40,
+      "booking_id": "B-J04"
+    },
+    {
+      "job": "J05",
+      "vehicle": "F05",
+      "campaign": "23V499000",
+      "approved_day": 3,
+      "vendor": "North",
+      "transport_price": 110,
+      "deposit": 40,
+      "booking_id": "B-J05"
+    },
+    {
+      "job": "J06",
+      "vehicle": "F06",
+      "campaign": "21V115000",
+      "approved_day": 3,
+      "vendor": "South",
+      "transport_price": 140,
+      "deposit": 40,
+      "booking_id": "B-J06"
+    },
+    {
+      "job": "J07",
+      "vehicle": "F01",
+      "campaign": "23V499000",
+      "approved_day": 4,
+      "vendor": "South",
+      "transport_price": 90,
+      "deposit": 40,
+      "booking_id": "B-J07"
+    },
+    {
+      "job": "J08",
+      "vehicle": "F04",
+      "campaign": "25V442000",
+      "approved_day": 4,
+      "vendor": "North",
+      "transport_price": 90,
+      "deposit": 40,
+      "booking_id": "B-J08"
+    },
+    {
+      "job": "J09",
+      "vehicle": "F05",
+      "campaign": "20V415000",
+      "approved_day": 2,
+      "vendor": "North",
+      "transport_price": 80,
+      "deposit": 40,
+      "booking_id": "B-J09"
+    },
+    {
+      "job": "J10",
+      "vehicle": "F06",
+      "campaign": "21V115000",
+      "approved_day": 4,
+      "vendor": "South",
+      "transport_price": 100,
+      "deposit": 40,
+      "booking_id": "B-J10"
+    }
+  ],
+  "scope_evidence": [
+    {
+      "evidence": "S-J01-v1",
+      "job": "J01",
+      "version": 1,
+      "status": "approved",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J02-v1",
+      "job": "J02",
+      "version": 1,
+      "status": "approved",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J03-v1",
+      "job": "J03",
+      "version": 1,
+      "status": "approved",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J04-v1",
+      "job": "J04",
+      "version": 1,
+      "status": "approved",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J05-v1",
+      "job": "J05",
+      "version": 1,
+      "status": "approved",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J06-v1",
+      "job": "J06",
+      "version": 1,
+      "status": "approved",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J07-v1",
+      "job": "J07",
+      "version": 1,
+      "status": "approved",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J08-v1",
+      "job": "J08",
+      "version": 1,
+      "status": "approved",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J09-v1",
+      "job": "J09",
+      "version": 1,
+      "status": "approved",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J10-v1",
+      "job": "J10",
+      "version": 1,
+      "status": "approved",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J10-v2",
+      "job": "J10",
+      "version": 2,
+      "status": "approved",
+      "determination": "not_applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J10-v3",
+      "job": "J10",
+      "version": 3,
+      "status": "draft",
+      "determination": "applies",
+      "signed_day": 0
+    },
+    {
+      "evidence": "S-J05-v2",
+      "job": "J05",
+      "version": 2,
+      "status": "approved",
+      "determination": "unknown",
+      "signed_day": 3
+    }
+  ],
+  "prior_events": [
+    {
+      "event": "P01",
+      "job": "J07",
+      "day": -5,
+      "state": "accepted",
+      "approved": true
+    },
+    {
+      "event": "P02",
+      "job": "J07",
+      "day": -1,
+      "state": "reopened",
+      "approved": true
+    },
+    {
+      "event": "P03",
+      "job": "J08",
+      "day": -2,
+      "state": "accepted",
+      "approved": true
+    },
+    {
+      "event": "P04",
+      "job": "J08",
+      "day": -1,
+      "state": "reopened",
+      "approved": false
+    }
+  ],
+  "updates": [
+    {
+      "event": "U01",
+      "day": 1,
+      "type": "accepted",
+      "job": "J01",
+      "approved": true
+    },
+    {
+      "event": "U02",
+      "day": 1,
+      "type": "accepted",
+      "job": "J02",
+      "approved": true
+    },
+    {
+      "event": "U03",
+      "day": 2,
+      "type": "vendor_unavailable",
+      "vendor": "North",
+      "approved": true
+    },
+    {
+      "event": "U04",
+      "day": 2,
+      "type": "reopened",
+      "job": "J01",
+      "approved": true
+    },
+    {
+      "event": "U05",
+      "day": 2,
+      "type": "reopened",
+      "job": "J02",
+      "approved": false
+    }
+  ],
+  "locked_actual": [
+    {
+      "receipt": "R01",
+      "job": "J01",
+      "attempt": 1,
+      "day": 1,
+      "vendor": "North",
+      "transport": 120,
+      "accepted": true
+    },
+    {
+      "receipt": "R02",
+      "job": "J02",
+      "attempt": 1,
+      "day": 1,
+      "vendor": "South",
+      "transport": 100,
+      "accepted": true
+    }
+  ],
+  "asof_day": 0,
+  "final_window": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "vendor_capacity": 1,
+  "minimum_fleet_available": 4,
+  "job_duration_days": 1,
+  "reopening_release_day": {
+    "J01": 3
+  },
+  "same_day_bookings_for_one_vehicle_forbidden": true,
+  "cancellation": {
+    "invalid_scope": 0,
+    "already_accepted": 0,
+    "supplier_unavailable": 0,
+    "operator_reschedule": 25
+  },
+  "reopened_transport_price": 75,
+  "reopened_deposit": 0,
+  "postbooking_transport_multiplier": 1,
+  "initial_cash": 3000,
+  "continuation": {
+    "postbooking_transport_multiplier": 1.25,
+    "rental_daily_multiplier": 1.2
+  },
+  "instructions": "All maintenance/recall remedies are outside this financial exercise; costs are fictional vehicle transport, cancellation administration and substitute-vehicle hire only. No real vehicle is released or certified."
+}

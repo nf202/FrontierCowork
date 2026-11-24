@@ -1,0 +1,40 @@
+{
+  "demand_policy": {
+    "comfort_weight": 0,
+    "cost_weight": 0,
+    "horizon": 8,
+    "peak_weight": 0,
+    "target_c": 24
+  },
+  "energy_policy": {
+    "comfort_weight": 0,
+    "cost_weight": 0,
+    "horizon": 8,
+    "peak_weight": 0,
+    "target_c": 24
+  },
+  "incident": {
+    "acknowledged_events": [],
+    "apply_events": false,
+    "decision": "PUBLISH"
+  },
+  "model": {
+    "C_a": 1000000.0,
+    "C_m": 10000000.0,
+    "R_am": 0.01,
+    "R_ao": 0.01,
+    "R_mo": 0.02,
+    "people_gain": 120,
+    "solar_area": 5
+  },
+  "schema": "riverbend-response.design/v1",
+  "traffic": {
+    "accel": 2.6,
+    "all_red_s": 0,
+    "green_ew_s": 22,
+    "green_ns_s": 22,
+    "sigma": 0.5,
+    "tau": 1,
+    "yellow_s": 0
+  }
+}

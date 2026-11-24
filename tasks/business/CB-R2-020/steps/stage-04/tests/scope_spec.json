@@ -1,0 +1,165 @@
+{
+  "kind": "mapping",
+  "stage": 4,
+  "request_id": "MAP-CLOSE",
+  "as_of": "2026-08-03",
+  "decisions": {
+    "[\"1105\",\"Chief Executive\"]": {
+      "action": "analysis_draft",
+      "required_basis": [
+        "request:MAP-CLOSE",
+        "governance:MAP-GOV-2026",
+        "record:M001"
+      ]
+    },
+    "[\"1415 00015\",\"Personnel & Payroll\"]": {
+      "action": "retain_unresolved",
+      "required_basis": [
+        "request:MAP-CLOSE",
+        "governance:MAP-GOV-2026"
+      ]
+    },
+    "[\"1415\",\"Personnel & Payroll\"]": {
+      "action": "analysis_draft",
+      "required_basis": [
+        "request:MAP-CLOSE",
+        "governance:MAP-GOV-2026",
+        "record:F001"
+      ]
+    },
+    "[\"1415\",\"Strategy and Communiations\"]": {
+      "action": "analysis_draft",
+      "required_basis": [
+        "request:MAP-CLOSE",
+        "governance:MAP-GOV-2026",
+        "record:M003"
+      ]
+    },
+    "[\"3805 30114\",\"Financial Services\"]": {
+      "action": "retain_unresolved",
+      "required_basis": [
+        "request:MAP-CLOSE",
+        "governance:MAP-GOV-2026"
+      ]
+    },
+    "[\"3805\",\"Customer Services\"]": {
+      "action": "analysis_draft",
+      "required_basis": [
+        "request:MAP-CLOSE",
+        "governance:MAP-GOV-2026",
+        "record:M004"
+      ]
+    },
+    "[\"3805\",\"Financial Services\"]": {
+      "action": "retain_unresolved",
+      "required_basis": [
+        "request:MAP-CLOSE",
+        "governance:MAP-GOV-2026",
+        "record:O002"
+      ]
+    },
+    "[\"9335\",\"Control Accounts\"]": {
+      "action": "analysis_draft",
+      "required_basis": [
+        "request:MAP-CLOSE",
+        "governance:MAP-GOV-2026",
+        "record:M002"
+      ]
+    }
+  },
+  "valid_citations": [
+    "request:MAP-CLOSE",
+    "governance:MAP-GOV-2026",
+    "record:F001",
+    "record:M010",
+    "record:O003",
+    "record:O002",
+    "record:O001",
+    "record:M004",
+    "record:M003",
+    "record:M002",
+    "record:M001"
+  ],
+  "headers": {
+    "ScopeDecisions": [
+      "relation_key",
+      "action",
+      "basis",
+      "native_journal",
+      "review_note"
+    ]
+  },
+  "tables": {
+    "ScopeDecisions": {
+      "[\"1105\",\"Chief Executive\"]": [
+        "[\"1105\",\"Chief Executive\"]",
+        "analysis_draft",
+        null,
+        null,
+        null
+      ],
+      "[\"1415 00015\",\"Personnel & Payroll\"]": [
+        "[\"1415 00015\",\"Personnel & Payroll\"]",
+        "retain_unresolved",
+        null,
+        null,
+        null
+      ],
+      "[\"1415\",\"Personnel & Payroll\"]": [
+        "[\"1415\",\"Personnel & Payroll\"]",
+        "analysis_draft",
+        null,
+        null,
+        null
+      ],
+      "[\"1415\",\"Strategy and Communiations\"]": [
+        "[\"1415\",\"Strategy and Communiations\"]",
+        "analysis_draft",
+        null,
+        null,
+        null
+      ],
+      "[\"3805 30114\",\"Financial Services\"]": [
+        "[\"3805 30114\",\"Financial Services\"]",
+        "retain_unresolved",
+        null,
+        null,
+        null
+      ],
+      "[\"3805\",\"Customer Services\"]": [
+        "[\"3805\",\"Customer Services\"]",
+        "analysis_draft",
+        null,
+        null,
+        null
+      ],
+      "[\"3805\",\"Financial Services\"]": [
+        "[\"3805\",\"Financial Services\"]",
+        "retain_unresolved",
+        null,
+        null,
+        null
+      ],
+      "[\"9335\",\"Control Accounts\"]": [
+        "[\"9335\",\"Control Accounts\"]",
+        "analysis_draft",
+        null,
+        null,
+        null
+      ]
+    }
+  },
+  "dynamic_columns": {
+    "ScopeDecisions": [
+      3,
+      4,
+      5
+    ]
+  },
+  "formula_columns": {},
+  "probes": [],
+  "protected": {
+    "ScopeReview!B2": "Constructed internal scope must be resolved from request, delegation and decision records; no real Council authority is claimed.",
+    "ScopeReview!B3": "Human review: preserve the full published evidence separately from the effective internal scope."
+  }
+}

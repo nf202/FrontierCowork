@@ -1,0 +1,75 @@
+{
+  "title": "Leakage pilot replan and retention approval",
+  "continuation": {
+    "Inputs!B2": 5,
+    "Inputs!B3": 1.15
+  },
+  "memo_tables": [
+    {
+      "sheet": "Projects",
+      "headers": [
+        "Project",
+        "Survey status",
+        "Repair status",
+        "Allocated",
+        "Future cost",
+        "Unreleased retention"
+      ],
+      "columns": [
+        1,
+        4,
+        6,
+        13,
+        14,
+        17
+      ],
+      "first": 2,
+      "last": 13
+    },
+    {
+      "sheet": "Company",
+      "headers": [
+        "Company",
+        "Verified saving",
+        "Future saving",
+        "Post-pilot leakage"
+      ],
+      "columns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "first": 2,
+      "last": 5
+    },
+    {
+      "sheet": "Summary",
+      "headers": [
+        "Metric",
+        "Value"
+      ],
+      "columns": [
+        1,
+        2
+      ],
+      "first": 2,
+      "last": 9
+    }
+  ],
+  "reference_memo": [
+    "Approve the remaining crew allocation under the agreed first-fit policy after reconstructing survey and repair acceptance. Reopened jobs retain their incurred payments but lose verified savings until the remedial attempt is accepted.",
+    "The EA source figures are real; projects and savings assumptions are authored. Historical South West includes Bournemouth in the comparison. Observed leakage is not replaced with dry-year equivalent leakage. Retention is an unpaid commitment with no payment authority, so it remains outside the new-work cash forecast."
+  ],
+  "negative_controls": {
+    "typical_wrong": {
+      "Projects!O3": "=J3"
+    },
+    "broken_dependency": {
+      "Projects!N3": "=H3*0.4"
+    },
+    "omitted_branch": {
+      "Summary!B7": "=SUM(Projects!G2:G13)+SUM(Projects!K2:K13)+SUM(Projects!N2:N13)"
+    }
+  }
+}

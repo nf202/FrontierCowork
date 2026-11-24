@@ -1,0 +1,168 @@
+{
+  "task_id": "P18",
+  "revision": "v3",
+  "source_family": "F27 / EPA AirData / Q58; shares data family with Q63/Q72",
+  "assets": [
+    {
+      "path": "tasks/P18/environment/public/input/F27/airdata_fields.txt",
+      "sha256": "796b15071b374703535eb1ed9346e5471e9c1020246b9d5b432642d6f922133f",
+      "bytes": 7785,
+      "role": "Task-relevant plain-text extract: monitor identity, standards, daily summary units and definitions",
+      "authenticity": "official_derived",
+      "version": "P18 v1 task-relevant excerpt from legacy EPA documentation",
+      "view": "allowed",
+      "download": "allowed",
+      "internal_eval": "restricted",
+      "training": "pending",
+      "redistribution": "pending",
+      "derivative_release": "pending",
+      "rights_basis": "EPA Standard Open Data License current HTTP200 text + legacy AQS catalog; internal named-asset research only. Package/software/fonts reviewed separately.",
+      "evidence": [
+        "sources/batch02/P18/acquisition/requests_v1.json",
+        "sources/batch02/P18/conversion_verification_v3.json"
+      ]
+    },
+    {
+      "path": "tasks/P18/environment/public/input/F27/ny_pm25_2023_summer.csv",
+      "sha256": "c352f9e407220a8e8e7cf4ff2f080243f45c24baf7262714f9d9fd3f909e8e66",
+      "bytes": 769831,
+      "role": "Official EPA observations projected from frozen annual archive; analytical input",
+      "authenticity": "official_derived",
+      "version": "Q58 frozen input reused byte-identically",
+      "view": "allowed",
+      "download": "allowed",
+      "internal_eval": "restricted",
+      "training": "pending",
+      "redistribution": "pending",
+      "derivative_release": "pending",
+      "rights_basis": "EPA Standard Open Data License current HTTP200 text + legacy AQS catalog; internal named-asset research only. Package/software/fonts reviewed separately.",
+      "evidence": [
+        "sources/batch02/P18/acquisition/requests_v1.json",
+        "sources/batch02/P18/conversion_verification_v3.json"
+      ]
+    },
+    {
+      "path": "tasks/P18/environment/public/input/project/analysis.ods",
+      "sha256": "5ec7a998a7cb1df0d594248e5fc8e728e3cdd05228107fb2d0005813da1628b8",
+      "bytes": 15564,
+      "role": "Author-constructed native template with placeholder analysis and protected generic objects; not substantive prior research (E not claimed)",
+      "authenticity": "author_constructed",
+      "version": "Q58 frozen input reused byte-identically",
+      "view": "allowed",
+      "download": "allowed",
+      "internal_eval": "allowed",
+      "training": "pending",
+      "redistribution": "pending",
+      "derivative_release": "pending",
+      "rights_basis": "User-authorized internal reuse of legacy constructed project; no broader grant inferred",
+      "evidence": [
+        "authoring/batch02/P18/history/provenance/source_record.json"
+      ]
+    },
+    {
+      "path": "tasks/P18/environment/public/input/project/protected.json",
+      "sha256": "dedc7c6787cbecbb5508b9e9d078157733d26f9055ae44d36b28681931a5aa2f",
+      "bytes": 1125,
+      "role": "Constructed scope of authorized edits",
+      "authenticity": "author_constructed",
+      "version": "Q58 frozen input reused byte-identically",
+      "view": "allowed",
+      "download": "allowed",
+      "internal_eval": "allowed",
+      "training": "pending",
+      "redistribution": "pending",
+      "derivative_release": "pending",
+      "rights_basis": "User-authorized internal reuse of legacy constructed project; no broader grant inferred",
+      "evidence": [
+        "authoring/batch02/P18/history/provenance/source_record.json"
+      ]
+    },
+    {
+      "path": "tasks/P18/environment/public/input/project/report.docx",
+      "sha256": "667390b778463359ad00517a22afdea34e7e658ed9c867ea4b3d3a88f9d6f4f1",
+      "bytes": 12410,
+      "role": "Author-constructed native template with placeholder analysis and protected generic objects; not substantive prior research (E not claimed)",
+      "authenticity": "author_constructed",
+      "version": "Q58 frozen input reused byte-identically",
+      "view": "allowed",
+      "download": "allowed",
+      "internal_eval": "allowed",
+      "training": "pending",
+      "redistribution": "pending",
+      "derivative_release": "pending",
+      "rights_basis": "User-authorized internal reuse of legacy constructed project; no broader grant inferred",
+      "evidence": [
+        "authoring/batch02/P18/history/provenance/source_record.json"
+      ]
+    },
+    {
+      "path": "tasks/P18/environment/public/input/scenario_policy.json",
+      "sha256": "552d3d6e287fc18c53531b7a41620864f4e1cc018ee3b0a7fa601871676300be",
+      "bytes": 213,
+      "role": "Constructed sensitivity settings; not an EPA policy",
+      "authenticity": "author_constructed",
+      "version": "Q58 frozen input reused byte-identically",
+      "view": "allowed",
+      "download": "allowed",
+      "internal_eval": "allowed",
+      "training": "pending",
+      "redistribution": "pending",
+      "derivative_release": "pending",
+      "rights_basis": "User-authorized internal reuse of legacy constructed project; no broader grant inferred",
+      "evidence": [
+        "authoring/batch02/P18/history/provenance/source_record.json"
+      ]
+    }
+  ],
+  "official_raw_sources": [
+    {
+      "path": "sources/batch02/P18/legacy_originals/F27/rights_current/official_license.html",
+      "sha256": "deff40a15da6593a56f4c3bf4a975b1430c809635d382da95cb9dbd3da4ef052"
+    },
+    {
+      "path": "sources/batch02/P18/legacy_originals/F27/materials_snapshot/airdata_fields.txt",
+      "sha256": "8a810e2a4be68a8c2c4ed0146859425227b6ddbf902da628adde11e388890b1e"
+    },
+    {
+      "path": "sources/batch02/P18/legacy_originals/F27/materials_snapshot/ny_pm25_2023_summer.csv",
+      "sha256": "c352f9e407220a8e8e7cf4ff2f080243f45c24baf7262714f9d9fd3f909e8e66"
+    },
+    {
+      "path": "sources/batch02/P18/legacy_originals/F27/materials_snapshot/airdata_files.txt",
+      "sha256": "a13fe1d173b411e93a60fa849cb2f92b5cc4bdc6cdc9498b2613ce61810a85ec"
+    },
+    {
+      "path": "sources/batch02/P18/legacy_originals/F27/original_materials/daily_88101_2023.zip",
+      "sha256": "4b40502e8147419643a1120c666c4aa952633094f21f65475844172bcc78833b"
+    },
+    {
+      "path": "sources/batch02/P18/legacy_originals/F27/original_materials/epa_data_license.html",
+      "sha256": "deff40a15da6593a56f4c3bf4a975b1430c809635d382da95cb9dbd3da4ef052"
+    },
+    {
+      "path": "sources/batch02/P18/legacy_originals/F27/original_materials/aqs_catalog.html",
+      "sha256": "1a8a638fee67d8ad1a88a6c06ffd2aab4cf84d3cf5e0bf8ccfbb01ebff64e65c"
+    },
+    {
+      "path": "sources/batch02/P18/legacy_originals/F27/original_materials/epa_rights.html",
+      "sha256": "7677b1a8ce5c321d9ef9c04449708243d2364a5ef2e5b29c806409e6f5e25a44"
+    },
+    {
+      "path": "sources/batch02/P18/legacy_originals/F27/original_materials/airdata_files.html",
+      "sha256": "815afb5445d66d1762caecfc5a5c4072640d7d2548638bb3c90c0ad43bdb814b"
+    },
+    {
+      "path": "sources/batch02/P18/legacy_originals/F27/original_materials/airdata_fields.html",
+      "sha256": "a3e79ac6d940b73a3c29e5a389b59e708f7c16f126d7c929342abfa91aa629b4"
+    }
+  ],
+  "collection_note": "Original observations are the frozen 2026-10-09 legacy annual snapshot, not a claim of current 2026 data. Current HTTP acquisitions verify documentation/permission only. No failed response used as permission.",
+  "rights_limit": "EPA data page states default public domain absent other restrictions; does not license the entire task, constructed projects, fonts, tools or models. Training and public release remain pending. No navigation/logo assets delivered.",
+  "conversion_note": "2936 rows; exact 25 retained columns, four original columns omitted; source_csv_row added. No arithmetic/POC/date/unit values changed. airdata_fields excerpt selects sections 1.1,1.2,5 from preserved original plain-text projection.",
+  "inherited_manifest": {
+    "path": "sources/batch02/P18/v2/asset_manifest_v2.json",
+    "sha256": "3751f67fb8c83a164108f505bed3c81ba2d57d96482e2e7ef0d627f5d13be1e1",
+    "role": "historical source registration, unchanged; not current task seal"
+  },
+  "verification_scope": "Current input bytes rehashed, inherited official acquisition and conversion evidence retained; no new download or expanded rights. Source paths remain explicit local paths."
+}

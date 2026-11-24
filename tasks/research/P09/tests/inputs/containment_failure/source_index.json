@@ -1,0 +1,32 @@
+{
+  "source_group": "F05",
+  "provider": "Department for Environment, Food & Rural Affairs",
+  "title": "UK Statistics on Waste 2026",
+  "version": "published 2026-09-23; byte-frozen acquisition 2026-09-24",
+  "landing_url": "https://www.gov.uk/government/statistics/uk-waste-data",
+  "files": [
+    {
+      "path": "waste.ods",
+      "role": "native data workbook and embedded notes",
+      "url": "https://assets.publishing.service.gov.uk/media/6aac00ba2f29b3888481867d/UK_Statistics_on_Waste_dataset_Sept_2026_accessible.ods",
+      "sha256": "fad30f37a76d436d6cab6ebed14e226eea2ae6c4cc16f7712f55699684f831e3"
+    },
+    {
+      "path": "waste_report.txt",
+      "role": "derived official prose extract; original full HTML retained author-only",
+      "url": "https://www.gov.uk/government/statistics/uk-waste-data/uk-statistics-on-waste",
+      "original_sha256": "c251eb9de792e73fad0cabe5a6efb93302affd0470db725484666bf170efee20",
+      "sha256": "3c76cc9973752f8a29a6214e0818e441dad474986cde41edfe1f6671383b5fed",
+      "transformation": "HTML main content text extraction by authoring/batch01/P09/extract_sources_v2.py; not a new acquisition"
+    },
+    {
+      "path": "waste.txt",
+      "role": "derived official prose extract; original full HTML retained author-only",
+      "url": "https://www.gov.uk/government/statistics/uk-waste-data",
+      "original_sha256": "ccdb98bff2493834b3c123cca7acb4dad732ed1d5f7455cf35e396b8326f4ad1",
+      "sha256": "612700b96b4e6db3d11e80c62366e1736d60d271090973b4b713f242516ba2c6",
+      "transformation": "HTML main content text extraction by authoring/batch01/P09/extract_sources_v2.py; not a new acquisition"
+    }
+  ],
+  "network_required": false
+}

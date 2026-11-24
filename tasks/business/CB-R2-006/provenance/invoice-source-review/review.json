@@ -1,0 +1,113 @@
+{
+  "status": "accepted_with_conditions",
+  "scope": "Source integrity and bounded reuse of existing field scope only; no effective-resource or task acceptance.",
+  "accepted": {
+    "checks": 14492,
+    "full_source_rows_scanned": 541909,
+    "exact_selected_rows": 1225,
+    "reconstructed_transaction_units": 54,
+    "ordinary_InvoiceNo": 44,
+    "C_prefix_InvoiceNo": 10,
+    "duplicate_looking_extra_rows_retained": 3,
+    "source_datasets": 1,
+    "source_families": 1,
+    "original_invoice_documents": 0,
+    "effective_resources_accepted": 0,
+    "new_downloads": 0
+  },
+  "semantics": [
+    "Publisher describes InvoiceNo as a transaction identifier and C prefix as cancellation; this supports original-defined grouped observations, not original invoice/credit-note PDFs or a paid refund.",
+    "Every selected InvoiceNo includes every published raw table line, with original logical-record ordinals and exact eight field values. Description intentionally excluded; completeness is line completeness within the reviewed projection.",
+    "Observed 54 units are an input restoration candidate pool. File count and model difficulty are not accepted; require independently meaningful cross-unit task dependency and real received/native evidence.",
+    "No inferred original-to-cancellation links; special StockCode is not automatically stocked merchandise.",
+    "Publisher metadata defines UnitPrice units as sterling; any future GBP normalization should cite that schema, not invent an absent raw currency field. InvoiceDate has no timezone."
+  ],
+  "rights": {
+    "decision": "inherit_exact_existing_reviewed_field_scope_with_conditions",
+    "antecedent_file": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "antecedent_sha256": "e0e07f342aebd2a6eb59c885b2d1a0f9d1b2b39ff641aadc00e279ecb8539acf",
+    "license": "CC-BY-4.0",
+    "fields": [
+      "source_row",
+      "InvoiceNo",
+      "StockCode",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "CustomerID",
+      "Country"
+    ],
+    "conditions": [
+      "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+      "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+      "Only reviewed field set covered; final task and release manifest require independent review.",
+      "Attribute dataset creator and DOI, link CC BY 4.0 and indicate modifications."
+    ],
+    "projection_modifications": "Grouped complete InvoiceNo units; Description excluded; source_row derived from logical CSV record ordinal; no raw lexical values changed.",
+    "release_note": "Bundle antecedent review/evidence mapping, Daqing Chen/DOI attribution, CC BY4.0 URL, snapshot date and modification notice before future task release."
+  },
+  "stages": {
+    "1": {
+      "rows": 704,
+      "invoice_units": 39,
+      "source_csv_sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a"
+    },
+    "2": {
+      "rows": 704,
+      "invoice_units": 39,
+      "source_csv_sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a"
+    },
+    "3": {
+      "rows": 1180,
+      "invoice_units": 51,
+      "source_csv_sha256": "0c3f0319e5d2d34f6390dac743d4bca782d7bc2f8d522d432f06faa1c85c5139"
+    },
+    "4": {
+      "rows": 1180,
+      "invoice_units": 51,
+      "source_csv_sha256": "0c3f0319e5d2d34f6390dac743d4bca782d7bc2f8d522d432f06faa1c85c5139"
+    },
+    "5": {
+      "rows": 1180,
+      "invoice_units": 51,
+      "source_csv_sha256": "0c3f0319e5d2d34f6390dac743d4bca782d7bc2f8d522d432f06faa1c85c5139"
+    },
+    "6": {
+      "rows": 1180,
+      "invoice_units": 51,
+      "source_csv_sha256": "0c3f0319e5d2d34f6390dac743d4bca782d7bc2f8d522d432f06faa1c85c5139"
+    },
+    "7": {
+      "rows": 1180,
+      "invoice_units": 51,
+      "source_csv_sha256": "0c3f0319e5d2d34f6390dac743d4bca782d7bc2f8d522d432f06faa1c85c5139"
+    },
+    "8": {
+      "rows": 1225,
+      "invoice_units": 54,
+      "source_csv_sha256": "250804477e4285fb288e15d75607c292465d2eddeebd66671428d55c6bdbdf53"
+    },
+    "9": {
+      "rows": 1225,
+      "invoice_units": 54,
+      "source_csv_sha256": "250804477e4285fb288e15d75607c292465d2eddeebd66671428d55c6bdbdf53"
+    },
+    "10": {
+      "rows": 1225,
+      "invoice_units": 54,
+      "source_csv_sha256": "250804477e4285fb288e15d75607c292465d2eddeebd66671428d55c6bdbdf53"
+    }
+  },
+  "historical_metadata_note": "Existing task source_record has a broad stages1-7 union count1180. Actual snapshots1/2 contain704,3-7 contain1180,8-10 contain1225; use exact per-stage manifests when constructing the revision. Existing task files not modified.",
+  "evidence": {
+    "source-checks.json": "fb758f9b9a4cd3102865b463822dee644682fece5e900f54d4304166bf6ca65a",
+    "manifest": "efb4314b0a92d915490a36f0b3488134c9618072e92b5a32ff089c7df87d68cc"
+  },
+  "pending": [
+    "Independent cross-invoice business dependency design",
+    "Actual typed input/native evidence and effective-resource counting",
+    "Task/runtime/scoring acceptance",
+    "Canonical environment and model evidence"
+  ],
+  "model_calls": 0
+}

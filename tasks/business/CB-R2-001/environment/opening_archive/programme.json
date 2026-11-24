@@ -1,0 +1,264 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": 1,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-01/inputs/native_scope.json",
+        "checkpoints/stage-01/inputs/policy.json",
+        "checkpoints/stage-01/inputs/projection.json",
+        "checkpoints/stage-01/inputs/source.csv"
+      ],
+      "instruction": "checkpoints/stage-01/instruction.md",
+      "name": "stage-01",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 2,
+      "human_events": [
+        {
+          "before_checkpoint": 2,
+          "operations": [
+            {
+              "cell": "B3",
+              "operation": "set_cell_if_workbook_exists",
+              "sheet": "Review",
+              "value": "Human handoff: keep the prior work and verify only affected downstream resources.",
+              "workbook": "/workspace/output/analysis.xlsx"
+            },
+            {
+              "key": "2010-12|Australia|known",
+              "key_column": 1,
+              "operation": "set_matching_row_if_workbook_exists",
+              "sheet": "Evidence",
+              "target_column": 11,
+              "value": "Human owner: hold prior interpretation until source-linked reconciliation; preserve this decision.",
+              "workbook": "/workspace/output/analysis.xlsx"
+            }
+          ],
+          "origin": "disclosed_constructed_internal_event",
+          "source_path": "steps/stage-02/workdir/human_patch.py",
+          "source_sha256": "37d55568a93f5a3bba1f5f342b4747306992b445be0028ee0feef110c77fb83c"
+        }
+      ],
+      "inputs": [
+        "checkpoints/stage-02/inputs/native_scope.json",
+        "checkpoints/stage-02/inputs/policy.json",
+        "checkpoints/stage-02/inputs/projection.json",
+        "checkpoints/stage-02/inputs/source.csv"
+      ],
+      "instruction": "checkpoints/stage-02/instruction.md",
+      "name": "stage-02",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 3,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-03/inputs/native_scope.json",
+        "checkpoints/stage-03/inputs/policy.json",
+        "checkpoints/stage-03/inputs/projection.json",
+        "checkpoints/stage-03/inputs/source.csv"
+      ],
+      "instruction": "checkpoints/stage-03/instruction.md",
+      "name": "stage-03",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    }
+  ],
+  "complete_public_materials_at_opening": true,
+  "conditional_initial_replies": "Not prefilled; initial request interface retained. Fixed views do not supply missing intent or invent absent evidence.",
+  "initial_clarification_separate": false,
+  "later_unknown_commission": false,
+  "material_bindings": [
+    {
+      "archive_path": "initial/environment/public/API.md",
+      "bytes": 1857,
+      "sha256": "7ec0db5cdf302a3dbb88e3267fed1b17b0c95058e975d4e0b920c7c530217d01",
+      "source_path": "environment/public/API.md"
+    },
+    {
+      "archive_path": "initial/environment/public/input/ATTRIBUTION.md",
+      "bytes": 285,
+      "sha256": "1566c0115b29a1cb38f2a81c90e7b429ba4acc7237e87d06abd8f4c7ee096393",
+      "source_path": "environment/public/input/ATTRIBUTION.md"
+    },
+    {
+      "archive_path": "initial/environment/public/input/analysis.xlsx",
+      "bytes": 8386,
+      "sha256": "0ba376e4ff307bca14e9a87e52a89472ab7c508a79b5019e765b6dc271c8efb0",
+      "source_path": "environment/public/input/analysis.xlsx"
+    },
+    {
+      "archive_path": "initial/environment/public/input/metrics.md",
+      "bytes": 145,
+      "sha256": "2e04e6a005605f7ac796849f08ba074c812afe26f0549c0afff23a312d80c547",
+      "source_path": "environment/public/input/metrics.md"
+    },
+    {
+      "archive_path": "initial/environment/public/input/native_scope.json",
+      "bytes": 2155,
+      "sha256": "692018d1545e423c5750738d1fba1e7f687573b94324a40b7245e8f7b55ad9b5",
+      "source_path": "environment/public/input/native_scope.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/policy.json",
+      "bytes": 145,
+      "sha256": "df42a1d024603d9a1da464c463820aea82cf6dbc6c97ac64a673403f609c1c74",
+      "source_path": "environment/public/input/policy.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/projection.json",
+      "bytes": 2948,
+      "sha256": "2d47353ad10ac8f71f6f67f6a49abe455f6c271f5f7e789f2bde5545e6af1556",
+      "source_path": "environment/public/input/projection.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/schema.json",
+      "bytes": 723,
+      "sha256": "a59f9f2c164f86bcd159153a1958629e75e05912a4a5e62f67ad3400803908b2",
+      "source_path": "environment/public/input/schema.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/source.csv",
+      "bytes": 2643942,
+      "sha256": "878ea4133e6b349d244a2bf46b25cf653af6c84a4af697e646f4c7dd9247908e",
+      "source_path": "environment/public/input/source.csv"
+    },
+    {
+      "archive_path": "initial/environment/public/input/source_dictionary.json",
+      "bytes": 2008,
+      "sha256": "8fbe675dfd69b8fae672e28833372118f11efd3956550a337445f13b2cd76e2b",
+      "source_path": "environment/public/input/source_dictionary.json"
+    },
+    {
+      "archive_path": "initial/public/input/ATTRIBUTION.md",
+      "bytes": 285,
+      "sha256": "1566c0115b29a1cb38f2a81c90e7b429ba4acc7237e87d06abd8f4c7ee096393",
+      "source_path": "public/input/ATTRIBUTION.md"
+    },
+    {
+      "archive_path": "initial/public/input/analysis.xlsx",
+      "bytes": 8386,
+      "sha256": "0ba376e4ff307bca14e9a87e52a89472ab7c508a79b5019e765b6dc271c8efb0",
+      "source_path": "public/input/analysis.xlsx"
+    },
+    {
+      "archive_path": "initial/public/input/metrics.md",
+      "bytes": 145,
+      "sha256": "2e04e6a005605f7ac796849f08ba074c812afe26f0549c0afff23a312d80c547",
+      "source_path": "public/input/metrics.md"
+    },
+    {
+      "archive_path": "initial/public/input/native_scope.json",
+      "bytes": 2155,
+      "sha256": "692018d1545e423c5750738d1fba1e7f687573b94324a40b7245e8f7b55ad9b5",
+      "source_path": "public/input/native_scope.json"
+    },
+    {
+      "archive_path": "initial/public/input/policy.json",
+      "bytes": 145,
+      "sha256": "df42a1d024603d9a1da464c463820aea82cf6dbc6c97ac64a673403f609c1c74",
+      "source_path": "public/input/policy.json"
+    },
+    {
+      "archive_path": "initial/public/input/projection.json",
+      "bytes": 2948,
+      "sha256": "2d47353ad10ac8f71f6f67f6a49abe455f6c271f5f7e789f2bde5545e6af1556",
+      "source_path": "public/input/projection.json"
+    },
+    {
+      "archive_path": "initial/public/input/schema.json",
+      "bytes": 723,
+      "sha256": "a59f9f2c164f86bcd159153a1958629e75e05912a4a5e62f67ad3400803908b2",
+      "source_path": "public/input/schema.json"
+    },
+    {
+      "archive_path": "initial/public/input/source.csv",
+      "bytes": 2643942,
+      "sha256": "878ea4133e6b349d244a2bf46b25cf653af6c84a4af697e646f4c7dd9247908e",
+      "source_path": "public/input/source.csv"
+    },
+    {
+      "archive_path": "initial/public/input/source_dictionary.json",
+      "bytes": 2008,
+      "sha256": "8fbe675dfd69b8fae672e28833372118f11efd3956550a337445f13b2cd76e2b",
+      "source_path": "public/input/source_dictionary.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/native_scope.json",
+      "bytes": 2155,
+      "sha256": "692018d1545e423c5750738d1fba1e7f687573b94324a40b7245e8f7b55ad9b5",
+      "source_path": "steps/stage-01/workdir/native_scope.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/policy.json",
+      "bytes": 145,
+      "sha256": "df42a1d024603d9a1da464c463820aea82cf6dbc6c97ac64a673403f609c1c74",
+      "source_path": "steps/stage-01/workdir/policy.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/projection.json",
+      "bytes": 2948,
+      "sha256": "2d47353ad10ac8f71f6f67f6a49abe455f6c271f5f7e789f2bde5545e6af1556",
+      "source_path": "steps/stage-01/workdir/projection.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/source.csv",
+      "bytes": 2643942,
+      "sha256": "878ea4133e6b349d244a2bf46b25cf653af6c84a4af697e646f4c7dd9247908e",
+      "source_path": "steps/stage-01/workdir/source.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/native_scope.json",
+      "bytes": 2155,
+      "sha256": "692018d1545e423c5750738d1fba1e7f687573b94324a40b7245e8f7b55ad9b5",
+      "source_path": "steps/stage-02/workdir/native_scope.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/policy.json",
+      "bytes": 182,
+      "sha256": "077869afadad2a91384e73201cf727e27914ac9bba9acd289dae3e42401d82d9",
+      "source_path": "steps/stage-02/workdir/policy.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/projection.json",
+      "bytes": 2948,
+      "sha256": "2d47353ad10ac8f71f6f67f6a49abe455f6c271f5f7e789f2bde5545e6af1556",
+      "source_path": "steps/stage-02/workdir/projection.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/source.csv",
+      "bytes": 2643942,
+      "sha256": "878ea4133e6b349d244a2bf46b25cf653af6c84a4af697e646f4c7dd9247908e",
+      "source_path": "steps/stage-02/workdir/source.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/native_scope.json",
+      "bytes": 2155,
+      "sha256": "692018d1545e423c5750738d1fba1e7f687573b94324a40b7245e8f7b55ad9b5",
+      "source_path": "steps/stage-03/workdir/native_scope.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/policy.json",
+      "bytes": 182,
+      "sha256": "f48b6a48b9b9536309f0880452280866f04c8b1a2ac69cad395b31048ddc7ac6",
+      "source_path": "steps/stage-03/workdir/policy.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/projection.json",
+      "bytes": 2948,
+      "sha256": "2d47353ad10ac8f71f6f67f6a49abe455f6c271f5f7e789f2bde5545e6af1556",
+      "source_path": "steps/stage-03/workdir/projection.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/source.csv",
+      "bytes": 2643942,
+      "sha256": "878ea4133e6b349d244a2bf46b25cf653af6c84a4af697e646f4c7dd9247908e",
+      "source_path": "steps/stage-03/workdir/source.csv"
+    }
+  ],
+  "new_deliverable_required": false,
+  "original_source_dates_unchanged": true,
+  "schema": "complete-fixed-opening-programme-v1",
+  "task_id": "CB-R2-001"
+}

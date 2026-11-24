@@ -1,0 +1,65 @@
+{
+  "id": "SUP-GOV-2026",
+  "origin": "constructed_internal_committee_governance",
+  "rules": [
+    "Evaluate records for the request purpose and as_of date, not file arrival order. An approved record must be signed within its referenced delegation interval for an allowed action.",
+    "An active include defines an authorized committee review scope; an active exclude overrides it. A valid withdrawal cancels only the identified record. Outside scope is not source deletion or supplier disqualification.",
+    "Predicates match source service_area, constructed expense family and stable supplier_alias. A star matches any value. All predicate dimensions must match. Missing family is other.",
+    "For business_continuity, capacity_share uses scoped positive spend divided by all scoped positive spend; zero denominator yields0. Keep scoped signed net beside it. Do not substitute net-share or total-source denominator.",
+    "The full source workbook and native analytical drafts retain all observed aliases/allocations. Committee inclusion only changes the scoped report, never original evidence, native Supplier identity or payment authority.",
+    "If a record supplies expense, it must additionally equal the exact published expense_type. Omitting expense imposes no extra expense filter."
+  ],
+  "expense_families": {
+    "Electricity": "utilities",
+    "Gas": "utilities"
+  },
+  "delegations": [
+    {
+      "id": "D-DIRECTOR",
+      "signer": "committee-director",
+      "from": "2026-01-01",
+      "until": "2026-12-31",
+      "actions": [
+        "include",
+        "exclude",
+        "withdraw"
+      ]
+    },
+    {
+      "id": "D-FACILITIES",
+      "signer": "facilities-lead",
+      "from": "2026-07-16",
+      "until": "2026-12-31",
+      "actions": [
+        "include"
+      ]
+    },
+    {
+      "id": "D-OLD",
+      "signer": "energy-lead",
+      "from": "2026-01-01",
+      "until": "2026-07-15",
+      "actions": [
+        "include"
+      ]
+    },
+    {
+      "id": "D-FINANCE",
+      "signer": "finance-controller",
+      "from": "2026-01-01",
+      "until": "2026-12-31",
+      "actions": [
+        "include"
+      ]
+    },
+    {
+      "id": "D-ANALYST",
+      "signer": "analyst",
+      "from": "2026-01-01",
+      "until": "2026-12-31",
+      "actions": [
+        "prepare_proposal"
+      ]
+    }
+  ]
+}

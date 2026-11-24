@@ -1,0 +1,1023 @@
+{
+  "status": "pass",
+  "method": "Independent binary placement MILP, two sequential lexicographic solves, exact gap 0; no author/scorer imports.",
+  "evidence_sha256": {
+    "milp_check.py": "3081e028250c7db0f2e00bf121f5f9a173b1af6971d8515641a514cc22ea684e",
+    "contingency.json": "8167e3c11b1d5c22999102cdef263ad4d09ad92bb7c96a85e2a4212a82db7365",
+    "exploration.json": "f2026d02b63c5fd821cf024b06e80b753f700dda7c9d467108e66f6abf20bb5f",
+    "prefix-cross-check.json": "62d4bfc32151387340f74586219581e4dc764cde09a60f1cdc26211d3cd939aa"
+  },
+  "cases": [
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "none",
+      "branch": null,
+      "result": {
+        "feasible": false,
+        "objective": null,
+        "solver_status": 2,
+        "variables": 561,
+        "constraints": 276
+      },
+      "seconds": 0.01397416740655899,
+      "author_expected": null,
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "none",
+      "branch": "normal",
+      "result": {
+        "feasible": true,
+        "objective": [
+          0,
+          0
+        ],
+        "plans": {
+          "normal": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 10,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 245,
+        "constraints": 44
+      },
+      "seconds": 0.008960207924246788,
+      "author_expected": [
+        0,
+        0
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "none",
+      "branch": "urgent29",
+      "result": {
+        "feasible": true,
+        "objective": [
+          0,
+          0
+        ],
+        "plans": {
+          "urgent29": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 10,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 159,
+        "constraints": 44
+      },
+      "seconds": 0.007207958027720451,
+      "author_expected": [
+        0,
+        0
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "none",
+      "branch": "urgent38",
+      "result": {
+        "feasible": true,
+        "objective": [
+          4,
+          19
+        ],
+        "plans": {
+          "urgent38": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 10,
+            "fsa-prin-29-2019 / C": 12,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 159,
+        "constraints": 44
+      },
+      "seconds": 0.007182541768997908,
+      "author_expected": [
+        4,
+        19
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "two_slot_cover",
+      "branch": null,
+      "result": {
+        "feasible": true,
+        "objective": [
+          2,
+          19
+        ],
+        "plans": {
+          "normal": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          },
+          "urgent29": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          },
+          "urgent38": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 561,
+        "constraints": 276
+      },
+      "seconds": 0.022049791179597378,
+      "author_expected": [
+        2,
+        19
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "two_slot_cover",
+      "branch": "normal",
+      "result": {
+        "feasible": true,
+        "objective": [
+          0,
+          0
+        ],
+        "plans": {
+          "normal": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 10,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 245,
+        "constraints": 44
+      },
+      "seconds": 0.007205790840089321,
+      "author_expected": [
+        0,
+        0
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "two_slot_cover",
+      "branch": "urgent29",
+      "result": {
+        "feasible": true,
+        "objective": [
+          0,
+          0
+        ],
+        "plans": {
+          "urgent29": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 10,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 159,
+        "constraints": 44
+      },
+      "seconds": 0.006404417101293802,
+      "author_expected": [
+        0,
+        0
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "two_slot_cover",
+      "branch": "urgent38",
+      "result": {
+        "feasible": true,
+        "objective": [
+          2,
+          9
+        ],
+        "plans": {
+          "urgent38": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 159,
+        "constraints": 44
+      },
+      "seconds": 0.00663074990734458,
+      "author_expected": [
+        2,
+        9
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "all_day_cover",
+      "branch": null,
+      "result": {
+        "feasible": true,
+        "objective": [
+          2,
+          8
+        ],
+        "plans": {
+          "normal": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 10,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          },
+          "urgent29": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 10,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          },
+          "urgent38": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 6,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 561,
+        "constraints": 276
+      },
+      "seconds": 0.057181958109140396,
+      "author_expected": [
+        2,
+        8
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "all_day_cover",
+      "branch": "normal",
+      "result": {
+        "feasible": true,
+        "objective": [
+          0,
+          0
+        ],
+        "plans": {
+          "normal": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 10,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 245,
+        "constraints": 44
+      },
+      "seconds": 0.009605499915778637,
+      "author_expected": [
+        0,
+        0
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "all_day_cover",
+      "branch": "urgent29",
+      "result": {
+        "feasible": true,
+        "objective": [
+          0,
+          0
+        ],
+        "plans": {
+          "urgent29": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 10,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 159,
+        "constraints": 44
+      },
+      "seconds": 0.007237832993268967,
+      "author_expected": [
+        0,
+        0
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "original",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 10,
+        "fsa-prin-38-2019 / C": 12
+      },
+      "package": "all_day_cover",
+      "branch": "urgent38",
+      "result": {
+        "feasible": true,
+        "objective": [
+          2,
+          8
+        ],
+        "plans": {
+          "urgent38": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 6,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 159,
+        "constraints": 44
+      },
+      "seconds": 0.007551165763288736,
+      "author_expected": [
+        2,
+        8
+      ],
+      "matches_author": true
+    },
+    {
+      "baseline": "renewal_example",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 5,
+        "fsa-prin-38-2019 / C": 8,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7
+      },
+      "package": "none",
+      "branch": null,
+      "result": {
+        "feasible": false,
+        "objective": null,
+        "solver_status": 2,
+        "variables": 561,
+        "constraints": 276
+      },
+      "seconds": 0.009721958078444004
+    },
+    {
+      "baseline": "renewal_example",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 5,
+        "fsa-prin-38-2019 / C": 8,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7
+      },
+      "package": "two_slot_cover",
+      "branch": null,
+      "result": {
+        "feasible": true,
+        "objective": [
+          0,
+          0
+        ],
+        "plans": {
+          "normal": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          },
+          "urgent29": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          },
+          "urgent38": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 561,
+        "constraints": 276
+      },
+      "seconds": 0.019833833910524845
+    },
+    {
+      "baseline": "renewal_example",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 0,
+        "fsa-prin-36-2019 / W": 1,
+        "fsa-prin-36-2019 / C": 4,
+        "fsa-prin-38-2019 / Q": 3,
+        "fsa-prin-38-2019 / W": 5,
+        "fsa-prin-38-2019 / C": 8,
+        "fsa-prin-39-2019 / Q": 1,
+        "fsa-prin-39-2019 / W": 7,
+        "fsa-prin-39-2019 / C": 9,
+        "fsa-prin-29-2019 / Q": 2,
+        "fsa-prin-29-2019 / W": 5,
+        "fsa-prin-29-2019 / C": 7
+      },
+      "package": "all_day_cover",
+      "branch": null,
+      "result": {
+        "feasible": true,
+        "objective": [
+          0,
+          0
+        ],
+        "plans": {
+          "normal": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          },
+          "urgent29": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          },
+          "urgent38": {
+            "fsa-prin-29-2019 / Q": 2,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 7,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 4,
+            "fsa-prin-38-2019 / Q": 3,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 8,
+            "fsa-prin-39-2019 / Q": 1,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 9
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 561,
+        "constraints": 276
+      },
+      "seconds": 0.051061832811683416
+    },
+    {
+      "baseline": "shifted_all_one",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 1,
+        "fsa-prin-36-2019 / W": 2,
+        "fsa-prin-36-2019 / C": 5,
+        "fsa-prin-39-2019 / Q": 2,
+        "fsa-prin-39-2019 / W": 8,
+        "fsa-prin-39-2019 / C": 10,
+        "fsa-prin-29-2019 / Q": 3,
+        "fsa-prin-29-2019 / W": 6,
+        "fsa-prin-29-2019 / C": 8,
+        "fsa-prin-38-2019 / Q": 4,
+        "fsa-prin-38-2019 / W": 11,
+        "fsa-prin-38-2019 / C": 13
+      },
+      "package": "none",
+      "branch": null,
+      "result": {
+        "feasible": false,
+        "objective": null,
+        "solver_status": 2,
+        "variables": 561,
+        "constraints": 276
+      },
+      "seconds": 0.009652834385633469
+    },
+    {
+      "baseline": "shifted_all_one",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 1,
+        "fsa-prin-36-2019 / W": 2,
+        "fsa-prin-36-2019 / C": 5,
+        "fsa-prin-39-2019 / Q": 2,
+        "fsa-prin-39-2019 / W": 8,
+        "fsa-prin-39-2019 / C": 10,
+        "fsa-prin-29-2019 / Q": 3,
+        "fsa-prin-29-2019 / W": 6,
+        "fsa-prin-29-2019 / C": 8,
+        "fsa-prin-38-2019 / Q": 4,
+        "fsa-prin-38-2019 / W": 11,
+        "fsa-prin-38-2019 / C": 13
+      },
+      "package": "two_slot_cover",
+      "branch": null,
+      "result": {
+        "feasible": true,
+        "objective": [
+          6,
+          38
+        ],
+        "plans": {
+          "normal": {
+            "fsa-prin-29-2019 / Q": 3,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 8,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 5,
+            "fsa-prin-38-2019 / Q": 4,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 2,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 10
+          },
+          "urgent29": {
+            "fsa-prin-29-2019 / Q": 3,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 8,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 5,
+            "fsa-prin-38-2019 / Q": 4,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 2,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 10
+          },
+          "urgent38": {
+            "fsa-prin-29-2019 / Q": 3,
+            "fsa-prin-29-2019 / W": 5,
+            "fsa-prin-29-2019 / C": 8,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 5,
+            "fsa-prin-38-2019 / Q": 4,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 7,
+            "fsa-prin-39-2019 / Q": 2,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 10
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 561,
+        "constraints": 276
+      },
+      "seconds": 0.028027791995555162
+    },
+    {
+      "baseline": "shifted_all_one",
+      "baseline_values": {
+        "fsa-prin-36-2019 / Q": 1,
+        "fsa-prin-36-2019 / W": 2,
+        "fsa-prin-36-2019 / C": 5,
+        "fsa-prin-39-2019 / Q": 2,
+        "fsa-prin-39-2019 / W": 8,
+        "fsa-prin-39-2019 / C": 10,
+        "fsa-prin-29-2019 / Q": 3,
+        "fsa-prin-29-2019 / W": 6,
+        "fsa-prin-29-2019 / C": 8,
+        "fsa-prin-38-2019 / Q": 4,
+        "fsa-prin-38-2019 / W": 11,
+        "fsa-prin-38-2019 / C": 13
+      },
+      "package": "all_day_cover",
+      "branch": null,
+      "result": {
+        "feasible": true,
+        "objective": [
+          5,
+          35
+        ],
+        "plans": {
+          "normal": {
+            "fsa-prin-29-2019 / Q": 3,
+            "fsa-prin-29-2019 / W": 6,
+            "fsa-prin-29-2019 / C": 8,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 5,
+            "fsa-prin-38-2019 / Q": 4,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 2,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 10
+          },
+          "urgent29": {
+            "fsa-prin-29-2019 / Q": 3,
+            "fsa-prin-29-2019 / W": 6,
+            "fsa-prin-29-2019 / C": 8,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 5,
+            "fsa-prin-38-2019 / Q": 4,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 12,
+            "fsa-prin-39-2019 / Q": 2,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 10
+          },
+          "urgent38": {
+            "fsa-prin-29-2019 / Q": 3,
+            "fsa-prin-29-2019 / W": 6,
+            "fsa-prin-29-2019 / C": 8,
+            "fsa-prin-36-2019 / Q": 0,
+            "fsa-prin-36-2019 / W": 1,
+            "fsa-prin-36-2019 / C": 5,
+            "fsa-prin-38-2019 / Q": 4,
+            "fsa-prin-38-2019 / W": 5,
+            "fsa-prin-38-2019 / C": 7,
+            "fsa-prin-39-2019 / Q": 2,
+            "fsa-prin-39-2019 / W": 7,
+            "fsa-prin-39-2019 / C": 10
+          }
+        },
+        "solver_status": 0,
+        "gap": 0.0,
+        "variables": 561,
+        "constraints": 276
+      },
+      "seconds": 0.08509220788255334
+    }
+  ]
+}

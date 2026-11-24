@@ -1,0 +1,51 @@
+{
+  "task_id": "CB-R2-033",
+  "schema_version": "CoworkBench-task-v0.2",
+  "title": "财政分析发布版本、累计粒度与局部重发",
+  "origin_kind": "public_material_plus_constructed_workflow",
+  "apps": [
+    "LibreOffice Calc",
+    "ERPNext"
+  ],
+  "execution": {
+    "mode": "tool_api",
+    "stage_count": 14
+  },
+  "construction_status": "scoped_source_reference_native_assembly_accepted",
+  "design_targets": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation",
+    "long_horizon"
+  ],
+  "features_accepted": [],
+  "long_horizon_accepted": false,
+  "validation": {
+    "independent_review": "pass_composite",
+    "current_version_model_runs": 0,
+    "technically_valid_model_runs": 0,
+    "native_control_scope": "Fresh14-stage author/nop/reset plus14-stage live approval/isolation control."
+  },
+  "candidate_version": "standard-v2-step-only-batch-a-observed-assembled",
+  "long_horizon_claim": false,
+  "stages": 14,
+  "historical_features_accepted": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation",
+    "long_horizon"
+  ],
+  "measurement_protocol": "h13_step_only",
+  "current_version_model_runs": 0,
+  "validation_scope": {
+    "business_content": "Identical to predecessor, including source, setup, verifier, reference and environment bytes.",
+    "protocol_delta": "Agent total timeouts removed; step-only runner must be used.",
+    "previous_evidence": "private/reference/pre-step-only",
+    "new_protocol_performance": "not_measured"
+  },
+  "model_measurement": "not_run_under_h13",
+  "long_horizon": "not_measured_under_h13",
+  "independent_reference": "private/reference/current-portable/portable_reference.py",
+  "construction_review": "private/reference/current-portable/review.json",
+  "assembly_review": "private/validation/standard-v2-assembly-independent/review.json"
+}

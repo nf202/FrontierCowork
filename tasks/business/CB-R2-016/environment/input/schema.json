@@ -1,0 +1,39 @@
+{
+  "task_id": "CB-R2-016",
+  "mode": "visual",
+  "table": "Evidence",
+  "headers": [
+    "source_row",
+    "Channel",
+    "Region",
+    "Fresh",
+    "Milk",
+    "Grocery",
+    "Frozen",
+    "Detergents_Paper",
+    "Delicassen",
+    "annual_total",
+    "largest_share",
+    "concentration_flag",
+    "display_selected",
+    "review_note"
+  ],
+  "source_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "cross": false,
+  "visual": true,
+  "erp": false,
+  "limitations": "Annual category expenditure observations in published monetary units, not quantities, demand, profit or named companies. source_row is a locator, not a known company ID. Large observations are not automatically errors.",
+  "visual_scope_required": true,
+  "inherited_work": true,
+  "source_audit_column": 4
+}

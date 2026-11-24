@@ -1,0 +1,62 @@
+{
+  "baseline_max_detour_green_fraction": 0.25,
+  "baseline_seeds": [
+    8101,
+    8102
+  ],
+  "coordinate_frame": "survey_local_ENU_m",
+  "design_attempts": 2,
+  "detector_ids": [
+    "entry",
+    "middle",
+    "exit"
+  ],
+  "elevation_tolerance_m": 0.05,
+  "endpoint_tolerance_m": 0.5,
+  "incident_min_detour_green_fraction": 0.75,
+  "incident_seeds": [
+    8201,
+    8202
+  ],
+  "interior_tolerance_m": 1,
+  "max_baseline_mean_travel_time_s": 35,
+  "max_departure_delay_s": 2,
+  "max_emergency_time_s": 35,
+  "max_grade_percent": 3,
+  "max_incident_mean_travel_time_s": 40,
+  "max_length_m": 145,
+  "max_nonrational_spline_degree": 3,
+  "min_length_m": 110,
+  "min_radius_m": 250,
+  "minimum_curvature_intervals": 2,
+  "minimum_spline_knot_span_chord_m": 0.2,
+  "native_object_types": [
+    "Part::Feature",
+    "App::DocumentObjectGroup"
+  ],
+  "node_site_bounds_m": {
+    "x": [
+      -30,
+      170
+    ],
+    "y": [
+      -50,
+      80
+    ]
+  },
+  "profile_interval_m": 10,
+  "profile_xy_tolerance_m": 0.002,
+  "profile_z_tolerance_m": 0.002,
+  "protected_prefix_end_m": 80,
+  "radius_numerical_tolerance_m": 0.01,
+  "schema": "sourcefirst08.contract.v2",
+  "simulation_end_s": 600,
+  "station": "horizontal arc length",
+  "sumo_runs": 4,
+  "survey_tolerance_m": 0.05,
+  "synthetic": true,
+  "tangent_continuity_unit_vector_tolerance": 1e-05,
+  "tls_id": "J80",
+  "utility_clearance_m": 10,
+  "vehicle_count": 40
+}

@@ -1,0 +1,73 @@
+{
+  "status": "static_revision_accepted_native_controls_pending",
+  "scope": "022 v6 grader-only revision; no final model/native v6 acceptance",
+  "findings": [
+    {
+      "id": "AR022-CSV-01",
+      "static_status": "resolved",
+      "reason": "Decisions col7 is required and compared with actual workbook freeform notes; equivalent nonempty notes remain allowed."
+    },
+    {
+      "id": "AR022-SCOPE-02",
+      "static_status": "resolved",
+      "reason": "Checks Scope headers, complete19-service key set, uniqueness, included state and authority. Recalculation now flips excluded Holding (stage9) or Control (stage8) back in, beyond original Community perturbation; keyed row order accepted."
+    },
+    {
+      "id": "AR022-COMMENT-03",
+      "static_status": "resolved",
+      "reason": "Protected original comment is exact, replacing substring-only validation."
+    },
+    {
+      "id": "AR022-PROSE-04",
+      "static_status": "resolved",
+      "reason": "Handoff must be nonempty; unannounced100-character threshold removed. Semantic completeness remains independent review."
+    }
+  ],
+  "checks_passed": 2050,
+  "native_v4_files_verified": 804,
+  "native_v4_observed": {
+    "author": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "nop": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "reset": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "independent_numeric_comparisons_v4_author_reset": 9390,
+  "pending": [
+    "Inspect frozen31-case v6 sealed native regrades/counterexamples/equivalent deliveries and image bindings; execution ongoing at review time.",
+    "Any final newh13 model/long-horizon acceptance is separate."
+  ],
+  "evidence": {
+    "static_and_native_binding_sha256": "6956fc7da2db382c94e18dcb75885c9366cb980d179602c592f121dcb99274ba",
+    "check_revision_sha256": "e632d9d92588921944673f4e1b0c232e87e26b2e66cf2219def62ef5403dd562"
+  },
+  "reviewer_note": "Initial reviewer allowlist omitted manifest replacement and deletion of obsolete verifier payload; corrected reviewer-only assumptions archived. No candidate changes."
+}

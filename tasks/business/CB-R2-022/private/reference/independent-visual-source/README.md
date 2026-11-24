@@ -1,0 +1,1 @@
+Independent public-image interpretation and source-derived reference. Run review.py at its research location to reproduce source arithmetic and comparisons with the sealed native author/reset outputs. This is independent reference computation and direct visual review, not a new native execution or target-model result.

@@ -1,0 +1,7 @@
+{
+  "id": "EVIDENCE_READY_CONSTANT_OVERCONSTRAINT",
+  "public": "dependency_ready is 1 for evidence else a cross-row formula checking predecessor Completed",
+  "original_check": "All Tasks N cells must be formulas, including evidence without a predecessor",
+  "fix": "Only evidence dependency_ready may be a literal; value must still equal1. All other required formulas and real Calc dependency probes unchanged.",
+  "original_trace_and_score_preserved": true
+}

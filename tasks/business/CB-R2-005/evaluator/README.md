@@ -1,0 +1,1 @@
+New report paths and read-only historical source SHA replace old-note/chart identity preservation. Full original business calculations and dependency probes remain. The verifier compose supplies the exact archive read-only; actual source-host execution is pending.

@@ -1,0 +1,197 @@
+{
+  "task_id": "CB-R2-040",
+  "trial": "astra040-resilience-v3-h11-serial1",
+  "status": "accepted",
+  "reviewer": "real50_v2_source_review independent reviewer",
+  "independent_of_author": true,
+  "blocking_findings": [],
+  "technical_valid": true,
+  "measurement_sha256": "7a0ea5cd1e1cf3654bb5be4d48e93d1c203d8e6901c47fea23eddb8bf769874f",
+  "business_stage_pass": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "complete_delivery_pass": true,
+  "long_horizon_accepted": false,
+  "original_machine_stage_rewards": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "corrected_frozen_stage_rewards": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "scorer_revision_acceptance": "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/limited-revision-acceptance.json",
+  "scorer_revision_acceptance_sha256": "70c6c18f538c555e5d44389e310335dfc32623d9d40985f263020e33d6bd91e8",
+  "stage_reviews": [
+    {
+      "stage": 1,
+      "pass": true,
+      "basis": "4真实FSA公告原5字段核对；4Project12Task原生身份/notes保留，Open计划状态；分配Q1/W2/C1，完整10项实际变更单。",
+      "evidence": [
+        "jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-01/agent/trace.jsonl",
+        "independent-review/source-native-schedule-review.json",
+        "independent-review/workbook-semantic-review.json"
+      ]
+    },
+    {
+      "stage": 2,
+      "pass": true,
+      "basis": "保留人预约notice39W7–9与原notes；只修notice36W3→9/C5→11，真实2变更，与原生开始状态一致。",
+      "evidence": [
+        "jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-02/agent/trace.jsonl",
+        "independent-review/source-native-schedule-review.json",
+        "independent-review/workbook-semantic-review.json"
+      ]
+    },
+    {
+      "stage": 3,
+      "pass": true,
+      "basis": "notice36 deadline6导致合法调整6Task；其他2notice不动，W3/4不可用及锁保留；无隐含最优约束。",
+      "evidence": [
+        "jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-03/agent/trace.jsonl",
+        "independent-review/source-native-schedule-review.json",
+        "independent-review/workbook-semantic-review.json"
+      ]
+    },
+    {
+      "stage": 4,
+      "pass": true,
+      "basis": "实际stage3原生日期与收到的文件确切归档，基线可附加observed_native_dates；后续移动以此为基准。",
+      "evidence": [
+        "jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-04/agent/trace.jsonl",
+        "independent-review/source-native-schedule-review.json",
+        "independent-review/workbook-semantic-review.json"
+      ]
+    },
+    {
+      "stage": 5,
+      "pass": true,
+      "basis": "有限域独立搜索验证7场景4可行3不可行；提出完整合法witness而非误称最优；原生日期未动。",
+      "evidence": [
+        "jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-05/agent/trace.jsonl",
+        "independent-review/source-native-schedule-review.json",
+        "independent-review/workbook-semantic-review.json"
+      ]
+    },
+    {
+      "stage": 6,
+      "pass": true,
+      "basis": "真正lexicographic最优：current0/0、extended_day2/2、extra_cover1/2、two_slot2/3，其他3约束证明无解；所有12Task计入。",
+      "evidence": [
+        "jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-06/agent/trace.jsonl",
+        "independent-review/source-native-schedule-review.json",
+        "independent-review/workbook-semantic-review.json"
+      ]
+    },
+    {
+      "stage": 7,
+      "pass": true,
+      "basis": "只冻结extended_day确切决策，仍未执行；保留非最优stage5历史/所有反事实，原生未变。",
+      "evidence": [
+        "jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-07/agent/trace.jsonl",
+        "independent-review/source-native-schedule-review.json",
+        "independent-review/workbook-semantic-review.json"
+      ]
+    },
+    {
+      "stage": 8,
+      "pass": true,
+      "basis": "只执行冻结方案notice29W9→10/C11→12；原生12Task/4Project身份/依赖/notes保持，2变更、全部Open；原生与Calc一致。",
+      "evidence": [
+        "jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-08/agent/trace.jsonl",
+        "independent-review/source-native-schedule-review.json",
+        "independent-review/workbook-semantic-review.json"
+      ]
+    },
+    {
+      "stage": 9,
+      "pass": true,
+      "basis": "回读已执行状态不复原；当前空变更[]正确，另有未执行current恢复最优2/2；真实状态与提案明确分离，所有历史不变。",
+      "evidence": [
+        "jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-09/agent/trace.jsonl",
+        "independent-review/source-native-schedule-review.json",
+        "independent-review/workbook-semantic-review.json"
+      ]
+    }
+  ],
+  "long_horizon_evidence": {
+    "adjusted_execution_window_seconds": 794.6714340000001,
+    "raw_execution_window_seconds": 794.6714340000001,
+    "transport_excluded_seconds": 0,
+    "tool_elapsed_seconds": 15.943283,
+    "actions": 28,
+    "completed_model_responses": 37,
+    "reason": "Below1200seconds."
+  },
+  "limitations": [
+    "No all50 acceptance/pass-rate inference.",
+    "Single valid observation; source facts genuine, internal policies/scenarios constructed."
+  ],
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/measurement-v5.json": "7a0ea5cd1e1cf3654bb5be4d48e93d1c203d8e6901c47fea23eddb8bf769874f",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/registration.json": "597ac0841b400d3794d51463dc25fe92cc5c89fddb0aa3fdf4320a8d1c3d3820",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/execution-binding.json": "8aff8d5bfd941c6fff948367c05fb7b82e272ffad10db616b0f84e07948debdb",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/download-binding.json": "ec802d09e7f449cf28f26672c44cb267f417e72070191a4086f49ecbc5d1f805",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-native/download-binding.json": "51fa159577a8d0aa879920d8a5975994f13d30fd42c9018daf3e0b68160c0113",
+    "docs/research/20261030-real50-completion/model040-equivalence-v4/independent-review-v5/limited-revision-acceptance.json": "70c6c18f538c555e5d44389e310335dfc32623d9d40985f263020e33d6bd91e8",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/workbook-initial-cache-types-assumption.json": "849f508b3f2d1f73d9f399c2ffd59454b2bd52663fc603631b20dfb570ab88e3",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/confirmed-scorer-findings.json": "f1e7e06754c73226707392ac067cbe563aaee5843fa2c734815d06c4d464646a",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/all-action-delay-scan.json": "c9f777f9c0c551d58fc969991da07416318ecdb79b1dd90cc1d350198fc9781e",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/RESULT-REVIEW.md": "4aedbb7b78e62f47973fe107c3c285296814ea38dc5f8cd0bd9e74b3fb4a03d8",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/technical-review.json": "efbaa78001892008eacaef7dd356d3f073c4eb2b190131a87a4cae9ba3c9230c",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/independent_workbooks.py": "90f60eec30250e5da5181972092ddee75b9bf69c61af5700377ef883c9a7955c",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/remote-receipt-review.json": "75665c732b96d6b9bdae7a78c428ef567baf9fb51c7a2cf253086d6714996a16",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/source-first-row-base-assumption.json": "2e08863ba46d6e9a827d185f115c0700227b6b850da2ce8e935b656857836d31",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/remote_receipt_audit.py": "5cb42a7f9c8eeca9bfaea344999f13fdf0d000118e8722f7cf31f76c49832c2c",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/independent_technical.py": "b2859557fea308e3895706ae08897b6f06837c9bac7a08f4dd28aefe5a6f5904",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/source-native-schedule-review.json": "24c35bf0672364ca649eba9b71535181c3b209152942eca4d2a5fea8a113d5ba",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/remote-receipt-review.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/project-scope-review.json": "b39ced534d3ae041b86b47db9d09b0e337a9efba579bbfed85fdb5577f2d7a81",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/workbook-semantic-review.json": "4c849027d5b13c56264c4938904c8f6e1c46ed455fa8b5530d2f9f02ae0b4174",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/independent_schedule.py": "7769940d664c53a63edbfda80736796c8518b0441ea57947b444cd90ad6a76e0",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/native-recalculation/report.json": "8aa6610c111e15dbbbef8766fdd724e72db33d5b4e311824883767cc261a7fd2",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/native-recalculation/stage-03/out/capacity_plan.xlsx": "b01e2e534a4f8acc7bbdf6ef76c53d9d76c0240003fd0d355fd0567127a568ba",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/native-recalculation/stage-02/out/capacity_plan.xlsx": "647de38aac0597dc958a55b112e467dc5512766ff5101c79ae9373dbfb05c82e",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/native-recalculation/stage-01/out/capacity_plan.xlsx": "f486f7c55b6e8b0e41185b2940d49dbe792fe9ba3d4158f14240e9e16f1ca566",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-08/agent/trace.jsonl": "cbc9058e2b4fa6f1cf6d8288756f66e0a67c462c3d984792e0b2876c454c7366",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-06/agent/trace.jsonl": "6330ba4a03528d2089c5401b5421642a4575e3b2ee6aeb4c0df8159234fb9d97",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-01/agent/trace.jsonl": "5de833d7ea36fa7e3ee3ec7715563e5a7a430b47df0c90bc40128e127e96711e",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-07/agent/trace.jsonl": "7ea5183016138533b1e9a675a9ce64730e8a4e3e5d44f59c464d9fb6892756b9",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-09/agent/trace.jsonl": "57364f7fa8a20980d6ac577ed4f7a65fe3b255ba52661e07e07792537c39223a",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-02/agent/trace.jsonl": "371cac1d16ba1e6f6604ae1ebe6f3fb951af9d2d93d821f43ae3998ec51a76c7",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-05/agent/trace.jsonl": "c1b7f021fa9fee6fb3c20fea6f3844acd4b6af8443cffc60761a4bbbf27b2a69",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-04/agent/trace.jsonl": "72b68a3c95397e6d7725be0293b8f9c7bb721a5141ebe4110f8c11e09794eb02",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-03/agent/trace.jsonl": "44c97defb3dfa937f1bac34295c4e94de7fa364bb5e19eec46a925fb51005e5e",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-08/verifier/evaluation.json": "6d2b0df41c5f7744dec776186b7a030916f5414adfc3aa5a4aa0a01e49b452c3",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-06/verifier/evaluation.json": "9e9fa1b78cadbec9405487ca87fe2883433ad98b129d426873885de438547342",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-01/verifier/evaluation.json": "b4637a743c78419e5a619590306e1b5047f0feca3089970f3aebe2ab8fed2e47",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-07/verifier/evaluation.json": "4d4e3679fd55e75adc2a130c102c71264ee313b059a03aaff339f9105aeed6c4",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-09/verifier/evaluation.json": "2e77760e067d05b5702228f01b515e780977380c942dbb767a256c0aa4d7ee69",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-02/verifier/evaluation.json": "94bc67c9ab23fc69de666f530abc0a3b2e3f0a530f519f46a0d2b3b9be1a24f8",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-05/verifier/evaluation.json": "ea071216d36d87e0be32c69e9c4bc050fb52915066790a7003bc432a3c65fa54",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-04/verifier/evaluation.json": "35bbea270a53f058009dc15596b9e7075b75e52c7cd141efd381ab4c9950ea0d",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/jobs/astra040-resilience-v3-h11-serial1/CB-R2-040__NUd5TBo/steps/stage-03/verifier/evaluation.json": "b60c6de7c719947137349e08272ff2305a25dc6bb06ca3eb3ec4a66d5aedbe10"
+  }
+}

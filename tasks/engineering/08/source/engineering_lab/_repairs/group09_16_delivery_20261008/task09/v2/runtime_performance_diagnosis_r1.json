@@ -1,0 +1,76 @@
+{
+  "schema": "sf5-09-source-only-runtime-performance-diagnosis/v1",
+  "task": "SF5-09",
+  "status": "INFRASTRUCTURE_DEADLINE_EXHAUSTION_CONFIRMED_UNDERLYING_VARIANCE_NOT_PROVEN",
+  "native_started_by_builder": false,
+  "frozen_files_edited": false,
+  "source_findings": [
+    {
+      "path": "public/starter/tools/native_engine.py",
+      "sha256": "0f68397e01c1a14157a94e596cb95aacd62260056e5aea574d90252a4beb22a1",
+      "finding": "Sequential exact FreeCAD Part capsule cutter/holder sweeps, intersections, clearance and remaining-stock cuts; no OCL engine. Boolean calls pass one shape without a tolerance/list argument."
+    },
+    {
+      "path": "runtime/native_worker.py",
+      "sha256": "fe30e407ab4426ebed60a2c80d7c8f60a4148326bd4ccc79ece4ea62b6416450",
+      "finding": "Already fixes OMP_NUM_THREADS=1 and OPENBLAS_NUM_THREADS=1, one CPU/one GiB. Hard native timeout300s is additionally shortened by operator cumulative deadline minus105s."
+    },
+    {
+      "path": "public/starter/tools/run_native.py",
+      "sha256": "755717c11a6ae1323ae27b6e7e79e8208463028a5289184ea00520e85cd244b0",
+      "finding": "FreeCAD subprocess timeout900s, followed by complete96-frame render, decoded-pixel checks and submitted-media timestamps. Thus native worker300s can terminate before media validation despite completed CAD/CAM."
+    },
+    {
+      "path": "runtime_r3/broker.py",
+      "sha256": "2443dd07979eef35007e6edf34f6b2c296115925c0feb8c8509fb933492fe805",
+      "finding": "Action subprocess timeout380s and final controller800s. Final controller may require two full native replays."
+    },
+    {
+      "path": "operator/evaluate.py",
+      "sha256": "ba55168dec5462575fd42cb1acdb6087d03a9ef798ec159749e4895789dc5d59",
+      "finding": "Each isolated replay subprocess allows1500s, but its worker's300s and broker's800s are earlier limits."
+    }
+  ],
+  "primary_source_check": {
+    "python_bridge": "https://raw.githubusercontent.com/FreeCAD/FreeCAD/0.20.2/src/Mod/Part/App/TopoShapePyImp.cpp",
+    "boolean_implementation": "https://raw.githubusercontent.com/FreeCAD/FreeCAD/0.20.2/src/Mod/Part/App/TopoShape.cpp",
+    "finding": "Pinned FreeCAD source routes scalar Python cut/common/fuse calls to scalar overloads; explicit SetRunParallel(true) appears in separate vector overloads. This supports no speculative OpenMP/OCL tuning proposal for these calls. It is not proof that every dependency is globally single-threaded."
+  },
+  "observed_deadline_evidence": {
+    "independent_review": {
+      "path": "../../review/r3_engineering_run_r1/review_result.json",
+      "sha256": "24d3793e99e418bc648b9786dc25ebfda0c541096e5dec55691560bcce6d8701"
+    },
+    "valid_path_worker": {
+      "path": "runtime_r3/sessions/87445c6e59994d248ae412a955a1cd7a/operator/path-0a683dea77d54f99af01a6a62fbfe714/native/worker_run.json",
+      "sha256": "2400c242190289e89147a0a62e15ca0511d93731b8f18b031757c356214c16a3"
+    },
+    "timed_out_export_worker": {
+      "path": "runtime_r3/sessions/87445c6e59994d248ae412a955a1cd7a/operator/export-bcee9315d8cb46668c175899e45a1200/native/worker_run.json",
+      "sha256": "d25fcf747cedf0f6f05480ec3eae2553b403930e8d85d62f637e9b2b46870bf5"
+    },
+    "valid_path_elapsed_seconds": 147.30854116700002,
+    "retimed_export_timeout_seconds": 300,
+    "retimed_export_elapsed_seconds_including_cleanup": 303.259155833,
+    "retimed_export_exit_code": 124,
+    "retimed_export_failure": "timeout",
+    "retimed_export_container_absent": true,
+    "retimed_export_client_reaped": true,
+    "retimed_export_result_json_missing": true,
+    "media_predicate_rejection_not_yet_established": true
+  },
+  "smallest_next_evidence_proposal": {
+    "action": "Independently run unchanged decoded_hash and timestamps_valid on the preserved retimed-video snapshot and its approved reference; verify all96 frames and original30fps timestamps without replaying geometry.",
+    "scope": "Isolated existing media negative predicate only, not full-task or successor-authority positive acceptance.",
+    "charged_export_outcome": "Original accepted export remains charged HOLD; no refund, retry, authority rebind or relabel.",
+    "owner": "Independent reviewer under separately coordinated lease."
+  },
+  "conditional_runtime_correction": {
+    "kind": "Versioned deadline-only successor if measured workload requires it",
+    "required_budget_closure": ["Worker budget must cover full actual geometry+96-frame media+private goal.", "Outer action budget must exceed worker plus startup/cleanup margin.", "Final broker budget must exceed two worker budgets plus controller/cleanup margin.", "Per-replay controller and cumulative coordinator lease must not expire earlier.", "Preserve original failed runtime/evidence; bind changed runtime hashes and independently validate selected successor."],
+    "exact_new_timeout_not_chosen_without_measured_phase_evidence": true,
+    "forbidden_changes": ["Reducing frame count or dropping submitted-media checks", "Relaxing geometry/sweep/tolerance/resource predicates", "Reclassifying infrastructure timeout as domain-negative success", "Speculative geometry algorithm/thread changes without evidence"]
+  },
+  "admitted": false,
+  "model_scored": false
+}

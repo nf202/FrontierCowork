@@ -1,0 +1,84 @@
+{
+  "id": "CB4-LH-007",
+  "title": "Business support grant close and ringfenced recycling",
+  "language": "en",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "authored_request",
+    "real_user_request": false
+  },
+  "rights": {
+    "internal_evaluation": "subject to source conditions",
+    "redistribution": "pending independent review",
+    "training": "pending"
+  },
+  "readiness": "candidate_pending_validation",
+  "validation": {
+    "model_score": null
+  },
+  "features": {
+    "multi_source_reconciliation": true,
+    "long_horizon": "candidate_stateful_close_and_reallocation",
+    "cross_artifact_consistency": true,
+    "multimodal": false
+  },
+  "assets": [
+    {
+      "path": "environment/input/PROVENANCE.md",
+      "sha256": "0d25680927356ecaa8cc3e7bc4705ec7d86e4091b6163717c0109d9b13b55afd",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/case.json",
+      "sha256": "5986f6e377c97cefc2b5b571013fe18e52c5496790e347f38979b5c1ba41b1b1",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/contract.md",
+      "sha256": "2b349b8c4b481571202c351ce3f4dc694bb0ccc9abd8ad334734c8b60389974e",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/ORIGINAL_NOTICE.md",
+      "sha256": "0ce859276f2eff5b654000a8be42978c405fcfdfd08968ee8462b4216f80c248",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/ons-business-demography.xlsx",
+      "sha256": "35c26f6a48bb57d797bf57e0f2f0b06e3a51f1eef62878fad54b1dac81626e59",
+      "origin_url": "https://www.ons.gov.uk/businessindustryandtrade/business/activitysizeandlocation/datasets/businessdemographyreferencetable",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_observation",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter-descriptor.json",
+      "sha256": "4180558201f6ea2d42bfc08bb655e2cd58abc93e32534b7eba9de1407bc47996",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "c20567161524f2bf84b10421215518f7375ecdb3aced4297ce60d922bbb42af4",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    }
+  ],
+  "source_group_id": "ons-business-demography-2024"
+}

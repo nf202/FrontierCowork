@@ -1,0 +1,352 @@
+{
+    "id": "23f0e4a3-f6a4-4e8e-92a9-0cf06d5cad70",
+    "task_name": "CB-R2-022",
+    "trial_name": "CB-R2-022__9VLnfcL",
+    "trial_uri": "file:///shared/CoworkBench/03_Business_Operations/_work/real50v2-20261030-astra022-concentration-v3-h12-serial1/jobs/astra022-concentration-v3-h12-serial1/CB-R2-022__9VLnfcL",
+    "task_id": {
+        "path": "/shared/CoworkBench/03_Business_Operations/_work/real50v2-20261030-astra022-concentration-v3-h12-serial1/CB-R2-022"
+    },
+    "source": null,
+    "task_checksum": "9171dacdcb9b798e5bc3c54c35cea3791a8159470ded67a4b71f2cd24a6cefa0",
+    "config": {
+        "task": {
+            "path": "/shared/CoworkBench/03_Business_Operations/_work/real50v2-20261030-astra022-concentration-v3-h12-serial1/CB-R2-022",
+            "git_url": null,
+            "git_commit_id": null,
+            "name": null,
+            "ref": null,
+            "overwrite": false,
+            "download_dir": null,
+            "source": null
+        },
+        "trial_name": "CB-R2-022__9VLnfcL",
+        "trials_dir": "/shared/CoworkBench/03_Business_Operations/_work/real50v2-20261030-astra022-concentration-v3-h12-serial1/jobs/astra022-concentration-v3-h12-serial1",
+        "install_only": false,
+        "timeout_multiplier": 1.0,
+        "agent_timeout_multiplier": null,
+        "verifier_timeout_multiplier": null,
+        "agent_setup_timeout_multiplier": null,
+        "environment_build_timeout_multiplier": null,
+        "agent": {
+            "name": "real50_agent:Real50Agent",
+            "import_path": null,
+            "model_name": "gpt-6-astra",
+            "n_concurrent": null,
+            "concurrency_group": null,
+            "skills": [],
+            "override_timeout_sec": null,
+            "override_setup_timeout_sec": null,
+            "max_timeout_sec": null,
+            "resume_trajectory": false,
+            "load_trajectory": null,
+            "extra_allowed_hosts": [],
+            "kwargs": {},
+            "mcp_servers": []
+        },
+        "user_agent": null,
+        "environment": {
+            "type": "docker",
+            "import_path": null,
+            "force_build": false,
+            "delete": true,
+            "stream": false,
+            "cpu_enforcement_policy": "auto",
+            "memory_enforcement_policy": "auto",
+            "override_cpus": null,
+            "override_memory_mb": null,
+            "override_storage_mb": null,
+            "override_gpus": null,
+            "override_tpu": null,
+            "mounts": null,
+            "extra_docker_compose": [],
+            "kwargs": {},
+            "extra_allowed_hosts": []
+        },
+        "verifier": {
+            "override_timeout_sec": null,
+            "max_timeout_sec": null,
+            "disable": false
+        },
+        "artifacts": [],
+        "extra_instruction_paths": [],
+        "extra_instructions": [],
+        "job_id": "176bae01-3e4b-48c6-8440-9fce9db9c515",
+        "source_trial": null
+    },
+    "agent_info": {
+        "name": "real50-responses",
+        "version": "1.0.8-route-bound-empty-prefix",
+        "model_info": {
+            "name": "gpt-6-astra",
+            "provider": null
+        }
+    },
+    "agent_result": null,
+    "verifier_result": {
+        "rewards": {
+            "reward": 0.0
+        }
+    },
+    "verifier_environment_mode": null,
+    "exception_info": null,
+    "started_at": "2026-10-31T07:21:37.534520Z",
+    "finished_at": "2026-10-31T07:39:13.380835Z",
+    "environment_setup": {
+        "started_at": "2026-10-31T07:21:37.656244Z",
+        "finished_at": "2026-10-31T07:21:39.386926Z"
+    },
+    "agent_setup": {
+        "started_at": "2026-10-31T07:21:39.386998Z",
+        "finished_at": "2026-10-31T07:21:39.518662Z"
+    },
+    "agent_execution": null,
+    "verifier": null,
+    "step_results": [
+        {
+            "step_name": "stage-01",
+            "agent_result": {
+                "n_input_tokens": 112207,
+                "n_cache_tokens": 23552,
+                "n_output_tokens": 3807,
+                "cost_usd": null,
+                "model_usage": null,
+                "rollout_details": null,
+                "metadata": {
+                    "outcome": "completed",
+                    "stage": 1,
+                    "model_requests": 14,
+                    "actions": 13,
+                    "model": "gpt-6-astra",
+                    "budget": {
+                        "max_requests": 80,
+                        "wall_seconds": 3600,
+                        "max_output_tokens": 8192,
+                        "tool_timeout_seconds": 120,
+                        "reasoning_effort": "medium"
+                    },
+                    "transport_recoveries": 0,
+                    "transport_excluded_seconds": 0.0
+                }
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.0
+                }
+            },
+            "exception_info": null,
+            "agent_execution": {
+                "started_at": "2026-10-31T07:21:39.888531Z",
+                "finished_at": "2026-10-31T07:25:14.536321Z"
+            },
+            "verifier": {
+                "started_at": "2026-10-31T07:25:15.726603Z",
+                "finished_at": "2026-10-31T07:25:34.463318Z"
+            }
+        },
+        {
+            "step_name": "stage-02",
+            "agent_result": {
+                "n_input_tokens": 126672,
+                "n_cache_tokens": 37888,
+                "n_output_tokens": 1249,
+                "cost_usd": null,
+                "model_usage": null,
+                "rollout_details": null,
+                "metadata": {
+                    "outcome": "completed",
+                    "stage": 2,
+                    "model_requests": 21,
+                    "actions": 19,
+                    "model": "gpt-6-astra",
+                    "budget": {
+                        "max_requests": 80,
+                        "wall_seconds": 3600,
+                        "max_output_tokens": 8192,
+                        "tool_timeout_seconds": 120,
+                        "reasoning_effort": "medium"
+                    },
+                    "transport_recoveries": 0,
+                    "transport_excluded_seconds": 0.0
+                }
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.0
+                }
+            },
+            "exception_info": null,
+            "agent_execution": {
+                "started_at": "2026-10-31T07:25:35.502717Z",
+                "finished_at": "2026-10-31T07:27:35.410520Z"
+            },
+            "verifier": {
+                "started_at": "2026-10-31T07:27:36.734352Z",
+                "finished_at": "2026-10-31T07:27:55.893381Z"
+            }
+        },
+        {
+            "step_name": "stage-03",
+            "agent_result": {
+                "n_input_tokens": 71428,
+                "n_cache_tokens": 17920,
+                "n_output_tokens": 3074,
+                "cost_usd": null,
+                "model_usage": null,
+                "rollout_details": null,
+                "metadata": {
+                    "outcome": "completed",
+                    "stage": 3,
+                    "model_requests": 24,
+                    "actions": 21,
+                    "model": "gpt-6-astra",
+                    "budget": {
+                        "max_requests": 80,
+                        "wall_seconds": 3600,
+                        "max_output_tokens": 8192,
+                        "tool_timeout_seconds": 120,
+                        "reasoning_effort": "medium"
+                    },
+                    "transport_recoveries": 0,
+                    "transport_excluded_seconds": 0.0
+                }
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.0
+                }
+            },
+            "exception_info": null,
+            "agent_execution": {
+                "started_at": "2026-10-31T07:27:56.223919Z",
+                "finished_at": "2026-10-31T07:29:54.839019Z"
+            },
+            "verifier": {
+                "started_at": "2026-10-31T07:29:55.953435Z",
+                "finished_at": "2026-10-31T07:30:27.593665Z"
+            }
+        },
+        {
+            "step_name": "stage-04",
+            "agent_result": {
+                "n_input_tokens": 87278,
+                "n_cache_tokens": 11904,
+                "n_output_tokens": 3037,
+                "cost_usd": null,
+                "model_usage": null,
+                "rollout_details": null,
+                "metadata": {
+                    "outcome": "completed",
+                    "stage": 4,
+                    "model_requests": 27,
+                    "actions": 23,
+                    "model": "gpt-6-astra",
+                    "budget": {
+                        "max_requests": 80,
+                        "wall_seconds": 3600,
+                        "max_output_tokens": 8192,
+                        "tool_timeout_seconds": 120,
+                        "reasoning_effort": "medium"
+                    },
+                    "transport_recoveries": 0,
+                    "transport_excluded_seconds": 0.0
+                }
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.0
+                }
+            },
+            "exception_info": null,
+            "agent_execution": {
+                "started_at": "2026-10-31T07:30:27.960466Z",
+                "finished_at": "2026-10-31T07:32:25.657409Z"
+            },
+            "verifier": {
+                "started_at": "2026-10-31T07:32:26.874895Z",
+                "finished_at": "2026-10-31T07:33:02.039504Z"
+            }
+        },
+        {
+            "step_name": "stage-05",
+            "agent_result": {
+                "n_input_tokens": 102490,
+                "n_cache_tokens": 32128,
+                "n_output_tokens": 2462,
+                "cost_usd": null,
+                "model_usage": null,
+                "rollout_details": null,
+                "metadata": {
+                    "outcome": "completed",
+                    "stage": 5,
+                    "model_requests": 30,
+                    "actions": 25,
+                    "model": "gpt-6-astra",
+                    "budget": {
+                        "max_requests": 80,
+                        "wall_seconds": 3600,
+                        "max_output_tokens": 8192,
+                        "tool_timeout_seconds": 120,
+                        "reasoning_effort": "medium"
+                    },
+                    "transport_recoveries": 0,
+                    "transport_excluded_seconds": 0.0
+                }
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.0
+                }
+            },
+            "exception_info": null,
+            "agent_execution": {
+                "started_at": "2026-10-31T07:33:03.311025Z",
+                "finished_at": "2026-10-31T07:35:00.330591Z"
+            },
+            "verifier": {
+                "started_at": "2026-10-31T07:35:01.544894Z",
+                "finished_at": "2026-10-31T07:35:41.772593Z"
+            }
+        },
+        {
+            "step_name": "stage-06",
+            "agent_result": {
+                "n_input_tokens": 118061,
+                "n_cache_tokens": 30848,
+                "n_output_tokens": 3810,
+                "cost_usd": null,
+                "model_usage": null,
+                "rollout_details": null,
+                "metadata": {
+                    "outcome": "completed",
+                    "stage": 6,
+                    "model_requests": 33,
+                    "actions": 27,
+                    "model": "gpt-6-astra",
+                    "budget": {
+                        "max_requests": 80,
+                        "wall_seconds": 3600,
+                        "max_output_tokens": 8192,
+                        "tool_timeout_seconds": 120,
+                        "reasoning_effort": "medium"
+                    },
+                    "transport_recoveries": 0,
+                    "transport_excluded_seconds": 0.0
+                }
+            },
+            "verifier_result": {
+                "rewards": {
+                    "reward": 0.0
+                }
+            },
+            "exception_info": null,
+            "agent_execution": {
+                "started_at": "2026-10-31T07:35:42.125262Z",
+                "finished_at": "2026-10-31T07:37:59.712817Z"
+            },
+            "verifier": {
+                "started_at": "2026-10-31T07:38:21.618069Z",
+                "finished_at": "2026-10-31T07:39:07.756484Z"
+            }
+        }
+    ]
+}

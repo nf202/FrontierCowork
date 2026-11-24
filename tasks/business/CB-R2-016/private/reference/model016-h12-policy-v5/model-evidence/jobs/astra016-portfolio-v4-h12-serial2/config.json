@@ -1,0 +1,16 @@
+{
+    "job_name": "astra016-portfolio-v4-h12-serial2",
+    "jobs_dir": "/shared/CoworkBench/03_Business_Operations/_work/real50v2-20261030-astra016-portfolio-v4-h12-serial2/jobs",
+    "n_concurrent_trials": 1,
+    "agents": [
+        {
+            "name": "real50_agent:Real50Agent",
+            "model_name": "gpt-6-astra"
+        }
+    ],
+    "tasks": [
+        {
+            "path": "/shared/CoworkBench/03_Business_Operations/_work/real50v2-20261030-astra016-portfolio-v4-h12-serial2/CB-R2-016"
+        }
+    ]
+}

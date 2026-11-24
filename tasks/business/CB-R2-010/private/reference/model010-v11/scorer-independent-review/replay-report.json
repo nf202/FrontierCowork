@@ -1,0 +1,228 @@
+{
+  "model_regrades": [
+    {
+      "stage": 1,
+      "image_id": "sha256:0128679fa3ceb806389eaec6c48ef47f060245b1cab681624591d4f1158be4b6",
+      "expected": 0,
+      "actual": 0,
+      "output_sha256": {
+        "dashboard.png": "818ba210ba1122798f398738dab4d03743bbaef81293f9f0f0064c87ae6e91f8",
+        "channels.xlsx": "945dcc9026ffabfd7b6e8e3efcefbcb288f7f3294c45c7c9205bc418a7fdc7ac",
+        ".~lock.channels.xlsx#": "4e968f72f1216488c06febe7c79a6733256ff675cf07a635c7f69173656dddcb",
+        "handoff.md": "946564cf7bdd0e24e77db1623574e3b15a6c7308e99f71376d17396378523610",
+        "dashboard.pdf": "07b27ac1266a98f5041d89083f5089c5130c99acb147a1b6a648efa12104900c"
+      },
+      "evaluation_sha256": "19c4fae73f16deb474c1cdcae28d0467d38051bc96a78c01ed4ce21c0009f754",
+      "failed": [
+        {
+          "name": "submitted_pdf_one_page:dashboard.pdf",
+          "passed": false,
+          "detail": {
+            "pages": 987,
+            "display_width_points": 1190.55,
+            "display_height_points": 841.89,
+            "rotation": 0,
+            "one_page": false,
+            "landscape_A3": true
+          }
+        }
+      ]
+    },
+    {
+      "stage": 2,
+      "image_id": "sha256:a506a5a5fc256dd29107e821d4228ed4ef7455bfadb43e3cebf97e7176c32bab",
+      "expected": 1,
+      "actual": 1,
+      "output_sha256": {
+        "dashboard.png": "c351ef26c3ec925fc27c54566add906c8cb97bd46a69c718a51b16e294c93da4",
+        "channels.xlsx": "6a527c8793dfea7daf0981c30e39275bf23c1471a3da4063362b4e3c7becc620",
+        "handoff.md": "0701c19f1004fad77d3a62c8b2cfbfb96fdb2daa54b589809551ca856d1e4e75",
+        "dashboard.pdf": "a46b30699dd2727e2accc88b1f30aea526e760b8fdae8117354a6ddcc0343c05"
+      },
+      "evaluation_sha256": "298a5c02b2c62f88a7a5d70506149da32c8b92a4eb12867648b6c2a15ebc6d8c",
+      "failed": []
+    },
+    {
+      "stage": 6,
+      "image_id": "sha256:f808cd1d0925901d2664ebd243fc96cdc8c6696efc1b2845021aae6b254acf66",
+      "expected": 1,
+      "actual": 1,
+      "output_sha256": {
+        "dashboard.png": "24b8f8fdbf599bdbe3e34c5c7e5ce655dc71d0989823a510297d7fcdf6543688",
+        "comparison.pdf": "4712e50bdd20aec323034532e8264ff48155fa5d20d87143bc0bd03c2e7ea889",
+        "channels.xlsx": "1f178ed978f5ae6da1c67587e2fad60fd65a4ef15d36a1e1f4051a5e06ff2963",
+        "handoff.md": "a01a1671449b50a4d3ef02f96af2c99895a9a26321551dcb1cfbcfa4c6914c00",
+        "comparison.png": "6774ab75527c05aa326c988ce4c5d6a2ffd82b1168246cc1a3ca478800570531",
+        "dashboard.pdf": "86a12860890a059140ce75636098eb73842730d8f3ac16188b4de0be43873740"
+      },
+      "evaluation_sha256": "e9ac2bcb95a3137f92bb47d8881549df82b9fdc71abf7886892211d822f2e648",
+      "failed": []
+    }
+  ],
+  "shape_cases": [
+    {
+      "case": "landscape-A3",
+      "sha256": "d98a0a1e99c6048567e81fa39d69dc820ff62699d2282fce4c869205019ded6f",
+      "expected": true,
+      "accepted": true,
+      "observed": {
+        "pages": 1,
+        "display_width_points": 1190.55,
+        "display_height_points": 841.89,
+        "rotation": 0,
+        "one_page": true,
+        "landscape_A3": true
+      }
+    },
+    {
+      "case": "rounded-A3",
+      "sha256": "625836f380ea3415323d4e52e9dd0c0bc793b8933680a84443f555fda52c9821",
+      "expected": true,
+      "accepted": true,
+      "observed": {
+        "pages": 1,
+        "display_width_points": 1191.0,
+        "display_height_points": 842.0,
+        "rotation": 0,
+        "one_page": true,
+        "landscape_A3": true
+      }
+    },
+    {
+      "case": "rotated-portrait90",
+      "sha256": "cb24e0ac3bb2f0d313d1ae6e6608af65de8b07df4da85c45f6925dca73e7a941",
+      "expected": true,
+      "accepted": true,
+      "observed": {
+        "pages": 1,
+        "display_width_points": 1190.55,
+        "display_height_points": 841.89,
+        "rotation": 90,
+        "one_page": true,
+        "landscape_A3": true
+      }
+    },
+    {
+      "case": "rotated-portrait270",
+      "sha256": "d4d8e598b80cfc025f53b3c3067328902db93df35c3cc569735bd564a9cad7a5",
+      "expected": true,
+      "accepted": true,
+      "observed": {
+        "pages": 1,
+        "display_width_points": 1190.55,
+        "display_height_points": 841.89,
+        "rotation": 270,
+        "one_page": true,
+        "landscape_A3": true
+      }
+    },
+    {
+      "case": "rotated-landscape180",
+      "sha256": "c893e347deddcf9536fd63c70e04722735f5aa8399b76b1964d2f6a1522b32b2",
+      "expected": true,
+      "accepted": true,
+      "observed": {
+        "pages": 1,
+        "display_width_points": 1190.55,
+        "display_height_points": 841.89,
+        "rotation": 180,
+        "one_page": true,
+        "landscape_A3": true
+      }
+    },
+    {
+      "case": "portrait-A3",
+      "sha256": "c9ad9ef16044b96d8db77e26e41642442ce2c4dac5be24cb2f140ba197d99321",
+      "expected": false,
+      "accepted": false,
+      "observed": {
+        "pages": 1,
+        "display_width_points": 841.89,
+        "display_height_points": 1190.55,
+        "rotation": 0,
+        "one_page": true,
+        "landscape_A3": false
+      }
+    },
+    {
+      "case": "landscape-A4",
+      "sha256": "0cf01620198b15019a7014868ae1f6dd612aadced416344591a3af6b2149b000",
+      "expected": false,
+      "accepted": false,
+      "observed": {
+        "pages": 1,
+        "display_width_points": 841.89,
+        "display_height_points": 595.28,
+        "rotation": 0,
+        "one_page": true,
+        "landscape_A3": false
+      }
+    },
+    {
+      "case": "two-pages-A3",
+      "sha256": "f73d0717f454f0b52cecaba987dce67daf661e177fb5915677dea19e6c435551",
+      "expected": false,
+      "accepted": false,
+      "observed": {
+        "pages": 2,
+        "display_width_points": 1190.55,
+        "display_height_points": 841.89,
+        "rotation": 0,
+        "one_page": false,
+        "landscape_A3": true
+      }
+    },
+    {
+      "case": "zero-pages",
+      "sha256": "368d0277c2ef77e89ce1f216b4537db34eb1b72bbd0e07e7241ab31fdb96df7b",
+      "expected": false,
+      "accepted": false,
+      "error": "Submitted PDF cannot be inspected: Syntax Error: Invalid page count 0\nCommand Line Error: Wrong page range given: the first page (1) can not be after the last page (0).\n"
+    },
+    {
+      "case": "wrong-width",
+      "sha256": "46e8a95d2bb6b70c6a8ad81ff7c948e12fada6a2c5ae24e9f04d8f25ab63dfa6",
+      "expected": false,
+      "accepted": false,
+      "observed": {
+        "pages": 1,
+        "display_width_points": 1100.0,
+        "display_height_points": 841.89,
+        "rotation": 0,
+        "one_page": true,
+        "landscape_A3": false
+      }
+    },
+    {
+      "case": "letter",
+      "sha256": "064eae9e5fefefcdaf8194b966f13205c3a06874d327679d1c84dee3118b449d",
+      "expected": false,
+      "accepted": false,
+      "observed": {
+        "pages": 1,
+        "display_width_points": 792.0,
+        "display_height_points": 612.0,
+        "rotation": 0,
+        "one_page": true,
+        "landscape_A3": false
+      }
+    },
+    {
+      "case": "rotated-landscape90",
+      "sha256": "10bc9ed5d446904f69930f9245204f670ddea60f13d77952e04b3829eb2782b6",
+      "expected": false,
+      "accepted": false,
+      "observed": {
+        "pages": 1,
+        "display_width_points": 841.89,
+        "display_height_points": 1190.55,
+        "rotation": 90,
+        "one_page": true,
+        "landscape_A3": false
+      }
+    }
+  ],
+  "status": "pass",
+  "model_calls": 0,
+  "fresh_resets": 0
+}

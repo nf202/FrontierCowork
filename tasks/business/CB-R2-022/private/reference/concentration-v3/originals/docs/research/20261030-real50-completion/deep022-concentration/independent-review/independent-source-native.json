@@ -1,0 +1,340 @@
+{
+  "checks": 322906,
+  "issues": [],
+  "source_sha256": {
+    "raw/rushmoor-250-spend/RushmoorSpend250_2026-05.csv": "2790571c8a774f15d9ec6944216e3a2a68849c6cf9735ac34dd0d39f9a792bd4",
+    "raw/rushmoor-250-spend/RushmoorSpend250_2026-06.csv": "d9f1d7624f6e82c58950249d529a73e0e194c81ff1bdc85022930668205ab574",
+    "raw/rushmoor-250-spend/RushmoorSpend250_2026-07.csv": "b93b44b7c799aaf60d6e4b0fe393bc5a282cdd60498f9988642602c8d5a6757b"
+  },
+  "stages": [
+    {
+      "role": "author",
+      "stage": 3,
+      "handoff": "This is a constructed internal commission on genuine Rushmoor published observations. Full uses each month all observed positive amounts; Cohort uses the stable observed-alias intersection; Sensitivity additionally retains manual exclusions. Missing panel values are unknown observations, not actual zero purchasing. Aliases do not establish company identity. The old dashboard and its human notes remain byte-identical. Stage4 archive is a received reference, not validation of every claim.\n",
+      "preview_sha256": "ee7a03bf362f641b249e8f5bb378f802d6a1e070d47026df1dcd2059460004d7"
+    },
+    {
+      "role": "author",
+      "stage": 4,
+      "handoff": "This is a constructed internal commission on genuine Rushmoor published observations. Full uses each month all observed positive amounts; Cohort uses the stable observed-alias intersection; Sensitivity additionally retains manual exclusions. Missing panel values are unknown observations, not actual zero purchasing. Aliases do not establish company identity. The old dashboard and its human notes remain byte-identical. Stage4 archive is a received reference, not validation of every claim.\n",
+      "preview_sha256": "ee7a03bf362f641b249e8f5bb378f802d6a1e070d47026df1dcd2059460004d7"
+    },
+    {
+      "role": "author",
+      "stage": 5,
+      "handoff": "This is a constructed internal commission on genuine Rushmoor published observations. Full uses each month all observed positive amounts; Cohort uses the stable observed-alias intersection; Sensitivity additionally retains manual exclusions. Missing panel values are unknown observations, not actual zero purchasing. Aliases do not establish company identity. The old dashboard and its human notes remain byte-identical. Stage4 archive is a received reference, not validation of every claim.\nRetained excluded aliases: [\"SUP-0114\"]. This is an internal descriptive sensitivity, not a correction to source facts.\n",
+      "preview_sha256": "ee7a03bf362f641b249e8f5bb378f802d6a1e070d47026df1dcd2059460004d7"
+    },
+    {
+      "role": "author",
+      "stage": 6,
+      "handoff": "This is a constructed internal commission on genuine Rushmoor published observations. Full uses each month all observed positive amounts; Cohort uses the stable observed-alias intersection; Sensitivity additionally retains manual exclusions. Missing panel values are unknown observations, not actual zero purchasing. Aliases do not establish company identity. The old dashboard and its human notes remain byte-identical. Stage4 archive is a received reference, not validation of every claim.\nRetained excluded aliases: [\"SUP-0114\"]. This is an internal descriptive sensitivity, not a correction to source facts.\nCounterexample SUP-0004: May/July positive GBP (1453.9, 1581.53), shares (0.00104662613991653, 0.000664759576343119), numerator/denominator arithmetic components (9.18776354890616e-05, -0.000473744199062473). Source locators SRC-01:54, SRC-03:82, SRC-03:353. The sum equals share change; it is not a causal effect or evidence of efficiency.\n",
+      "preview_sha256": "ee7a03bf362f641b249e8f5bb378f802d6a1e070d47026df1dcd2059460004d7"
+    },
+    {
+      "role": "reset",
+      "stage": 3,
+      "handoff": "This is a constructed internal commission on genuine Rushmoor published observations. Full uses each month all observed positive amounts; Cohort uses the stable observed-alias intersection; Sensitivity additionally retains manual exclusions. Missing panel values are unknown observations, not actual zero purchasing. Aliases do not establish company identity. The old dashboard and its human notes remain byte-identical. Stage4 archive is a received reference, not validation of every claim.\n",
+      "preview_sha256": "ee7a03bf362f641b249e8f5bb378f802d6a1e070d47026df1dcd2059460004d7"
+    },
+    {
+      "role": "reset",
+      "stage": 4,
+      "handoff": "This is a constructed internal commission on genuine Rushmoor published observations. Full uses each month all observed positive amounts; Cohort uses the stable observed-alias intersection; Sensitivity additionally retains manual exclusions. Missing panel values are unknown observations, not actual zero purchasing. Aliases do not establish company identity. The old dashboard and its human notes remain byte-identical. Stage4 archive is a received reference, not validation of every claim.\n",
+      "preview_sha256": "ee7a03bf362f641b249e8f5bb378f802d6a1e070d47026df1dcd2059460004d7"
+    },
+    {
+      "role": "reset",
+      "stage": 5,
+      "handoff": "This is a constructed internal commission on genuine Rushmoor published observations. Full uses each month all observed positive amounts; Cohort uses the stable observed-alias intersection; Sensitivity additionally retains manual exclusions. Missing panel values are unknown observations, not actual zero purchasing. Aliases do not establish company identity. The old dashboard and its human notes remain byte-identical. Stage4 archive is a received reference, not validation of every claim.\nRetained excluded aliases: [\"SUP-0114\"]. This is an internal descriptive sensitivity, not a correction to source facts.\n",
+      "preview_sha256": "ee7a03bf362f641b249e8f5bb378f802d6a1e070d47026df1dcd2059460004d7"
+    },
+    {
+      "role": "reset",
+      "stage": 6,
+      "handoff": "This is a constructed internal commission on genuine Rushmoor published observations. Full uses each month all observed positive amounts; Cohort uses the stable observed-alias intersection; Sensitivity additionally retains manual exclusions. Missing panel values are unknown observations, not actual zero purchasing. Aliases do not establish company identity. The old dashboard and its human notes remain byte-identical. Stage4 archive is a received reference, not validation of every claim.\nRetained excluded aliases: [\"SUP-0114\"]. This is an internal descriptive sensitivity, not a correction to source facts.\nCounterexample SUP-0004: May/July positive GBP (1453.9, 1581.53), shares (0.00104662613991653, 0.000664759576343119), numerator/denominator arithmetic components (9.18776354890616e-05, -0.000473744199062473). Source locators SRC-01:54, SRC-03:82, SRC-03:353. The sum equals share change; it is not a causal effect or evidence of efficiency.\n",
+      "preview_sha256": "ee7a03bf362f641b249e8f5bb378f802d6a1e070d47026df1dcd2059460004d7"
+    }
+  ],
+  "source_reference": {
+    "rows": 1221,
+    "aliases": 385,
+    "common_aliases": 50,
+    "monthly_positive": {
+      "2026-05": 1389130.22,
+      "2026-06": 1917021.8,
+      "2026-07": 2379100.74
+    }
+  },
+  "counterexamples": [
+    {
+      "alias": "SUP-0004",
+      "may_gbp": 1453.9,
+      "july_gbp": 1581.53,
+      "may_share": 0.00104662613991653,
+      "july_share": 0.0006647595763431186,
+      "numerator_effect": 9.187763548906164e-05,
+      "denominator_effect": -0.00047374419906247295,
+      "locators": [
+        "SRC-01:54",
+        "SRC-03:82",
+        "SRC-03:353"
+      ]
+    },
+    {
+      "alias": "SUP-0011",
+      "may_gbp": 3407.0,
+      "july_gbp": 3687.0,
+      "may_share": 0.0024526138377437357,
+      "july_share": 0.0015497452201204394,
+      "numerator_effect": 0.00020156497639220604,
+      "denominator_effect": -0.0011044335940155025,
+      "locators": [
+        "SRC-01:272",
+        "SRC-03:512"
+      ]
+    },
+    {
+      "alias": "SUP-0021",
+      "may_gbp": 1310.42,
+      "july_gbp": 1535.62,
+      "may_share": 0.0009433384870138381,
+      "july_share": 0.000645462369113466,
+      "numerator_effect": 0.00016211583101258858,
+      "denominator_effect": -0.00045999194891296067,
+      "locators": [
+        "SRC-01:29",
+        "SRC-03:268"
+      ]
+    },
+    {
+      "alias": "SUP-0070",
+      "may_gbp": 2139.93,
+      "july_gbp": 2721.89,
+      "may_share": 0.0015404819283249055,
+      "july_share": 0.0011440835414140555,
+      "numerator_effect": 0.0004189384059328865,
+      "denominator_effect": -0.0008153367928437365,
+      "locators": [
+        "SRC-01:19",
+        "SRC-01:99",
+        "SRC-01:100",
+        "SRC-01:101",
+        "SRC-01:102",
+        "SRC-03:71",
+        "SRC-03:72",
+        "SRC-03:288"
+      ]
+    },
+    {
+      "alias": "SUP-0097",
+      "may_gbp": 902.37,
+      "july_gbp": 907.11,
+      "may_share": 0.0006495935276679821,
+      "july_share": 0.0003812827194530653,
+      "numerator_effect": 3.412207100353774e-06,
+      "denominator_effect": -0.00027172301531527056,
+      "locators": [
+        "SRC-01:182",
+        "SRC-03:383"
+      ]
+    },
+    {
+      "alias": "SUP-0114",
+      "may_gbp": 365861.93,
+      "july_gbp": 494706.36,
+      "may_share": 0.2633748260116319,
+      "july_share": 0.20793838263444028,
+      "numerator_effect": 0.09275187318291873,
+      "denominator_effect": -0.1481883165601104,
+      "locators": [
+        "SRC-01:139",
+        "SRC-01:140",
+        "SRC-01:141",
+        "SRC-01:142",
+        "SRC-01:143",
+        "SRC-01:144",
+        "SRC-01:145",
+        "SRC-01:146",
+        "SRC-01:220",
+        "SRC-01:221",
+        "SRC-01:222",
+        "SRC-01:223",
+        "SRC-01:224",
+        "SRC-01:226",
+        "SRC-01:227",
+        "SRC-01:228",
+        "SRC-01:229",
+        "SRC-01:230",
+        "SRC-01:231",
+        "SRC-01:232",
+        "SRC-03:240",
+        "SRC-03:241",
+        "SRC-03:242",
+        "SRC-03:243",
+        "SRC-03:244",
+        "SRC-03:245",
+        "SRC-03:246",
+        "SRC-03:247",
+        "SRC-03:248",
+        "SRC-03:249",
+        "SRC-03:250",
+        "SRC-03:251",
+        "SRC-03:252",
+        "SRC-03:253",
+        "SRC-03:307",
+        "SRC-03:308",
+        "SRC-03:309",
+        "SRC-03:310",
+        "SRC-03:311",
+        "SRC-03:312",
+        "SRC-03:313",
+        "SRC-03:314",
+        "SRC-03:315",
+        "SRC-03:316",
+        "SRC-03:317",
+        "SRC-03:318",
+        "SRC-03:319",
+        "SRC-03:320",
+        "SRC-03:321",
+        "SRC-03:322",
+        "SRC-03:323",
+        "SRC-03:324",
+        "SRC-03:325",
+        "SRC-03:454",
+        "SRC-03:455",
+        "SRC-03:456",
+        "SRC-03:457",
+        "SRC-03:458",
+        "SRC-03:459",
+        "SRC-03:460",
+        "SRC-03:461",
+        "SRC-03:462",
+        "SRC-03:463",
+        "SRC-03:464",
+        "SRC-03:465"
+      ]
+    },
+    {
+      "alias": "SUP-0164",
+      "may_gbp": 7650.0,
+      "july_gbp": 9010.0,
+      "may_share": 0.005507043105001344,
+      "july_share": 0.003787145221937933,
+      "numerator_effect": 0.0009790298853335723,
+      "denominator_effect": -0.0026989277683969835,
+      "locators": [
+        "SRC-01:271",
+        "SRC-03:470",
+        "SRC-03:516"
+      ]
+    },
+    {
+      "alias": "SUP-0185",
+      "may_gbp": 19721.2,
+      "july_gbp": 26886.2,
+      "may_share": 0.014196797187235622,
+      "july_share": 0.011300992659940915,
+      "numerator_effect": 0.005157903770893415,
+      "denominator_effect": -0.008053708298188121,
+      "locators": [
+        "SRC-01:32",
+        "SRC-01:33",
+        "SRC-01:81",
+        "SRC-01:82",
+        "SRC-01:83",
+        "SRC-01:128",
+        "SRC-01:129",
+        "SRC-01:135",
+        "SRC-01:201",
+        "SRC-03:27",
+        "SRC-03:77",
+        "SRC-03:78",
+        "SRC-03:89",
+        "SRC-03:90",
+        "SRC-03:146",
+        "SRC-03:147",
+        "SRC-03:156",
+        "SRC-03:235",
+        "SRC-03:266",
+        "SRC-03:359",
+        "SRC-03:360",
+        "SRC-03:404"
+      ]
+    },
+    {
+      "alias": "SUP-0187",
+      "may_gbp": 1295.16,
+      "july_gbp": 1334.01,
+      "may_share": 0.0009323531958004628,
+      "july_share": 0.0005607202660951634,
+      "numerator_effect": 2.796714047441859e-05,
+      "denominator_effect": -0.00039960007017971806,
+      "locators": [
+        "SRC-01:194",
+        "SRC-03:215"
+      ]
+    },
+    {
+      "alias": "SUP-0203",
+      "may_gbp": 2200.0,
+      "july_gbp": 3305.0,
+      "may_share": 0.0015837248145101903,
+      "july_share": 0.0013891803505554792,
+      "numerator_effect": 0.0007954617818335274,
+      "denominator_effect": -0.0009900062457882386,
+      "locators": [
+        "SRC-01:198",
+        "SRC-01:199",
+        "SRC-01:200",
+        "SRC-03:297",
+        "SRC-03:298",
+        "SRC-03:299",
+        "SRC-03:300",
+        "SRC-03:301"
+      ]
+    },
+    {
+      "alias": "SUP-0240",
+      "may_gbp": 3287.2,
+      "july_gbp": 5600.0,
+      "may_share": 0.002366372822844499,
+      "july_share": 0.0023538305485962733,
+      "numerator_effect": 0.001664926704999622,
+      "denominator_effect": -0.0016774689792478476,
+      "locators": [
+        "SRC-01:49",
+        "SRC-03:413",
+        "SRC-03:414"
+      ]
+    },
+    {
+      "alias": "SUP-0291",
+      "may_gbp": 1009.13,
+      "july_gbp": 1014.0,
+      "may_share": 0.0007264473736666675,
+      "july_share": 0.00042621146004939665,
+      "numerator_effect": 3.5057908393930126e-06,
+      "denominator_effect": -0.00030374170445666385,
+      "locators": [
+        "SRC-01:69",
+        "SRC-03:19"
+      ]
+    },
+    {
+      "alias": "SUP-0384",
+      "may_gbp": 938.42,
+      "july_gbp": 1150.77,
+      "may_share": 0.0006755450183784786,
+      "july_share": 0.00048369956793002384,
+      "numerator_effect": 0.0001528654383460177,
+      "denominator_effect": -0.00034471088879447245,
+      "locators": [
+        "SRC-01:282",
+        "SRC-03:523"
+      ]
+    }
+  ],
+  "status": "pass",
+  "scope": "Original publisher projection, exact independent Fraction reference, native cached output, human flags/notes, original dashboard byte identity, CSV and archive continuity. Formula reactivity independently tested separately."
+}

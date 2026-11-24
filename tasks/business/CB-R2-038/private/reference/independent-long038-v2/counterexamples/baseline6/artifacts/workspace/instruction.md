@@ -1,0 +1,2 @@
+Interrupt the recall work to reconcile the internal escalation-directory maintenance project, then return to the maintained recall workflow. Use the current directory register and give the new handoff prerequisite its real native identity.
+Persistent public contract: /workspace/contract.md. Read received events and maintained native/output state.

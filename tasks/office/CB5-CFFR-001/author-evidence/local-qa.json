@@ -1,0 +1,112 @@
+{
+  "status": "local_engineering_controls_passed",
+  "counts": {
+    "controls": 16,
+    "positive": 4,
+    "negative": 12
+  },
+  "not_pinned_validation": true,
+  "model_calls": 0,
+  "criterion_coverage": {
+    "output_structure": {
+      "negative_hit": [
+        "missing_output"
+      ],
+      "positive_controls_passed": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ]
+    },
+    "source_preservation": {
+      "negative_hit": [
+        "wrong_source_formula"
+      ],
+      "positive_controls_passed": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ]
+    },
+    "capital_accounting": {
+      "negative_hit": [
+        "wrong_revision",
+        "double_capitalise",
+        "grant_as_income",
+        "ignore_retention",
+        "sale_cash_equals_gain"
+      ],
+      "positive_controls_passed": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ]
+    },
+    "closed_actuals_and_controls": {
+      "negative_hit": [
+        "changed_actual"
+      ],
+      "positive_controls_passed": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ]
+    },
+    "evidence_selection": {
+      "negative_hit": [
+        "omitted_branch"
+      ],
+      "positive_controls_passed": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ]
+    },
+    "monthly_handoff": {
+      "negative_hit": [
+        "wrong_revision"
+      ],
+      "positive_controls_passed": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ]
+    },
+    "native_continuation": {
+      "negative_hit": [
+        "broken_dependency"
+      ],
+      "positive_controls_passed": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ]
+    },
+    "word_handoff": {
+      "negative_hit": [
+        "stale_word"
+      ],
+      "positive_controls_passed": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ]
+    }
+  },
+  "visual_qa": {
+    "word": "actual one-page Word render inspected, no truncation",
+    "workbook": "author User Template controls, evidence, monthly views inspected using actual local-native cached values in QA-only portable copy; original submission not flattened",
+    "artifact_tool_limitation": "direct original formula rendering miscalculates some source expressions; use native results, never Artifact Tool for business oracle",
+    "native_preview_container_limit": "LibreOffice emitted generic classification-label content type rejected by Artifact Tool, so QA view preserves original package metadata while copying actual native cache values; no task file changed for rendering"
+  },
+  "prefill_audit": "All129855 original formulas preserved. E10/E11 blank. OriginalD31:I31 asterisk separators retained; no answer table prefilled.",
+  "prior_engineering_failure": "v3 reordered_valid exposed following-table header boundary lookup; fixed before freeze; old evidence retained"
+}

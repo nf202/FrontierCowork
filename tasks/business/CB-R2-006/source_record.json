@@ -1,0 +1,802 @@
+{
+  "task_id": "CB-R2-006",
+  "source_family": "retail",
+  "original_source": {
+    "id": "retail",
+    "rows": 541909,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/retail.csv",
+    "sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+    "fields": [
+      "source_row",
+      "InvoiceNo",
+      "StockCode",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "CustomerID",
+      "Country"
+    ],
+    "scope": "Real observed invoice/cancellation rows; not payment/stock/cost records. Missing IDs and negative rows preserved. Product descriptions excluded as unnecessary free text.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/uci-retail.csv",
+        "url": "https://archive.ics.uci.edu/static/public/352/data.csv",
+        "sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "selected_source_rows": 1180,
+  "selected_customer_ids": [
+    "12346",
+    "12347",
+    "12348",
+    "12350",
+    "12352",
+    "12356",
+    "12357",
+    "12359",
+    "12360",
+    "12362",
+    "12365",
+    "12370"
+  ],
+  "source_values_unchanged": true,
+  "constructed": [
+    "internal evidence-review requirement",
+    "initial workbook and positive-only defect",
+    "sandbox Project/Task and staff roles",
+    "internal skill capacity,cost,priority and optimization rules",
+    "execution receipts,approval and human holds",
+    "scenario budgets and staged timing",
+    "internal candidate-relation policy and default suggestion",
+    "exact source-key approval, current eligibility withdrawal and explicit replacement approval",
+    "ERPNext Issue seeds and human review notes; not evidence of a paid refund",
+    "partial39-line initial invoice import",
+    "source-unit usage binding deliverable"
+  ],
+  "derived": [
+    "per-customer amounts,source fingerprints,review estimates and finite allocations"
+  ],
+  "no_real_internal_commission": true,
+  "lineage_extension": {
+    "status": "genuine_source_extension_verified",
+    "original_raw": {
+      "path": "docs/materials/20261029-business-real50-v2/raw/uci-retail.csv",
+      "sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05"
+    },
+    "cleaned": {
+      "path": "docs/materials/20261029-business-real50-v2/cleaned/retail.csv",
+      "sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d"
+    },
+    "verified_original_rows": 1225,
+    "initial": {
+      "rows": 1180,
+      "negative_count": 22,
+      "candidate_relations": 22,
+      "ambiguous_cases": 3,
+      "unmatched_cases": 4,
+      "negative_group_reuse": {},
+      "cases": [
+        {
+          "negative_key": "61626",
+          "invoice": "C541433",
+          "customer": "12346",
+          "stock": "23166",
+          "quantity": "-74215",
+          "price": "1.04",
+          "candidates": [
+            "61621"
+          ],
+          "complete_single_lot_candidates": [
+            "61621"
+          ]
+        },
+        {
+          "negative_key": "96679",
+          "invoice": "C544577",
+          "customer": "12365",
+          "stock": "M",
+          "quantity": "-1",
+          "price": "320.69",
+          "candidates": [],
+          "complete_single_lot_candidates": []
+        },
+        {
+          "negative_key": "101137",
+          "invoice": "C544902",
+          "customer": "12362",
+          "stock": "22629",
+          "quantity": "-1",
+          "price": "1.95",
+          "candidates": [
+            "92713"
+          ],
+          "complete_single_lot_candidates": [
+            "92713"
+          ]
+        },
+        {
+          "negative_key": "101138",
+          "invoice": "C544902",
+          "customer": "12362",
+          "stock": "22273",
+          "quantity": "-1",
+          "price": "2.95",
+          "candidates": [
+            "92695"
+          ],
+          "complete_single_lot_candidates": [
+            "92695"
+          ]
+        },
+        {
+          "negative_key": "106396",
+          "invoice": "C545329",
+          "customer": "12352",
+          "stock": "M",
+          "quantity": "-1",
+          "price": "280.05",
+          "candidates": [],
+          "complete_single_lot_candidates": []
+        },
+        {
+          "negative_key": "106397",
+          "invoice": "C545329",
+          "customer": "12352",
+          "stock": "M",
+          "quantity": "-1",
+          "price": "183.75",
+          "candidates": [],
+          "complete_single_lot_candidates": []
+        },
+        {
+          "negative_key": "106399",
+          "invoice": "C545330",
+          "customer": "12352",
+          "stock": "M",
+          "quantity": "-1",
+          "price": "376.5",
+          "candidates": [],
+          "complete_single_lot_candidates": []
+        },
+        {
+          "negative_key": "129739",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "84050",
+          "quantity": "-12",
+          "price": "1.65",
+          "candidates": [
+            "106313",
+            "122408"
+          ],
+          "complete_single_lot_candidates": [
+            "106313",
+            "122408"
+          ]
+        },
+        {
+          "negative_key": "129740",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "37448",
+          "quantity": "-12",
+          "price": "1.49",
+          "candidates": [
+            "122405"
+          ],
+          "complete_single_lot_candidates": [
+            "122405"
+          ]
+        },
+        {
+          "negative_key": "129741",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "22784",
+          "quantity": "-3",
+          "price": "4.95",
+          "candidates": [
+            "122409"
+          ],
+          "complete_single_lot_candidates": [
+            "122409"
+          ]
+        },
+        {
+          "negative_key": "129742",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "22701",
+          "quantity": "-6",
+          "price": "2.95",
+          "candidates": [
+            "122407"
+          ],
+          "complete_single_lot_candidates": [
+            "122407"
+          ]
+        },
+        {
+          "negative_key": "129743",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "22645",
+          "quantity": "-12",
+          "price": "1.45",
+          "candidates": [
+            "122404"
+          ],
+          "complete_single_lot_candidates": [
+            "122404"
+          ]
+        },
+        {
+          "negative_key": "129744",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "22413",
+          "quantity": "-6",
+          "price": "2.95",
+          "candidates": [
+            "122410"
+          ],
+          "complete_single_lot_candidates": [
+            "122410"
+          ]
+        },
+        {
+          "negative_key": "129745",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "21914",
+          "quantity": "-12",
+          "price": "1.25",
+          "candidates": [
+            "122406"
+          ],
+          "complete_single_lot_candidates": [
+            "122406"
+          ]
+        },
+        {
+          "negative_key": "154938",
+          "invoice": "C549955",
+          "customer": "12359",
+          "stock": "22839",
+          "quantity": "-2",
+          "price": "14.95",
+          "candidates": [
+            "84150"
+          ],
+          "complete_single_lot_candidates": [
+            "84150"
+          ]
+        },
+        {
+          "negative_key": "154939",
+          "invoice": "C549955",
+          "customer": "12359",
+          "stock": "22666",
+          "quantity": "-2",
+          "price": "2.95",
+          "candidates": [
+            "54387",
+            "84172"
+          ],
+          "complete_single_lot_candidates": [
+            "54387",
+            "84172"
+          ]
+        },
+        {
+          "negative_key": "306399",
+          "invoice": "C563752",
+          "customer": "12362",
+          "stock": "22891",
+          "quantity": "-1",
+          "price": "4.25",
+          "candidates": [
+            "298781"
+          ],
+          "complete_single_lot_candidates": [
+            "298781"
+          ]
+        },
+        {
+          "negative_key": "306400",
+          "invoice": "C563752",
+          "customer": "12362",
+          "stock": "22659",
+          "quantity": "-6",
+          "price": "1.95",
+          "candidates": [
+            "298793"
+          ],
+          "complete_single_lot_candidates": [
+            "298793"
+          ]
+        },
+        {
+          "negative_key": "306401",
+          "invoice": "C563752",
+          "customer": "12362",
+          "stock": "22630",
+          "quantity": "-1",
+          "price": "1.95",
+          "candidates": [
+            "92714",
+            "170873",
+            "298788"
+          ],
+          "complete_single_lot_candidates": [
+            "92714",
+            "170873",
+            "298788"
+          ]
+        },
+        {
+          "negative_key": "507367",
+          "invoice": "C579178",
+          "customer": "12362",
+          "stock": "22941",
+          "quantity": "-2",
+          "price": "8.5",
+          "candidates": [
+            "423972"
+          ],
+          "complete_single_lot_candidates": [
+            "423972"
+          ]
+        },
+        {
+          "negative_key": "507368",
+          "invoice": "C579178",
+          "customer": "12362",
+          "stock": "22942",
+          "quantity": "-2",
+          "price": "8.5",
+          "candidates": [
+            "423974"
+          ],
+          "complete_single_lot_candidates": [
+            "423974"
+          ]
+        },
+        {
+          "negative_key": "507369",
+          "invoice": "C579178",
+          "customer": "12362",
+          "stock": "22943",
+          "quantity": "-3",
+          "price": "4.95",
+          "candidates": [
+            "423973"
+          ],
+          "complete_single_lot_candidates": [
+            "423973"
+          ]
+        }
+      ]
+    },
+    "after_real_delivery": {
+      "rows": 1225,
+      "negative_count": 26,
+      "candidate_relations": 27,
+      "ambiguous_cases": 5,
+      "unmatched_cases": 5,
+      "negative_group_reuse": {},
+      "cases": [
+        {
+          "negative_key": "61626",
+          "invoice": "C541433",
+          "customer": "12346",
+          "stock": "23166",
+          "quantity": "-74215",
+          "price": "1.04",
+          "candidates": [
+            "61621"
+          ],
+          "complete_single_lot_candidates": [
+            "61621"
+          ]
+        },
+        {
+          "negative_key": "96679",
+          "invoice": "C544577",
+          "customer": "12365",
+          "stock": "M",
+          "quantity": "-1",
+          "price": "320.69",
+          "candidates": [],
+          "complete_single_lot_candidates": []
+        },
+        {
+          "negative_key": "101137",
+          "invoice": "C544902",
+          "customer": "12362",
+          "stock": "22629",
+          "quantity": "-1",
+          "price": "1.95",
+          "candidates": [
+            "92713"
+          ],
+          "complete_single_lot_candidates": [
+            "92713"
+          ]
+        },
+        {
+          "negative_key": "101138",
+          "invoice": "C544902",
+          "customer": "12362",
+          "stock": "22273",
+          "quantity": "-1",
+          "price": "2.95",
+          "candidates": [
+            "92695"
+          ],
+          "complete_single_lot_candidates": [
+            "92695"
+          ]
+        },
+        {
+          "negative_key": "106396",
+          "invoice": "C545329",
+          "customer": "12352",
+          "stock": "M",
+          "quantity": "-1",
+          "price": "280.05",
+          "candidates": [],
+          "complete_single_lot_candidates": []
+        },
+        {
+          "negative_key": "106397",
+          "invoice": "C545329",
+          "customer": "12352",
+          "stock": "M",
+          "quantity": "-1",
+          "price": "183.75",
+          "candidates": [],
+          "complete_single_lot_candidates": []
+        },
+        {
+          "negative_key": "106399",
+          "invoice": "C545330",
+          "customer": "12352",
+          "stock": "M",
+          "quantity": "-1",
+          "price": "376.5",
+          "candidates": [],
+          "complete_single_lot_candidates": []
+        },
+        {
+          "negative_key": "129739",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "84050",
+          "quantity": "-12",
+          "price": "1.65",
+          "candidates": [
+            "106313",
+            "122408"
+          ],
+          "complete_single_lot_candidates": [
+            "106313",
+            "122408"
+          ]
+        },
+        {
+          "negative_key": "129740",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "37448",
+          "quantity": "-12",
+          "price": "1.49",
+          "candidates": [
+            "122405"
+          ],
+          "complete_single_lot_candidates": [
+            "122405"
+          ]
+        },
+        {
+          "negative_key": "129741",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "22784",
+          "quantity": "-3",
+          "price": "4.95",
+          "candidates": [
+            "122409"
+          ],
+          "complete_single_lot_candidates": [
+            "122409"
+          ]
+        },
+        {
+          "negative_key": "129742",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "22701",
+          "quantity": "-6",
+          "price": "2.95",
+          "candidates": [
+            "122407"
+          ],
+          "complete_single_lot_candidates": [
+            "122407"
+          ]
+        },
+        {
+          "negative_key": "129743",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "22645",
+          "quantity": "-12",
+          "price": "1.45",
+          "candidates": [
+            "122404"
+          ],
+          "complete_single_lot_candidates": [
+            "122404"
+          ]
+        },
+        {
+          "negative_key": "129744",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "22413",
+          "quantity": "-6",
+          "price": "2.95",
+          "candidates": [
+            "122410"
+          ],
+          "complete_single_lot_candidates": [
+            "122410"
+          ]
+        },
+        {
+          "negative_key": "129745",
+          "invoice": "C547388",
+          "customer": "12352",
+          "stock": "21914",
+          "quantity": "-12",
+          "price": "1.25",
+          "candidates": [
+            "122406"
+          ],
+          "complete_single_lot_candidates": [
+            "122406"
+          ]
+        },
+        {
+          "negative_key": "154938",
+          "invoice": "C549955",
+          "customer": "12359",
+          "stock": "22839",
+          "quantity": "-2",
+          "price": "14.95",
+          "candidates": [
+            "84150"
+          ],
+          "complete_single_lot_candidates": [
+            "84150"
+          ]
+        },
+        {
+          "negative_key": "154939",
+          "invoice": "C549955",
+          "customer": "12359",
+          "stock": "22666",
+          "quantity": "-2",
+          "price": "2.95",
+          "candidates": [
+            "54387",
+            "84172"
+          ],
+          "complete_single_lot_candidates": [
+            "54387",
+            "84172"
+          ]
+        },
+        {
+          "negative_key": "306399",
+          "invoice": "C563752",
+          "customer": "12362",
+          "stock": "22891",
+          "quantity": "-1",
+          "price": "4.25",
+          "candidates": [
+            "298781"
+          ],
+          "complete_single_lot_candidates": [
+            "298781"
+          ]
+        },
+        {
+          "negative_key": "306400",
+          "invoice": "C563752",
+          "customer": "12362",
+          "stock": "22659",
+          "quantity": "-6",
+          "price": "1.95",
+          "candidates": [
+            "298793"
+          ],
+          "complete_single_lot_candidates": [
+            "298793"
+          ]
+        },
+        {
+          "negative_key": "306401",
+          "invoice": "C563752",
+          "customer": "12362",
+          "stock": "22630",
+          "quantity": "-1",
+          "price": "1.95",
+          "candidates": [
+            "92714",
+            "170873",
+            "298788"
+          ],
+          "complete_single_lot_candidates": [
+            "92714",
+            "170873",
+            "298788"
+          ]
+        },
+        {
+          "negative_key": "507367",
+          "invoice": "C579178",
+          "customer": "12362",
+          "stock": "22941",
+          "quantity": "-2",
+          "price": "8.5",
+          "candidates": [
+            "423972"
+          ],
+          "complete_single_lot_candidates": [
+            "423972"
+          ]
+        },
+        {
+          "negative_key": "507368",
+          "invoice": "C579178",
+          "customer": "12362",
+          "stock": "22942",
+          "quantity": "-2",
+          "price": "8.5",
+          "candidates": [
+            "423974"
+          ],
+          "complete_single_lot_candidates": [
+            "423974"
+          ]
+        },
+        {
+          "negative_key": "507369",
+          "invoice": "C579178",
+          "customer": "12362",
+          "stock": "22943",
+          "quantity": "-3",
+          "price": "4.95",
+          "candidates": [
+            "423973"
+          ],
+          "complete_single_lot_candidates": [
+            "423973"
+          ]
+        },
+        {
+          "negative_key": "519798",
+          "invoice": "C580165",
+          "customer": "12359",
+          "stock": "22797",
+          "quantity": "-2",
+          "price": "16.95",
+          "candidates": [
+            "395397"
+          ],
+          "complete_single_lot_candidates": [
+            "395397"
+          ]
+        },
+        {
+          "negative_key": "519799",
+          "invoice": "C580165",
+          "customer": "12359",
+          "stock": "23245",
+          "quantity": "-2",
+          "price": "4.95",
+          "candidates": [
+            "395373",
+            "395457"
+          ],
+          "complete_single_lot_candidates": [
+            "395373",
+            "395457"
+          ]
+        },
+        {
+          "negative_key": "519800",
+          "invoice": "C580165",
+          "customer": "12359",
+          "stock": "22826",
+          "quantity": "-1",
+          "price": "42.5",
+          "candidates": [],
+          "complete_single_lot_candidates": []
+        },
+        {
+          "negative_key": "519801",
+          "invoice": "C580165",
+          "customer": "12359",
+          "stock": "22720",
+          "quantity": "-1",
+          "price": "4.95",
+          "candidates": [
+            "54385",
+            "395384"
+          ],
+          "complete_single_lot_candidates": [
+            "54385",
+            "395384"
+          ]
+        }
+      ]
+    },
+    "new_delivery_rows": 45,
+    "new_negative_keys": [
+      "519798",
+      "519799",
+      "519800",
+      "519801"
+    ],
+    "new_delivery_sha256": "85ae45f8fe4740c2a0064e5d4a68283b767573d719479911b5c24318b02007ca",
+    "constructed_scope": "Candidate equality/time rule, default earliest eligible full-lot proposal, review approval/revocation, publication boundaries and human notes are constructed internal requirements.",
+    "limits": [
+      "Neither negative quantity nor C invoice prefix proves paid refund or original invoice relation.",
+      "Candidate negative groups are mostly unique; do not claim complex shared-stock FIFO depletion from this cohort.",
+      "The December material is genuinely new source observations, not synthetic edits. Original five-stage source/publication remains frozen."
+    ]
+  },
+  "selected_source_rows_by_stage": {
+    "stages1-7": 1180,
+    "stages8-10": 1225
+  },
+  "invoice_unit_delivery": {
+    "source_dataset_count": 1,
+    "original_invoice_documents": 0,
+    "reconstructed_complete_published_units": 54,
+    "staged_units": [
+      39,
+      39,
+      51,
+      51,
+      51,
+      51,
+      51,
+      54,
+      54,
+      54
+    ],
+    "staged_rows": [
+      704,
+      704,
+      1180,
+      1180,
+      1180,
+      1180,
+      1180,
+      1225,
+      1225,
+      1225
+    ],
+    "input_form": "Fact-preserving reconstruction by original InvoiceNo; not original invoices",
+    "source_review": "provenance/invoice-source-review/review.json",
+    "effective_resource_acceptance": false
+  }
+}

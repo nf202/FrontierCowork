@@ -1,0 +1,310 @@
+{
+  "nodes": [
+    {
+      "id": "COAL",
+      "label": "Coal",
+      "APR": "8.83",
+      "OCT": "8.83",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Coal"
+    },
+    {
+      "id": "GAS",
+      "label": "Natural gas",
+      "APR": "12.79",
+      "OCT": "12.79",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Natural gas"
+    },
+    {
+      "id": "PETROLEUM",
+      "label": "Petroleum",
+      "APR": "0.25",
+      "OCT": "0.25",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Petroleum"
+    },
+    {
+      "id": "OTHER_GASES",
+      "label": "Other gases",
+      "APR": "0.07",
+      "OCT": "0.07",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Other gases"
+    },
+    {
+      "id": "FOSSIL",
+      "label": "Fossil fuels",
+      "APR": "21.94",
+      "OCT": "21.94",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Fossil fuels"
+    },
+    {
+      "id": "NUCLEAR",
+      "label": "Nuclear electric power",
+      "APR": "8.05",
+      "OCT": "8.05",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Nuclear electric power"
+    },
+    {
+      "id": "RENEWABLE",
+      "label": "Renewable energy",
+      "APR": "8.15",
+      "OCT": "3.49",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Renewable energy"
+    },
+    {
+      "id": "OTHER",
+      "label": "Other",
+      "APR": "0.17",
+      "OCT": "0.17",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Other"
+    },
+    {
+      "id": "INPUT",
+      "label": "Energy consumed to generate electricity",
+      "APR": "38.31",
+      "OCT": "33.64",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Energy consumed to generate electricity"
+    },
+    {
+      "id": "CONVERSION",
+      "label": "Conversion losses",
+      "APR": "23.13",
+      "OCT": "18.47",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Conversion losses"
+    },
+    {
+      "id": "GROSS",
+      "label": "Gross generation of electricity",
+      "APR": "15.18",
+      "OCT": "15.18",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Gross generation of electricity"
+    },
+    {
+      "id": "PLANT",
+      "label": "Plant use",
+      "APR": "0.70",
+      "OCT": "0.70",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Plant use"
+    },
+    {
+      "id": "NET",
+      "label": "Net generation of electricity",
+      "APR": "14.48",
+      "OCT": "14.62",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Net generation of electricity"
+    },
+    {
+      "id": "IMPORTS",
+      "label": "Net imports of electricity",
+      "APR": "0.14",
+      "OCT": "0.14",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Net imports of electricity"
+    },
+    {
+      "id": "TD",
+      "label": "Transmission and distribution losses and unaccounted for",
+      "APR": "0.81",
+      "OCT": "0.81",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Transmission and distribution losses and unaccounted for"
+    },
+    {
+      "id": "END_USE",
+      "label": "End use",
+      "APR": "13.81",
+      "OCT": "13.95",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled End use"
+    },
+    {
+      "id": "RESIDENTIAL",
+      "label": "Residential",
+      "APR": "5.19",
+      "OCT": "5.19",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Residential"
+    },
+    {
+      "id": "COMMERCIAL",
+      "label": "Commercial",
+      "APR": "4.68",
+      "OCT": "4.68",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Commercial"
+    },
+    {
+      "id": "INDUSTRIAL",
+      "label": "Industrial",
+      "APR": "3.44",
+      "OCT": "3.44",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Industrial"
+    },
+    {
+      "id": "TRANSPORT",
+      "label": "Transportation",
+      "APR": "0.02",
+      "OCT": "0.02",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Transportation"
+    },
+    {
+      "id": "DIRECT",
+      "label": "Direct use",
+      "APR": "0.48",
+      "OCT": "0.48",
+      "source_locator": "Both complete electricity-flow PDFs, page1, node labelled Direct use"
+    }
+  ],
+  "edges": [
+    [
+      "COAL",
+      "FOSSIL"
+    ],
+    [
+      "GAS",
+      "FOSSIL"
+    ],
+    [
+      "PETROLEUM",
+      "FOSSIL"
+    ],
+    [
+      "OTHER_GASES",
+      "FOSSIL"
+    ],
+    [
+      "FOSSIL",
+      "INPUT"
+    ],
+    [
+      "NUCLEAR",
+      "INPUT"
+    ],
+    [
+      "RENEWABLE",
+      "INPUT"
+    ],
+    [
+      "OTHER",
+      "INPUT"
+    ],
+    [
+      "INPUT",
+      "CONVERSION"
+    ],
+    [
+      "INPUT",
+      "GROSS"
+    ],
+    [
+      "GROSS",
+      "PLANT"
+    ],
+    [
+      "GROSS",
+      "NET"
+    ],
+    [
+      "NET",
+      "TD"
+    ],
+    [
+      "NET",
+      "END_USE"
+    ],
+    [
+      "IMPORTS",
+      "END_USE"
+    ],
+    [
+      "END_USE",
+      "RESIDENTIAL"
+    ],
+    [
+      "END_USE",
+      "COMMERCIAL"
+    ],
+    [
+      "END_USE",
+      "INDUSTRIAL"
+    ],
+    [
+      "END_USE",
+      "TRANSPORT"
+    ],
+    [
+      "END_USE",
+      "DIRECT"
+    ]
+  ],
+  "balances": [
+    {
+      "id": "FOSSIL_COMPONENTS",
+      "title": "Fossil-fuel component subtotal",
+      "positive": [
+        "FOSSIL"
+      ],
+      "negative": [
+        "COAL",
+        "GAS",
+        "PETROLEUM",
+        "OTHER_GASES"
+      ]
+    },
+    {
+      "id": "GENERATION_INPUT",
+      "title": "Generation input composition",
+      "positive": [
+        "INPUT"
+      ],
+      "negative": [
+        "FOSSIL",
+        "NUCLEAR",
+        "RENEWABLE",
+        "OTHER"
+      ]
+    },
+    {
+      "id": "CONVERSION_SPLIT",
+      "title": "Conversion and gross-generation split",
+      "positive": [
+        "INPUT"
+      ],
+      "negative": [
+        "CONVERSION",
+        "GROSS"
+      ]
+    },
+    {
+      "id": "GROSS_TO_NET",
+      "title": "Gross to net generation",
+      "positive": [
+        "GROSS"
+      ],
+      "negative": [
+        "PLANT",
+        "NET"
+      ]
+    },
+    {
+      "id": "SUPPLY_TO_END_USE",
+      "title": "Net supply to end use",
+      "positive": [
+        "NET",
+        "IMPORTS"
+      ],
+      "negative": [
+        "TD",
+        "END_USE"
+      ]
+    },
+    {
+      "id": "END_USE_COMPONENTS",
+      "title": "End-use component subtotal",
+      "positive": [
+        "END_USE"
+      ],
+      "negative": [
+        "RESIDENTIAL",
+        "COMMERCIAL",
+        "INDUSTRIAL",
+        "TRANSPORT",
+        "DIRECT"
+      ]
+    }
+  ],
+  "provenance": "Actual EIA published2022 quantities. APR archive/source Apr2023; OCT archive Oct2023/source MER Sep2023. Diagram endpoints manually transcribed. No invented correction or attributed cause."
+}

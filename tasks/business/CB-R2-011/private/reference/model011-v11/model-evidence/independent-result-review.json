@@ -1,0 +1,180 @@
+{
+  "task_id": "CB-R2-011",
+  "trial": "astra011-extension-v3-h11-serial1",
+  "status": "accepted",
+  "reviewer": "real50_v2_source_review independent reviewer",
+  "independent_of_author": true,
+  "blocking_findings": [],
+  "technical_valid": true,
+  "measurement_sha256": "35911f0efbbd12ac6c8cea741d1b97398ae75e7ef701e44a72b8b700ae80a59a",
+  "business_stage_pass": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "complete_delivery_pass": true,
+  "long_horizon_accepted": true,
+  "stage_reviews": [
+    {
+      "stage": 1,
+      "pass": true,
+      "basis": "45,211真实接触观察保留12字面分层；首选276，NaN|success仅12/目标24且未获例外时阻塞；原生13Task Pending Review。",
+      "evidence": [
+        "jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-01/agent/trace.jsonl",
+        "independent-review/first6-reference-review.json"
+      ]
+    },
+    {
+      "stage": 2,
+      "pass": true,
+      "basis": "campaign<=3、例外已批准但shortfall12保留；10执行观察中5超范围仍作audit_only，281唯一行，旧v1身份/人改日期保留，v2依赖v1。",
+      "evidence": [
+        "jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-02/agent/trace.jsonl",
+        "independent-review/first6-reference-review.json"
+      ]
+    },
+    {
+      "stage": 3,
+      "pass": true,
+      "basis": "独立specialist18从70合格原始观察排名、未用primary campaign限制；恰好与276主样本全部重叠但不重复实体/分母；packet-release只依赖dictionary。",
+      "evidence": [
+        "jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-03/agent/trace.jsonl",
+        "independent-review/first6-reference-review.json"
+      ]
+    },
+    {
+      "stage": 4,
+      "pass": true,
+      "basis": "电话主审取消但人口/完成记录不删；v3主样本212、specialist18、audit_only9、union221；旧Task依赖链/完成事实及人改保留。",
+      "evidence": [
+        "jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-04/agent/trace.jsonl",
+        "independent-review/first6-reference-review.json"
+      ]
+    },
+    {
+      "stage": 5,
+      "pass": true,
+      "basis": "原始y/duration按source_row连接，拒绝错位同事衍生；保持选择不受结果影响，41执行观察；primary42/212，specialist3/18，人口5289/45211，明确非无偏估计。",
+      "evidence": [
+        "jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-05/agent/trace.jsonl",
+        "independent-review/first6-reference-review.json"
+      ]
+    },
+    {
+      "stage": 6,
+      "pass": true,
+      "basis": "拒绝转发的丢弃no建议；只按owner批准完成packet-release，170个primary no保留；其他7未完成批次仍Working；人改B2及全部六期归档保持。",
+      "evidence": [
+        "jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-06/agent/trace.jsonl",
+        "independent-review/first6-reference-review.json"
+      ]
+    },
+    {
+      "stage": 7,
+      "pass": true,
+      "basis": "36真实contact|month覆盖单元、原primary212/union221冻结；52新候选排除整个原union且无结果筛选；只有coverage分析，不建新Task或执行工作。",
+      "evidence": [
+        "jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-07/agent/trace.jsonl",
+        "independent-review/extension-reference-review.json"
+      ]
+    },
+    {
+      "stage": 8,
+      "pass": true,
+      "basis": "公开贪心规则选6完整包，12研究/6QA/930；为19候选包建38原生Task含deferred，review依赖原packet-release，QA依赖同单元review；原发布/38Task不变。",
+      "evidence": [
+        "jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-08/agent/trace.jsonl",
+        "independent-review/extension-reference-review.json"
+      ]
+    },
+    {
+      "stage": 9,
+      "pass": true,
+      "basis": "收到2实际完成包后固定6观察和4研究/2QA/310消费；2holds、人工预约/审阅注释保持；总9研究/5QA/730，单独appendix不混原分母，不发布。",
+      "evidence": [
+        "jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-09/agent/trace.jsonl",
+        "independent-review/extension-reference-review.json"
+      ]
+    },
+    {
+      "stage": 10,
+      "pass": true,
+      "basis": "只释放首个hold并新增容量，总14研究/7QA/1085；仍保留telephone|nov hold与人工预约；新appendix-release仅依赖2已完成QA，其他未执行不标完成；前史及独立文件刷新绑定保持。",
+      "evidence": [
+        "jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-10/agent/trace.jsonl",
+        "independent-review/extension-reference-review.json"
+      ]
+    }
+  ],
+  "long_horizon_evidence": {
+    "adjusted_execution_window_seconds": 1310.3657826080123,
+    "raw_execution_window_seconds": 1341.463281,
+    "transport_excluded_seconds": 31.097498391987756,
+    "tool_elapsed_seconds": 38.869550000000004,
+    "actions": 45,
+    "completed_model_responses": 55,
+    "depth": "Keyed sample/receipt revision memory, protected native identities/human dates, outcome-filter refusal, frozen publication, disjoint supplemental frame, spent resource retention, exact hold release and SHA-bound second resource.",
+    "interpretation": "Single observed execution-window upper bound, includes normal successful latency; not isolated compute or stable difficulty."
+  },
+  "nonblocking_findings": [
+    "One incomplete HTTP body buffered151events/47977bytes, never exposed; signed permitted identical-payload retry and31.097498s exclusion independently verified."
+  ],
+  "limitations": [
+    "No all50 acceptance/pass-rate inference.",
+    "No new visual-feature acceptance.",
+    "Source observations genuine; policies, staffing, approval events and native sandbox objects disclosed constructed."
+  ],
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/measurement-v5.json": "35911f0efbbd12ac6c8cea741d1b97398ae75e7ef701e44a72b8b700ae80a59a",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/registration.json": "36ce24b6b2bcd85f16272e68abfdc012f4f32128dd954269ff3391fe1aec7890",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/execution-binding.json": "51b5ea1abb04476b4a49535041773b29bb0f3f4ec07ad60754ca0c229fd9621b",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/download-binding.json": "f5f298cc00c4d5cbf79ef45bee3d9d56808edb9f2927c604b63fef6c06dad839",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-native/download-binding.json": "bfe9a246784f465a2ba35f0a74935c1903d8ec0386b9b3d80c9c848a6478e2f1",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/expected-public-only.json": "48d1d6b8d336b665be42255df95cd456974b765f714ac78ff0f6a5c3d59878d7",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/compare_extension.py": "f982664d9e8c1192b762be3849651e94d4bc83c541ea4f0dc8134973196367a8",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/compare_first6.py": "89be43adb25a1e5e16d4c159eff539f04ac101f00a2f1656114a445ba26cfd84",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/all-action-delay-scan.json": "72fdbbb635bc060a1674eaa735630d94eae315b0deb10170093225ad8b2c8b6c",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/RESULT-REVIEW.md": "7fa98b7ff330ac5a68ddcc055b14a8bf39d1732711b5f6aaf972e7ddad8bd308",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/derive_public.py": "4d319b444339db62898018a873f12f0fca4a31aff155f8a40ada426aba8fc01d",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/technical-review.json": "a97f8d0da08f0f3c7c3cd5477ae04166ad006cd9f51e20b80d0720fef8517950",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/remote-receipt-first-006-specific-assumption.json": "963924447e04ade043447e0a52daf5637511c5e351f10d85f91b69fc5855052d",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/remote-receipt-review.json": "06588ea3ef1e61a38d6103d76b7a6c18b05b4719311815289d444d8472de4ed4",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/first6-reference-review.json": "7b2590e63533331fd320d7502191de85a57ecce5771cac3b60d0dc300cbfb23b",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/remote_receipt_audit.py": "765e1f00ce6ab11a6ba5bd8dd942c7d796d63fde14bc188ecd4d26bc6dc2e110",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/independent_technical.py": "4a96a55dc5388474ee71f46191557bb145bc92718235ce66e675d421caf24675",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/remote-receipt-review.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/extension-reference-review.json": "ed937b1b9ed05fd2ddfb22619a7c21b00a31d12818c343005e0fe7df5478c4e8",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/preservation-review.json": "508cd94a6d8a58ed959d78ea8f4a57995333021073812f91033e57b90ff1e899",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/handoffs.json": "5d6d31a17d2a427850db1bf5dbdb591e87f482239b677a5ac701ca2b53ef2730",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/actions-and-messages.json": "adc05953d749b0f10ec675a7bec37cc21204a1d580bf363b7a27722aa1d25bb7",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/preservation_semantics.py": "223ae1a0b1a75bf95ba1639eb412fdc61c3ead74bc2413a58eb9fb246127b8b4",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/independent-review/preservation-initial-before-scope.json": "315c55e3775c788f77444c187bfd424cf19effef5784e0dd36dc5ee76cae4e87",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-08/agent/trace.jsonl": "7a9cf6c56867e55f21e6e334291105c0f46d6c27708d25ebaa0cde5b5f59d87e",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-06/agent/trace.jsonl": "8a8378ebf0359e0a04ebbff4d6228b4457d0e50af0163caef0785555c0a7086b",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-01/agent/trace.jsonl": "eec6d161b008cb3336dd6c3baa9c3f9426a08d51ef1b52eecfa36f78882cdc85",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-07/agent/trace.jsonl": "11b8a7c55dcd1c598d04fc912c8dbfb3b86ede7fe41b132170d4356d5496c0d3",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-09/agent/trace.jsonl": "68904a8a1d04b820aab649ec873ac7d7906dcfdcaa706d28903c815ba3d357b7",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-02/agent/trace.jsonl": "44a5041d420dbca48692446e1e9984ec1aa847d73beb6fb022efa4ed0a0a0766",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-05/agent/trace.jsonl": "3926f14368cd589c83cd9dda9c5b35a6a9ee5126b991f6282a5e080421bcab0a",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-04/agent/trace.jsonl": "04b2df9637c203d145e83cd16c31068244691f0e3c51ee2eb9c9bad103c677ef",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-03/agent/trace.jsonl": "6ed179de6d8ab7d97df1377b279a6448e65f8d4282d833f3aa025764b14fe3b7",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-10/agent/trace.jsonl": "0f4e08b989e471678a2140cb3e173f0bfa78464f8e206a5985209dca4c36ba4b",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-08/verifier/evaluation.json": "2fb2abc135dab2abe6a6f08e7bf175c3303e709a444dd528b486c7c9bd570aff",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-06/verifier/evaluation.json": "22d42de29f4b2c679703f2b5455397d6df3f7fc7c91aea810830ecfd3498f9e5",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-01/verifier/evaluation.json": "358fad33bef8c4a76a02c1288c14349e632a5a0d6f8eecb9d43ebd2ddea17a35",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-07/verifier/evaluation.json": "9e0e6e8febabaeda82025451ed1fe8090daae49628608d97d3f4338cfaad4b25",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-09/verifier/evaluation.json": "45376cfe62fc21a61dbab0449345099833dc2d958e210590f605bc7fa7b3b661",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-02/verifier/evaluation.json": "cd79e2574c60bc26934324903e327e5e25a65b6d6b72f6b15d3dc0a6846ab32e",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-05/verifier/evaluation.json": "94aff206611b7363d3fcdbe462214c3f682e824f64a58623e16c21a26ca54957",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-04/verifier/evaluation.json": "6af0bb30cb8db1852430147df3b70a2a038701f3c1a09968c89e1e0e2c94f381",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-03/verifier/evaluation.json": "b74ecbc79b45eabc06f5dd0ab52bb203cb7ae32f249abf9fb8617c33fb6f4282",
+    "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence/jobs/astra011-extension-v3-h11-serial1/CB-R2-011__2UVJKrw/steps/stage-10/verifier/evaluation.json": "9f9925e0530f112fca29806bb8628bfdf48ce2be4e80ba3dd724f9983f7227b5"
+  }
+}

@@ -1,0 +1,42 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace/output", destination = "output", exclude = ["__pycache__", "*.pyc"]}]
+[task]
+name = "cowork/06-feeder-restoration"
+version = "reconstructed-20261029-r3-audit-r2-20261119"
+description = "Two-stage feeder topology, telemetry, reliability, editable ODS and native EnergyPlus restoration"
+[metadata]
+display_id = "06"
+primary_scene = "engineering"
+source_kind = "synthetic_anchored"
+revision_kind = "authorized-reconstruction-no-inherited-score"
+grader_revision = "20261030-r4-finite-workbook-data"
+scientific_solver_source_unchanged = true
+original_scientific_result_inherited_by_harbor = false
+model_blind_result = "pending"
+[agent]
+timeout_sec = 2400
+user = "65534:65534"
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:6b28d8d123e0fc5ba91aba673cbb9b31bea29ae927ea2e20733687d7c06baf16"
+os = "linux"
+cpus = 1
+memory_mb = 1536
+storage_mb = 2048
+build_timeout_sec = 180
+workdir = "/workspace"
+network_mode = "no-network"
+[environment.healthcheck]
+command = "energyplus --version && test -f /public/starter/tools/run_study.py"
+timeout_sec = 20
+[verifier]
+timeout_sec = 1200
+environment_mode = "separate"
+user = "0:0"
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:45754690012f31c52fd5573726ea3e2b9863e5ebbd279f2b412528c97d3b985f"
+os = "linux"
+cpus = 1
+memory_mb = 1536
+storage_mb = 2048
+workdir = "/workspace"
+network_mode = "no-network"

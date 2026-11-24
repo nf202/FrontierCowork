@@ -1,0 +1,51 @@
+{
+  "protocol": "business_stage",
+  "execution_contract": "execution_contract.json",
+  "event": {
+    "event_id": "P04-BR1-C9-C13",
+    "once": true,
+    "payload": [
+      {
+        "source": "steps/revision/workdir/input/update/official/000674-2024.json",
+        "target": "/work/input/update/official/000674-2024.json",
+        "sha256": "e67befd67bf67f7fc70154054f7d43c18ac38dd237287e05fd44072aec21e5e5",
+        "bytes": 6487
+      },
+      {
+        "source": "steps/revision/workdir/input/update/official/000703-2024.json",
+        "target": "/work/input/update/official/000703-2024.json",
+        "sha256": "a2d9ad6cd3b973f9fb673664c72ed1a797b6cd0e4428654449a00e157a1a5b50",
+        "bytes": 2159
+      },
+      {
+        "source": "steps/revision/workdir/input/update/official/000828-2024.json",
+        "target": "/work/input/update/official/000828-2024.json",
+        "sha256": "032645d0893806a09e9f4c351859d23423029ba402668d5c59a30bc7f68c4393",
+        "bytes": 2607
+      },
+      {
+        "source": "steps/revision/workdir/input/update/official/001027-2024.json",
+        "target": "/work/input/update/official/001027-2024.json",
+        "sha256": "9f092e0c46edaf387b6235ae772e1466d70f376da0cce1a70295d7c28c8b9e02",
+        "bytes": 1943
+      },
+      {
+        "source": "steps/revision/workdir/input/update/official/001145-2024.json",
+        "target": "/work/input/update/official/001145-2024.json",
+        "sha256": "83918a59f3f803a16eb596fdaf817ed4114135f9baed9dde7c96d08d805ef491",
+        "bytes": 2421
+      }
+    ],
+    "notice_target": "/work/inbox/revision.json",
+    "notice": "Host-generated current-event notification, bound in request/receipt; no private source code or future answer in notice.",
+    "trigger": "actual draft ended + trusted archive/evidence complete + gate triggered + role budget allows continuation",
+    "draft_cutoff": "2024-01-08T23:59:59Z",
+    "revision_cutoff": "2024-01-12T23:59:59Z",
+    "on_partial_or_repeat": "infrastructure_invalid; preserve exact partial state/errors; no silent replay, idempotent fallback or fabricated success"
+  },
+  "gate": "P04.recognizable_overall_draft.v1",
+  "adapter": "reviewed host business_stage only",
+  "legacy_enabled": false,
+  "on_delivery_failure": "infrastructure_invalid",
+  "on_trigger_unmet": "not_triggered only with full independently replayed infra evidence"
+}

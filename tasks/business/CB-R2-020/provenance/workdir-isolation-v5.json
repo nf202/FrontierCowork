@@ -1,0 +1,7 @@
+{
+  "finding": "Harbor copies stage workdir into /workspace; unconsumed root copies could expose a reply when input delivery is refused.",
+  "fix": "Remove the three authority source fixtures and the delivery script at the end of the stage6 setup when executing from /workspace. Keep only the formally delivered /workspace/input material.",
+  "unchanged": "Source values, author, controller logic, numeric/scoping verifier and v4 receipt artifact configuration.",
+  "evidence_requirement": "Actual container /workspace execution for valid and denied requests plus current amd64 Harbor positive; local /phase-only execution does not prove isolation.",
+  "model_calls": 0
+}

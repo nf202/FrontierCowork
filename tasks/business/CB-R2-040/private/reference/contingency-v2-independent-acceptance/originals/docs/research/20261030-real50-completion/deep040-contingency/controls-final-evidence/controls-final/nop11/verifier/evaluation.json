@@ -1,0 +1,28 @@
+{
+  "task_id": "CB-R2-040",
+  "stage": 11,
+  "reward": 0,
+  "checks": [
+    {
+      "name": "original_source_binding",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_submitted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "execution",
+      "passed": false,
+      "detail": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/output/contingency_baseline.json'"
+    }
+  ],
+  "semantic_review": "non_author_required"
+}

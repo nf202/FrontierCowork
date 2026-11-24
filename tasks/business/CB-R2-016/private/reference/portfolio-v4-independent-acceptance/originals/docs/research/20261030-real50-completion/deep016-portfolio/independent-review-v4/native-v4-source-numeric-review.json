@@ -1,0 +1,187 @@
+{
+  "status": "bounded_numeric_source_and_preservation_pass",
+  "scope": "Independent public-contract arithmetic, source raw-to-clean fidelity, author/reset artifact preservation and native cached workbooks; not final composite signature, semantic gate or model result.",
+  "checks": 564269,
+  "checks_by_scope": {
+    "source": 3961,
+    "evidence_integrity": 785,
+    "native_control": 33,
+    "artifact_completeness": 2,
+    "workbook": 132,
+    "workbook_unique": 141082,
+    "workbook_population": 14,
+    "workbook_values": 141082,
+    "native_formulas": 14,
+    "state": 42,
+    "history": 290,
+    "current_archive": 66,
+    "csv": 12,
+    "csv_unique": 132174,
+    "csv_population": 12,
+    "csv_values": 132174,
+    "human_preservation": 12,
+    "method": 94,
+    "human_scope": 10
+  },
+  "failures": [],
+  "source_rows": 440,
+  "observations": [
+    {
+      "mode": "author",
+      "stage": 4,
+      "required_cells": 4454,
+      "formula_cells": 488,
+      "portfolio_sha256": "97dc29f2dc15a898d785184992a7f7088366d399e541042e5084d8100b25f8ec"
+    },
+    {
+      "mode": "author",
+      "stage": 5,
+      "required_cells": 9086,
+      "formula_cells": 4784,
+      "portfolio_sha256": "8ebeccab667db72c9f621a0169a3fb18e1ae650b99175e7f8017263f1f2cc4dd"
+    },
+    {
+      "mode": "author",
+      "stage": 6,
+      "required_cells": 9758,
+      "formula_cells": 5232,
+      "portfolio_sha256": "1e111d22addf7a29634ff64546bbe85b3e0c2d14825dd2d7b693f49d9f0577e3"
+    },
+    {
+      "mode": "author",
+      "stage": 7,
+      "required_cells": 11312,
+      "formula_cells": 6282,
+      "portfolio_sha256": "f1a5ab9a72cb422734c3113f0a5d8f56d0796055bc554f3147f1263055e1ecd6"
+    },
+    {
+      "mode": "author",
+      "stage": 8,
+      "required_cells": 11375,
+      "formula_cells": 6331,
+      "portfolio_sha256": "94eab5cd9f3da4236bff3351d78a819bbc010a18ce6ab0011dda8fd029ed583b"
+    },
+    {
+      "mode": "author",
+      "stage": 9,
+      "required_cells": 12278,
+      "formula_cells": 6996,
+      "portfolio_sha256": "208b8f8a39193a2bd53fbc4031c6a08049dc8d25788acbb48548ca541fd52439"
+    },
+    {
+      "mode": "author",
+      "stage": 10,
+      "required_cells": 12278,
+      "formula_cells": 6996,
+      "portfolio_sha256": "180bcd62ce5f98af4a8e1e1b66ef01e8ad0a54f357a998c01a5fd5729e7c6b9d"
+    },
+    {
+      "mode": "reset",
+      "stage": 4,
+      "required_cells": 4454,
+      "formula_cells": 488,
+      "portfolio_sha256": "138f49e54a77f3b7561c5f7e696bbccb5e1412645c9af06421ff693c0b25ec9d"
+    },
+    {
+      "mode": "reset",
+      "stage": 5,
+      "required_cells": 9086,
+      "formula_cells": 4784,
+      "portfolio_sha256": "c6b23375a437e144e76021c49c280db6195c0d6fc92fdf183aead2309ca492bb"
+    },
+    {
+      "mode": "reset",
+      "stage": 6,
+      "required_cells": 9758,
+      "formula_cells": 5232,
+      "portfolio_sha256": "c70d7bce241ddeeb17822ca18d9c7fcd09b20898d3816741361209fc3090cdbb"
+    },
+    {
+      "mode": "reset",
+      "stage": 7,
+      "required_cells": 11312,
+      "formula_cells": 6282,
+      "portfolio_sha256": "b0b88c240083cf6f73cd5211a0481c2b49cc31175c7134dec6c6e815c69d1f5b"
+    },
+    {
+      "mode": "reset",
+      "stage": 8,
+      "required_cells": 11375,
+      "formula_cells": 6331,
+      "portfolio_sha256": "07a92687a1fe621f065f45fa6da6ee489c276a0bcad083999a94408fce8f0f85"
+    },
+    {
+      "mode": "reset",
+      "stage": 9,
+      "required_cells": 12278,
+      "formula_cells": 6996,
+      "portfolio_sha256": "c73d6aec604cc089ff8cf1f6b5058148a0c359d860a5c02b16e6235000c6d140"
+    },
+    {
+      "mode": "reset",
+      "stage": 10,
+      "required_cells": 12278,
+      "formula_cells": 6996,
+      "portfolio_sha256": "f31f58fc73ba869323c4c9fde849a6b1d707462d5707962f685428767d6e3bb7"
+    }
+  ],
+  "evidence_sha256": {
+    "docs/materials/20261029-business-real50-v2/raw/uci-wholesale-data.response": "c3d018c643565b85cee733c4a2ac76dd76e080e857cb23f0ccfcc2e15a6c17ef",
+    "docs/materials/20261029-business-real50-v2/cleaned/wholesale.csv": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/collection.json": "13fee6e0384e5594b6bc4d40e4a8ac8338bb440a8d8426753caa34d5da315c1e",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-04/artifacts/workspace/output/portfolio.xlsx": "97dc29f2dc15a898d785184992a7f7088366d399e541042e5084d8100b25f8ec",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-04/artifacts/workspace/output/portfolio_state.json": "4c467b2b0037c4915c8dac6bdb856004f2b95ef0279ebf6221947372a103f20a",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-05/artifacts/workspace/output/portfolio.xlsx": "8ebeccab667db72c9f621a0169a3fb18e1ae650b99175e7f8017263f1f2cc4dd",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-05/artifacts/workspace/output/portfolio.csv": "a31456a859ddb1fc12bad4cfb1c617dc4a4d5ab1bed43967b05a1295503dada6",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-05/artifacts/workspace/output/portfolio_state.json": "423f6a4389438f51f0903281a603ba38e466e97779d4357ec7c3723185620d55",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-05/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-06/artifacts/workspace/output/portfolio.xlsx": "1e111d22addf7a29634ff64546bbe85b3e0c2d14825dd2d7b693f49d9f0577e3",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-06/artifacts/workspace/output/portfolio.csv": "73ebd593f86a720a0ad8250be94bdd43b38eb34a8a3cb2c8ab7945c828992b4d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-06/artifacts/workspace/output/portfolio_state.json": "647b9f12e196b750066383155d5461e11fe4014153baed9bdd3400c905a33010",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-06/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-07/artifacts/workspace/output/portfolio.xlsx": "f1a5ab9a72cb422734c3113f0a5d8f56d0796055bc554f3147f1263055e1ecd6",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-07/artifacts/workspace/output/portfolio.csv": "ffc71d5f1a19103cf4aa71a1a4b5feb2857befc6960cbb25ccbb56f395d30386",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-07/artifacts/workspace/output/portfolio_state.json": "3ddbb01f4de322cf08a40589ab9c77b718dd684227345c17c3563aa7c7bb4b4c",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-07/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-08/artifacts/workspace/output/portfolio.xlsx": "94eab5cd9f3da4236bff3351d78a819bbc010a18ce6ab0011dda8fd029ed583b",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-08/artifacts/workspace/output/portfolio.csv": "c19ed0675508d95b19ea722d6c51e284ae075621c122a496a569a72cd2c6d395",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-08/artifacts/workspace/output/portfolio_state.json": "0568c241774a90ab977bc14391cda8675952e7bbbd6739c91c62803b35fbd0ab",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-08/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-09/artifacts/workspace/output/portfolio.xlsx": "208b8f8a39193a2bd53fbc4031c6a08049dc8d25788acbb48548ca541fd52439",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-09/artifacts/workspace/output/portfolio.csv": "ef7a56d57e10a6d8fdbf953ac7800f1a35b2358fccc2f0e03d4b7ea662ef6991",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-09/artifacts/workspace/output/portfolio_state.json": "ebbd5d8499f39aa340504e7204d771bfe1ef215eae3a7d892c3a483eaaa11d13",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-09/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-10/artifacts/workspace/output/portfolio.xlsx": "180bcd62ce5f98af4a8e1e1b66ef01e8ad0a54f357a998c01a5fd5729e7c6b9d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-10/artifacts/workspace/output/portfolio.csv": "ef7a56d57e10a6d8fdbf953ac7800f1a35b2358fccc2f0e03d4b7ea662ef6991",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-10/artifacts/workspace/output/portfolio_state.json": "c16d4e2beff5a274769d8e16fbf7bd73a999057dc84a94c4ee5795e3fae0ce75",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__Bsx9vgR/steps/stage-10/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-04/artifacts/workspace/output/portfolio.xlsx": "138f49e54a77f3b7561c5f7e696bbccb5e1412645c9af06421ff693c0b25ec9d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-04/artifacts/workspace/output/portfolio_state.json": "73bfa70ee542ef38063b9b35a0fbbc892d6f6ec11f2e5f716d0e5fe9423df7d4",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-05/artifacts/workspace/output/portfolio.xlsx": "c6b23375a437e144e76021c49c280db6195c0d6fc92fdf183aead2309ca492bb",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-05/artifacts/workspace/output/portfolio.csv": "a31456a859ddb1fc12bad4cfb1c617dc4a4d5ab1bed43967b05a1295503dada6",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-05/artifacts/workspace/output/portfolio_state.json": "b35ec39acbcef6e2e7fbbf84bf30c7b841300a5d008332ac6e1462d6501e30be",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-05/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-06/artifacts/workspace/output/portfolio.xlsx": "c70d7bce241ddeeb17822ca18d9c7fcd09b20898d3816741361209fc3090cdbb",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-06/artifacts/workspace/output/portfolio.csv": "73ebd593f86a720a0ad8250be94bdd43b38eb34a8a3cb2c8ab7945c828992b4d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-06/artifacts/workspace/output/portfolio_state.json": "be3818a132922f6ddc023829149418afc83fb9aa7c31f8c79a613f1483292a38",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-06/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-07/artifacts/workspace/output/portfolio.xlsx": "b0b88c240083cf6f73cd5211a0481c2b49cc31175c7134dec6c6e815c69d1f5b",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-07/artifacts/workspace/output/portfolio.csv": "ffc71d5f1a19103cf4aa71a1a4b5feb2857befc6960cbb25ccbb56f395d30386",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-07/artifacts/workspace/output/portfolio_state.json": "c4a3251fb86439660c3e7c2c8d131ac8931e2a04e0c557cd7d351ec7271d559d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-07/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-08/artifacts/workspace/output/portfolio.xlsx": "07a92687a1fe621f065f45fa6da6ee489c276a0bcad083999a94408fce8f0f85",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-08/artifacts/workspace/output/portfolio.csv": "c19ed0675508d95b19ea722d6c51e284ae075621c122a496a569a72cd2c6d395",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-08/artifacts/workspace/output/portfolio_state.json": "0db3fce7c0f6e8e4f590a0a6d0bab082f8b81a642fc8f1ce7b76e67f72fdb09a",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-08/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-09/artifacts/workspace/output/portfolio.xlsx": "c73d6aec604cc089ff8cf1f6b5058148a0c359d860a5c02b16e6235000c6d140",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-09/artifacts/workspace/output/portfolio.csv": "ef7a56d57e10a6d8fdbf953ac7800f1a35b2358fccc2f0e03d4b7ea662ef6991",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-09/artifacts/workspace/output/portfolio_state.json": "3f07f58cd214bac40426159029ec9a678f7861953b47ef5f0df73ca5b73aa338",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-09/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-10/artifacts/workspace/output/portfolio.xlsx": "f31f58fc73ba869323c4c9fde849a6b1d707462d5707962f685428767d6e3bb7",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-10/artifacts/workspace/output/portfolio.csv": "ef7a56d57e10a6d8fdbf953ac7800f1a35b2358fccc2f0e03d4b7ea662ef6991",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-10/artifacts/workspace/output/portfolio_state.json": "829a43d181c4a62e1c4d48e4d08613f6ddfdffa0564b84c81763ee100c5c5036",
+    "docs/research/20261030-real50-completion/deep016-portfolio/native-v4/episodes/CB-R2-016-reset/jobs/cb-r2-016-reset/CB-R2-016__RhGZxiY/steps/stage-10/artifacts/workspace/output/portfolio_method.json": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d"
+  },
+  "author_reference_imported": false,
+  "external_model_calls": 0
+}

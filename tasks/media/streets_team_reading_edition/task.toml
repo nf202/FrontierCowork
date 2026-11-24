@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+[task]
+name = "design-media/streets_team_reading_edition"
+version = "harbor-adapter-1.1.0"
+description = "streets team reading edition"
+
+[metadata]
+category = "design-and-media"
+source_task_id = "streets_team_reading_edition"
+evaluation_mode = "manual_semantic_required"
+automatic_quality_scoring = false
+runtime_validation = "shared_native_runtime_smoke_passed_inputs_hash_verified"
+dynamic_staging = "not_required"
+
+[agent]
+timeout_sec = 5400.0
+network_mode = "no-network"
+
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-media/runtime@sha256:2ed7583ff2545ad4096340c4b7d722c924134a629f4add14ee8bcc68a29b34c3"
+network_mode = "no-network"
+build_timeout_sec = 3600.0
+cpus = 4
+memory_mb = 16384
+storage_mb = 65536
+
+[verifier]
+timeout_sec = 600.0
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 1024
+storage_mb = 65536
+
+[[artifacts]]
+source = "/workspace/outputs"
+destination = "output"

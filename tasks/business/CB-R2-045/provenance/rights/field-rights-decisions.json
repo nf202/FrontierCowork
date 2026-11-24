@@ -1,0 +1,95 @@
+{
+  "scope": "Only listed source fields; does not certify new fields, software/image redistribution or final task acceptance.",
+  "sources": [
+    {
+      "source_id": "fsa",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "provenance/rights/fsa-0-fsa-terms.html",
+          "url": "https://www.gov.uk/government/organisations/food-standards-agency/about/about-our-services",
+          "sha256": "e9c3c8dfe5883c9b322f340cfea1d1f6918e01b5c7560371fe1937bebee2f695"
+        }
+      ],
+      "reviewed_cleaned_sha256": "d380208f0a2b2e28a8eb527c7b352b632e09ad12bc146b00cf1c5c9863041103",
+      "public_release_fields": [
+        "source_row",
+        "FHRSID",
+        "BusinessTypeID",
+        "BusinessType",
+        "RatingValue",
+        "RatingDate",
+        "LocalAuthorityCode",
+        "SchemeType",
+        "NewRatingPending",
+        "Scores_Hygiene",
+        "Scores_Structural",
+        "Scores_ConfidenceInManagement"
+      ],
+      "training_fields": [
+        "source_row",
+        "FHRSID",
+        "BusinessTypeID",
+        "BusinessType",
+        "RatingValue",
+        "RatingDate",
+        "LocalAuthorityCode",
+        "SchemeType",
+        "NewRatingPending",
+        "Scores_Hygiene",
+        "Scores_Structural",
+        "Scores_ConfidenceInManagement"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "FHRSID",
+        "BusinessTypeID",
+        "BusinessType",
+        "RatingValue",
+        "RatingDate",
+        "LocalAuthorityCode",
+        "SchemeType",
+        "NewRatingPending",
+        "Scores_Hygiene",
+        "Scores_Structural",
+        "Scores_ConfidenceInManagement"
+      ],
+      "excluded_fields": [
+        "BusinessName",
+        "LocalAuthorityBusinessID",
+        "AddressLine1/2/3/4",
+        "PostCode",
+        "Geocode",
+        "LocalAuthorityEmailAddress",
+        "FSA logo and rating imagery"
+      ],
+      "semantic_limits": [
+        "Snapshot ExtractDate 2026-10-29 must travel with record, not current perpetual safety certification.",
+        "Exempt/AwaitingInspection are not zero ratings.",
+        "119 absent RatingDate and 120 absent Hygiene score values remain missing.",
+        "FHRSID can identify original establishment: minimization, not complete anonymity.",
+        "Procurement eligibility threshold is constructed policy, not an FSA legal rule."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      },
+      "license_text": {
+        "path": "provenance/rights/ogl-v3.html",
+        "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5"
+      }
+    }
+  ]
+}

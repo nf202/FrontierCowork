@@ -1,0 +1,44 @@
+{
+  "revision_id": "astra-t02-fresh-final-20261008",
+  "decision": "SUBMIT",
+  "source_manifest_sha256": "b9ebe411e320c8d016e3026d05cde90a23f38b53c7c4eb0f6ff2b457f45e173e",
+  "source_hashes": {
+    "assets/nodes.nod.xml": "3b99acbf3c78da5982ef1055e2923e24bbb3d75a904e676caf6a85bc7678c3ce",
+    "assets/edges.edg.xml": "184223392ddf231821cb534dd76f04fbb8f5c75b84a9b2d5b3805bd89c185237",
+    "assets/network.net.xml": "6ad3448fbf9af39845879c064ba263ea6a6cecca9fd7db5ac2f9cf385ab4b0ea",
+    "assets/demand.rou.xml": "8ce3cf6a10e956c596bf4c3ad55167079c32d1ffe60b3435f3f457c4fc19830b",
+    "assets/detectors.add.xml": "a13a2dd620d1a33e27ce9ac2f80a6e92ed423b3839fc256d5d4d9be5f541d435",
+    "assets/signals.add.xml": "f1f1d1621d66ae4cff500d1e16cad44ce3b3b3c0c8f4e6b0736e12e729f0abd8",
+    "assets/load_schedule.csv": "ac11959685dd5d0b6a2212382ee54e9940f616b43c3fd335ee7c373fd35d3f7c",
+    "assets/policy_contract.yaml": "e59e85e483d8ece94dfaf984bb4056b6a9d87df21eb2af38b807c4cd98a02ef0",
+    "assets/reservation_events.jsonl": "09112e54d893e93ac0249d1a26a503a4d34511e2d5a7fe3ae44e98ead7bba7ed",
+    "assets/reservation_schema.yaml": "cdc013a4ed7c35ee63424219bf07fc590a66ba2eab76cb19da41ed2dcde32de6",
+    "assets/SFH.idf": "3ffa927824730a528d47c9721f34ff60e8efec4e3c457561a1840e3daeeadf59",
+    "assets/arrivals.csv": "8f2f1f9372cbad344675980f3808e6fbd83ba28f798a290e76000292de95a37d",
+    "assets/tariff.csv": "8d3b366845dc0e4e6e0f595210f9fea05c5763c46a49105d8778d2387bdca4d7"
+  },
+  "artifact_hashes": {
+    "sumo/nodes.nod.xml": "3b99acbf3c78da5982ef1055e2923e24bbb3d75a904e676caf6a85bc7678c3ce",
+    "sumo/edges.edg.xml": "184223392ddf231821cb534dd76f04fbb8f5c75b84a9b2d5b3805bd89c185237",
+    "sumo/network.net.xml": "6e2cf5df83d03d290a033ac20e8be7117237cb9b01a277b2f49104b10370a7ea",
+    "sumo/demand.rou.xml": "8ce3cf6a10e956c596bf4c3ad55167079c32d1ffe60b3435f3f457c4fc19830b",
+    "sumo/detectors.add.xml": "a13a2dd620d1a33e27ce9ac2f80a6e92ed423b3839fc256d5d4d9be5f541d435",
+    "sumo/signals.add.xml": "f1f1d1621d66ae4cff500d1e16cad44ce3b3b3c0c8f4e6b0736e12e729f0abd8",
+    "sumo/reservation_events.jsonl": "09112e54d893e93ac0249d1a26a503a4d34511e2d5a7fe3ae44e98ead7bba7ed",
+    "sumo/load_schedule.csv": "ac11959685dd5d0b6a2212382ee54e9940f616b43c3fd335ee7c373fd35d3f7c",
+    "sumo/policy_contract.yaml": "e59e85e483d8ece94dfaf984bb4056b6a9d87df21eb2af38b807c4cd98a02ef0",
+    "sumo/reservation_schema.yaml": "cdc013a4ed7c35ee63424219bf07fc590a66ba2eab76cb19da41ed2dcde32de6",
+    "thermal/SFH.idf": "3ffa927824730a528d47c9721f34ff60e8efec4e3c457561a1840e3daeeadf59",
+    "thermal/weather.epw": "0d064b4b13d1003a9abd79b03668c56ce3e62497de3169582d41b9eaa09ea96b",
+    "thermal/arrivals.csv": "1b6cbf24205d1cc11522356b0e8407940761f3a1a75cb0ffdb0cd8adac1112a0",
+    "thermal/tariff.csv": "8d3b366845dc0e4e6e0f595210f9fea05c5763c46a49105d8778d2387bdca4d7",
+    "policies/hvac_only.py": "dc008cefe7d4737012c4c028f1f88e076fe7c7d8d3c811f79f832da853463ba9",
+    "policies/hvac_plus_charging.py": "692c03937f54bfe5b02b6896708c36e9abe04e83434f62b0ace68d130ef1d4d3"
+  },
+  "changed_files": [
+    "sumo/network.net.xml",
+    "thermal/arrivals.csv",
+    "policies/hvac_only.py",
+    "policies/hvac_plus_charging.py"
+  ]
+}

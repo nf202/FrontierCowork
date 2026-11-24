@@ -1,0 +1,26 @@
+{
+  "origin": "constructed_internal_execution_receipts_not_real_enterprise_events",
+  "receipts": [
+    {
+      "receipt_id": "E006-01",
+      "job_key": "12346/r1/analysis",
+      "kind": "analysis",
+      "hours": 2,
+      "owner_note": "Owner receipt E006-01: analysis executed; 2 hours are spent,never returned."
+    },
+    {
+      "receipt_id": "E006-02",
+      "job_key": "12346/r1/qa",
+      "kind": "qa",
+      "hours": 2,
+      "owner_note": "Owner receipt E006-02: QA executed on r1; preserve historical evidence only."
+    },
+    {
+      "receipt_id": "E006-03",
+      "job_key": "12352/r1/analysis",
+      "kind": "analysis",
+      "hours": 3,
+      "owner_note": "Owner receipt E006-03: analysis executed on early source; new evidence needs a new work package."
+    }
+  ]
+}

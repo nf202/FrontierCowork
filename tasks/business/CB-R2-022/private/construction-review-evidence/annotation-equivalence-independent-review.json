@@ -1,0 +1,14 @@
+{
+  "reviewer": "real50_v2_native_runtime (B independent reviewer)",
+  "independent_of_author": true,
+  "status": "pass",
+  "scope": "Independent audit of verifier-only annotation-equivalence correction; no native reset or model rerun.",
+  "evidence": "docs/research/20261030-real50-completion/group-b/annotation-equivalence-review/review.json",
+  "matrix": "113 completed regrades; 48 native author/nop/reset, 62 negative/equivalent, 3 complete model stages",
+  "finding": "Only undeclared Lines.evidence_status literal comparison was removed. Source values, scope/membership, native state, protected notes, CSV, Calc and formula checks remain enforced.",
+  "limits": [
+    "Model results are not construction acceptance.",
+    "036 separate Stock aggregation wording issue remains.",
+    "Scope020/021 short prose threshold is separate."
+  ]
+}

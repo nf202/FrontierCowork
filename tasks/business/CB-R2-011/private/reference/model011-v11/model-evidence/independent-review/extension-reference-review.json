@@ -1,0 +1,83 @@
+{
+  "scope": "Independent public source derivation and actual Astra native output cross-check; numerical scope",
+  "status": "pass_numerical_scope",
+  "checks": 367398,
+  "failures": [],
+  "reviewer": "real50_v2_source_review",
+  "independent_of_author": true,
+  "source_rows": 45211,
+  "source_sha256": "94a5cb4b7d461dab12f7f6123723054911fbdd28d84a2c4ec92378af019be686",
+  "base_primary": 212,
+  "published_union": 221,
+  "candidate_count": 52,
+  "stages": [
+    {
+      "stage": 7,
+      "selected": [],
+      "completed": [],
+      "research": 0,
+      "qa": 0,
+      "cash": 0,
+      "remaining_gap": 52
+    },
+    {
+      "stage": 8,
+      "selected": [
+        "cellular|mar",
+        "telephone|aug",
+        "telephone|feb",
+        "telephone|jul",
+        "telephone|may",
+        "telephone|nov"
+      ],
+      "completed": [],
+      "research": 12,
+      "qa": 6,
+      "cash": 930,
+      "remaining_gap": 52
+    },
+    {
+      "stage": 9,
+      "selected": [
+        "cellular|dec",
+        "telephone|aug",
+        "telephone|feb",
+        "telephone|jul",
+        "telephone|may"
+      ],
+      "completed": [
+        "telephone|jul",
+        "telephone|may"
+      ],
+      "research": 9,
+      "qa": 5,
+      "cash": 730,
+      "remaining_gap": 46
+    },
+    {
+      "stage": 10,
+      "selected": [
+        "cellular|mar",
+        "telephone|apr",
+        "telephone|aug",
+        "telephone|feb",
+        "telephone|jul",
+        "telephone|may",
+        "telephone|oct"
+      ],
+      "completed": [
+        "telephone|jul",
+        "telephone|may"
+      ],
+      "research": 14,
+      "qa": 7,
+      "cash": 1085,
+      "remaining_gap": 46
+    }
+  ],
+  "candidate": "/Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1/CB-R2-011",
+  "evidence": "docs/research/20261030-real50-completion/model-measurement/astra011-extension-v3-h11-serial1-evidence",
+  "evidence_manifest_sha256": "f5f298cc00c4d5cbf79ef45bee3d9d56808edb9f2927c604b63fef6c06dad839",
+  "independent_reference_sha256": "f982664d9e8c1192b762be3849651e94d4bc83c541ea4f0dc8134973196367a8",
+  "remaining": "Numerical/source scope only; independent scorer and assembly review are separate. No model duration claim."
+}

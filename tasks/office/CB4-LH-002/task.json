@@ -1,0 +1,102 @@
+{
+  "id": "CB4-LH-002",
+  "title": "Attendance outreach final-month approval",
+  "language": "en",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "authored_request",
+    "real_user_request": false
+  },
+  "rights": {
+    "internal_evaluation": "subject to source conditions",
+    "redistribution": "pending independent review",
+    "training": "pending"
+  },
+  "readiness": "candidate_pending_validation",
+  "validation": {
+    "model_score": null
+  },
+  "source_group_id": "dfe-absence-202425",
+  "features": {
+    "long_horizon": {
+      "claim_status": "candidate",
+      "mechanism": "Source cohorts\u2192preserved original plan\u2192approved actuals/no-show backlog\u2192follow-up-first replan\u2192second actual closure\u2192future capacity/expense handoff"
+    },
+    "multi_source_reconciliation": {
+      "claim_status": "candidate",
+      "mechanism": "Annual/termly incompatible count bases plus approved attendance revisions"
+    },
+    "cross_artifact_consistency": {
+      "claim_status": "candidate"
+    },
+    "multimodal_precision": {
+      "claim_status": "not_covered"
+    }
+  },
+  "assets": [
+    {
+      "path": "environment/input/PROVENANCE.md",
+      "sha256": "6577be6c724d5bff5d7d3195ca0a77f1381e7973400ac7b43be19d43045a7a9f",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/case.json",
+      "sha256": "229e27d00399e148b855290c85eecf874ba000ee574aa6e36b17b2bb0ac076e1",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/contract.md",
+      "sha256": "0d4fc59304727b779ee09caf1f55f4da23e4456b51e8208de4d92c5e8a5f943b",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/CB2-BD-013-projection-annual.csv",
+      "sha256": "b3847cf0bd97b301e5ffc3eea45729e9e9baea8d04fef983399ee8fcfa7a6de6",
+      "origin_url": "https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_observation",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/CB2-BD-013-projection-termly.csv",
+      "sha256": "0b62a35c55f30fceb3f2f30c88ae5643e3f99ea1ee3cf370c4f7823576ca52fd",
+      "origin_url": "https://explore-education-statistics.service.gov.uk/find-statistics/pupil-absence-in-schools-in-england",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_observation",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/PROVENANCE.md",
+      "sha256": "210387d8e98f0ad690d81aec82b36dbe635c7a9199162d10e6b5b82a7e861365",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter-descriptor.json",
+      "sha256": "88b89963f6c1566838ab087ddcb5ac87a3a3550758938c390ded2abd66640d4c",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "af672402c51f9b4db86e2c3f7a9e9743c92a5c7517e65c02778349586f5a7deb",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    }
+  ]
+}

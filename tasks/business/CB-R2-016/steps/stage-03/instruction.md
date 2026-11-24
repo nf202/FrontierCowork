@@ -1,0 +1,1 @@
+Continue the existing editable workbook. Read the newly delivered visual-review.png, apply the marked display choice and repair the highlighted presentation problems. Preserve source totals, earlier notes and the current human handoff. Read persistent input/contract.md; no rewrite of unrelated work.

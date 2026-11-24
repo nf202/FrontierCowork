@@ -1,0 +1,43 @@
+{
+  "task_id": "CB-R2-045",
+  "schema_version": "CoworkBench-task-v0.2",
+  "title": "跨地区证据签批、授权撤回与原生审批隔离",
+  "apps": [
+    "ERPNext Supplier",
+    "LibreOffice Calc"
+  ],
+  "stages": 6,
+  "source_rows": 73,
+  "construction_status": "scoped_source_reference_native_assembly_accepted",
+  "features_accepted": [],
+  "long_horizon_claim": false,
+  "implementation_notes": [],
+  "source_publications": 12,
+  "validation": "private/validation/approval-v2/summary.json",
+  "candidate_version": "standard-v2-approval045-v4-assembled",
+  "independent_reference": "private/reference/current-portable/portable_reference.py",
+  "construction_review": "private/reference/current-portable/review.json",
+  "assembly_review": "private/validation/standard-v2-assembly-independent/review.json",
+  "long_horizon_accepted": false,
+  "current_version_model_runs": 0,
+  "measurement_protocol": "h13_step_only",
+  "historical_acceptance_metadata": {
+    "source": "accepted_with_conditions",
+    "native": "18/18 controls passed",
+    "direct_entry": "6/6 author phases passed",
+    "full_grader_controls": "23/23 passed",
+    "native_permissions": "3/3 actual task-credential probes passed",
+    "independent_reference": "pending",
+    "construction_review": "pending",
+    "server": "not_run",
+    "model": "not_run"
+  },
+  "observed_amd64_author": {
+    "status": "accepted_with_conditions",
+    "stages": 6,
+    "review": "private/validation/supplier045/observed-amd64-v4/independent-review/review.json",
+    "evidence": "private/validation/supplier045/observed-amd64-v4/observed-native",
+    "new_nop_reset_in_this_addendum": false,
+    "actual_source_read_acceptance": false
+  }
+}

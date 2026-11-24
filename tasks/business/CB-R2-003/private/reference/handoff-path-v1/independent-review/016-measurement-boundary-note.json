@@ -1,0 +1,23 @@
+{
+  "status": "reviewed_design_boundary",
+  "reviewer": "real50_v2_source_review",
+  "independent_of_author": true,
+  "candidate_sha256": "2f268d6a361334fed3158eba3fae1fb733e0f8a6832197d3bedbd29b71d51bc0",
+  "new_model_trial_required_for_new_environment_results": true,
+  "reason": "Main /workspace now uses a new named volume; witness additionally mounts this agent workspace readonly/nocopy and records root handoff hashes. This changes execution/environment bytes, persistence and trusted capture, rather than merely fixing score interpretation of a frozen original. Full control/reset acceptance must precede a new frozen environment measurement.",
+  "required_handling": [
+    "Keep original accepted016h12 trial and old snapshot/results immutable and explicitly version-bound.",
+    "After complete candidate/environment independent acceptance, create new publication/evaluation snapshot or explicit new-version016 cohort with exact execution hashes, same h12/model/budget, new trial registration and fresh reset.",
+    "Do not substitute author/root-reset results for model measurements, or relabel old016 results as measured under new environment.",
+    "Other49 unchanged tasks need no model rerun solely for this016change; aggregation must disclose per-task version mapping."
+  ],
+  "full_candidate_accepted": false,
+  "awaiting": "Complete assembled candidate,40stage controls,archive/permissions evidence and binding for separate bounded review.",
+  "evidence_sha256": {
+    "bench/business-real50-v2/tasks/CB-R2-016/environment/docker-compose.yaml": "f991db54c878aa6760cd682c07180033a5b83de34d036016a83b1ecca52fcae7",
+    "bench/business-real50-v2/construction/candidates/root016-handoff-witness-v2/CB-R2-016/environment/docker-compose.yaml": "81d52e24126f7f6d39e8766e16450ed815ac381ad4ac6b4846edccc2a606b8e5",
+    "bench/business-real50-v2/tasks/CB-R2-016/environment/witness/snapshot.py": "55a438c397865baf7c474ac5f12a0830903b94427927ea7b6d310987d7dfbfef",
+    "bench/business-real50-v2/construction/candidates/root016-handoff-witness-v2/CB-R2-016/environment/witness/snapshot.py": "6cff29be3b53cb7ed97a138796d46d899361c37c78d8e288cee7231161d1be48",
+    "docs/research/20261030-real50-completion/handoff-path-shared-v1/016-candidate-v2.json": "cd347f760c10fccedd4b90082400fbcb59136edb46fc9c8a48aab7f4cc12dbb3"
+  }
+}

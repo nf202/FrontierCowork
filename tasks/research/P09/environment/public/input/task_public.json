@@ -1,0 +1,22 @@
+{
+  "task_id": "P09-business-v1",
+  "version": "1.0.0-candidate-unfrozen",
+  "deliverables": [
+    "research.ods or research.xlsx",
+    "report.odt or report.docx",
+    "figure.svg or figure.png",
+    "existing six CSV audit interfaces",
+    "claims.csv or equivalent located native ledger",
+    "analysis.py and modules",
+    "run_manifest.json"
+  ],
+  "execution": {
+    "mode": "hybrid_cli_allowed",
+    "max_wall_seconds": 5400,
+    "max_actions": 600,
+    "action_601": "actual exhaustion",
+    "network_policy": "no-network plus controlled project inference exception"
+  },
+  "allowed_tools": "CLI/Python/native Office; no prohibition on legitimate scripts",
+  "initial_materials": "all files in /work/input; source_index.json identifies actual statistics versus constructed commission"
+}

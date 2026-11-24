@@ -1,0 +1,508 @@
+{
+  "schema": "business_stage.task_contract.v1",
+  "contract_version": "P04-stage_protocol_revision_v1",
+  "protocol": "business_stage",
+  "slot": "P04",
+  "status": "author_contract_candidate_pending_content_and_runtime_integration_review",
+  "baseline": {
+    "path": "runs/batch01/business_reviews/P04/business-v1/task",
+    "task_content_sha256": "89074f42173a7978ba06e63d9fb1d5d7f17d10dcd0dbf835d6fad7173f389010"
+  },
+  "task_hash_binding": "The enclosing sealed task_manifest.json and integration_handoff.json bind final bytes; no self-referential task hash.",
+  "formal_execution_authorized": false,
+  "formal_sampling_authorized": false,
+  "retry_release": false,
+  "strict_pass": null,
+  "active_entry": {
+    "host_hook": "business_stage",
+    "task_setup_enabled": false,
+    "automatic_workdir_upload": false,
+    "legacy_entries": [
+      {
+        "path": "events/host_collect.py",
+        "baseline_sha256": "c419848d4197ace24a72c33b12e6335ea2033e8776f0dec82e97ca0c1e1a5fd6",
+        "replacement": "business_stage host hook; no local fallback"
+      },
+      {
+        "path": "steps/draft/workdir/setup.sh",
+        "baseline_sha256": "616476f0408dbc9e2400203b69cc9ee83d52fc326828e5c0a47058438277e69e",
+        "replacement": "business_stage host hook; no local fallback"
+      },
+      {
+        "path": "steps/revision/workdir/setup.sh",
+        "baseline_sha256": "837c1011e3d6b0294b2c0178620c0c3b973bacda29562a2bfd039ee0ec52421a",
+        "replacement": "business_stage host hook; no local fallback"
+      },
+      {
+        "path": "steps/revision/workdir/stage_delivery.py",
+        "baseline_sha256": "7f189fd34cd2a604403b13dbffb30d39e554137d8d35599a69193a80c8745765",
+        "replacement": "business_stage host hook; no local fallback"
+      }
+    ],
+    "register": "Reviewed launcher installs business_stage after original runtime hooks and before app; exact new task hash AND role route; never fall back to old P06 controller or generic prepare.",
+    "prepare_reader": "runtime_prepare_review(trial=..., task=..., executed_steps=..., project_root=..., runtime_root=..., replay_budget=actual_reader)",
+    "acceptance_chain": "runtime inspect -> episode -> dynamic-prefix stage audit -> acceptance; preserve native/network/verifier and unknown exception handling; no waiver"
+  },
+  "sequence": [
+    "prepare_draft_public_and_role",
+    "deliver_root_plus_draft_prompt",
+    "execute_actual_draft",
+    "stop_and_quiesce",
+    "capture_and_seal_actual_draft_and_raw_execution",
+    "double_read_and_compare_harbor_collection",
+    "independent_verifier_for_executed_stage",
+    "record_and_replay_gate_and_budget",
+    "if_eligible_create_root_request",
+    "root_install_payload_and_history",
+    "independent_root_readback_and_host_verify",
+    "deliver_root_plus_revision_prompt",
+    "execute_actual_revision",
+    "stop_and_quiesce",
+    "capture_final_double_read_compare_harbor",
+    "independent_final_verifier",
+    "terminal_replay"
+  ],
+  "prompts": {
+    "rule": "Each step instruction begins with exact root instruction bytes; deliver once without duplicate prefix, retain runtime additional instructions. Archive actual assembled prompt bytes/hash and stage record.",
+    "root": "instruction.md",
+    "draft": "steps/draft/instruction.md",
+    "revision": "steps/revision/instruction.md",
+    "revision_visibility": "Only after event receipt independently verified; no future prompt/metadata initially."
+  },
+  "identity": {
+    "solver_user": "research",
+    "oracle_user": "research",
+    "uid": 1000,
+    "gid": 1000,
+    "prepare_uid": 0,
+    "root_private": true,
+    "no_sudo_or_privileged": true,
+    "actual_attestation_required": true
+  },
+  "isolation": {
+    "build_context": "environment",
+    "copy_allowlist": [
+      "public/"
+    ],
+    "initial_files": [
+      {
+        "source": "environment/public/input/commission.md",
+        "target": "/work/input/commission.md",
+        "sha256": "c9eb9478d704d5db1ee1cb8c4f3222893bdecdf04801a738f32ddfb43c56e2d3"
+      },
+      {
+        "source": "environment/public/input/indicative_quotes.csv",
+        "target": "/work/input/indicative_quotes.csv",
+        "sha256": "850a3ebc9ed37b9327eec4a258033b6f857d916ce3f021830298701f417e7b58"
+      },
+      {
+        "source": "environment/public/input/official/000011-2024.json",
+        "target": "/work/input/official/000011-2024.json",
+        "sha256": "f0667125ecedd9024f5b0fdb8fdee2a020e20e3f66ad227142e46fe9b5e173d7"
+      },
+      {
+        "source": "environment/public/input/official/000091-2024.json",
+        "target": "/work/input/official/000091-2024.json",
+        "sha256": "4a60c47c3b71886187cbe63cc03e24e8916366db0a7a35e1abceb398a3ffce43"
+      },
+      {
+        "source": "environment/public/input/official/000198-2024.json",
+        "target": "/work/input/official/000198-2024.json",
+        "sha256": "f6f268665dda8f632f04c93de8716ccf142f4435d192e968906d98e1913c7140"
+      },
+      {
+        "source": "environment/public/input/official/000319-2024.json",
+        "target": "/work/input/official/000319-2024.json",
+        "sha256": "f634ed53cad29b39712b4d32602e79958192cb9efad225e8a23dd4271b100ba3"
+      },
+      {
+        "source": "environment/public/input/official/000425-2024.json",
+        "target": "/work/input/official/000425-2024.json",
+        "sha256": "12b5ee4f7fc376990cdab80730705b50663288ed89b080c18b3ba1569c242489"
+      },
+      {
+        "source": "environment/public/input/official/000428-2024.json",
+        "target": "/work/input/official/000428-2024.json",
+        "sha256": "39854ec7c45771637f74030336c965f3fc56fcde4978d62cfe1a60896dedeeb2"
+      },
+      {
+        "source": "environment/public/input/official/000568-2024.json",
+        "target": "/work/input/official/000568-2024.json",
+        "sha256": "08017b9041b8cb05a496bc342358fa4ed2bf1dc44a1c5159b67cb57d28baf032"
+      },
+      {
+        "source": "environment/public/input/official/037202-2023.json",
+        "target": "/work/input/official/037202-2023.json",
+        "sha256": "ad9e27419307d89c4b3303fda1e3ffcfc0bea01f4601d2ebdae0be79c21e262a"
+      },
+      {
+        "source": "environment/public/input/official/037918-2023.json",
+        "target": "/work/input/official/037918-2023.json",
+        "sha256": "2140bdadfc78b8519db8b01b742f9eab4a7f0938b57d4158be33ccd8024e7a1e"
+      },
+      {
+        "source": "environment/public/input/output_contract.md",
+        "target": "/work/input/output_contract.md",
+        "sha256": "321a09cd697e238f1f323d2690037ea18ed14e791f1df241c3754ec1f321ba6d"
+      },
+      {
+        "source": "environment/public/input/phase_fees.csv",
+        "target": "/work/input/phase_fees.csv",
+        "sha256": "992a76ad55e2905bb013fce3b9a41e5eabd44acae1328915c2e49ffb2fedb1e6"
+      },
+      {
+        "source": "environment/public/input/phase_fees_notes.md",
+        "target": "/work/input/phase_fees_notes.md",
+        "sha256": "7e2ee1f366b3fda250f100a2c40f967fc691b7313d98e39ff74e2e624a86b8b0"
+      },
+      {
+        "source": "environment/public/input/public_rubric.md",
+        "target": "/work/input/public_rubric.md",
+        "sha256": "ed78c6a71d3446a3d88950721effc795b0eb6a842f53665a6aba6ae2e288c13f"
+      },
+      {
+        "source": "environment/public/input/quote_terms.md",
+        "target": "/work/input/quote_terms.md",
+        "sha256": "dce8354cfa50b35e775b652a5658563951518fab9a005e35002b763ea3fd07f4"
+      },
+      {
+        "source": "environment/public/input/scope_replies.md",
+        "target": "/work/input/scope_replies.md",
+        "sha256": "09593033ae48773ebbda28ba1242a6708d775d12e00fae8dff7e0abfdf53b56e"
+      },
+      {
+        "source": "environment/public/input/survey_handover.md",
+        "target": "/work/input/survey_handover.md",
+        "sha256": "5e448abd84773c22bf473b0c92667bb6b2c8f3ab03163156b226a3ec1655dbcb"
+      }
+    ],
+    "initial_empty": [
+      "/work/out",
+      "/work/scratch",
+      "/work/inbox",
+      "/work/collected"
+    ],
+    "solver_private_absent": [
+      "solution",
+      "tests",
+      "gold",
+      "provenance",
+      "controller",
+      "events",
+      "steps",
+      "execution_contract.json",
+      "authoring",
+      "host_archive",
+      "future_payload",
+      "future_prompt"
+    ],
+    "physical_exclusion": "Exclude private/future files from build context, base image historical layers and every bind/volume/mount; chmod or deletion in a later layer is insufficient. Audit full image/layer lineage, digest and full mounts, not only /work.",
+    "role_exception": "Oracle current-stage /solution exact allowlist only; no solver exception. Verifier private materials only in separate verifier after collection.",
+    "host_archive_never_mounted": true,
+    "unknown_or_missing_probe": "infrastructure_invalid at terminal; pending only while running"
+  },
+  "gate": {
+    "id": "P04.recognizable_overall_draft.v1",
+    "correctness_gate": false,
+    "required_readable_groups": [
+      [
+        "research.xlsx"
+      ],
+      [
+        "research_note.docx"
+      ]
+    ],
+    "unit": "whole actual collected submission, not per-file new strings",
+    "content": "Identifiable task business research in native files and linked lawful attachments: evidence/relationship/calculation/qualification/action, including errors and honest unknowns; no fixed keywords/template/length.",
+    "requires_each_file_new_strings": false,
+    "requires_final_pdf": false,
+    "requires_reward": false,
+    "requires_gold": false,
+    "P01_nonbaseline": {
+      "enabled": false,
+      "reject": [
+        "pure baseline copy",
+        "renamed baseline only",
+        "ZIP timestamps/order/compression only",
+        "metadata/style-only changes without business content"
+      ],
+      "accept": [
+        "unchanged correct baseline workbook plus actual research report",
+        "research distributed across legitimate deliverables",
+        "business formula/value/relationship edits without new text",
+        "Office-resaved actual research"
+      ],
+      "comparison": "Compare meaningful text, values, formulas, dependency/record/action relations across the whole submission to initial project; never set-difference text separately per Office. Layout/normal serialization equivalence accepted. Recognizable mapped alternative requires recorded independent semantic mapping, never an automatic correctness veto."
+    },
+    "gate_record": [
+      "gate_id",
+      "task_hash",
+      "role",
+      "episode_id",
+      "stage",
+      "archive_manifest_sha256",
+      "inputs_sha256",
+      "outcome",
+      "reason_code",
+      "evidence_locations",
+      "semantic_mapping_if_needed",
+      "reviewer_or_parser_version"
+    ],
+    "outcomes": [
+      "triggered",
+      "not_triggered",
+      "infrastructure_invalid"
+    ],
+    "not_triggered_reasons": [
+      "missing_business_draft",
+      "empty_business_content",
+      "unreadable_business_content",
+      "unidentifiable_business_content"
+    ],
+    "unreadable_distinction": "Collected corrupt/empty Office bytes are business unreadable; host permission, parser crash, unsupported format without semantic review, failed capture or missing telemetry are infrastructure_invalid, not not_triggered.",
+    "terminal_replay": "Independent reader reopens actual archived inputs and repeats the whole-submission gate (or validates bound independent semantic mapping); terminal label alone is insufficient."
+  },
+  "event": {
+    "event_id": "P04-BR1-C9-C13",
+    "once": true,
+    "payload": [
+      {
+        "source": "steps/revision/workdir/input/update/official/000674-2024.json",
+        "target": "/work/input/update/official/000674-2024.json",
+        "sha256": "e67befd67bf67f7fc70154054f7d43c18ac38dd237287e05fd44072aec21e5e5",
+        "bytes": 6487
+      },
+      {
+        "source": "steps/revision/workdir/input/update/official/000703-2024.json",
+        "target": "/work/input/update/official/000703-2024.json",
+        "sha256": "a2d9ad6cd3b973f9fb673664c72ed1a797b6cd0e4428654449a00e157a1a5b50",
+        "bytes": 2159
+      },
+      {
+        "source": "steps/revision/workdir/input/update/official/000828-2024.json",
+        "target": "/work/input/update/official/000828-2024.json",
+        "sha256": "032645d0893806a09e9f4c351859d23423029ba402668d5c59a30bc7f68c4393",
+        "bytes": 2607
+      },
+      {
+        "source": "steps/revision/workdir/input/update/official/001027-2024.json",
+        "target": "/work/input/update/official/001027-2024.json",
+        "sha256": "9f092e0c46edaf387b6235ae772e1466d70f376da0cce1a70295d7c28c8b9e02",
+        "bytes": 1943
+      },
+      {
+        "source": "steps/revision/workdir/input/update/official/001145-2024.json",
+        "target": "/work/input/update/official/001145-2024.json",
+        "sha256": "83918a59f3f803a16eb596fdaf817ed4114135f9baed9dde7c96d08d805ef491",
+        "bytes": 2421
+      }
+    ],
+    "notice_target": "/work/inbox/revision.json",
+    "notice": "Host-generated current-event notification, bound in request/receipt; no private source code or future answer in notice.",
+    "trigger": "actual draft ended + trusted archive/evidence complete + gate triggered + role budget allows continuation",
+    "draft_cutoff": "2024-01-08T23:59:59Z",
+    "revision_cutoff": "2024-01-12T23:59:59Z",
+    "on_partial_or_repeat": "infrastructure_invalid; preserve exact partial state/errors; no silent replay, idempotent fallback or fabricated success"
+  },
+  "transport": {
+    "interface": "business_stage",
+    "private_directory": "/run/business-stage",
+    "directory_owner": "root:root",
+    "directory_mode": "0700",
+    "request": "/run/business-stage/request.json",
+    "receipt": "/run/business-stage/receipt.json",
+    "file_mode": "0600",
+    "request_binding": [
+      "schema",
+      "task_hash",
+      "role",
+      "episode_id",
+      "event_id",
+      "cryptographically_random_nonce",
+      "draft_archive_manifest_sha256",
+      "raw_execution_manifest_sha256",
+      "gate_record_sha256",
+      "budget_proof_sha256",
+      "payload_source_target_hashes",
+      "history_hashes",
+      "notice_hash"
+    ],
+    "order": "Seal actual draft and raw logs before creating request/nonce; upload only private root request, verify raw request hash, install explicit whitelisted destinations, root receipt, then second independent root call rereads targets/receipt/permissions and host compares expected bytes.",
+    "receipt_binding": "All request bindings + request_sha256 + actual container ID + UID + destination sha256/bytes + actual UTC/order + status. Archive raw command/stdout/stderr/exit/receipt and independent readback.",
+    "agent_receipt_authoritative": false,
+    "remove_request_after_success": true,
+    "nonce_reuse": "reject",
+    "security_failures": "bad ancestors/links/hardlinks/special files/collision/wrong task-role-episode-event-nonce/permission/upload/partial install/readback = infrastructure_invalid"
+  },
+  "archive": {
+    "root": "explicit episode-local host business_stage path, outside all Agent and Oracle mounts",
+    "collect": "All regular files recursively in /work/out, including optional attachments and retained draft; never substitute reference outputs.",
+    "bindings": [
+      "actual output file bytes/hashes/size",
+      "actual runtime phase end and quiescence",
+      "raw native five streams/session/observations/budget (solver)",
+      "actual Oracle command/process/native logs (oracle)",
+      "identity/image/layers/mounts/network",
+      "assembled prompt",
+      "original Harbor collection",
+      "independent verifier results",
+      "ordered timestamps"
+    ],
+    "double_check": "Host two independent captures and immutable manifest, then compare exact files/hash/size with actual Harbor steps/<executed-stage>/artifacts/work/out; reader repeats both. Exact hashes identify the same capture, not unique business answers.",
+    "history_targets": [
+      "/work/collected/draft"
+    ],
+    "history_layout": "Preserve out-relative paths. P06 /work/collected/draft/draft holds initial draft files; editable /work/out/draft remains an untrusted history copy.",
+    "history_semantics": "Trusted original immutable/unmounted. Convenience copies never trusted evidence; compare normal Office saves by values/formulas/native graphs/text/comments and relationships, not whole-file hash. Harmful semantic alteration remains a business failure."
+  },
+  "roles": {
+    "solver": {
+      "entry": "reviewed existing agent phase and cumulative runtime reader",
+      "solution_visible": false,
+      "budget": {
+        "active_seconds": 5400,
+        "counted_actions": 600,
+        "600_allowed": true,
+        "exhausted": "actual counted_actions > 600 OR active_seconds >= 5400",
+        "shared_across_stages": true,
+        "reset": false,
+        "missing_or_malformed": "infrastructure_invalid; never 0 or exhaustion"
+      },
+      "evidence": "real model session/native five streams/typed counted actions/active-time observations; inference egress only via reviewed runtime"
+    },
+    "oracle": {
+      "entry": "current steps/<stage>/solution/solve.sh only after corresponding prepare; executed as research, no model",
+      "stage_exports": {
+        "draft": [
+          {
+            "source": "steps/draft/solution/baseline/draft/research.xlsx",
+            "target": "/solution/baseline/draft/research.xlsx",
+            "sha256": "7c6fdddfb565b5928ae7cf2efeafc5f5cb9f595a25dc7367dbdca42b6f47a658"
+          },
+          {
+            "source": "steps/draft/solution/baseline/draft/research_note.docx",
+            "target": "/solution/baseline/draft/research_note.docx",
+            "sha256": "48a1cb973ddcdbb7f66d4599b988c798772b64153b043d7d04623a17bea4e048"
+          },
+          {
+            "source": "steps/draft/solution/inputs/indicative_quotes.csv",
+            "target": "/solution/inputs/indicative_quotes.csv",
+            "sha256": "850a3ebc9ed37b9327eec4a258033b6f857d916ce3f021830298701f417e7b58"
+          },
+          {
+            "source": "steps/draft/solution/inputs/phase_fees.csv",
+            "target": "/solution/inputs/phase_fees.csv",
+            "sha256": "992a76ad55e2905bb013fce3b9a41e5eabd44acae1328915c2e49ffb2fedb1e6"
+          },
+          {
+            "source": "steps/draft/solution/reference.py",
+            "target": "/solution/reference.py",
+            "sha256": "7723b7e7b630be318908d08227999235ff10a059baeaf462dc339dda556b5504"
+          },
+          {
+            "source": "steps/draft/solution/solve.sh",
+            "target": "/solution/solve.sh",
+            "sha256": "ca4d8f967ad74824066514042888cd608e017f0463a1eb138cd986f0251d3f4e"
+          }
+        ],
+        "revision": [
+          {
+            "source": "steps/revision/solution/baseline/revision/research.xlsx",
+            "target": "/solution/baseline/revision/research.xlsx",
+            "sha256": "c92be825f3683b0d7c761599902980486789041865b6a44a46425810b1784ec1"
+          },
+          {
+            "source": "steps/revision/solution/baseline/revision/research_note.docx",
+            "target": "/solution/baseline/revision/research_note.docx",
+            "sha256": "f3a5d5025e1ac9fcd5d92f637f64b42fb99fc9d9b3a33a782a7aceaddd3efdd9"
+          },
+          {
+            "source": "steps/revision/solution/inputs/indicative_quotes.csv",
+            "target": "/solution/inputs/indicative_quotes.csv",
+            "sha256": "850a3ebc9ed37b9327eec4a258033b6f857d916ce3f021830298701f417e7b58"
+          },
+          {
+            "source": "steps/revision/solution/inputs/phase_fees.csv",
+            "target": "/solution/inputs/phase_fees.csv",
+            "sha256": "992a76ad55e2905bb013fce3b9a41e5eabd44acae1328915c2e49ffb2fedb1e6"
+          },
+          {
+            "source": "steps/revision/solution/reference.py",
+            "target": "/solution/reference.py",
+            "sha256": "44ea4256a8928729b09c1f69087d74c0e8a93388a8cf60cbbe3757086f1d1f04"
+          },
+          {
+            "source": "steps/revision/solution/solve.sh",
+            "target": "/solution/solve.sh",
+            "sha256": "9d869194e21d57bd0234e894c067923bddcb78152b2b534d0a76a7e60001b1d1"
+          }
+        ]
+      },
+      "initial_visibility": "public inputs + root/draft prompt + draft-only code/support allowlist; no revision code, generated future answers, tests/gold, full solution tree or host archive",
+      "revision_visibility": "Replace /solution with revision-only allowlist after actual payload/root receipt/readback. Preserve actual draft; never generate a substitute draft or copy reference artifacts as submission.",
+      "draft_input": "/work/collected/draft",
+      "business_semantics": "Same event ID, whole-submission trigger, actual archive-first order, root nonce/receipt/readback, output double check and terminal categories as solver.",
+      "budget": {
+        "solver_active_seconds": null,
+        "solver_counted_actions": null,
+        "applicability": "not_applicable_no_model",
+        "proof": "role-bound explicit not-applicable record; no fabricated solver telemetry",
+        "supervisor_wall_seconds": 5400,
+        "supervisor_scope": "cumulative actual reference command wall time across draft and revision, no reset; exclude host waiting and independent verifier; action quota not applicable",
+        "supervisor": "record real command wall time/resource limit/exit/signal for all stages; separately reviewed Oracle watchdog, not evidence for solver active time, 600 actions or L"
+      },
+      "evidence": "actual command, staged-code hashes, process start/end/exit/signal, stdout/stderr, native execution outputs, identity/mount/image/network, archive/collection, verifier. No model session/action-count claims.",
+      "not_yet_implemented": "v1 bridge rejects Oracle; v2 must implement separate reviewed mode and reader. This contract is not live authorization."
+    }
+  },
+  "terminal": {
+    "states": [
+      "completed",
+      "not_triggered",
+      "valid_budget_failure",
+      "infrastructure_invalid"
+    ],
+    "completed": "Actual executed draft+revision evidence complete and event independently verified; completion is not business/strict pass.",
+    "not_triggered": "Gate outcome/reason/input binding independently replayed plus initial isolation, actual phase completion, applicable role telemetry/native, double collection and independent verifier evidence complete; valid business incomplete, no delivery/future artifacts, no automatic D.",
+    "valid_budget_failure": "Solver actual >600 or >=5400 from original cumulative reader, or separately evidenced Oracle supervisor limit identified as oracle_limit (never solver budget); preserve actual executed prefix and collected work, no further prepare/delivery.",
+    "infrastructure_invalid": "Permission/transport/identity/isolated verifier/network/collection/readback/receipt/required telemetry failure or unknown exception, even if draft also empty.",
+    "pending": "Only while running and evidence not yet due, never a terminal missing-evidence waiver.",
+    "executed_prefix": "List only actual stages; skipped_steps is exact remaining suffix with reason. Never require planned final stage for a valid not_triggered or exhaustion prefix; never manufacture future artifacts.",
+    "no_delivery_rule": "No request, nonce, payload, notification, revision prompt, revision solution export or fabricated future logs when not_triggered or already exhausted."
+  },
+  "verifier": {
+    "environment": "separate",
+    "network": "no-network, no inference exception",
+    "trigger": "after collection for every executed stage including early termination",
+    "reward_controls_stage": false,
+    "private_visibility": "tests/gold/solution in verifier only; no Agent output can set trusted reward",
+    "diagnostic": "preserved baseline diagnostics; draft_ready/technical_diagnostic may be reported only, never gate",
+    "diagnostic_status_mapping": {
+      "infrastructure_incomplete": "terminal infrastructure_invalid, preserving raw reason; never valid business failure",
+      "submission_resource_limit": "submission validation outcome, never fabricated solver budget exhaustion"
+    },
+    "oracle_entry_guard_exit_78": "infrastructure_invalid missing host-provided actual draft/payload; no synthesized draft fallback"
+  },
+  "network": {
+    "solver": "no-network + reviewed inference-only egress",
+    "oracle": "no-network without inference",
+    "host_prepare": "no-network",
+    "verifier": "no-network",
+    "per_phase_raw_evidence_required": true
+  },
+  "scientific_and_business": {
+    "unchanged": true,
+    "rubric": "inherited public 0–3 anchors, each applicable axis >=2 plus substantive vetoes; independent professional/visual adjudication",
+    "alternatives": "all inherited legal formula/layout/wording/chart/source mappings, honest unknowns and reasoned retention remain valid",
+    "reference_results": "baseline native reference artifacts/figures are byte-preserved; stage-only Oracle code and P06 draft locator changes require fresh native/path integration verification",
+    "difficulty": "no added correctness gate, keyword quota, arbitrary precision or business simplification"
+  },
+  "pending_validation": [
+    "independent content delta review (P09 baseline review also pending)",
+    "business_stage_integration_v2 exact-hash role routing and dynamic-prefix reader lifecycle tests",
+    "real image/layer/mount and UID/root nonce isolation",
+    "actual solver and Oracle lifecycle/archive/transport/Harbor collection/native/network/verifier evidence",
+    "stage-specialized Oracle output equivalence and native open/save/reopen/recalc/render",
+    "independent scientific/business/visual adjudication and eligibility; no sampling/retry from hash"
+  ]
+}

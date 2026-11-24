@@ -1,0 +1,26 @@
+{
+  "reviewer": "/root/deep019_completion",
+  "independent_of_author": true,
+  "scope": "Public-first interpretation before scorer/model inspection",
+  "frozen_at": "2026-10-30T07:41:27.877061+00:00",
+  "public_clause": "dependency_ready is 1 for evidence else a cross-row formula checking predecessor Completed.",
+  "interpretation": "Evidence phase has no predecessor; literal numeric1 is permitted. Other phases require a cross-row formula responding to predecessor completion. remaining_hours and basis_current still require editable dependencies. Evidence dependency_ready must be1, not arbitrary constants.",
+  "public_sha256": {
+    "instruction.md": "ab861bf51aac0fd8c3f216ae8d41dc36d6a8eb48e3816b1c6ef7a681f373f708",
+    "steps/stage-01/instruction.md": "edccc0c2a908c14678d75a46ea075304c8b3177c3e1712e198200d1f2c00f719",
+    "steps/stage-02/instruction.md": "339af770e0b74c788554d42d8d7bf7bf402424918af30616dae8e78a35631ad1",
+    "steps/stage-03/instruction.md": "c697f89dae9de4974f790759e4b18c8b9c53e23ab275383698c4adc8d05d1438",
+    "steps/stage-04/instruction.md": "dc0082fd73a75b37b318cf2639928d8ba6703a52ee934514b2aacfc644d74465",
+    "steps/stage-05/instruction.md": "2b2fa79802bd38fde0110a5f09070971bf76eba740178b3f1fc0d3b7e9b38b5e",
+    "steps/stage-06/instruction.md": "52c62a830beed6316c030372280fbb0aada75282ac1dd9f5f7df4e1dc03483f2",
+    "steps/stage-07/instruction.md": "7f3362f7e5b60f1a69054b0b2b294962bb4108efd726695dec128b9e06ce3f4c",
+    "steps/stage-08/instruction.md": "d5a4e3ae95312baff5fc518d50e3e9c33e808ae6bcd7972889b049e9fd53cb58"
+  },
+  "long_horizon_criteria": [
+    "Actual completed model execution windows excluding initialization/verifier/interstage gaps",
+    "No intentional waiting, retries or network failure inflated duration",
+    "Meaningful cross-stage prior decisions and human modifications survive interruption and later scope changes",
+    "Actual final output semantics checked against received public events"
+  ],
+  "long_horizon_verdict": "pending"
+}

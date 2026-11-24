@@ -1,0 +1,369 @@
+{
+  "identity": "inherited_private_review_aid",
+  "source": "runs/batch01/reviews/P04/v5/task/solution/expected.json",
+  "sha256": "dfdf39362774ed8dd0058e55f4c5dd7273e03658f56af46bebf05ad6f2bfc3a3",
+  "facts": {
+    "workstreams": [
+      {
+        "workstream": "CH1",
+        "lot": 1,
+        "budget_gbp": 1597000,
+        "lead": "Architect",
+        "pm": "Separate_PM_CA",
+        "ca": "Separate_PM_CA",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000703-2024"
+      },
+      {
+        "workstream": "CH2",
+        "lot": 1,
+        "budget_gbp": 1005364,
+        "lead": "Architect",
+        "pm": "Separate_PM_CA",
+        "ca": "Separate_PM_CA",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000703-2024"
+      },
+      {
+        "workstream": "CH3",
+        "lot": 1,
+        "budget_gbp": 546000,
+        "lead": "Architect",
+        "pm": "Client",
+        "ca": "Client_anticipated",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000828-2024"
+      },
+      {
+        "workstream": "BP1",
+        "lot": 1,
+        "budget_gbp": 2062000,
+        "lead": "Architect",
+        "pm": "Separate_PM_CA",
+        "ca": "Separate_PM_CA",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000703-2024"
+      },
+      {
+        "workstream": "FLD1",
+        "lot": 1,
+        "budget_gbp": 100000,
+        "lead": "Architect",
+        "pm": "Client",
+        "ca": "Client_anticipated",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000828-2024"
+      },
+      {
+        "workstream": "FLD2",
+        "lot": 2,
+        "budget_gbp": 125000,
+        "lead": "Architect",
+        "pm": "Client",
+        "ca": "Client_anticipated",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000828-2024"
+      },
+      {
+        "workstream": "HR1",
+        "lot": 2,
+        "budget_gbp": 497532,
+        "lead": "MEPH",
+        "pm": "Separate_PM_CA",
+        "ca": "Separate_PM_CA",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000703-2024"
+      },
+      {
+        "workstream": "HR2",
+        "lot": 2,
+        "budget_gbp": 200737,
+        "lead": "MEPH",
+        "pm": "Client",
+        "ca": "Client_anticipated",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000828-2024"
+      },
+      {
+        "workstream": "AC1",
+        "lot": 2,
+        "budget_gbp": 720000,
+        "lead": "Architect",
+        "pm": "Separate_PM_CA",
+        "ca": "Separate_PM_CA",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000703-2024"
+      },
+      {
+        "workstream": "AC2",
+        "lot": 2,
+        "budget_gbp": 160000,
+        "lead": "Architect",
+        "pm": "Client",
+        "ca": "Client_anticipated",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000828-2024"
+      },
+      {
+        "workstream": "AC3",
+        "lot": 2,
+        "budget_gbp": 100000,
+        "lead": "Architect",
+        "pm": "Client",
+        "ca": "Client_anticipated",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000828-2024"
+      },
+      {
+        "workstream": "AD1",
+        "lot": 2,
+        "budget_gbp": 60000,
+        "lead": "Architect",
+        "pm": "Client",
+        "ca": "Client_anticipated",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000828-2024"
+      },
+      {
+        "workstream": "AD2",
+        "lot": 2,
+        "budget_gbp": 175000,
+        "lead": "Architect",
+        "pm": "Client",
+        "ca": "Client_anticipated",
+        "budget_source": "000674-2024",
+        "lead_source": "000703-2024",
+        "pm_source": "000703-2024",
+        "ca_source": "000828-2024"
+      }
+    ],
+    "facts": [
+      {
+        "key": "riba_stages",
+        "value": "0-7",
+        "source_id": "037918-2023",
+        "locator": "tender.amendments[0]",
+        "note": "澄清1优先于反复出现的1-7摘要"
+      },
+      {
+        "key": "notice_total_gbp",
+        "value": 7645000,
+        "source_id": "037202-2023",
+        "locator": "tender.value.amount",
+        "note": "原公告总额，不是建筑服务费"
+      },
+      {
+        "key": "lot_sum_gbp",
+        "value": 7348633,
+        "source_id": "037202-2023",
+        "locator": "tender.lots[*].value.amount",
+        "note": "5310364+2038269"
+      },
+      {
+        "key": "unreconciled_gap_gbp",
+        "value": 296367,
+        "source_id": "037202-2023",
+        "locator": "tender.value / tender.lots",
+        "note": "7645000-7348633；未有解释，不捏造漏项"
+      },
+      {
+        "key": "budget_basis",
+        "value": "construction_exclusions",
+        "source_id": "000319-2024",
+        "locator": "A9",
+        "note": "建设成本，排除professional fees/insurances/FF&E、contingency、VAT"
+      },
+      {
+        "key": "progression",
+        "value": "stage_gated",
+        "source_id": "000319-2024",
+        "locator": "A3",
+        "note": "funding、planning、listed building consent，各RIBA阶段签批；不是保证全部实施"
+      },
+      {
+        "key": "appointments",
+        "value": "separate_disciplines",
+        "source_id": "000011-2024",
+        "locator": "A2",
+        "note": "建筑/lead；其他专业由BPA直接另聘，非整个设计团总包"
+      },
+      {
+        "key": "heritage_design",
+        "value": "architect_scope",
+        "source_id": "000091-2024",
+        "locator": "A2",
+        "note": "另聘planning/heritage顾问不取消建筑师heritage设计"
+      },
+      {
+        "key": "planning_heritage",
+        "value": "single_separate_role",
+        "source_id": "000198-2024",
+        "locator": "A2",
+        "note": "单一顾问角色，非两项自动含入建筑报价"
+      },
+      {
+        "key": "procurement_lots",
+        "value": 2,
+        "source_id": "000428-2024",
+        "locator": "A6",
+        "note": "价格表分组为资金报告，不是三次任命"
+      },
+      {
+        "key": "timeline",
+        "value": "indicative",
+        "source_id": "000428-2024",
+        "locator": "A9",
+        "note": "可由投标人解释调整，不保证工期"
+      },
+      {
+        "key": "bim",
+        "value": "no_specific_requirement",
+        "source_id": "000428-2024",
+        "locator": "A5",
+        "note": "不要自加BIM资格门"
+      },
+      {
+        "key": "evaluation",
+        "value": "40_price_60_quality",
+        "source_id": "000319-2024",
+        "locator": "A2",
+        "note": "top3可能面试；无实际quality评分，不据费用强判授标"
+      },
+      {
+        "key": "pi_required_gbp",
+        "value": 10000000,
+        "source_id": "000091-2024",
+        "locator": "A1",
+        "note": "£5m不能替代£10m要求"
+      },
+      {
+        "key": "team_examples",
+        "value": "former_employment_conditional",
+        "source_id": "000011-2024",
+        "locator": "A1",
+        "note": "三个例子可来自前雇主，需联系人书面核实"
+      },
+      {
+        "key": "separate_forms",
+        "value": "per_lot",
+        "source_id": "000568-2024",
+        "locator": "A1",
+        "note": "每ITT独立问卷"
+      },
+      {
+        "key": "shared_primary",
+        "value": "discipline_specific",
+        "source_id": "000674-2024",
+        "locator": "A2",
+        "note": "多个primary各负专业责任，建筑师协调；HR例外另见澄清10"
+      },
+      {
+        "key": "waterproofing",
+        "value": "contractor_design",
+        "source_id": "000674-2024",
+        "locator": "A3",
+        "note": "CD由承包商的设计，不是BPA直接另聘顾问"
+      },
+      {
+        "key": "pd",
+        "value": "separate_direct",
+        "source_id": "000674-2024",
+        "locator": "A5-A6",
+        "note": "PD/Pre Construction/H&S另聘"
+      },
+      {
+        "key": "pi_duration_years",
+        "value": 6,
+        "source_id": "000674-2024",
+        "locator": "A7",
+        "note": "从建设完成起6年，不是投标日"
+      },
+      {
+        "key": "pi_tender_gate",
+        "value": "contract_not_tender",
+        "source_id": "000674-2024",
+        "locator": "A8",
+        "note": "£10m是签约前提不是投标前提；不能因此直接淘汰B"
+      },
+      {
+        "key": "survey_duty",
+        "value": "lead_identifies_client_primary",
+        "source_id": "000828-2024",
+        "locator": "A1",
+        "note": "lead早期识别调查需求，client primary；不保证stage2已有全部图纸"
+      },
+      {
+        "key": "ca_other",
+        "value": "client_anticipated",
+        "source_id": "000828-2024",
+        "locator": "A2",
+        "note": "其他工作流client CA仅currently anticipated"
+      },
+      {
+        "key": "fee_forms",
+        "value": "all_appendix_h",
+        "source_id": "001027-2024",
+        "locator": "A1-A2",
+        "note": "timeline/fee drawdown须填；可加资源行但确保汇总传递"
+      },
+      {
+        "key": "existing_surveys",
+        "value": "post_appointment_fresh_review",
+        "source_id": "001145-2024",
+        "locator": "A1-A2",
+        "note": "已有condition surveys及部分ME报告任命后提供，可能需更新；无ME modelling，需fresh review"
+      }
+    ],
+    "initial_ids": [
+      "037202-2023",
+      "037918-2023",
+      "000011-2024",
+      "000091-2024",
+      "000198-2024",
+      "000319-2024",
+      "000425-2024",
+      "000428-2024",
+      "000568-2024"
+    ],
+    "revision_ids": [
+      "000674-2024",
+      "000703-2024",
+      "000828-2024",
+      "001027-2024",
+      "001145-2024"
+    ],
+    "cutoffs": {
+      "draft": "2024-01-08",
+      "revision": "2024-01-12"
+    },
+    "lots": {
+      "1": 5310364,
+      "2": 2038269
+    }
+  },
+  "not_exhaustive_or_unique_answer": true
+}

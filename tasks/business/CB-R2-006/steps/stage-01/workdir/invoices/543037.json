@@ -1,0 +1,190 @@
+{
+  "origin": "reconstructed_complete_published_invoice_unit_not_original_document",
+  "source_dataset": "UCI Online Retail",
+  "source_family": "retail",
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "citation": "Daqing Chen, Online Retail, DOI10.24432/C5BW33, CC BY4.0",
+  "invoice_id": "543037",
+  "complete_in_published_table": true,
+  "line_count": 17,
+  "row_locator": "source_row is the 1-based logical CSV record ordinal including the header; embedded line breaks are not separate records.",
+  "limits": [
+    "No original invoice PDF or company ledger obtained.",
+    "No invented payment, refund, shipment, tax, stock or invoice-to-cancellation link.",
+    "Published missing values and duplicate-looking lines retained; product descriptions excluded under existing reviewed projection scope."
+  ],
+  "lines": [
+    {
+      "source_row": "80325",
+      "InvoiceNo": "543037",
+      "StockCode": "21908",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "2.1",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80326",
+      "InvoiceNo": "543037",
+      "StockCode": "22412",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "2.1",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80327",
+      "InvoiceNo": "543037",
+      "StockCode": "79066K",
+      "Quantity": "10",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "0.85",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80328",
+      "InvoiceNo": "543037",
+      "StockCode": "79191C",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "0.85",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80329",
+      "InvoiceNo": "543037",
+      "StockCode": "22348",
+      "Quantity": "24",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "0.85",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80330",
+      "InvoiceNo": "543037",
+      "StockCode": "84086C",
+      "Quantity": "6",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "2.95",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80331",
+      "InvoiceNo": "543037",
+      "StockCode": "22551",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "1.65",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80332",
+      "InvoiceNo": "543037",
+      "StockCode": "22557",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "1.65",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80333",
+      "InvoiceNo": "543037",
+      "StockCode": "21832",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "1.65",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80334",
+      "InvoiceNo": "543037",
+      "StockCode": "21915",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "1.25",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80335",
+      "InvoiceNo": "543037",
+      "StockCode": "22620",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "1.25",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80336",
+      "InvoiceNo": "543037",
+      "StockCode": "21171",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "1.45",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80337",
+      "InvoiceNo": "543037",
+      "StockCode": "POST",
+      "Quantity": "1",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "40",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80338",
+      "InvoiceNo": "543037",
+      "StockCode": "21864",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "2.1",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80339",
+      "InvoiceNo": "543037",
+      "StockCode": "21866",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "1.25",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80340",
+      "InvoiceNo": "543037",
+      "StockCode": "20652",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "1.25",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    },
+    {
+      "source_row": "80341",
+      "InvoiceNo": "543037",
+      "StockCode": "20615",
+      "Quantity": "12",
+      "InvoiceDate": "2/2/2011 16:01",
+      "UnitPrice": "2.1",
+      "CustomerID": "12350",
+      "Country": "Norway"
+    }
+  ]
+}

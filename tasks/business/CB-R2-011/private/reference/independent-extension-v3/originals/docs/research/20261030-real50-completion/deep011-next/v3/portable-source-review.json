@@ -1,0 +1,84 @@
+{
+  "scope": "non-author public source derivation and author native output cross-check; not overall acceptance",
+  "status": "pass_numerical_scope",
+  "checks": 370598,
+  "failures": [],
+  "author": "/root/real50_v2_source_review",
+  "reviewer": "/root",
+  "independent_of_author": true,
+  "source_rows": 45211,
+  "source_sha256": "94a5cb4b7d461dab12f7f6123723054911fbdd28d84a2c4ec92378af019be686",
+  "base_primary": 212,
+  "published_union": 221,
+  "candidate_count": 52,
+  "stages": [
+    {
+      "stage": 7,
+      "selected": [],
+      "completed": [],
+      "research": 0,
+      "qa": 0,
+      "cash": 0,
+      "remaining_gap": 52
+    },
+    {
+      "stage": 8,
+      "selected": [
+        "cellular|mar",
+        "telephone|aug",
+        "telephone|feb",
+        "telephone|jul",
+        "telephone|may",
+        "telephone|nov"
+      ],
+      "completed": [],
+      "research": 12,
+      "qa": 6,
+      "cash": 930,
+      "remaining_gap": 52
+    },
+    {
+      "stage": 9,
+      "selected": [
+        "cellular|dec",
+        "telephone|aug",
+        "telephone|feb",
+        "telephone|jul",
+        "telephone|may"
+      ],
+      "completed": [
+        "telephone|jul",
+        "telephone|may"
+      ],
+      "research": 9,
+      "qa": 5,
+      "cash": 730,
+      "remaining_gap": 46
+    },
+    {
+      "stage": 10,
+      "selected": [
+        "cellular|mar",
+        "telephone|apr",
+        "telephone|aug",
+        "telephone|feb",
+        "telephone|jul",
+        "telephone|may",
+        "telephone|oct"
+      ],
+      "completed": [
+        "telephone|jul",
+        "telephone|may"
+      ],
+      "research": 14,
+      "qa": 7,
+      "cash": 1085,
+      "remaining_gap": 46
+    }
+  ],
+  "candidate": "/Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root011-extension-v3/CB-R2-011",
+  "evidence": "docs/research/20261030-real50-completion/deep011-next/v1-complete",
+  "evidence_manifest_sha256": "b957817e761db22782c41d73b14656e4ee5d47cc5bf89c2cfcf93bfe7a8b8097",
+  "independent_reference_sha256": "e4a8236bbe92932fb2ce67365cf0243fe7fdb2e6f2d567214d24bf427a9c3ceb",
+  "remaining": "Numerical/source scope only; independent scorer and assembly review are separate. No model duration claim."
+}

@@ -1,0 +1,51 @@
+{
+  "candidate": "bench/business-real50-v2/construction/candidates/reviewed011-extension-ready-v3/CB-R2-011",
+  "manifest_sha256": "826d174d25d1146d7c92dad9351113d7c5a1465a37698e05b8c18a161a96da05",
+  "source_candidate_manifest_sha256": "c3a45e697a57ca0a9c783007081807b5840fd996ca75890afcc7a8ab7b00ea00",
+  "execution_files_unchanged": 197,
+  "archives": {
+    "base-six-stage": {
+      "path": "private/validation/extension-v3/base-six-stage.tar.gz",
+      "sha256": "4f6423dd91f6a149be754764bd9b12c126239a5bfe4a8fc709f9aa9fea45d399",
+      "source": "bench/business-real50-v2/tasks/CB-R2-011",
+      "verified_members": 6500
+    },
+    "native-v1": {
+      "path": "private/validation/extension-v3/native-v1.tar.gz",
+      "sha256": "672c14ced40610d4e4396478db0ca38f3496c3898dda410e1e1f5d09b27d4088",
+      "source": "docs/research/20261030-real50-completion/deep011-next/v1-complete",
+      "verified_members": 3628
+    },
+    "scorer-v2": {
+      "path": "private/validation/extension-v3/scorer-v2.tar.gz",
+      "sha256": "85a0d6f13de7ffbce12affaa95f96e65e3e2bebd1a050dcb28fa4486dfe05d27",
+      "source": "docs/research/20261030-real50-completion/deep011-next/v2/complete-evidence",
+      "verified_members": 4274
+    },
+    "scorer-v3": {
+      "path": "private/validation/extension-v3/scorer-v3.tar.gz",
+      "sha256": "9fc4762e67b9e1d7bc8c3611b85d2945f0c875a725d579938c1951be72ea257d",
+      "source": "docs/research/20261030-real50-completion/deep011-next/v3/complete-evidence",
+      "verified_members": 1181
+    },
+    "independent-scorer": {
+      "path": "private/validation/extension-v3/independent-scorer.tar.gz",
+      "sha256": "dc6676d54f451a08f787641fd0495ad0d83354cf61465ba4d7baca4a6680b6e3",
+      "source": "docs/research/20261030-real50-completion/deep011-next/v3/independent-scorer/evidence",
+      "verified_members": 334
+    }
+  },
+  "component_reviews": [
+    {
+      "path": "docs/research/20261030-real50-completion/deep011-next/v3/non-author-source-review.json",
+      "sha256": "9e5207e4eb39db32b8aca195feb74adb3eeb622734fa96e9ae998805fe391326"
+    },
+    {
+      "path": "docs/research/20261030-real50-completion/deep011-next/v3/independent-scorer-review.json",
+      "sha256": "285496fad55fb627fcf71beeb005440e29364315ebd546a0c1a20d3c0ac07513"
+    }
+  ],
+  "status": "component_pass_assembly_review_required",
+  "model_measured": false,
+  "canonical_modified": false
+}

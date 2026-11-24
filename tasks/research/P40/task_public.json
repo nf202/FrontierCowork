@@ -1,0 +1,92 @@
+{
+  "task_id": "P40",
+  "title": "水文年分母与估计值政策的研究交接",
+  "prompt_path": "instruction.md",
+  "deliverables": [
+    {
+      "path": "out/analysis.ods",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "out/report.docx",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "out/report.pdf",
+      "required": true,
+      "editable": false
+    },
+    {
+      "path": "out/seasonality.svg",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "out/pipeline.py",
+      "required": true,
+      "editable": false
+    },
+    {
+      "path": "out/refresh.py",
+      "required": true,
+      "editable": false
+    },
+    {
+      "path": "out/result.json",
+      "required": true,
+      "editable": false
+    },
+    {
+      "path": "out/bindings.json",
+      "required": true,
+      "editable": false
+    },
+    {
+      "path": "out/evidence.csv",
+      "required": true,
+      "editable": false
+    },
+    {
+      "path": "out/lineage.json",
+      "required": true,
+      "editable": false
+    },
+    {
+      "path": "out/README.md",
+      "required": true,
+      "editable": false
+    }
+  ],
+  "execution": {
+    "mode": "hybrid",
+    "max_actions": 600,
+    "max_wall_seconds": 5400,
+    "infrastructure_watchdog_seconds": 7200,
+    "network_policy": "no-network",
+    "action_budget_semantics": {
+      "unit": "distinct tool execution items across all stages",
+      "limit": 600,
+      "in_flight_600th_action": "allowed to finish",
+      "over_limit_observation": "episode marked valid budget failure if tool 601 is observed; monitor may see in-flight excess before shutdown",
+      "poll_interval_seconds": 3,
+      "telemetry_failure": "infrastructure invalid, not budget failure",
+      "frozen_before_official_rollout": true
+    },
+    "public_execution_rules": "整题统一执行预算：累计最多5400秒Agent实际执行时间、600次不同的工具执行动作，包含全部阶段，不按阶段重置。工具动作以实际工具执行项计数，包括命令、文件修改、图像查看及其他工具调用；同一动作的开始和完成只算一次。第600次动作允许完成，观察到第601次动作才判动作预算耗尽。镜像构建、宿主排队、环境准备和收集时间不计Agent执行预算。请在预算内完成研究及交付；实际耗尽属于有效未完成，缺失或损坏计数遥测属于运行无效。",
+    "official_entrypoints": [
+      "scripts/harbor_job.py",
+      "scripts/harbor_entry.py"
+    ],
+    "formal_runs_owner": "main coordinator; author did not launch Harbor reference or Sol",
+    "verifier_watchdog": {
+      "seconds": 600,
+      "classification": "infrastructure_invalid",
+      "per_run_cpu_limit": null,
+      "not_delivery_performance_requirement": true
+    }
+  },
+  "author_revision": "v4",
+  "task_version": "1.1.1"
+}

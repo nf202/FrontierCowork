@@ -1,0 +1,5 @@
+schema: charger-reservation-v1
+fields: [vehicle_id, charger_id, arrival_minute, departure_minute, energy_kwh, ttl_seconds]
+constraints:
+  ttl_seconds: {min: 60, max: 1800}
+  energy_kwh: {min: 1.0, max: 240.0}

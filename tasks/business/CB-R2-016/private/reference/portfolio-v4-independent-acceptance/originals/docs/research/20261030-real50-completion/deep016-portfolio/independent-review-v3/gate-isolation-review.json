@@ -1,0 +1,43 @@
+{
+  "status": "bounded_pass",
+  "checks": 429,
+  "gate_negative_cases": 4,
+  "solver_uid": 1000,
+  "stages_probed": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "native_stage_rewards": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "independent_remote_inventory_checks": 496,
+  "source_sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/deep016-portfolio/gate-native-v5/collection.json": "f2b6d390580032927e50d765f9a4c58d821cfa817542d4f01fca9a487d3102e7",
+    "docs/research/20261030-real50-completion/deep016-portfolio/gate-native-v5/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__3zA55nM/steps/stage-05/artifacts/workspace/output/method-gate-probes.json": "20ce4cf7255f1e1a1c79ccd4e551eeb670a93054eb5c5eae3ee133f56e616428",
+    "docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v3/gate-remote-binding-review.json": "13dea7622644fbd6cd29136704c1b77618d51cb862e4a11d51dead9c397e9e0b",
+    "docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v3/gate-remote-task-binding.json": "5a313c99d3c81becf6abab285630a19c61d900ec6c87f39ce5a6a01db81549fe",
+    "docs/research/20261030-real50-completion/deep016-portfolio/gate-native-v5/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__3zA55nM/steps/stage-04/artifacts/workspace/output/setup-isolation-stage-04.json": "2865e9c6573957034b0f9925f29564670713fdf0738773638f8f91f78e6ed9cf",
+    "docs/research/20261030-real50-completion/deep016-portfolio/gate-native-v5/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__3zA55nM/steps/stage-05/artifacts/workspace/output/setup-isolation-stage-05.json": "c2275115ff61720a4ab60f9b07475f907336b744b6b703f17f0b974f5160a06d",
+    "docs/research/20261030-real50-completion/deep016-portfolio/gate-native-v5/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__3zA55nM/steps/stage-06/artifacts/workspace/output/setup-isolation-stage-06.json": "e4c28ce677be382c4b876ba497e0124204ea07ed2c48b21c90543583d548095b",
+    "docs/research/20261030-real50-completion/deep016-portfolio/gate-native-v5/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__3zA55nM/steps/stage-07/artifacts/workspace/output/setup-isolation-stage-07.json": "25213d8decd43384bb46ba23db6cd7d10ac087dcf470f8eeee5bd459383f0eb0",
+    "docs/research/20261030-real50-completion/deep016-portfolio/gate-native-v5/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__3zA55nM/steps/stage-08/artifacts/workspace/output/setup-isolation-stage-08.json": "1e782794f0237426ffb50f71fecc8f7f45efa1b7aca5fe4b753e5f0d40820c0c",
+    "docs/research/20261030-real50-completion/deep016-portfolio/gate-native-v5/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__3zA55nM/steps/stage-09/artifacts/workspace/output/setup-isolation-stage-09.json": "247bc0d425c0a33075d0518f9e70696793e2b32fc03e527863ce48847a711d6e",
+    "docs/research/20261030-real50-completion/deep016-portfolio/gate-native-v5/episodes/CB-R2-016-author/jobs/cb-r2-016-author/CB-R2-016__3zA55nM/steps/stage-10/artifacts/workspace/output/setup-isolation-stage-10.json": "02f4129ab4cf201e934254e632f2de016e515bf12dbda9edeaac0baa284a14c2"
+  },
+  "scope": "v3 setup/gate controls only; semantic-reference finding and final-composite acceptance remain separate."
+}

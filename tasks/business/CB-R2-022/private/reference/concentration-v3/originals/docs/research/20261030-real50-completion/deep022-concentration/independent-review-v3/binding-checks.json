@@ -1,0 +1,49 @@
+{
+  "checks": 8467,
+  "issues": [],
+  "archives": {
+    "native": 368,
+    "native-bindings": 6,
+    "boundary-controls": 748,
+    "boundary-launch-failure": 5,
+    "current-controls": 1149,
+    "independent-v1-findings": 174,
+    "prior-author-files": 4
+  },
+  "unchanged_execution_files": 108,
+  "changed_old_execution_files": [
+    "steps/stage-03/tests/docker-compose.yaml",
+    "steps/stage-03/tests/Dockerfile",
+    "steps/stage-03/tests/evaluate.py",
+    "steps/stage-03/tests/context.sha256",
+    "steps/stage-03/tests/verifier-payload/655843a8fd3db2feb5013089cc3829c2caac1fa29807d546c0a005bbeb91d85c.tar",
+    "steps/stage-04/tests/docker-compose.yaml",
+    "steps/stage-04/tests/Dockerfile",
+    "steps/stage-04/tests/evaluate.py",
+    "steps/stage-04/tests/context.sha256",
+    "steps/stage-04/tests/verifier-payload/df4057eb4ee46fedb6d5fc75f5174d6354ed08b81b587c9c456da0bc63a3aa59.tar",
+    "steps/stage-05/tests/docker-compose.yaml",
+    "steps/stage-05/tests/Dockerfile",
+    "steps/stage-05/tests/evaluate.py",
+    "steps/stage-05/tests/context.sha256",
+    "steps/stage-05/tests/verifier-payload/5f63f4417c70479917281d0beb9c8eb8f8a6ef05a8497290f6d977b23be94dc2.tar",
+    "steps/stage-06/tests/docker-compose.yaml",
+    "steps/stage-06/tests/Dockerfile",
+    "steps/stage-06/tests/evaluate.py",
+    "steps/stage-06/tests/context.sha256",
+    "steps/stage-06/tests/verifier-payload/45b3a8992c3e245eb5576fac993c79517c4da7c1aa4e3aba18e39b75fa044e34.tar",
+    "tests/docker-compose.yaml",
+    "tests/Dockerfile",
+    "tests/evaluate.py",
+    "tests/context.sha256",
+    "tests/verifier-payload/45b3a8992c3e245eb5576fac993c79517c4da7c1aa4e3aba18e39b75fa044e34.tar"
+  ],
+  "probe_coverage": {
+    "stable_aliases": 50,
+    "equal_count_aliases": 19,
+    "one_each_month_aliases": 19,
+    "scope_flags": 50,
+    "single_software": "LibreOffice Calc"
+  },
+  "status": "pass"
+}

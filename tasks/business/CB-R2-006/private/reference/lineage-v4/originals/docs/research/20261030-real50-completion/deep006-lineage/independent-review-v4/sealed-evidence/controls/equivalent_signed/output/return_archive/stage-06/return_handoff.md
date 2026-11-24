@@ -1,0 +1,5 @@
+Genuine UCI observations are preserved as source facts; internal matching/approval/withdrawal rules are constructed. Candidates are hypotheses, not paid refunds or proven stock returns. The completed five-stage portfolio, all archived reports and spent execution remain unchanged. Current source rows 1180, negative cases 22. Current approval scope null; exclusions [].
+
+Case129739: {"current_positive": "106313", "status": "proposed", "approval_id": null, "hypothesis_quantity": 12.0, "hypothesis_gbp": 19.8}. Prior approvals and withdrawal remain in return_history.json and received cumulative approval_history. The same actual ERPNext Issue ISS-2026-00008 is retained. Other unapproved cases stay proposed/unmatched. Full source totals {"positive_gbp": 109371.85, "negative_gbp": -78572.37, "net_gbp": 30799.48} are observations, not cash or profit.
+
+Continue from current policy, human receipts, native Issues, Source/Candidates/Cases and retained archives. monthly_appendix.xlsx refreshes from the current audit SHA and does not rewrite or automatically synchronize the old published portfolio. The same-valued candidates still have distinct source identities.

@@ -1,0 +1,208 @@
+{
+  "id": "CB2-FUND-001",
+  "title": "Kent学校拨款发布版本对账与可续用台账",
+  "author_id": "root-funding-author",
+  "source_group_id": "dfe-pupil-premium-2025-26",
+  "primary_type": "spreadsheet",
+  "request": {
+    "kind": "authored_request",
+    "evidence_refs": [
+      "https://www.gov.uk/government/publications/pupil-premium-allocations-and-conditions-of-grant-2025-to-2026"
+    ],
+    "adaptations": [
+      "Real official five-version allocations, authored finance-desk assignment and declared correction fixtures; not an observed employee request."
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/input/2025_to_2026_pupil_premium_publications_-_Sept_2025.ods",
+      "sha256": "e0a8f7122c23cfbac9850f3af2ce52e1f8f12b3eb05f7c6b2c3dd2dd87db7604",
+      "kind": "public_business_material",
+      "origin_url": "https://www.gov.uk/government/publications/pupil-premium-allocations-and-conditions-of-grant-2025-to-2026",
+      "rights_ref": "environment/input/ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/ATTRIBUTION.md",
+      "sha256": "9618a7d8675b9c2e2b5c87b01558651ed1b1f0c417c72ed350df41f813850b10",
+      "kind": "author_adaptation",
+      "origin_url": "https://www.gov.uk/government/publications/pupil-premium-allocations-and-conditions-of-grant-2025-to-2026",
+      "rights_ref": "environment/input/ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/PP_FY-2526_Publication_file.ods",
+      "sha256": "e93f20e70716a193dfce1d7dc832f06c6cc8ee257331e930c85b6286eb3ad4d8",
+      "kind": "public_business_material",
+      "origin_url": "https://www.gov.uk/government/publications/pupil-premium-allocations-and-conditions-of-grant-2025-to-2026",
+      "rights_ref": "environment/input/ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/Pupil_premium_December_2025_updated_allocations.ods",
+      "sha256": "24a5a2defb84a5682514a94f6e53dad9ebabe5b22ec938f268513aac5534ec2d",
+      "kind": "public_business_material",
+      "origin_url": "https://www.gov.uk/government/publications/pupil-premium-allocations-and-conditions-of-grant-2025-to-2026",
+      "rights_ref": "environment/input/ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/Pupil_premium_March_2026_updated_allocations.ods.ods",
+      "sha256": "caa2a0bbd9778ea72d9c677e5181dd936520dcea4e15d767754c7b8a80cad9e7",
+      "kind": "public_business_material",
+      "origin_url": "https://www.gov.uk/government/publications/pupil-premium-allocations-and-conditions-of-grant-2025-to-2026",
+      "rights_ref": "environment/input/ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/pp-conditions.txt",
+      "sha256": "55db8c0eb774c7d46c543e05da7913ca450cf00d0eebbb411697002cc60e9b04",
+      "kind": "author_adaptation",
+      "origin_url": "https://www.gov.uk/government/publications/pupil-premium-allocations-and-conditions-of-grant-2025-to-2026",
+      "rights_ref": "environment/input/ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/pp-technical.txt",
+      "sha256": "502e73786663d4961832507f2857da8f483944207188cf36b59b20915d455bec",
+      "kind": "author_adaptation",
+      "origin_url": "https://www.gov.uk/government/publications/pupil-premium-allocations-and-conditions-of-grant-2025-to-2026",
+      "rights_ref": "environment/input/ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/pupil_premium_publications_Pupil_premium_allocations_for_2025_to_2026_-_June_25.ods",
+      "sha256": "9f049f0200ec665a8b69e6a0a34a3035a69fed675d5300b0026227cf6e9e290e",
+      "kind": "public_business_material",
+      "origin_url": "https://www.gov.uk/government/publications/pupil-premium-allocations-and-conditions-of-grant-2025-to-2026",
+      "rights_ref": "environment/input/ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/versions.json",
+      "sha256": "59ef44b08ef97d6fbe75fbf34738fcb9afeeff840f9d18ac112c4fe072c2d2f8",
+      "kind": "author_adaptation",
+      "origin_url": "https://www.gov.uk/government/publications/pupil-premium-allocations-and-conditions-of-grant-2025-to-2026",
+      "rights_ref": "environment/input/ATTRIBUTION.md"
+    }
+  ],
+  "delivery": [
+    {
+      "path": "/workspace/output/funding.xlsx"
+    },
+    {
+      "path": "/workspace/output/ATTRIBUTION.md"
+    }
+  ],
+  "features": {
+    "long_horizon": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required by this single-workbook static-publication task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "cross_app": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required by this single-workbook static-publication task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "editability": {
+      "applicability": "applicable",
+      "business_reason": "Two native version selectors, source correction and missing/duplicate guards must propagate through the reconciliation.",
+      "claim_status": "needs_revalidation",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-FUND-001/author-evidence/feature_editability.json"
+      ],
+      "historical_claim_status": "verified"
+    },
+    "professional_judgment": {
+      "applicability": "applicable",
+      "business_reason": "Maintain source membership, real zero versus absence, allocation scope and a complete auditable change bridge.",
+      "claim_status": "proposed",
+      "evidence_refs": []
+    },
+    "dynamic_collaboration": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required by this single-workbook static-publication task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "cross_session_proactive": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required by this single-workbook static-publication task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "version_adaptation": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required by this single-workbook static-publication task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "multimodal_precision": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required by this single-workbook static-publication task.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    }
+  },
+  "environment_track": "file_api",
+  "readiness": "requires_new_version_validation",
+  "rights": {
+    "internal_evaluation": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-FUND-001/author-evidence/ogl.html",
+        "environment/input/ATTRIBUTION.md",
+        "../../historical-metadata/CB2-FUND-001/author-evidence/source-transforms.json"
+      ],
+      "conditions": [
+        "Government-authored public allocation information; attribution and changes notice; no endorsement; final independent purpose review required."
+      ]
+    },
+    "modification": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-FUND-001/author-evidence/ogl.html",
+        "environment/input/ATTRIBUTION.md",
+        "../../historical-metadata/CB2-FUND-001/author-evidence/source-transforms.json"
+      ],
+      "conditions": [
+        "Government-authored public allocation information; attribution and changes notice; no endorsement; final independent purpose review required."
+      ]
+    },
+    "training": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-FUND-001/author-evidence/ogl.html",
+        "environment/input/ATTRIBUTION.md",
+        "../../historical-metadata/CB2-FUND-001/author-evidence/source-transforms.json"
+      ],
+      "conditions": [
+        "Government-authored public allocation information; attribution and changes notice; no endorsement; final independent purpose review required."
+      ]
+    },
+    "redistribution": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-FUND-001/author-evidence/ogl.html",
+        "environment/input/ATTRIBUTION.md",
+        "../../historical-metadata/CB2-FUND-001/author-evidence/source-transforms.json"
+      ],
+      "conditions": [
+        "Government-authored public allocation information; attribution and changes notice; no endorsement; final independent purpose review required."
+      ]
+    }
+  },
+  "validation": {
+    "historical_evidence": "../../historical-metadata/CB2-FUND-001",
+    "historical_model_scores_apply_to_this_revision": false,
+    "new_model_score": null,
+    "unavailable_historical_evidence": [
+      "../../historical-metadata/CB2-FUND-001/author-evidence/feature_editability.json",
+      "../../historical-metadata/CB2-FUND-001/author-evidence/ogl.html",
+      "../../historical-metadata/CB2-FUND-001/author-evidence/source-transforms.json"
+    ]
+  },
+  "release_blockers": [
+    "independent source/rights and reference review",
+    "native positive/equivalent/negative controls",
+    "Harbor reset/oracle/solver",
+    "frozen cohort difficulty target"
+  ],
+  "protocol_revision": "office100-protocol-repair-20261012-v1",
+  "status": "revised_candidate_pending_validation"
+}

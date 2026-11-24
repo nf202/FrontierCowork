@@ -1,0 +1,25 @@
+{
+  "id": "RISK033-ISOLATION-01",
+  "base_manifest_sha256": "eeb09660ff3c68e188febef87530ad4e692734f7331703f654ec733b1f32467d",
+  "changes": {
+    "steps/stage-10/workdir/setup.sh": {
+      "before": "4005f1cd571d9544129c0d4712a70a718209844bb085613c81001f450e99b30c",
+      "after": "2906e5613d4c125ed201fd3cf3d466d19a3ecf74374daac3c885cc72090d9b07"
+    },
+    "steps/stage-09/workdir/setup.sh": {
+      "before": "4005f1cd571d9544129c0d4712a70a718209844bb085613c81001f450e99b30c",
+      "after": "2906e5613d4c125ed201fd3cf3d466d19a3ecf74374daac3c885cc72090d9b07"
+    },
+    "steps/stage-07/workdir/setup.sh": {
+      "before": "4005f1cd571d9544129c0d4712a70a718209844bb085613c81001f450e99b30c",
+      "after": "2906e5613d4c125ed201fd3cf3d466d19a3ecf74374daac3c885cc72090d9b07"
+    },
+    "steps/stage-08/workdir/setup.sh": {
+      "before": "4005f1cd571d9544129c0d4712a70a718209844bb085613c81001f450e99b30c",
+      "after": "2906e5613d4c125ed201fd3cf3d466d19a3ecf74374daac3c885cc72090d9b07"
+    }
+  },
+  "scope": "Private human reviewer helpers run with bytecode disabled and are removed, including exact stale caches, on setup exit; public instruction/policy/source/feedback remain.",
+  "required": "fresh full native author/nop/reset and actual solver-user setup-isolation probes; old evidence retained",
+  "model_calls": 0
+}

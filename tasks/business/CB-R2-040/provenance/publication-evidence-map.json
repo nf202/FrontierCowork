@@ -1,0 +1,121 @@
+{
+  "task_id": "CB-R2-040",
+  "original_manifest_sha256": "f7f424c3d9560d49d6f709443d1d9b6331954daeea0093dc0599d206b16d61d5",
+  "current_construction_review_sha256": "657b295f873cc54f05f25ead6236cb550b5a63d2220eec35239dd9a3d53d5852",
+  "review_scope": "Original signed bytes remain the construction basis. Publication changes below require their own acceptance; historical reviews are retained without rewriting.",
+  "transformations": [
+    {
+      "member": "steps/stage-15/tests/Dockerfile",
+      "original_sha256": "a14e0b438b73e9981f2ce0491b48a45e25554faa96f39011bd8dc9712f356a42",
+      "published_sha256": "c44fdb17612f179232d0381907a1930ccbcb4d6ce715cc30fd13658d5aad3a9b",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-15/tests/context.sha256",
+      "original_sha256": "65faa66443bef8be6d5dfe5fdcb1015a26b6244c554de4a43713151532b0b501",
+      "published_sha256": "3ab6199329f6f256e2803c2a0a06dfd3a0c5ed210312bcc0fbbdd90462d224f3",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-15/tests/docker-compose.yaml",
+      "original_sha256": "5f9033cbbfb4caa0cdcb24900d127f9856cabf5af23d8189c66214acf43c7422",
+      "published_sha256": "bea344d43c7239d8ed804a6c9d3001e1f5c039267c232ed2f6dffbaa3d8a786e",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-15/tests/history_verify.py",
+      "original_sha256": "7e70246ce41cfd638c40b394d55500ca3247c6e7fd4bad65405282d296b084b0",
+      "published_sha256": "31e8ea7cda2bc067b24847dc18f7e01e5fe0f66f692b8dfebd908b20a9eef299",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-15/tests/verifier-payload/65faa66443bef8be6d5dfe5fdcb1015a26b6244c554de4a43713151532b0b501.tar",
+      "original_sha256": "eff70df27347923cbe8dea74832002d7d12f453e133313aa54574452392765c9",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-16/tests/Dockerfile",
+      "original_sha256": "97b105aaa57c8bc18ef2abf5e55f4539424903b45b24017756c28f72ed766ae8",
+      "published_sha256": "160e8314cbfcb59d7cde00ced58066950d43ce0bd7c1d629cac0b5e7010efa89",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-16/tests/context.sha256",
+      "original_sha256": "c1d323fd26b3c36c4dbb9eccebd908ea3c94cacfe6c459d3217d61732f76a683",
+      "published_sha256": "7ffeb8bf5b90babfa3afc499907d37c8a6617219fa456cd87831273c956e951f",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-16/tests/docker-compose.yaml",
+      "original_sha256": "131f87e18f5357d9b3201bcb9cf88537bc94cb0e290031a0216dd9df854558c1",
+      "published_sha256": "74bd39faff3bf9a1b9bdb3e2f6c8324e00c5b469de93eba926fff7a5f9539f89",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-16/tests/history_verify.py",
+      "original_sha256": "7e70246ce41cfd638c40b394d55500ca3247c6e7fd4bad65405282d296b084b0",
+      "published_sha256": "31e8ea7cda2bc067b24847dc18f7e01e5fe0f66f692b8dfebd908b20a9eef299",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-16/tests/verifier-payload/c1d323fd26b3c36c4dbb9eccebd908ea3c94cacfe6c459d3217d61732f76a683.tar",
+      "original_sha256": "ecc260ad6242c78410cf2e6a0e2e6eeb6ec0760194b02bfcc06e8d5a623db0c6",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-15/tests/verifier-payload/3ab6199329f6f256e2803c2a0a06dfd3a0c5ed210312bcc0fbbdd90462d224f3.tar",
+      "original_sha256": null,
+      "published_sha256": "02824bc710e20d57445afbdb6b3790913d8cc7f2067e3c9a0c282c3ef173f9ae",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    },
+    {
+      "member": "steps/stage-16/tests/verifier-payload/7ffeb8bf5b90babfa3afc499907d37c8a6617219fa456cd87831273c956e951f.tar",
+      "original_sha256": null,
+      "published_sha256": "466fb7a9681cb5bc8caa532f4a0be642876092127888d53845efd63c00b039c2",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "b3f5c1a63d184bbbc77132a7b634979ef8d07413297cfbacf8e90c9cfff0cfba",
+      "review_signature": "040_scorer_patch"
+    }
+  ],
+  "source_pointer_files": [],
+  "public_runtime_files_unchanged": 335,
+  "public_runtime_paths_amended": 12,
+  "amendment_files_added": [
+    "steps/stage-15/tests/verifier-payload/3ab6199329f6f256e2803c2a0a06dfd3a0c5ed210312bcc0fbbdd90462d224f3.tar",
+    "steps/stage-16/tests/verifier-payload/7ffeb8bf5b90babfa3afc499907d37c8a6617219fa456cd87831273c956e951f.tar"
+  ],
+  "original_source_path_semantics": "Historical source paths identify internal acquisition snapshots; consult the source pointer files for originals omitted from this publication copy.",
+  "model_or_final_feature_acceptance": false,
+  "composition_candidate": {
+    "schema": "historical27-composition-v1",
+    "base_v6_archive_sha256": "e3a90f8760244c5c5fb59db667b3e19cdc100a054ee9cb1dd124602e7c40e155",
+    "prior_v6_task_manifest_sha256": "3104cb208664199c14c70bac5d2497920f1d740c852fe9e38083d1e5cc15f63b",
+    "changes": [],
+    "independent_acceptance": false,
+    "model_run": false
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "source_family": "retail",
+  "original_source": {
+    "id": "retail",
+    "rows": 541909,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/retail.csv",
+    "sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+    "fields": [
+      "source_row",
+      "InvoiceNo",
+      "StockCode",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "CustomerID",
+      "Country"
+    ],
+    "scope": "Real observed invoice/cancellation rows; not payment/stock/cost records. Missing IDs and negative rows preserved. Product descriptions excluded as unnecessary free text.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/uci-retail.csv",
+        "url": "https://archive.ics.uci.edu/static/public/352/data.csv",
+        "sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "selected_source_scope": "2011-03，国家×日净额",
+  "real_fields": [
+    "source_row",
+    "InvoiceNo",
+    "StockCode",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "rows": 36748,
+  "derived": [
+    "source projection grouping/aggregation and stable group locators"
+  ],
+  "constructed": [
+    "commission",
+    "inherited errors",
+    "policies",
+    "native ERP review issues if present",
+    "review notes and delivery timing"
+  ],
+  "limits": "These are invoice/cancellation observations in GBP, not cash, stock or profit. Negative values and C-prefixed invoices do not prove a paid refund or identify the original sale. Missing CustomerID stays unknown; no real customer name is inferred.",
+  "licence": "CC BY 4.0",
+  "no_real_internal_commission": true
+}

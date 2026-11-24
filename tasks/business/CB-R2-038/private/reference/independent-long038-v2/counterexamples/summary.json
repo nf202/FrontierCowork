@@ -1,0 +1,44 @@
+[
+  {
+    "case": "baseline6",
+    "stage": 6,
+    "image": "coworkbench/cb-r2-038-verifier-s6:bcc118122939aeeebc61-tar1",
+    "image_id": "sha256:8de5170281e2606d7806ad0d40a824430e8dd2f84167d38737b7f15b091e1b2a",
+    "expected": 1,
+    "actual": 1,
+    "exit": 0,
+    "failed": []
+  },
+  {
+    "case": "wrong_directory_initial_effort_dates",
+    "stage": 6,
+    "image": "coworkbench/cb-r2-038-verifier-s6:bcc118122939aeeebc61-tar1",
+    "image_id": "sha256:8de5170281e2606d7806ad0d40a824430e8dd2f84167d38737b7f15b091e1b2a",
+    "expected": 0,
+    "actual": 1,
+    "exit": 0,
+    "failed": []
+  },
+  {
+    "case": "allowed_dossiers_helper_column",
+    "stage": 8,
+    "image": "coworkbench/cb-r2-038-verifier-s8:d81e09427e2f081bb128-tar1",
+    "expected": 1,
+    "actual": 0,
+    "exit": 0,
+    "failed": [
+      {
+        "name": "fsa-prin-30-2019:propagated_current_basis",
+        "passed": false
+      },
+      {
+        "name": "fsa-prin-31-2019:propagated_current_basis",
+        "passed": false
+      },
+      {
+        "name": "fsa-prin-34-2019:propagated_current_basis",
+        "passed": false
+      }
+    ]
+  }
+]

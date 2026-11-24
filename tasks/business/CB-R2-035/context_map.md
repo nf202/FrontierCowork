@@ -1,0 +1,1 @@
+Real Treasury source observations -> commission work product -> finance purpose routing -> signed approval and effective interval -> classification policy -> native Calc Detail/Categories/Bridge/Management -> delivery.csv and material_resolution.json. Source facts stay immutable; commission/policies/receipts are explicitly constructed.

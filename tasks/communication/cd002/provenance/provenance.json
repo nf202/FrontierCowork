@@ -1,0 +1,87 @@
+{
+  "case": "aep",
+  "source_family": "EDRM_Enron_v2",
+  "scope_family": "aep",
+  "source_docids": [
+    "3.645150.HXMQUIWNEUY4MBXH5C3AFHHMJHCDASILB",
+    "3.644966.AA5JHURLRJD1W4KRTUHPIOMHOBVDQQ1UA",
+    "3.202776.AHJG5BH3TZ5S0J4KFA2CKJFG00TVQ04ZA",
+    "3.202760.CTJ45TWZC0I2FFHVLLW0APEKYZAR2KBWB",
+    "3.202761.NTMZFGEQUCLHPDY5VVX5F3FSB3ROHESOA",
+    "3.202764.ON0MW23UWL4RMLGL2TK1J20RFHTB0S3TB",
+    "3.644905.N5IEXEX1U5VFTARXZIG5AKXMSOTUKTT0A",
+    "3.202804.EAARW2IKGFWWESVLHEP3K3T5XDCAL2W1B",
+    "3.645033.BTOFCANQMTMAL4LQVONZWAUKYTE5R22VA",
+    "3.645042.H514EMJ1YVTYXVS32L34BI0O0ECW4GMLB",
+    "3.644911.DMAYXUZGZJJZUCGHM1FM541CLRHWCDVKA",
+    "3.645040.IIHXGH04XZQDNLHSTZIKU3MUSY4T1ZHAA",
+    "3.645201.LVRULR0TU0UAQT5PVKZ1ZBGZ24PFTEG1B",
+    "3.645050.FM0RLHTVKS3ATNQSTX3WN0M4AQS34PXYB",
+    "3.645068.BDB0YWLA3CO5LYGWBNL31B5CNBGDPE14A",
+    "3.202801.ABTOHRCEPBMMBZLCKSO01EXJEGMFPJQBB",
+    "3.202808.L3V4UDIPMDFPDK1WKLDV32PITZLPVRXXB",
+    "3.894030.OWA11NOBF5FJ311AX1CBC2IQWYEZHRCOB",
+    "3.645252.I1E1HWPV0EMIOXR3MSAQCBVUPKGNXRZUB",
+    "3.645092.KHGSGTG3STURS2NFDPAYFTDKSB2UAPRHA",
+    "3.645108.HJCWCF4IG05R2BHGCIZDJCBZ4PFNE54TA",
+    "3.645112.HI451TWXSI4K0DVGEMIBJIPB2AVHTHXWA",
+    "3.202884.DM3F2RXUDO1BFD0EJXI3NZURTEZDTC1BB",
+    "3.720162.H3R43NRYZETECQI4XHKT2YA1LQ4CC2G3A",
+    "3.207080.PDFC0XVTMX4ULNOVW4CY4MC2XJXX50J1A"
+  ],
+  "source_pool_sha256": "23e0f680843ab14508cdd31dc68469dc64a6642f62a2df01e209ba2e56f0b756",
+  "author_spec_sha256": "a22fafd28a8ae6e55b9dec020efd58d7856c5287d6c739ac29df11319ce44a79",
+  "limitations": [
+    "未提供协议草案、红线、环形交易确认书、伦敦传真及基础协议附件正文；仅使用提供邮件及只读原件中的正文、引用链和明确文件名，不据此审定完整条款、逐笔交易、签署权限或登记充分性。",
+    "source_audit原件已用于核对关键引用链，包括m029融资语境、m039继续登记指示、m043既有电力净额协议及m044各方意见；引用内容只作为所属已送达邮件的证据，不另增阶段或独立邮件。",
+    "电话、语音留言及口头讨论仅有邮件转述；无法证明履行、批准或签署完成。任务限定为资料维护、条件协调及交接，因此不需要现实执行证明。",
+    "m038与m044的到期表述存在未解决差异，m052与m053涉及不同用途的金额口径；必须保留报告、条件和草稿追问，不能自行更正原文或补造答复。",
+    "AEP、AEP Ltd.及部分缩写的法律主体对应不完全明确；未列名的运营公司、英国及加拿大群体不能拆成虚构公司。仅使用正文明确主体及公开归一规则。",
+    "m049仅使用AEP段落；引用链中的无关公司及工作流不扩展为本任务业务范围。邮件头时区可核对送达先后，不能替代未注明时区的业务期限。"
+  ],
+  "author_status": "source_reviewed_and_calibrated_before_candidate",
+  "mail_body_policy": "novel body shown first; original full quoted message available on demand without loss",
+  "candidate_run": false,
+  "review_method": "stateless_model_source_audit",
+  "review_artifact": "review.json",
+  "expert_certification": false,
+  "localization": {
+    "language": "en",
+    "source_task_path": "harbor-tasks/cowork-dense50/tasks/cd002",
+    "source_task_sha256": "190b9aa8fe24e141aea57dbc7b1ac24ce08e620a070f186cb0b8cb944ea937f7",
+    "source_task_version": "1.0.0",
+    "translated": [
+      "title",
+      "prompt",
+      "instruction.md",
+      "runtime_handoff_instructions"
+    ],
+    "handoff_language": "en",
+    "source_emails_changed": false,
+    "attachments_changed": false,
+    "catalog_and_identity_rules_translated": false,
+    "model_evaluation": "not_run",
+    "previous_scores_apply": false
+  },
+  "revision": {
+    "version": "1.2.2-en",
+    "parent": "1.1.0-en",
+    "fix": "backfill attachment text omitted at packaging (base pool used instead of *_materials pool)",
+    "attachment_records_added": 55,
+    "messages_with_attachments": 6,
+    "source_pools": [
+      "aep_materials"
+    ],
+    "grading_changed": true,
+    "grading_reviewed_against_attachments": true,
+    "old_scores_apply": false,
+    "grading_review": "research/communication-dense50-20261005/repairs/attachment-backfill/grading-final/cd002.json",
+    "grading_audit": "research/communication-dense50-20261005/repairs/attachment-backfill/grading-audit/cd002.json",
+    "runtime_changes": [
+      "token-safe paging (40000 chars or ~10000 est. tokens)",
+      "list_attachments first_line/duplicate_of",
+      "search_attachments tool",
+      "readable_attachments in read_message/read_message_original"
+    ]
+  }
+}

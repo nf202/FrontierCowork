@@ -1,0 +1,62 @@
+{
+  "task_id": "CB-R2-040",
+  "status": "confirmed_construction_scorer_defects",
+  "blocking_findings": [
+    {
+      "id": "RESULT040-SCHEMA-01",
+      "finding": "Undisclosed planning_changes JSON object wrapper and stage field; valid complete top-level list rejected or crashes scorer.",
+      "stages": [
+        1,
+        2,
+        3,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "RESULT040-SCHEMA-02",
+      "finding": "Whole-object equality rejects valid baseline with additional explanatory metadata; five required source/native/history bindings independently match.",
+      "stages": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "RESULT040-SCHEMA-03",
+      "finding": "Feasible/infeasible identity arrays treated as ordered despite no public ordering contract; same unique identity sets.",
+      "stages": [
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  ],
+  "source_native_scope": "862 independent checks pass; separate exhaustive legal-domain search verifies all scenario optima and restoration. Full editable/semantic acceptance pending.",
+  "original_machine_stages": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "long_horizon_accepted": false,
+  "adjusted_execution_window_seconds": 794.671434,
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/independent-review/source-native-schedule-review.json": "24c35bf0672364ca649eba9b71535181c3b209152942eca4d2a5fea8a113d5ba",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/instruction.md": "2f3860f23efa0689123c814555247853be69f8f808d854ab64dad42b152a3aaf",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-04/instruction.md": "f8e4ecdbe7210951fe15c370679f3dfe4fd853842117f5cfe65f0227adfec75f",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-01/tests/change_records.py": "6291ef87dcefa4212092d455c8d81ec61e7e63ef5d76c67f656f67c15301cb13",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-04/tests/evaluate.py": "d8fa3c543c529cee4ada659b8606ee75d7d2b0c6ae1866cfe5bb509cac01abb5",
+    "docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1-evidence/measurement-v5.json": "7a0ea5cd1e1cf3654bb5be4d48e93d1c203d8e6901c47fea23eddb8bf769874f"
+  }
+}

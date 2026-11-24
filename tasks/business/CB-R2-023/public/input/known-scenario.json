@@ -1,0 +1,38 @@
+{
+  "active_from_checkpoint": 3,
+  "actual_question_or_reply_claim": false,
+  "authorization": {
+    "comparison_basis": "separate_observations_delta_only",
+    "event_id": "B23-S3-CMP-01",
+    "legal_replacement_established": false,
+    "object_keys": [
+      "ocds-h6vhtk-02b21a|contracts|009934-2022-1",
+      "ocds-h6vhtk-02b21a|contracts|009945-2022-CO-M-NTL-2044-1"
+    ],
+    "permission_scope": "internal_comparison_only",
+    "release_human_hold": false,
+    "release_withheld": false,
+    "role": "accountable_reviewer",
+    "spend_total_authorized": false
+  },
+  "event": {
+    "event_id": "B23-S3-CMP-01",
+    "forbidden": [
+      "merge source objects",
+      "release existing HUMAN_HOLD",
+      "infer spending or legal replacement"
+    ],
+    "new_task_subject": "B23 paired amount review B23-S3-CMP-01",
+    "object_keys": [
+      "ocds-h6vhtk-02b21a|contracts|009934-2022-1",
+      "ocds-h6vhtk-02b21a|contracts|009945-2022-CO-M-NTL-2044-1"
+    ],
+    "retain_all_previous_withheld": true,
+    "withheld_add": [
+      "ocds-h6vhtk-02b21a|contracts|009945-2022-CO-M-NTL-2044-1"
+    ]
+  },
+  "provenance_kind": "predeclared_constructed_historical_business_facts",
+  "schema": "fixed-known-business-scenario-v1",
+  "task_id": "CB-R2-023"
+}

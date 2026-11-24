@@ -1,0 +1,153 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "layout_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "reverse_connector_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "split_runs_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "grouped_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "theme_arrow_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "master_unit_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "typical_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "source_value_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "double_count_fossil",
+      "expected_pass": false
+    },
+    {
+      "name": "omitted_branch",
+      "expected_pass": false
+    },
+    {
+      "name": "revision_wrong_sign",
+      "expected_pass": false
+    },
+    {
+      "name": "broken_dependency",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_unit_scaling",
+      "expected_pass": false
+    },
+    {
+      "name": "missing_output",
+      "expected_pass": false
+    },
+    {
+      "name": "hidden_required",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_arrow",
+      "expected_pass": false
+    },
+    {
+      "name": "unattached_connector",
+      "expected_pass": false
+    },
+    {
+      "name": "imports_wrong_boundary",
+      "expected_pass": false
+    },
+    {
+      "name": "stale_graph_value",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_ppt_audit",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_methodology",
+      "expected_pass": false
+    },
+    {
+      "name": "no_visible_unit",
+      "expected_pass": false
+    },
+    {
+      "name": "group_outside",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_initial_selector",
+      "expected_pass": false
+    },
+    {
+      "name": "hidden_unit",
+      "expected_pass": false
+    },
+    {
+      "name": "theme_arrow_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "hidden_master_unit",
+      "expected_pass": false
+    },
+    {
+      "name": "basis_annotation_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "basis_spaces_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "basis_wrong_factor",
+      "expected_pass": false
+    },
+    {
+      "name": "basis_wrong_unit",
+      "expected_pass": false
+    },
+    {
+      "name": "basis_conflicting_method",
+      "expected_pass": false
+    }
+  ],
+  "control_roles": {
+    "reference": "reference",
+    "equivalent_valid": "equivalent_valid",
+    "unchanged": "unchanged",
+    "typical_wrong": "typical_wrong",
+    "broken_dependency": "broken_dependency",
+    "omitted_branch": "omitted_branch"
+  },
+  "scope": "Each generated mutation is asserted before native execution; no solver/model runs are part of author controls."
+}

@@ -1,0 +1,112 @@
+{
+  "version": "business-v1",
+  "strict_status": "pending_independent_review",
+  "assertions": [
+    {
+      "assertion_id": "scope_evidence",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1,
+      "minimum_0_3": 2,
+      "evidence": [
+        "official and constructed inputs",
+        "actual host draft",
+        "final research.xlsx",
+        "final research_note.docx"
+      ],
+      "public_rubric": "environment/public/input/public_rubric.md",
+      "allow_equivalent": true,
+      "status": "pending"
+    },
+    {
+      "assertion_id": "service_interfaces",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1,
+      "minimum_0_3": 2,
+      "evidence": [
+        "official and constructed inputs",
+        "actual host draft",
+        "final research.xlsx",
+        "final research_note.docx"
+      ],
+      "public_rubric": "environment/public/input/public_rubric.md",
+      "allow_equivalent": true,
+      "status": "pending"
+    },
+    {
+      "assertion_id": "fees_stage_conditions",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1,
+      "minimum_0_3": 2,
+      "evidence": [
+        "official and constructed inputs",
+        "actual host draft",
+        "final research.xlsx",
+        "final research_note.docx"
+      ],
+      "public_rubric": "environment/public/input/public_rubric.md",
+      "allow_equivalent": true,
+      "status": "pending"
+    },
+    {
+      "assertion_id": "delivery_and_capability",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1,
+      "minimum_0_3": 2,
+      "evidence": [
+        "official and constructed inputs",
+        "actual host draft",
+        "final research.xlsx",
+        "final research_note.docx"
+      ],
+      "public_rubric": "environment/public/input/public_rubric.md",
+      "allow_equivalent": true,
+      "status": "pending"
+    },
+    {
+      "assertion_id": "dynamic_cross_resource",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1,
+      "minimum_0_3": 2,
+      "evidence": [
+        "official and constructed inputs",
+        "actual host draft",
+        "final research.xlsx",
+        "final research_note.docx"
+      ],
+      "public_rubric": "environment/public/input/public_rubric.md",
+      "allow_equivalent": true,
+      "status": "pending",
+      "stage_applicability": {
+        "draft": false,
+        "revision": true
+      },
+      "not_applicable_basis": "公开rubric“阶段适用澄清”：draft整项NA；required及minimum_0_3仅用于适用阶段。"
+    },
+    {
+      "assertion_id": "office_usability",
+      "checker": "independent_native_visual_review",
+      "required": true,
+      "weight": 1,
+      "minimum_0_3": 2,
+      "evidence": [
+        "official and constructed inputs",
+        "actual host draft",
+        "final research.xlsx",
+        "final research_note.docx"
+      ],
+      "public_rubric": "environment/public/input/public_rubric.md",
+      "allow_equivalent": true,
+      "status": "pending"
+    }
+  ],
+  "numeric_tolerance_gbp": 0.01,
+  "ratio_tolerance": 5e-05,
+  "display_rounding": "public contract; normal precision shown",
+  "mechanical_diagnostic_not_strict": true,
+  "stage_scope": "所有assertions仅按该阶段已到材料和实际提交物审查；actual host draft/final证据按阶段取用，不要求draft提供未来材料。draft动态整项NA不免除公开rubric所列仍适用实质否决与跨文件一致要求。"
+}

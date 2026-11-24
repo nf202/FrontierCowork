@@ -1,0 +1,21 @@
+{
+  "affected": [
+    "P2 stock_3, stock_4, stock_5",
+    "inspection frames 360 through 899"
+  ],
+  "early_final_submission_is_invalid": true,
+  "event_fields": [
+    "material",
+    "feed_cap_mm_min",
+    "fixture_per_slot",
+    "inspection_target_id",
+    "frame_start"
+  ],
+  "event_is_not_authoritative_without_operator_receipt": true,
+  "protected": [
+    "r0/**",
+    "inspection frames 0 through 359"
+  ],
+  "release_trigger": "Operator accepts all P1 CAD, NC, stock and first 360 inspection frames, then freezes their hashes.",
+  "schema": "bridge-supplier-event-protocol/v1"
+}

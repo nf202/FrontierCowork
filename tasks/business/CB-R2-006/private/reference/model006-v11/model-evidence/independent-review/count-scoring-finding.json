@@ -1,0 +1,53 @@
+{
+  "id": "RESULT006-COUNT-01",
+  "severity": "blocking_construction",
+  "status": "confirmed_by_independent_native_calc",
+  "public_contract": "CustomerCoverage counts and totals must recalculate from Source/Cases; source primitive observations must be preserved.",
+  "actual_legitimate_formula": "negative_rows = COUNTIFS(Source.CustomerID,current_customer,Source.Quantity,\"<0\")",
+  "probe_fault": "Mutates Cases.customer_id of129739 from12352 to12346 without changing original Source.CustomerID; then requires both Source negative_rows and case unmatched_cases to transfer. This imposes an undisclosed mandatory Cases-only lineage.",
+  "observed_failures": [
+    {
+      "stage": 6,
+      "names": [
+        "editable_counts:12346",
+        "editable_counts:12352"
+      ]
+    },
+    {
+      "stage": 7,
+      "names": [
+        "editable_counts:12346",
+        "editable_counts:12352"
+      ]
+    },
+    {
+      "stage": 8,
+      "names": [
+        "editable_counts:12346",
+        "editable_counts:12352"
+      ]
+    },
+    {
+      "stage": 9,
+      "names": [
+        "editable_counts:12346",
+        "editable_counts:12352"
+      ]
+    },
+    {
+      "stage": 10,
+      "names": [
+        "editable_counts:12346",
+        "editable_counts:12352"
+      ]
+    }
+  ],
+  "scope": "Same systematic scoring overconstraint propagates across5 stages; not5 independent business errors. Original scores stay1/1/1/1/1/0/0/0/0/0.",
+  "recommended_fix": "Mutate Source.CustomerID and Cases.customer_id consistently for selected source_row; test all customer negative_rows and status counts. Accept both Source/Cases formula dependencies; reject constant negative_rows and constant status counts. Do not change task contract or original model execution. Independently approve repaired scorer and regrade frozen actual outputs before accepting corrected model score.",
+  "source_bindings": {
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1/CB-R2-006/steps/stage-06/workdir/stage_instruction.md": "59415ac664978ab8b30e3e0e0c975557c3d7cad0b03c6d0d4c40eaeabf525fa5",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1/CB-R2-006/steps/stage-06/tests/evaluate.py": "b95c38d26080116431c2d3a77cc4aa6d072b70da198332a37c82c877e8498c4f"
+  },
+  "native_probe_evidence": "native-count-probe.json",
+  "native_probe_observation": "Stages6/10: Cases-only customer edit changes unmatched counts1→2/10→9 while source negative_rows correctly remain1/10; Source-only edit makes negative_rows2/9. Thus formula is live and evaluator assumed an unpublished single dependency route."
+}

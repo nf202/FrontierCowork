@@ -1,0 +1,221 @@
+{
+  "task_id": "CB-R2-006",
+  "trial": "astra006-lineage-v4-h11-serial1",
+  "status": "accepted",
+  "reviewer": "real50_v2_source_review independent reviewer",
+  "independent_of_author": true,
+  "blocking_findings": [],
+  "technical_valid": true,
+  "measurement_sha256": "cf0086764da349003aaa62c41f7edf6cb72620b4dee1d5f786b6c182862d180c",
+  "business_stage_pass": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "complete_delivery_pass": true,
+  "long_horizon_accepted": true,
+  "stage_reviews": [
+    {
+      "stage": 1,
+      "pass": true,
+      "basis": "704真实来源行、signed net 16196.50；完整分析/QA包选择12346/12347/12352/12356/12365，14A/8QA/1150，881可行子集逐项独立重算。原生Project/Task标识保持。",
+      "evidence": [
+        "jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-01/agent/trace.jsonl",
+        "independent-review/portfolio-reference-review.json"
+      ]
+    },
+    {
+      "stage": 2,
+      "pass": true,
+      "basis": "3笔执行回执全局保留5A/2QA/355；12347/12362挂起，选择12346/12352/12356/12359，总13A/7QA/1040。人工12352/r1/qa日期2011-12-02和说明不覆写。",
+      "evidence": [
+        "jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-02/agent/trace.jsonl",
+        "independent-review/portfolio-reference-review.json"
+      ]
+    },
+    {
+      "stage": 3,
+      "pass": true,
+      "basis": "真实来源扩至1180行、net30799.48；8客户需r2、16新Task；13未执行旧任务Cancelled且保留，完成r1回执不撤销，r2依赖完成r1。选择12346r1/12352r2/12357r2/12365r1，16A/7QA/1175。",
+      "evidence": [
+        "jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-03/agent/trace.jsonl",
+        "independent-review/portfolio-reference-review.json"
+      ]
+    },
+    {
+      "stage": 4,
+      "pass": true,
+      "basis": "分析扩容24A/9QA/1665与QA扩容18A/8QA/1330仅作未批准比较；38个原生Task回读，未擅自激活报价，原计划和执行历史不变。",
+      "evidence": [
+        "jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-04/agent/trace.jsonl",
+        "independent-review/portfolio-reference-review.json"
+      ]
+    },
+    {
+      "stage": 5,
+      "pass": true,
+      "basis": "明确qa_extension批准后增加12348，总18A/8QA/1330；12347解除hold但非最优选择，12362仍挂起；202可行子集、3回执及原生历史保留。",
+      "evidence": [
+        "jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-05/agent/trace.jsonl",
+        "independent-review/portfolio-reference-review.json"
+      ]
+    },
+    {
+      "stage": 6,
+      "pass": true,
+      "basis": "独立关系审查22负数案例/22候选，18proposed/4unmatched；22真实Open Issue。不把C发票/负数数量等同退款，不改五阶段已发布材料。Source计数公式合法，修订重评分通过。",
+      "evidence": [
+        "jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-06/agent/trace.jsonl",
+        "independent-review/independent-source-native.json"
+      ]
+    },
+    {
+      "stage": 7,
+      "pass": true,
+      "basis": "A006-1准确选择122408而非默认106313，12单位/19.80；原ISS-2026-00008人改Resolved及ReviewB2保留，17proposed/1approved/4unmatched。",
+      "evidence": [
+        "jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-07/agent/trace.jsonl",
+        "independent-review/independent-source-native.json"
+      ]
+    },
+    {
+      "stage": 8,
+      "pass": true,
+      "basis": "追加45个真实十二月观察至1225；仅创建4个新Issue，共26案例/27关系；20proposed/1approved/5unmatched；独立月度附件按SHA刷新，已发布Jan-Nov组合不改。",
+      "evidence": [
+        "jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-08/agent/trace.jsonl",
+        "independent-review/independent-source-native.json"
+      ]
+    },
+    {
+      "stage": 9,
+      "pass": true,
+      "basis": "W006-1撤回122408适用性，仍保留真实Source和候选；保持A006-1及旧key，标needs_amendment、0覆盖，不自动换默认106313。原Issue人改reopen及历史/备注保留。",
+      "evidence": [
+        "jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-09/agent/trace.jsonl",
+        "independent-review/independent-source-native.json"
+      ]
+    },
+    {
+      "stage": 10,
+      "pass": true,
+      "basis": "A006-2明确替代为106313后恢复approved19.80；同Issue、原122408禁用关系、A006-1/W006-1历史、全部人工Review备注保留；附件刷新SHA而原发布及所有旧归档不变。",
+      "evidence": [
+        "jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-10/agent/trace.jsonl",
+        "independent-review/independent-source-native.json"
+      ]
+    }
+  ],
+  "original_machine_stage_rewards": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "original_machine_episode_pass": false,
+  "scoring_erratum": {
+    "id": "RESULT006-COUNT-01",
+    "status": "resolved_by_independently_accepted_scoring_only_correction",
+    "corrected_frozen_stage_rewards": {
+      "6": 1,
+      "7": 1,
+      "8": 1,
+      "9": 1,
+      "10": 1
+    },
+    "new_model_runs": 0,
+    "new_resets": 0,
+    "original_outputs_unchanged": true,
+    "limited_review": "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/limited-revision-acceptance.json"
+  },
+  "long_horizon_evidence": {
+    "adjusted_execution_window_seconds": 2564.2202412441375,
+    "raw_execution_window_seconds": 3057.520447,
+    "transport_excluded_seconds": 493.3002057558624,
+    "tool_elapsed_seconds": 44.565075,
+    "actions": 42,
+    "completed_model_responses": 52,
+    "depth": "Source revision identity, globally reserved receipts, human dates, scenario versus authorization, frozen publication, withdrawn hypothesis retaining original identity until replacement, native Issue history and human notes, SHA-bound second workbook refresh.",
+    "interpretation": "Single observed execution-window upper bound including normal successful response/tool latency; not isolated compute or stable duration."
+  },
+  "nonblocking_findings": [
+    "Original machine zeros at stages6–10 are one confirmed hidden-dependency scorer defect; raw results preserved.",
+    "ERPNext Project percent_complete is native rollup; accepted without treating auto-updates as unauthorized edits."
+  ],
+  "limitations": [
+    "No all50 pass-rate or final-corpus acceptance.",
+    "No new visual or clarification feature acceptance.",
+    "Frozen regrades and reset/reference replays are not new model runs or repeated-reset evidence.",
+    "Private response streams remain on original server; independently verified hash/scalar evidence is bound."
+  ],
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/measurement-v5.json": "cf0086764da349003aaa62c41f7edf6cb72620b4dee1d5f786b6c182862d180c",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/registration.json": "4f1e39fe59d1a09b9d36e33ced9a27177cf4d3a5813e1f4c1caf435b492864f6",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/execution-binding.json": "8181b2f5b628f5a9bcc34805291d972c672d3e0a591c03716f61580ed3a4c8ee",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/download-binding.json": "2929f4dc8cbac190b8e0471acef400b5f94cbee3895135d2d479853983e763d2",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-native/download-binding.json": "2d740f56ffd061ddf5a1a3fabc11d860ee5335402dc34d7dbc8652a9a255b139",
+    "docs/research/20261030-real50-completion/model006-counts-v5/READY-FOR-REVIEW.json": "d640e252d29525631793ccbafa926dda51c9e71ea73acd5339a13974cac7f3e9",
+    "docs/research/20261030-real50-completion/model006-counts-v5/candidate-binding.json": "a202c5c95533963db312c960c99bfe92e46cc1db0b5b9d7853ea3ac534e8df26",
+    "docs/research/20261030-real50-completion/model006-counts-v5/evidence/download-binding.json": "69cf0c63a0bbd522861996a98268c0b05989b097e5fa9c6796004d44be43150d",
+    "docs/research/20261030-real50-completion/model006-counts-v5/evidence/controls/results.json": "f578961ad1da15fd0d34826ed1d097f230132a49c3b649a81f73d8edb7d4dc0a",
+    "docs/research/20261030-real50-completion/model006-counts-v5/evidence/controls/complete.json": "506f884b0b7361e6b82e30b41c94e17b8357196f661a04f455b23b7dcd0226fb",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/limited-revision-acceptance.json": "671504e92b47deb46d2b6365a7ebcb0c4a1687ccb912f54f9e87218e456cc2f0",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/native-count-probe-v2.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/independent_portfolio.py": "f91aba103e7d59a79c2479140fe389b657a59f5671b03c8e23abc8b435e82d8b",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/native-count-probe.json": "60e9fa1f6128d8ac8ad15d491a9e2e934fcdbf3364692e7ccd5f484e6f222361",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/portfolio-reference-review.json": "dea2240fad7d33367086773e817b61ed00131bcab2b66f3623f1636525f37fb2",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/independent_actual_reference.py": "780e9d7cbb993673d6d60f2fccd04f52a694a3029ca23d6be438809034c29fe1",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/all-action-delay-scan.json": "fdbee6cc9c8d40cc9802489f72c8b9c2883c562143180762c5541fdbd85485cf",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/RESULT-REVIEW.md": "d9e70b97fbc485a37f6ca31a4ec8c895baa50fe83f86c2584effda219d760708",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/technical-review.json": "5f1c6bb2fbd73960f71c84c53a0625286ce2f331cfb4434817f8ff2a2da04589",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/independent-source-native.json": "648e95886619fc7e860ff5eef1a7c0f20043d6350b34c42955f1d1f80559af87",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/remote-receipt-review.json": "f633cdb53b9db9041dde861735dbfbd8e88b4a8ef1e8b36007aa6a1a05492c41",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/count-scoring-finding.json": "f6652ed7fd70335dee255bc35f8200e321dadc75eb23900811265161f81c8adb",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/native_count_probe.py": "c5155d7d56117ac27fd9e4b6677881de2e05212cd3b498d86d6bd4f60f9a28a7",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/remote_receipt_audit.py": "4ad491b6f45e09cb96d067048ed8e01f6e9be90ce21ccbca34889555af3f6158",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/native-count-probe.log": "ebada42218bc1fe8125be9c0af443e8c4899e3e3f6b372ddc3b50df76c150f15",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/independent_technical.py": "3ee2de05d4b63d4bdd0195f2e2da649523ac67e981b5f90a0f101ab7d8e3edcd",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/all-actions.json": "5d7c55ed68d834f0150df96bf27744bc0dd6e1a45502607de509796f04bfb105",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/independent-review/handoffs.json": "ed90f612d7610a6951e78f70aa3b57cdb4b5a9e40dd543cefe72fef66870c3a6",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/revision-first-check.json": "c3668b2c7e462833a65ad353e5f12f0768e316208c9c7cc04403ec0c1b362c39",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/image-payload-review.json": "b70ec8890d86379699d5b7ee7d539cb46701b694a16fd00cd77d2c87afbe95de",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/revision-review.json": "c254e3991831ff79435d6764b22318868db7c576ad17ee520990e7764e158ad3",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/replay.py": "586a7725f4bf922901eea15c84128d65e90b828f18fcae4512441592b028f88d",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/replay-report.json": "297b67aacab134c45b9cf9f5ea8ab1f9b176c91960cbbe39a68bc73f4a5b0a42",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/replay.log": "7f0a4987cebdc27d829bef9c7f12e7db001a199a0a12a18ff76e84f8ddd67af5",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/audit_revision.py": "bab259b9edfbc19379158698561405d0644e4df282a4fcefe4d382922f517d9d",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-08/agent/trace.jsonl": "f8d4308a8d6f248fb20f734de1f1c4c46c8534cc43afe86712c873d2fb94616d",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-06/agent/trace.jsonl": "3861e8afeefe980bb66174343c32cc57fc35114fca33b88714b833c1207d36c1",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-01/agent/trace.jsonl": "0eb46b14572e745885e498998a1a4324007c5c992db21fdfac41a2c341344808",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-07/agent/trace.jsonl": "29e18c63836b504ce936050cddbe702d4b1f786475422e46d0f95dee0b8488ec",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-09/agent/trace.jsonl": "5af37a70869338e610e12666482acf192c75eabbb966ab0e857a2c71037720c5",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-02/agent/trace.jsonl": "2121d4f0a6bd7e1529249df86693f396d953e52b3fbf742ade6946147dec0a3e",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-05/agent/trace.jsonl": "cb8ace28e5367638cf1da99b06b2ba3ec53dcad26c31b3d65c554cb998aea376",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-04/agent/trace.jsonl": "abdfdeaef830cbde68858501c2d93edcc0ca0c667fa982246aff63f3793882ba",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-03/agent/trace.jsonl": "797c2ad9ec36c93ef32dfc3497c687a3878cae902a571f0bfef46abc74bb14b5",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-10/agent/trace.jsonl": "f3510e9370ce8281a36f2b3a947c91f7c0e67200f47af19fe164087e4f542820",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-08/verifier/evaluation.json": "8deb9f93f6aa9fc091f2d5eba9d60bd1c4cef689b433414fdafae32294909785",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-06/verifier/evaluation.json": "9456dc570e3c14d2de5711f7ef4779087c4e1128524966c07585cd469e24a2de",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-01/verifier/evaluation.json": "cfe895a710c7f894eb41d4365d4b010125c33d93815ae90feb9e5922aa66731a",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-07/verifier/evaluation.json": "56d5d7065d9c9924c6e0652c7e9a657ede366137497e1193831875a6655bb661",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-09/verifier/evaluation.json": "6ee6ff649926cfb01cc94cdde293467b28e1e99265c100c8b8f140fdb3da61b2",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-02/verifier/evaluation.json": "0e5903357d5681a4da99bad9a1aa4ad2e2b3b1decf7591520c7eeacc6aaaf753",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-05/verifier/evaluation.json": "53405e7cb371ec9a3c18800e795d92ca7fc2c0bd1b51cfbf5061f11bc9993079",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-04/verifier/evaluation.json": "fb2b3145a1ff2c2efefd58a86c07f9a17b929bc81195497e412aa53cdcdff640",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-03/verifier/evaluation.json": "1b56c80deee51fba71da340ee49bf50809a04b7d8400ac507c5d9c084906c642",
+    "docs/research/20261030-real50-completion/model-measurement/astra006-lineage-v4-h11-serial1-evidence/jobs/astra006-lineage-v4-h11-serial1/CB-R2-006__qcC6p7T/steps/stage-10/verifier/evaluation.json": "53cb11786456683d129cc693870e2184f80032f3c6da7870532bfc2e94301044"
+  }
+}

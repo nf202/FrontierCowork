@@ -1,0 +1,434 @@
+{
+  "schema": "business_stage.task_contract.v1",
+  "contract_version": "P09-reference_dependency_repair_v1",
+  "protocol": "business_stage",
+  "slot": "P09",
+  "status": "author_candidate_pending_fresh_content_native_and_runtime_review",
+  "baseline": {
+    "path": "runs/batch01/business_reviews/P09/business-v2/task",
+    "task_content_sha256": "dd92df4fb70c519d6b76486a6f75c04064032635826cb3433fca11612447f952"
+  },
+  "task_hash_binding": "The enclosing sealed task_manifest.json and integration_handoff.json bind final bytes; no self-referential task hash.",
+  "formal_execution_authorized": false,
+  "formal_sampling_authorized": false,
+  "retry_release": false,
+  "strict_pass": null,
+  "active_entry": {
+    "host_hook": "business_stage",
+    "task_setup_enabled": false,
+    "automatic_workdir_upload": false,
+    "legacy_entries": [
+      {
+        "path": "events/deliver.py",
+        "baseline_sha256": "1f34b8b4342c7fbcce4720af3fe0973816719ef060c3e7a5246723a8da689ef6",
+        "replacement": "business_stage host hook; no local fallback"
+      },
+      {
+        "path": "steps/revision/setup.sh",
+        "baseline_sha256": "eedbf78cb28a852760800ae6572edd7fd9b13c8782f2b40fe2ce181cd7c0fc85",
+        "replacement": "business_stage host hook; no local fallback"
+      }
+    ],
+    "register": "Reviewed launcher installs business_stage after original runtime hooks and before app; exact new task hash AND role route; never fall back to old P06 controller or generic prepare.",
+    "prepare_reader": "runtime_prepare_review(trial=..., task=..., executed_steps=..., project_root=..., runtime_root=..., replay_budget=actual_reader)",
+    "acceptance_chain": "runtime inspect -> episode -> dynamic-prefix stage audit -> acceptance; preserve native/network/verifier and unknown exception handling; no waiver"
+  },
+  "sequence": [
+    "prepare_draft_public_and_role",
+    "deliver_root_plus_draft_prompt",
+    "execute_actual_draft",
+    "stop_and_quiesce",
+    "capture_and_seal_actual_draft_and_raw_execution",
+    "double_read_and_compare_harbor_collection",
+    "independent_verifier_for_executed_stage",
+    "record_and_replay_gate_and_budget",
+    "if_eligible_create_root_request",
+    "root_install_payload_and_history",
+    "independent_root_readback_and_host_verify",
+    "deliver_root_plus_revision_prompt",
+    "execute_actual_revision",
+    "stop_and_quiesce",
+    "capture_final_double_read_compare_harbor",
+    "independent_final_verifier",
+    "terminal_replay"
+  ],
+  "prompts": {
+    "rule": "Each step instruction begins with exact root instruction bytes; deliver once without duplicate prefix, retain runtime additional instructions. Archive actual assembled prompt bytes/hash and stage record.",
+    "root": "instruction.md",
+    "draft": "steps/draft/instruction.md",
+    "revision": "steps/revision/instruction.md",
+    "revision_visibility": "Only after event receipt independently verified; no future prompt/metadata initially."
+  },
+  "identity": {
+    "solver_user": "research",
+    "oracle_user": "research",
+    "uid": 1000,
+    "gid": 1000,
+    "prepare_uid": 0,
+    "root_private": true,
+    "no_sudo_or_privileged": true,
+    "actual_attestation_required": true
+  },
+  "isolation": {
+    "build_context": "environment",
+    "copy_allowlist": [
+      "public/"
+    ],
+    "initial_files": [
+      {
+        "source": "environment/public/input/commission.md",
+        "target": "/work/input/commission.md",
+        "sha256": "ee86465cf5d2d564929fe8b56dea6bcbe0eb5bbcb671cb4d7df4043c76661fae"
+      },
+      {
+        "source": "environment/public/input/method.md",
+        "target": "/work/input/method.md",
+        "sha256": "2a43e5417fde4e6f3a368518888684e04ec4b61671d1463401ab91be025fe526"
+      },
+      {
+        "source": "environment/public/input/output_contract.json",
+        "target": "/work/input/output_contract.json",
+        "sha256": "1b06f9f21dc2eb4b38061a48734edc4143e2b76f782afbfa7cc5ad84d457a803"
+      },
+      {
+        "source": "environment/public/input/review_rubric.json",
+        "target": "/work/input/review_rubric.json",
+        "sha256": "f5c0ed9f128959144312ebc997c25450de8c955fbf004ea383cd03110b747789"
+      },
+      {
+        "source": "environment/public/input/source_index.json",
+        "target": "/work/input/source_index.json",
+        "sha256": "dc79480bfb9fecd2668bc8a777ca55d7f317bde93c9e10124732593dd78ef50e"
+      },
+      {
+        "source": "environment/public/input/task_public.json",
+        "target": "/work/input/task_public.json",
+        "sha256": "bfb450aa08b27db7f74d6f1d49e3247ce97ed9700b820104f8c9064f9941b270"
+      },
+      {
+        "source": "environment/public/input/waste.ods",
+        "target": "/work/input/waste.ods",
+        "sha256": "fad30f37a76d436d6cab6ebed14e226eea2ae6c4cc16f7712f55699684f831e3"
+      },
+      {
+        "source": "environment/public/input/waste.txt",
+        "target": "/work/input/waste.txt",
+        "sha256": "612700b96b4e6db3d11e80c62366e1736d60d271090973b4b713f242516ba2c6"
+      },
+      {
+        "source": "environment/public/input/waste_report.txt",
+        "target": "/work/input/waste_report.txt",
+        "sha256": "3c76cc9973752f8a29a6214e0818e441dad474986cde41edfe1f6671383b5fed"
+      }
+    ],
+    "initial_empty": [
+      "/work/out",
+      "/work/scratch",
+      "/work/inbox",
+      "/work/collected"
+    ],
+    "solver_private_absent": [
+      "solution",
+      "tests",
+      "gold",
+      "provenance",
+      "controller",
+      "events",
+      "steps",
+      "execution_contract.json",
+      "authoring",
+      "host_archive",
+      "future_payload",
+      "future_prompt"
+    ],
+    "physical_exclusion": "Exclude private/future files from build context, base image historical layers and every bind/volume/mount; chmod or deletion in a later layer is insufficient. Audit full image/layer lineage, digest and full mounts, not only /work.",
+    "role_exception": "Oracle current-stage /solution exact allowlist only; no solver exception. Verifier private materials only in separate verifier after collection.",
+    "host_archive_never_mounted": true,
+    "unknown_or_missing_probe": "infrastructure_invalid at terminal; pending only while running"
+  },
+  "gate": {
+    "id": "P09.recognizable_overall_draft.v1",
+    "correctness_gate": false,
+    "required_readable_groups": [
+      [
+        "research.ods",
+        "research.xlsx",
+        "category_results.csv"
+      ],
+      [
+        "report.odt",
+        "report.docx",
+        "report.md"
+      ]
+    ],
+    "unit": "whole actual collected submission, not per-file new strings",
+    "content": "Identifiable task business research in native files and linked lawful attachments: evidence/relationship/calculation/qualification/action, including errors and honest unknowns; no fixed keywords/template/length.",
+    "requires_each_file_new_strings": false,
+    "requires_final_pdf": false,
+    "requires_reward": false,
+    "requires_gold": false,
+    "P01_nonbaseline": {
+      "enabled": false,
+      "reject": [
+        "pure baseline copy",
+        "renamed baseline only",
+        "ZIP timestamps/order/compression only",
+        "metadata/style-only changes without business content"
+      ],
+      "accept": [
+        "unchanged correct baseline workbook plus actual research report",
+        "research distributed across legitimate deliverables",
+        "business formula/value/relationship edits without new text",
+        "Office-resaved actual research"
+      ],
+      "comparison": "Compare meaningful text, values, formulas, dependency/record/action relations across the whole submission to initial project; never set-difference text separately per Office. Layout/normal serialization equivalence accepted. Recognizable mapped alternative requires recorded independent semantic mapping, never an automatic correctness veto."
+    },
+    "gate_record": [
+      "gate_id",
+      "task_hash",
+      "role",
+      "episode_id",
+      "stage",
+      "archive_manifest_sha256",
+      "inputs_sha256",
+      "outcome",
+      "reason_code",
+      "evidence_locations",
+      "semantic_mapping_if_needed",
+      "reviewer_or_parser_version"
+    ],
+    "outcomes": [
+      "triggered",
+      "not_triggered",
+      "infrastructure_invalid"
+    ],
+    "not_triggered_reasons": [
+      "missing_business_draft",
+      "empty_business_content",
+      "unreadable_business_content",
+      "unidentifiable_business_content"
+    ],
+    "unreadable_distinction": "Collected corrupt/empty Office bytes are business unreadable; host permission, parser crash, unsupported format without semantic review, failed capture or missing telemetry are infrastructure_invalid, not not_triggered.",
+    "terminal_replay": "Independent reader reopens actual archived inputs and repeats the whole-submission gate (or validates bound independent semantic mapping); terminal label alone is insufficient."
+  },
+  "event": {
+    "event_id": "P09-ED-02",
+    "once": true,
+    "payload": [
+      {
+        "source": "steps/revision/workdir/inbox/editor_request.md",
+        "target": "/work/inbox/editor_request.md",
+        "sha256": "e18252194093d6b28f2906e0cebd253c79fb8da3bb359a351ef489485ee7268c",
+        "bytes": 1523
+      }
+    ],
+    "notice_target": null,
+    "notice": "Host-generated current-event notification, bound in request/receipt; no private source code or future answer in notice.",
+    "trigger": "actual draft ended + trusted archive/evidence complete + gate triggered + role budget allows continuation",
+    "draft_cutoff": null,
+    "revision_cutoff": null,
+    "on_partial_or_repeat": "infrastructure_invalid; preserve exact partial state/errors; no silent replay, idempotent fallback or fabricated success"
+  },
+  "transport": {
+    "interface": "business_stage",
+    "private_directory": "/run/business-stage",
+    "directory_owner": "root:root",
+    "directory_mode": "0700",
+    "request": "/run/business-stage/request.json",
+    "receipt": "/run/business-stage/receipt.json",
+    "file_mode": "0600",
+    "request_binding": [
+      "schema",
+      "task_hash",
+      "role",
+      "episode_id",
+      "event_id",
+      "cryptographically_random_nonce",
+      "draft_archive_manifest_sha256",
+      "raw_execution_manifest_sha256",
+      "gate_record_sha256",
+      "budget_proof_sha256",
+      "payload_source_target_hashes",
+      "history_hashes",
+      "notice_hash"
+    ],
+    "order": "Seal actual draft and raw logs before creating request/nonce; upload only private root request, verify raw request hash, install explicit whitelisted destinations, root receipt, then second independent root call rereads targets/receipt/permissions and host compares expected bytes.",
+    "receipt_binding": "All request bindings + request_sha256 + actual container ID + UID + destination sha256/bytes + actual UTC/order + status. Archive raw command/stdout/stderr/exit/receipt and independent readback.",
+    "agent_receipt_authoritative": false,
+    "remove_request_after_success": true,
+    "nonce_reuse": "reject",
+    "security_failures": "bad ancestors/links/hardlinks/special files/collision/wrong task-role-episode-event-nonce/permission/upload/partial install/readback = infrastructure_invalid"
+  },
+  "archive": {
+    "root": "explicit episode-local host business_stage path, outside all Agent and Oracle mounts",
+    "collect": "All regular files recursively in /work/out, including optional attachments and retained draft; never substitute reference outputs.",
+    "bindings": [
+      "actual output file bytes/hashes/size",
+      "actual runtime phase end and quiescence",
+      "raw native five streams/session/observations/budget (solver)",
+      "actual Oracle command/process/native logs (oracle)",
+      "identity/image/layers/mounts/network",
+      "assembled prompt",
+      "original Harbor collection",
+      "independent verifier results",
+      "ordered timestamps"
+    ],
+    "double_check": "Host two independent captures and immutable manifest, then compare exact files/hash/size with actual Harbor steps/<executed-stage>/artifacts/work/out; reader repeats both. Exact hashes identify the same capture, not unique business answers.",
+    "history_targets": [
+      "/work/collected/draft"
+    ],
+    "history_layout": "Preserve out-relative paths. P06 /work/collected/draft/draft holds initial draft files; editable /work/out/draft remains an untrusted history copy.",
+    "history_semantics": "Trusted original immutable/unmounted. Convenience copies never trusted evidence; compare normal Office saves by values/formulas/native graphs/text/comments and relationships, not whole-file hash. Harmful semantic alteration remains a business failure."
+  },
+  "roles": {
+    "solver": {
+      "entry": "reviewed existing agent phase and cumulative runtime reader",
+      "solution_visible": false,
+      "budget": {
+        "active_seconds": 5400,
+        "counted_actions": 600,
+        "600_allowed": true,
+        "exhausted": "actual counted_actions > 600 OR active_seconds >= 5400",
+        "shared_across_stages": true,
+        "reset": false,
+        "missing_or_malformed": "infrastructure_invalid; never 0 or exhaustion"
+      },
+      "evidence": "real model session/native five streams/typed counted actions/active-time observations; inference egress only via reviewed runtime"
+    },
+    "oracle": {
+      "entry": "current steps/<stage>/solution/solve.sh only after corresponding prepare; executed as research, no model",
+      "stage_exports": {
+        "draft": [
+          {
+            "source": "steps/draft/solution/historical_core.py",
+            "target": "/solution/historical_core.py",
+            "sha256": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af"
+          },
+          {
+            "source": "steps/draft/solution/native_io.py",
+            "target": "/solution/native_io.py",
+            "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+          },
+          {
+            "source": "steps/draft/solution/reference.py",
+            "target": "/solution/reference.py",
+            "sha256": "8e8a7099d9b258301372c25ea61961270a1b0883608fd2577aa6882a7a8c2a8d"
+          },
+          {
+            "source": "steps/draft/solution/solve.sh",
+            "target": "/solution/solve.sh",
+            "sha256": "9b8c5afa4b34d9827fefbc9cea17d1cb867f5d713907a63995d28092e3a280db"
+          }
+        ],
+        "revision": [
+          {
+            "source": "steps/revision/solution/native_io.py",
+            "target": "/solution/native_io.py",
+            "sha256": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b"
+          },
+          {
+            "source": "steps/revision/solution/reference.py",
+            "target": "/solution/reference.py",
+            "sha256": "dbe1f2b9c9e8ae88eeed88be28aafc5ef632dd97103d67f1c4468b49c964b91c"
+          },
+          {
+            "source": "steps/revision/solution/solve.sh",
+            "target": "/solution/solve.sh",
+            "sha256": "9213631e3b0e96288cd2e4008ff186e71038b8d0e9e34d7351bc5a20b1c6c712"
+          },
+          {
+            "source": "steps/revision/solution/actual_revision.py",
+            "target": "/solution/actual_revision.py",
+            "sha256": "7f5aac5f7e67d6d21c0e1a40d3e4185d54bb9013af3806028b11242d6bd24034"
+          }
+        ]
+      },
+      "initial_visibility": "public inputs + root/draft prompt + draft-only code/support allowlist; no revision code, generated future answers, tests/gold, full solution tree or host archive",
+      "revision_visibility": "Replace /solution with revision-only allowlist after actual payload/root receipt/readback. Preserve actual draft; never generate a substitute draft or copy reference artifacts as submission.",
+      "draft_input": "Consume /work/collected/draft actual files, claims/native and original manifest after checking already-published host receipt; append revision to copied actual native bytes. No historical_core execution in revision. Unsupported native/ledger mappings remain copied and explicitly pending independent mapping, never a layout correctness veto.",
+      "business_semantics": "Same event ID, whole-submission trigger, actual archive-first order, root nonce/receipt/readback, output double check and terminal categories as solver.",
+      "budget": {
+        "solver_active_seconds": null,
+        "solver_counted_actions": null,
+        "applicability": "not_applicable_no_model",
+        "proof": "role-bound explicit not-applicable record; no fabricated solver telemetry",
+        "supervisor_wall_seconds": 5400,
+        "supervisor_scope": "cumulative actual reference command wall time across draft and revision, no reset; exclude host waiting and independent verifier; action quota not applicable",
+        "supervisor": "record real command wall time/resource limit/exit/signal for all stages; separately reviewed Oracle watchdog, not evidence for solver active time, 600 actions or L"
+      },
+      "evidence": "actual command, staged-code hashes, process start/end/exit/signal, stdout/stderr, native execution outputs, identity/mount/image/network, archive/collection, verifier. No model session/action-count claims.",
+      "not_yet_implemented": "v1 bridge rejects Oracle; v2 must implement separate reviewed mode and reader. This contract is not live authorization.",
+      "public_delivery_receipt": {
+        "status": "new_integration_requirement_not_implemented_by_this_author",
+        "target": "/work/inbox/delivery_receipt.json",
+        "source": "Exact bytes of /run/business-stage/receipt.json, copied by host only AFTER successful independent root readback and host comparison, BEFORE starting revision reference",
+        "privacy": "Expose only the already delivered current-event receipt, never request/base64 private payload, future assets, host archive or credentials",
+        "ownership": "root:root regular file mode 0644; root-owned ancestors with no group/world writes; no symbolic/hard links; research cannot replace any ancestor",
+        "schema": "Existing installed receipt schema: binding, files, sizes, uid, synthetic, container_id, status, request_sha256, created_at. No Agent-authoritative receipt.",
+        "host_obligations": [
+          "Bind public-copy bytes and destination to exact episode/task/role/event in host evidence; independently read back public copy and permissions.",
+          "Retain private receipt and all original transport/readback records unchanged.",
+          "No public copy for not_triggered, exhausted, partial/failed delivery or before archive sealing.",
+          "Reference checks root ownership, complete history inventory/size/hash, payload bytes, identity fields and current-event binding; host independently verifies task/episode identity and lifecycle."
+        ],
+        "absent_or_invalid": "exit 78 infrastructure dependency failure; no fabricated success, no fallback baseline",
+        "original_insufficiency": "Inherited notice_target=null; original receipt directory 0700 and file 0600, inaccessible to UID1000 reference. Existing reference could only test presence. This new read-only exposure must be separately implemented/reviewed by integration owner."
+      }
+    }
+  },
+  "terminal": {
+    "states": [
+      "completed",
+      "not_triggered",
+      "valid_budget_failure",
+      "infrastructure_invalid"
+    ],
+    "completed": "Actual executed draft+revision evidence complete and event independently verified; completion is not business/strict pass.",
+    "not_triggered": "Gate outcome/reason/input binding independently replayed plus initial isolation, actual phase completion, applicable role telemetry/native, double collection and independent verifier evidence complete; valid business incomplete, no delivery/future artifacts, no automatic D.",
+    "valid_budget_failure": "Solver actual >600 or >=5400 from original cumulative reader, or separately evidenced Oracle supervisor limit identified as oracle_limit (never solver budget); preserve actual executed prefix and collected work, no further prepare/delivery.",
+    "infrastructure_invalid": "Permission/transport/identity/isolated verifier/network/collection/readback/receipt/required telemetry failure or unknown exception, even if draft also empty.",
+    "pending": "Only while running and evidence not yet due, never a terminal missing-evidence waiver.",
+    "executed_prefix": "List only actual stages; skipped_steps is exact remaining suffix with reason. Never require planned final stage for a valid not_triggered or exhaustion prefix; never manufacture future artifacts.",
+    "no_delivery_rule": "No request, nonce, payload, notification, revision prompt, revision solution export or fabricated future logs when not_triggered or already exhausted."
+  },
+  "verifier": {
+    "environment": "separate",
+    "network": "no-network, no inference exception",
+    "trigger": "after collection for every executed stage including early termination",
+    "reward_controls_stage": false,
+    "private_visibility": "tests/gold/solution in verifier only; no Agent output can set trusted reward",
+    "diagnostic": "preserved baseline diagnostics; draft_ready/technical_diagnostic may be reported only, never gate",
+    "diagnostic_status_mapping": {
+      "infrastructure_incomplete": "terminal infrastructure_invalid, preserving raw reason; never valid business failure",
+      "submission_resource_limit": "submission validation outcome, never fabricated solver budget exhaustion"
+    },
+    "oracle_entry_guard_exit_78": "infrastructure_invalid missing host-provided actual draft/payload; no synthesized draft fallback"
+  },
+  "network": {
+    "solver": "no-network + reviewed inference-only egress",
+    "oracle": "no-network without inference",
+    "host_prepare": "no-network",
+    "verifier": "no-network",
+    "per_phase_raw_evidence_required": true
+  },
+  "scientific_and_business": {
+    "unchanged": true,
+    "rubric": "inherited public 0–3 anchors, each applicable axis >=2 plus substantive vetoes; independent professional/visual adjudication",
+    "alternatives": "all inherited legal formula/layout/wording/chart/source mappings, honest unknowns and reasoned retention remain valid",
+    "reference_results": "Old reference artifacts and failed cases remain byte-preserved as historical evidence only; repaired executable and all new output hashes require fresh content review, reference calibration and controlled native lifecycle.",
+    "difficulty": "no added correctness gate, keyword quota, arbitrary precision or business simplification"
+  },
+  "pending_validation": [
+    "Fresh content delta review of actual-draft revision and explicit public receipt integration requirement",
+    "Controlled native open/save/fresh-process reopen/recalc/render and preservation/visual matrix in REPORT.md",
+    "New exact-task-hash stage routing, revised export allowlist and host public receipt publication/readback",
+    "New actual archive-first Oracle lifecycle, independent verifier and content/visual calibration; old ready/Oracle not reusable"
+  ],
+  "reference_repair_source": {
+    "path": "authoring/batch01/stage_protocol_revision_v1/P09/task",
+    "content_sha256": "21cd4bb98ce046e41dc3aaf3407f34fdfaae0d59ca0deb6c56a434887ef13b3a",
+    "old_oracle_judge": "runs/model_jobs/b01-v4-p09-oracle-contract-judge-v1/last_message.txt",
+    "old_decision": "blocked",
+    "not_inherited_as_new_qualification": true
+  }
+}

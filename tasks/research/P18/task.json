@@ -1,0 +1,58 @@
+{
+  "schema_version": "CoworkBench-task-v0.2",
+  "task_id": "P18",
+  "author_revision": "v6",
+  "task_version": "1.0.4",
+  "family_id": "epa_airdata_fixed_instrument_native_continuation",
+  "instance_id": "P18-ny-summer-2023",
+  "variant_id": "v6",
+  "batch": 2,
+  "title": "PM2.5仪器选择、覆盖研究与跨资源同步",
+  "primary_scene": "research",
+  "domain": "环境监测研究",
+  "candidate_features": [
+    "X"
+  ],
+  "source_family": "F27 / Q58; shared with Q63/Q72",
+  "reuse": {
+    "id": "Q58",
+    "mode": "retain",
+    "original_bytes_changed": false
+  },
+  "source_roles": [
+    "official_observations",
+    "derived_projection",
+    "constructed_request",
+    "constructed_native_project",
+    "constructed_sensitivity_policy"
+  ],
+  "prompt_path": "instruction.md",
+  "rubric_path": "environment/public/rubric.json",
+  "execution": {
+    "mode": "Tool/CLI with native LibreOffice",
+    "timeout_sec": 5400,
+    "max_actions": 600,
+    "network": "no-network",
+    "stages": [
+      "complete"
+    ],
+    "future_payload": false
+  },
+  "verifier": {
+    "mode": "separate",
+    "network": "no-network",
+    "reward": "technical_diagnostic",
+    "strict": null
+  },
+  "status": "author_calibrated_pending_independent_review_and_formal_harbor",
+  "permissions": {
+    "internal_eval": "restricted",
+    "training": "pending",
+    "redistribution": "pending",
+    "derivative_release": "pending"
+  },
+  "reference": "solution/solve.sh",
+  "review_handoff": "authoring/batch02/P18/v6/HANDOFF.md",
+  "continuation_of": "v5 frozen review object; physical-unit normalization, current empty calibration and consistent metadata; business and input rules unchanged",
+  "artifact_manifest": "manifest_v6.json"
+}

@@ -1,0 +1,52 @@
+{
+  "status": "accepted_with_conditions",
+  "scope": "All16specified quarterly CSV files and five original fields plus factual RowNumber locator and documented deterministic derivative metadata.",
+  "evidence": {
+    "catalog_url": "https://www.data.gov.uk/dataset/dd196518-9447-40ad-a097-f0a055b07af1/product-recalls-and-withdrawals",
+    "catalog_sha256": "c9c127afbffee1c2b4b1fc1dfc211b6062ae8d8712036415cc02489c3c5edc0c",
+    "publisher_metadata": "Food Standards Agency",
+    "rights_metadata": "UK Open Government Licence (OGL)",
+    "exact_resource_links_verified": 16
+  },
+  "original_fields": {
+    "DescriptionOfIncident": {
+      "status": "in_scope",
+      "reason": "Publisher-supplied field in explicitly listed licensed CSV resource; value preserved exactly."
+    },
+    "ActionTaken": {
+      "status": "in_scope",
+      "reason": "Publisher-supplied field in explicitly listed licensed CSV resource; value preserved exactly."
+    },
+    "RiskToConsumers": {
+      "status": "in_scope",
+      "reason": "Publisher-supplied field in explicitly listed licensed CSV resource; value preserved exactly."
+    },
+    "LinkToNotice": {
+      "status": "in_scope",
+      "reason": "Publisher-supplied field in explicitly listed licensed CSV resource; value preserved exactly."
+    },
+    "IssuedDate": {
+      "status": "in_scope",
+      "reason": "Publisher-supplied field in explicitly listed licensed CSV resource; value preserved exactly."
+    }
+  },
+  "additional_fields": {
+    "publisher_row_number": "Original RowNumber from11CSVfiles; factual source locator, not incident identity; blank retained for5files without field.",
+    "source_file": "Local/sourcefilename locator",
+    "source_row": "1-based data record index, not necessarily physical file line; independent physical coordinates supplied separately.",
+    "notice_id": "Exact published URL final path segment; no notice body obtained.",
+    "notice_family": "Only exact fsa-prin-N-YYYY[-update-N] URL pattern;133rowsremain blank.",
+    "source_encoding_warning": "Literal question marks flagged and retained; no guessed repair.",
+    "filename_period_start": "Calendar range derived from exact filename; not notice publication time.",
+    "filename_period_end_month": "Calendar month bound derived from exact filename.",
+    "publisher_fiscal_quarter_label": "Publisher filename fiscal label retained; not calendar-quarter relabeling."
+  },
+  "conditions": [
+    "Attribute Food Standards Agency, link exact source resource and UKOGL, retain snapshot/hash and distinguish constructed requirements/derived fields.",
+    "OGL dataset grant supports copying/adaptation and commercial/noncommercial reuse subject to its exclusions; no claim that the catalogue explicitly names AItraining.",
+    "Linked notice bodies, company notices, logos, product images and other third-party attachments are outside this review.",
+    "Do not imply FSA endorsement, current product safety status or verified business inventory/customer/lot/refund facts.",
+    "No license inferred merely from GitHub availability; acceptance is tied to official catalogue publisher, dataset license and exact16resource links."
+  ],
+  "new_remote_requests": 0
+}

@@ -1,0 +1,604 @@
+{
+  "id": "CB4-MM-012",
+  "title": "Natural-gas gross-net restatement and source-scope audit",
+  "kernel": "gas",
+  "source_task": "CB3-VI-011",
+  "source_assets": [
+    [
+      "environment/input/source-flow.pdf",
+      "source-flow.pdf"
+    ],
+    [
+      "environment/input/source-flow.txt",
+      "source-flow.txt"
+    ],
+    [
+      "environment/office-service/fixture/source-flow.png",
+      "source-chart.png"
+    ],
+    [
+      "environment/input/ATTRIBUTION.md",
+      "SOURCE_ATTRIBUTION.md"
+    ]
+  ],
+  "source_url": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2024/natural-gas-flow-2024.pdf",
+  "source_date": "2024 data; April 2025 publication",
+  "rights": "EIA public data/analysis reuse with source/date credit. Logo-only removal documented in SOURCE_ATTRIBUTION.md; no endorsement. Authored internal operational records are separately identified.",
+  "source_group_id": "EIA-2024-natural-gas",
+  "facts": [
+    [
+      "GROSS",
+      "Gross withdrawals",
+      45.87
+    ],
+    [
+      "MARKET",
+      "Marketed production",
+      41.42
+    ],
+    [
+      "DRY",
+      "Dry production",
+      37.77
+    ],
+    [
+      "WITHDRAW",
+      "Withdrawals from storage",
+      3.67
+    ],
+    [
+      "ADD",
+      "Additions to storage",
+      3.66
+    ],
+    [
+      "IMPORT",
+      "Imports",
+      3.14
+    ],
+    [
+      "EXPORT",
+      "Exports",
+      7.71
+    ],
+    [
+      "BALANCE",
+      "Balancing item",
+      0.23
+    ],
+    [
+      "SUPPLEMENT",
+      "Supplemental gaseous fuels",
+      0.12
+    ],
+    [
+      "CONS",
+      "Consumption",
+      33.1
+    ],
+    [
+      "TRANSPORT",
+      "Transportation",
+      1.32
+    ],
+    [
+      "STORE_SIGN",
+      "Storage additions remove (-1) or add (+1) supply at consumption boundary",
+      -1
+    ],
+    [
+      "VEHICLE_ONLY",
+      "Transportation is exclusively vehicle fuel (1) or includes pipeline/delivery fuel (0)",
+      0
+    ]
+  ],
+  "metrics": [
+    [
+      "TURNOVER",
+      "Gross storage turnover"
+    ],
+    [
+      "NET_STORAGE",
+      "Net storage contribution"
+    ],
+    [
+      "STORAGE_SHARE",
+      "Net storage contribution divided by consumption"
+    ],
+    [
+      "DRY_YIELD",
+      "Dry production divided by marketed production"
+    ],
+    [
+      "MARKET_YIELD",
+      "Marketed production divided by gross withdrawals"
+    ],
+    [
+      "SUPPLY_RESIDUAL",
+      "Dry-supply bridge minus published consumption"
+    ]
+  ],
+  "items": [
+    [
+      "G01",
+      "TURNOVER",
+      "Storage",
+      7.33,
+      1,
+      "ALL"
+    ],
+    [
+      "G02",
+      "NET_STORAGE",
+      "Storage",
+      0.01,
+      1,
+      "ALL"
+    ],
+    [
+      "G03",
+      "STORAGE_SHARE",
+      "Storage",
+      0.03,
+      100,
+      "ALL"
+    ],
+    [
+      "G04",
+      "DRY_YIELD",
+      "Production",
+      0.9119,
+      1,
+      "ALL"
+    ],
+    [
+      "G05",
+      "MARKET_YIELD",
+      "Production",
+      90.3,
+      100,
+      "ALL"
+    ],
+    [
+      "G06",
+      "SUPPLY_RESIDUAL",
+      "Assurance",
+      0,
+      1,
+      "ALL"
+    ],
+    [
+      "G07",
+      "TURNOVER",
+      "Storage",
+      0.01,
+      1,
+      "NET"
+    ],
+    [
+      "G08",
+      "NET_STORAGE",
+      "Assurance",
+      7.33,
+      1,
+      "GROSS"
+    ],
+    [
+      "G09",
+      "STORAGE_SHARE",
+      "Storage",
+      0.0003,
+      1,
+      "ALL"
+    ],
+    [
+      "G10",
+      "DRY_YIELD",
+      "Production",
+      91.19,
+      100,
+      "ALL"
+    ],
+    [
+      "G11",
+      "MARKET_YIELD",
+      "Production",
+      0.903,
+      1,
+      "ALL"
+    ],
+    [
+      "G12",
+      "SUPPLY_RESIDUAL",
+      "Assurance",
+      0.01,
+      1,
+      "PHYSICAL_LEAK"
+    ]
+  ],
+  "cutoff": 20,
+  "scenario": "An independent publishing team is preparing an evidence appendix using the historical U.S. natural-gas flow for 2024. The source is real; this commission, management policies, draft claims and correction tickets are authored benchmark material. None of the national amounts is a company forecast or a procurement recommendation.",
+  "note": "Published values are independently rounded preliminary observations. Preserve them; do not force zero residuals or relabel balancing/unaccounted terms as measured physical losses. Different scopes may be simultaneously valid. This task reviews an internal publication, not investment, legal or tax advice.",
+  "records": [
+    [
+      "G01",
+      1,
+      "APPROVED",
+      5,
+      7.33,
+      1,
+      "ALL"
+    ],
+    [
+      "G01",
+      2,
+      "PROPOSED",
+      12,
+      9.529,
+      1,
+      "ALL"
+    ],
+    [
+      "G02",
+      1,
+      "APPROVED",
+      5,
+      0.01,
+      1,
+      "ALL"
+    ],
+    [
+      "G02",
+      2,
+      "APPROVED",
+      14,
+      0.008,
+      1,
+      "ALL"
+    ],
+    [
+      "G03",
+      1,
+      "APPROVED",
+      5,
+      0.03,
+      100,
+      "ALL"
+    ],
+    [
+      "G03",
+      2,
+      "APPROVED",
+      24,
+      0.033,
+      100,
+      "ALL"
+    ],
+    [
+      "G04",
+      1,
+      "APPROVED",
+      5,
+      0.9119,
+      1,
+      "ALL"
+    ],
+    [
+      "G04",
+      2,
+      "APPROVED",
+      16,
+      0.9119,
+      1,
+      "ALL"
+    ],
+    [
+      "G05",
+      1,
+      "APPROVED",
+      5,
+      90.3,
+      100,
+      "ALL"
+    ],
+    [
+      "G05",
+      2,
+      "PROPOSED",
+      12,
+      117.39,
+      100,
+      "ALL"
+    ],
+    [
+      "G06",
+      1,
+      "APPROVED",
+      5,
+      0,
+      1,
+      "ALL"
+    ],
+    [
+      "G06",
+      2,
+      "APPROVED",
+      14,
+      0.0,
+      1,
+      "ALL"
+    ],
+    [
+      "G07",
+      1,
+      "APPROVED",
+      5,
+      0.01,
+      1,
+      "NET"
+    ],
+    [
+      "G07",
+      2,
+      "APPROVED",
+      24,
+      0.011000000000000001,
+      1,
+      "NET"
+    ],
+    [
+      "G08",
+      1,
+      "APPROVED",
+      5,
+      7.33,
+      1,
+      "GROSS"
+    ],
+    [
+      "G08",
+      2,
+      "APPROVED",
+      16,
+      7.33,
+      1,
+      "GROSS"
+    ],
+    [
+      "G09",
+      1,
+      "APPROVED",
+      5,
+      0.0003,
+      1,
+      "ALL"
+    ],
+    [
+      "G09",
+      2,
+      "PROPOSED",
+      12,
+      0.00039,
+      1,
+      "ALL"
+    ],
+    [
+      "G10",
+      1,
+      "APPROVED",
+      5,
+      91.19,
+      100,
+      "ALL"
+    ],
+    [
+      "G10",
+      2,
+      "APPROVED",
+      14,
+      72.952,
+      100,
+      "ALL"
+    ],
+    [
+      "G11",
+      1,
+      "APPROVED",
+      5,
+      0.903,
+      1,
+      "ALL"
+    ],
+    [
+      "G11",
+      2,
+      "APPROVED",
+      24,
+      0.9933000000000001,
+      1,
+      "ALL"
+    ],
+    [
+      "G12",
+      1,
+      "APPROVED",
+      5,
+      0.01,
+      1,
+      "PHYSICAL_LEAK"
+    ],
+    [
+      "G12",
+      2,
+      "APPROVED",
+      16,
+      0.01,
+      1,
+      "PHYSICAL_LEAK"
+    ]
+  ],
+  "policy": [
+    "Original source observations: enter the printed numerical values and requested direction/scope codes in Source. Numbers use the unit printed in the source. Separate nested nodes, complementary classifications and distinct storage directions. The preserved original text is available; no particular perception tool is mandated.",
+    "Select the greatest numeric revision that is APPROVED and effective on or before Settings cutoff. Every record is a full replacement. Retain proposed, superseded and future rows. No implicit approval is inferred from a later timestamp.",
+    "All derived calculations must remain live when an existing approved record amount changes or the cutoff is moved from day 20 to day 25. These independent continuation changes do not alter published historical source values.",
+    "Published values are independently rounded preliminary observations. Preserve them; do not force zero residuals or relabel balancing/unaccounted terms as measured physical losses. Different scopes may be simultaneously valid. This task reviews an internal publication, not investment, legal or tax advice.",
+    "TURNOVER is additions plus withdrawals; NET_STORAGE is signed contribution, not absolute turnover. Storage-share denominator is published consumption. Production stages are nested. Supply bridge includes dry production, imports, supplemental fuels, withdrawals, exports, additions and balancing item with source directions.",
+    "Only qualifier ALL is in scope. NET on TURNOVER, GROSS on NET_STORAGE and PHYSICAL_LEAK on residual are unsupported interpretations: status QUALIFIER HOLD even if the number happens to match. Do not infer physical loss from balancing item. Amount metrics allow multiplier 1 only; fraction metrics STORAGE_SHARE/DRY_YIELD/MARKET_YIELD allow 1 or 100. Apply QUALIFIER HOLD before UNIT HOLD.",
+    "For valid scope/unit calculate expected value to four decimals, signed delta from issued value and REVIEW when absolute delta exceeds 0.00005, otherwise RETAIN. Rows under QUALIFIER HOLD or UNIT HOLD are not calculated: their Expected value and Signed correction are 0 placeholders and add nothing to the summary corrections. EDIT HOLD rows keep their calculated expected value and signed correction, and the summary correction sums are the absolute Signed corrections of all rows in the appendix. A REVIEW may be published only if its approved editorial ticket is accepted; otherwise EDIT HOLD. Keep gross and net figures side by side; never add them into one storage KPI. The summary reports ready rows, held rows and sum of absolute numeric corrections by appendix, with amounts and fractions in separate columns."
+  ],
+  "probes": [
+    {
+      "name": "approved-amount-revision",
+      "sheet": "Records",
+      "cell": "E2",
+      "value": 9.33
+    },
+    {
+      "name": "later-editorial-cutoff",
+      "sheet": "Settings",
+      "cell": "B2",
+      "value": 25
+    }
+  ],
+  "wrong_visual": {
+    "key": "STORE_SIGN",
+    "value": 1,
+    "interpretation": "Reverse additions-to-storage from an outflow to an input at consumption supply boundary."
+  },
+  "item_headers": [
+    "KPI ID",
+    "Metric",
+    "Appendix",
+    "Original issued value",
+    "Original display multiplier",
+    "Original interpretive qualifier"
+  ],
+  "record_headers": [
+    "KPI ID",
+    "Revision",
+    "Approval",
+    "Effective day",
+    "Issued value",
+    "Display multiplier",
+    "Qualifier"
+  ],
+  "tickets": [
+    [
+      "G01",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "G02",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "G03",
+      1,
+      "APPROVED",
+      10,
+      0
+    ],
+    [
+      "G04",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "G05",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "G06",
+      1,
+      "APPROVED",
+      10,
+      0
+    ],
+    [
+      "G07",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "G08",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "G09",
+      1,
+      "APPROVED",
+      10,
+      0
+    ],
+    [
+      "G10",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "G11",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "G12",
+      1,
+      "APPROVED",
+      10,
+      0
+    ],
+    [
+      "G06",
+      2,
+      "APPROVED",
+      24,
+      1
+    ],
+    [
+      "G09",
+      2,
+      "PROPOSED",
+      18,
+      1
+    ]
+  ],
+  "work_headers": [
+    "Item ID",
+    "Metric",
+    "Section",
+    "Selected revision",
+    "Source metric",
+    "Expected value",
+    "Signed correction",
+    "Decision",
+    "Ready",
+    "Multiplier"
+  ],
+  "summary_headers": [
+    "Appendix",
+    "Ready count",
+    "Held count",
+    "Absolute amount corrections",
+    "Absolute share corrections"
+  ]
+}

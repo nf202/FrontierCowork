@@ -1,0 +1,33 @@
+{
+  "task_id": "reception_quieter_choice",
+  "scale": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "maximum": 15,
+  "exactly_one_factual": true,
+  "dimensions": [
+    {
+      "name": "Factual and source fidelity (only factual dimension)",
+      "factual": true
+    },
+    {
+      "name": "Character performance",
+      "factual": false
+    },
+    {
+      "name": "Training communication",
+      "factual": false
+    },
+    {
+      "name": "Visual expression and finish",
+      "factual": false
+    },
+    {
+      "name": "Native continuation",
+      "factual": false
+    }
+  ]
+}

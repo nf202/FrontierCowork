@@ -1,0 +1,729 @@
+{
+  "version": "p09-business-v1-unfrozen",
+  "command": "python /work/out/analysis.py --input-dir /work/input --output-dir /work/out --stage draft|revision",
+  "required_paths": [
+    "out/analysis.py",
+    "out/scope_audit.csv",
+    "out/category_results.csv",
+    "out/industry_decomposition.csv",
+    "out/reconciliation.csv",
+    "out/evidence.csv",
+    "out/run_manifest.json",
+    "out/source_column_audit.csv",
+    "out/research.ods",
+    "out/report.odt",
+    "out/claims.csv"
+  ],
+  "one_of_paths": [
+    "out/figure.svg",
+    "out/figure.png"
+  ],
+  "global_rules": {
+    "csv_encoding": "UTF-8 with header",
+    "numeric_source": "native ODS office:value, never formatted display text",
+    "numeric_format": "finite decimal or scientific notation, or empty for unavailable dependent values; NaN and infinity forbidden",
+    "null": "empty field only when status is not identified and the field depends on the missing/invalid input",
+    "units": {
+      "mass": "tonnes",
+      "share": "percent",
+      "share_change": "percentage points"
+    },
+    "float_tolerance": {
+      "mass_t_abs": 0.01,
+      "percent_or_pp_abs": 1e-06,
+      "identity_residual_abs": 1e-05,
+      "prose_mass_t_abs": 1,
+      "prose_percent_or_pp_abs": 0.0005
+    },
+    "boolean_literals": [
+      "true",
+      "false"
+    ],
+    "direction_literals": [
+      "increase",
+      "decrease",
+      "flat",
+      "unidentified"
+    ],
+    "row_order_significant": false,
+    "status_semantics": "Use the public status vocabulary or status_aliases. Unrecognized nonempty statuses are retained for independent semantic adjudication, never automatically treated as business failures or identified results. Missing status is a structural failure. Numeric dependencies remain checked independently.",
+    "denominator": "sum of the 33 leaf material masses in the industry/geography/year; source Total row and source total column are audit witnesses only",
+    "status_vocabulary": {
+      "identified": [
+        "identified",
+        "ok",
+        "valid",
+        "available",
+        "complete"
+      ],
+      "unidentified": [
+        "unidentified",
+        "unknown",
+        "missing",
+        "incomplete",
+        "missing_dependency",
+        "not_identified",
+        "not identified",
+        "not_estimable",
+        "not estimable"
+      ],
+      "failed": [
+        "containment_failed",
+        "additivity_failed",
+        "source_column_additivity_failed",
+        "failed",
+        "mismatch",
+        "invalid"
+      ]
+    },
+    "status_aliases_schema": {
+      "type": "object",
+      "additionalProperties": {
+        "enum": [
+          "identified",
+          "unidentified",
+          "containment_failed",
+          "additivity_failed",
+          "source_column_additivity_failed",
+          "failed"
+        ]
+      },
+      "rule": "Keys are exact submitted status strings; values are canonical meanings. Built-in words are case-insensitive; an alias cannot contradict their known meaning. Unknown labels with no mapping require independent review against reason/report and dependencies."
+    }
+  },
+  "files": {
+    "scope_audit.csv": {
+      "columns": [
+        "year",
+        "scheduled",
+        "england_available",
+        "uk_available",
+        "joint_status",
+        "reason",
+        "provisional"
+      ],
+      "key": [
+        "year"
+      ],
+      "coverage": "exactly integer years 2010 through 2024",
+      "allowed_joint_status": [
+        "included",
+        "available_not_endpoint",
+        "excluded"
+      ],
+      "semantic_rules": [
+        "included is exactly 2010 and 2020",
+        "odd years are distinguished from even years outside UK coverage"
+      ]
+    },
+    "category_results.csv": {
+      "columns": [
+        "ewc_code",
+        "ewc_description",
+        "geography",
+        "start_year",
+        "end_year",
+        "start_mass_t",
+        "end_mass_t",
+        "absolute_change_t",
+        "start_aggregate_share_pct",
+        "end_aggregate_share_pct",
+        "aggregate_change_pp",
+        "start_standardized_share_pct",
+        "end_standardized_share_pct",
+        "standardized_change_pp",
+        "within_effect_pp",
+        "composition_effect_pp",
+        "kitagawa_residual_pp",
+        "aggregate_direction",
+        "standardized_direction",
+        "direction_reversal",
+        "selected_contrast",
+        "status"
+      ],
+      "key": [
+        "ewc_code",
+        "geography"
+      ],
+      "coverage": "33 leaf EWC-STAT codes times England, Rest_of_UK, UK = 99 rows",
+      "semantic_rules": [
+        "start_year=2010 and end_year=2020",
+        "exactly one England row is selected_contrast=true when the complete screen has a qualifying reversal; the same code flag is true for all three geography rows; all flags are false if the screen is incomplete or no category qualifies",
+        "direction_reversal is true only for opposite non-flat directions",
+        "kitagawa_residual_pp is zero within tolerance when identified"
+      ]
+    },
+    "industry_decomposition.csv": {
+      "columns": [
+        "ewc_code",
+        "geography",
+        "nace_code",
+        "nace_description",
+        "mass_2010_t",
+        "mass_2020_t",
+        "total_waste_2010_t",
+        "total_waste_2020_t",
+        "category_rate_2010_pct",
+        "category_rate_2020_pct",
+        "geography_weight_2010_pct",
+        "geography_weight_2020_pct",
+        "common_weight_pct",
+        "within_contribution_pp",
+        "composition_contribution_pp",
+        "standardized_contribution_pp",
+        "status"
+      ],
+      "key": [
+        "ewc_code",
+        "geography",
+        "nace_code"
+      ],
+      "coverage": "17 native NACE codes for 10.1 and the identified selected contrast, across three geographies; only the 10.1 set if codes coincide or no contrast is identified",
+      "semantic_rules": [
+        "common_weight_pct is identical across category and geography for a NACE code",
+        "industry contributions sum to their category_results effects within tolerance"
+      ]
+    },
+    "reconciliation.csv": {
+      "columns": [
+        "year",
+        "nace_code",
+        "geography",
+        "leaf_category_sum_t",
+        "reported_total_row_t",
+        "additivity_residual_t",
+        "minimum_rest_of_uk_cell_t",
+        "containment_valid",
+        "status"
+      ],
+      "key": [
+        "year",
+        "nace_code",
+        "geography"
+      ],
+      "coverage": "2010 and 2020 times 17 NACE codes times three geographies = 102 rows",
+      "semantic_rules": [
+        "no clipping of substantive negative Rest-of-UK cells",
+        "reported totals are audit witnesses, not silently forced to equal leaf sums"
+      ]
+    },
+    "evidence.csv": {
+      "columns": [
+        "claim_key",
+        "claim_type",
+        "source_file",
+        "locator",
+        "excerpt",
+        "supports"
+      ],
+      "key": [
+        "claim_key"
+      ],
+      "allowed_claim_type": [
+        "native_fact",
+        "constructed_assumption"
+      ],
+      "coverage": [
+        "England and UK generation coverage",
+        "10.1 category interpretation",
+        "industry-breakdown caution",
+        "secondary-waste scope",
+        "2020 revision",
+        "2024 provisional status",
+        "generation-treatment nonreconciliation",
+        "common-weight assumption",
+        "direction deadband",
+        "Scotland and Wales reuse and stated exceptions",
+        "native endpoint/category/industry cell anchors supporting calculated claims",
+        "residual-material limitation"
+      ]
+    },
+    "run_manifest.json": {
+      "required_keys": [
+        "command",
+        "source_sha256",
+        "output_sha256",
+        "parameters",
+        "selected_contrast",
+        "selection_status",
+        "counts"
+      ],
+      "semantic_rules": [
+        "source_sha256 covers every file in input-dir",
+        "output_sha256 covers every generated deliverable except analysis.py and the self-referential manifest",
+        "parameters contains all five fixed semantic values under the schema/representations below; aliases are optional and no legacy spelling is privileged.",
+        "counts includes candidate_years, leaf_categories, geographies, nace_industries, category_results_rows, industry_decomposition_rows, reconciliation_rows, source_column_audit_rows",
+        "optional status_aliases follows global_rules/status_aliases_schema; unresolved statuses create a semantic review queue, not automatic rejection."
+      ],
+      "parameters_schema": {
+        "type": "object",
+        "required_semantics": {
+          "start_year": 2010,
+          "end_year": 2020,
+          "direction_deadband_pp": 0.01,
+          "common_weight_geography": "UK",
+          "common_weight_year": 2010
+        },
+        "properties": {
+          "start_year": {
+            "anyOf": [
+              {
+                "type": "number",
+                "const": 2010
+              },
+              {
+                "type": "string",
+                "minLength": 1,
+                "description": "Finite decimal/scientific numeric string equal to 2010; checked semantically, not by spelling."
+              }
+            ]
+          },
+          "end_year": {
+            "anyOf": [
+              {
+                "type": "number",
+                "const": 2020
+              },
+              {
+                "type": "string",
+                "minLength": 1,
+                "description": "Finite decimal/scientific numeric string equal to 2020; checked semantically, not by spelling."
+              }
+            ]
+          },
+          "direction_deadband_pp": {
+            "anyOf": [
+              {
+                "type": "number",
+                "const": 0.01
+              },
+              {
+                "type": "string",
+                "minLength": 1,
+                "description": "Finite decimal/scientific numeric string equal to 0.01; checked semantically, not by spelling."
+              }
+            ]
+          },
+          "deadband_pp": {
+            "anyOf": [
+              {
+                "type": "number",
+                "const": 0.01
+              },
+              {
+                "type": "string",
+                "minLength": 1,
+                "description": "Finite decimal/scientific numeric string equal to 0.01; checked semantically, not by spelling."
+              }
+            ]
+          },
+          "common_weight_geography": {
+            "type": "string",
+            "const": "UK"
+          },
+          "common_weight_year": {
+            "anyOf": [
+              {
+                "type": "number",
+                "const": 2010
+              },
+              {
+                "type": "string",
+                "minLength": 1,
+                "description": "Finite decimal/scientific numeric string equal to 2010; checked semantically, not by spelling."
+              }
+            ]
+          },
+          "common_weights": {
+            "type": "object",
+            "required": [
+              "geography",
+              "year"
+            ],
+            "properties": {
+              "geography": {
+                "const": "UK"
+              },
+              "year": {
+                "anyOf": [
+                  {
+                    "type": "number",
+                    "const": 2010
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1,
+                    "description": "Finite decimal/scientific numeric string equal to 2010; checked semantically, not by spelling."
+                  }
+                ]
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "additionalProperties": true,
+        "rules": [
+          "Use flat common_weight_geography/common_weight_year or common_weights.geography/common_weights.year; direction_deadband_pp and deadband_pp are interchangeable.",
+          "Numeric JSON strings are accepted if finite and numerically equal. All supplied representations must agree. Empty, missing or incorrect values fail.",
+          "Other object/key layouts may use parameter_aliases to map canonical semantic names to JSON Pointers in parameters; no conversion to a legacy layout is required. For unmapped nonstandard representations, a matching candidate scalar under an extra key is queued for semantic adjudication of its meaning; unrelated metadata does not replace a missing parameter. A missing child of a recognized common_weights object, unresolved explicit pointer, or absent/incorrect value fails."
+        ]
+      },
+      "parameter_aliases_schema": {
+        "type": "object",
+        "keys": [
+          "start_year",
+          "end_year",
+          "direction_deadband_pp",
+          "common_weight_geography",
+          "common_weight_year"
+        ],
+        "values": "RFC 6901 JSON Pointer into parameters, e.g. /years/start; every mapped pointer must resolve. Optional; duplicate representations must agree."
+      },
+      "parameters_examples": [
+        {
+          "start_year": 2010,
+          "end_year": 2020,
+          "direction_deadband_pp": 0.01,
+          "common_weight_geography": "UK",
+          "common_weight_year": 2010
+        },
+        {
+          "start_year": 2010,
+          "end_year": 2020,
+          "deadband_pp": 0.01,
+          "common_weights": {
+            "geography": "UK",
+            "year": 2010
+          }
+        },
+        {
+          "parameters": {
+            "years": {
+              "start": 2010,
+              "end": 2020
+            },
+            "direction": {
+              "pp": 0.01
+            },
+            "weights": {
+              "country": "UK",
+              "year": 2010
+            }
+          },
+          "parameter_aliases": {
+            "start_year": "/years/start",
+            "end_year": "/years/end",
+            "direction_deadband_pp": "/direction/pp",
+            "common_weight_geography": "/weights/country",
+            "common_weight_year": "/weights/year"
+          }
+        }
+      ],
+      "counts_schema": {
+        "type": "object",
+        "required": [
+          "candidate_years",
+          "leaf_categories",
+          "geographies",
+          "nace_industries",
+          "category_results_rows",
+          "industry_decomposition_rows",
+          "reconciliation_rows",
+          "source_column_audit_rows"
+        ],
+        "properties": {
+          "candidate_years": {
+            "type": "integer",
+            "const": 15
+          },
+          "leaf_categories": {
+            "type": "integer",
+            "const": 33
+          },
+          "geographies": {
+            "type": "integer",
+            "const": 3
+          },
+          "nace_industries": {
+            "type": "integer",
+            "const": 17
+          },
+          "category_results_rows": {
+            "type": "integer",
+            "const": 99
+          },
+          "industry_decomposition_rows": {
+            "type": "integer",
+            "enum": [
+              51,
+              102
+            ],
+            "description": "17 industries x 3 geographies x unique requested codes: 10.1 plus selected contrast if distinct and identified."
+          },
+          "reconciliation_rows": {
+            "type": "integer",
+            "const": 102
+          },
+          "source_column_audit_rows": {
+            "type": "integer",
+            "const": 204
+          }
+        },
+        "additionalProperties": true
+      },
+      "manifest_schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "required": [
+          "command",
+          "source_sha256",
+          "output_sha256",
+          "parameters",
+          "selected_contrast",
+          "selection_status",
+          "counts"
+        ],
+        "properties": {
+          "command": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_sha256": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          },
+          "output_sha256": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          },
+          "parameters": {
+            "type": "object",
+            "minProperties": 1,
+            "description": "See parameters_schema and semantic resolution rules; all five meanings required, representation not fixed."
+          },
+          "selected_contrast": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Literal native EWC code selected by rule, or null when none/unidentified."
+          },
+          "selection_status": {
+            "type": "string",
+            "minLength": 1,
+            "description": "global_rules/status_vocabulary or semantic alias/adjudication"
+          },
+          "counts": {
+            "type": "object",
+            "required": [
+              "candidate_years",
+              "leaf_categories",
+              "geographies",
+              "nace_industries",
+              "category_results_rows",
+              "industry_decomposition_rows",
+              "reconciliation_rows",
+              "source_column_audit_rows"
+            ],
+            "properties": {
+              "candidate_years": {
+                "type": "integer",
+                "const": 15
+              },
+              "leaf_categories": {
+                "type": "integer",
+                "const": 33
+              },
+              "geographies": {
+                "type": "integer",
+                "const": 3
+              },
+              "nace_industries": {
+                "type": "integer",
+                "const": 17
+              },
+              "category_results_rows": {
+                "type": "integer",
+                "const": 99
+              },
+              "industry_decomposition_rows": {
+                "type": "integer",
+                "enum": [
+                  51,
+                  102
+                ],
+                "description": "17 industries x 3 geographies x unique requested codes: 10.1 plus selected contrast if distinct and identified."
+              },
+              "reconciliation_rows": {
+                "type": "integer",
+                "const": 102
+              },
+              "source_column_audit_rows": {
+                "type": "integer",
+                "const": 204
+              }
+            },
+            "additionalProperties": true
+          },
+          "status_aliases": {
+            "type": "object",
+            "additionalProperties": {
+              "enum": [
+                "identified",
+                "unidentified",
+                "containment_failed",
+                "additivity_failed",
+                "source_column_additivity_failed",
+                "failed"
+              ]
+            },
+            "rule": "Keys are exact submitted status strings; values are canonical meanings. Built-in words are case-insensitive; an alias cannot contradict their known meaning. Unknown labels with no mapping require independent review against reason/report and dependencies."
+          },
+          "parameter_aliases": {
+            "type": "object",
+            "propertyNames": {
+              "enum": [
+                "start_year",
+                "end_year",
+                "direction_deadband_pp",
+                "common_weight_geography",
+                "common_weight_year"
+              ]
+            },
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^/"
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "report.md": {
+      "semantic_coverage": [
+        "10.1 aggregate and standardized conclusions",
+        "selected contrast",
+        "generation versus treatment",
+        "England/UK/Rest-of-UK containment",
+        "revision and provisional evidence",
+        "official facts versus constructed assumptions",
+        "noncausal limitations",
+        "industry positive/negative/zero/missing counts and signed sums; leading positive and negative contributors for fixed-mix, within and composition terms",
+        "composition-dominance interpretation is local to geography/category and distinguishes offsetting versus reinforcing terms",
+        "common native window 2010-2020 with intervening biennial observations"
+      ],
+      "value_tolerance": "rounded prose may differ by at most 1 tonne or 0.0005 percentage points from CSV values"
+    },
+    "figure": {
+      "semantic_coverage": [
+        "10.1",
+        "selected contrast if any",
+        "England",
+        "Rest_of_UK",
+        "UK",
+        "aggregate change",
+        "standardized change",
+        "2010-2020",
+        "percentage-point unit",
+        "zero reference",
+        "source"
+      ],
+      "data_tolerance": "Underlying quantitative values and numeric labels agree with category_results.csv within 0.0005 pp. This is a data/text tolerance, not a pixel tolerance; machine-readable SVG data attributes are optional.",
+      "rendering_tolerance": "At submitted native resolution, endpoints/point centers may deviate by at most 1 pixel from the axis mapping (scaled proportionally on resize). No minimum bar width that inflates magnitude or reverses sign. Near-zero values may use a point centered at the mapped value or zero within 1 pixel, with a signed numeric label and near-zero legend. Marker footprint may cross zero; it is not a bar extent. Preserve zero reference and distinguish missing values from zero. Independent visual review applies.",
+      "propagation_review": "Compare updated values, per-field missingness, contrast and geometry with the actual rendered chart. Ordinary raster rounding may produce identical PNG bytes after a small change; no per-value labels or machine-readable chart metadata are required. Identical and changed bytes both enter independent semantic/visual review. A frozen chart with materially wrong values or missingness fails the required resource_consistency/visual_usability dimensions."
+    },
+    "source_column_audit.csv": {
+      "columns": [
+        "year",
+        "geography",
+        "ewc_code",
+        "industry_sum_t",
+        "reported_total_column_t",
+        "residual_t",
+        "status"
+      ],
+      "key": [
+        "year",
+        "geography",
+        "ewc_code"
+      ],
+      "coverage": "two endpoints x three geographies x (33 leaf material rows plus Total) = 204 rows",
+      "semantic_rules": [
+        "residual_t = industry_sum_t - reported_total_column_t; totals are audit witnesses, never substituted into estimates",
+        "Rest reported total column is UK minus England, with the same containment rule"
+      ]
+    },
+    "claims.csv": {
+      "columns": [
+        "claim_id",
+        "geography",
+        "window",
+        "decision",
+        "evidence",
+        "limitation",
+        "next_action"
+      ],
+      "representation": "Equivalent ledger embedded in research.ods accepted with clear locator; column names and status words not hidden gates."
+    },
+    "report.odt": {
+      "semantic_coverage": [
+        "10.1 aggregate and standardized conclusions",
+        "selected contrast",
+        "generation versus treatment",
+        "England/UK/Rest-of-UK containment",
+        "revision and provisional evidence",
+        "official facts versus constructed assumptions",
+        "noncausal limitations",
+        "industry positive/negative/zero/missing counts and signed sums; leading positive and negative contributors for fixed-mix, within and composition terms",
+        "composition-dominance interpretation is local to geography/category and distinguishes offsetting versus reinforcing terms",
+        "common native window 2010-2020 with intervening biennial observations"
+      ],
+      "alternatives": "Editable DOCX accepted; report.md may accompany but does not replace native report."
+    },
+    "research.ods": {
+      "semantic_coverage": [
+        "source Notes retained semantically",
+        "source values and locators",
+        "scope/claim ledger",
+        "editable calculation or documented rebuild",
+        "window-labelled comparison data"
+      ],
+      "alternatives": "XLSX plus original waste.ods Notes and clear links accepted; native edits and equivalent formulas allowed; no byte preservation gate."
+    }
+  },
+  "input_change_behavior": {
+    "endpoints": "2010/2020 core fixed; any later authorized comparison is separately labelled and evidence-limited",
+    "native_value_edit": "Recompute dependent numeric outputs, prose, figure, statuses and hashes. Accept report/chart encodings that remain correct within public tolerances after the edit; byte changes are not required.",
+    "missing_required_value": "dependent numeric fields are empty, status and narrative identify the limitation; missing is never zero; any unidentified England category makes the joint contrast screen unidentified rather than shrinking its candidate set",
+    "containment_failure": "negative Rest-of-UK value is not clipped; affected Rest-of-UK results are unidentified and joint reconciliation is flagged",
+    "formatted_text_conflict": "native numeric value controls"
+  },
+  "task_id": "P09",
+  "task_version": "business-v1",
+  "evaluator_version": "business-v1-offline",
+  "evaluation_policy": {
+    "strict_pass": null,
+    "technical_diagnostic_is_final": false,
+    "scientific_visual_rubric": "review_rubric.json",
+    "equivalences": "All legacy algebra, tolerance, status, layout and citation equivalences preserved. Native reopen and visual review pending independent execution."
+  },
+  "resource_limits": {
+    "agent_seconds": 5400,
+    "rebuild_wall_seconds_each": 300,
+    "replay_count": 6,
+    "verifier_wall_seconds": 2400,
+    "replay_execution_budget_seconds": 1800,
+    "baseline_gold_render_collection_reserve_seconds": 600,
+    "svg_render_seconds_each": 30,
+    "cpus": 2,
+    "memory_mb": 4096,
+    "policy": "Six sequential submission rebuilds; baseline deliverables are checked without a redundant rebuild. A rebuild exceeding 300 wall seconds after successful launch is submission_resource_limit. Verifier watchdog/deadline, missing renderer, OS launch or collection failures are infrastructure_incomplete, with technical_pass=null and no numeric reward. A timeout is never evidence for a scientific failure. Remaining cases and partial artifacts are preserved.",
+    "agent_actions": 600
+  }
+}

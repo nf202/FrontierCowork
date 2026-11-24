@@ -1,0 +1,532 @@
+{
+  "sheets": [
+    {
+      "name": "Summary",
+      "rows": [
+        [
+          "Metric",
+          "Value"
+        ],
+        [
+          "Allocated crew days",
+          null
+        ],
+        [
+          "Verified saving Ml per day",
+          null
+        ],
+        [
+          "Future saving Ml per day",
+          null
+        ],
+        [
+          "Future repair cost",
+          null
+        ],
+        [
+          "Unreleased retention",
+          null
+        ],
+        [
+          "Total eventual commitment",
+          null
+        ],
+        [
+          "Forecast cash after future work",
+          null
+        ],
+        [
+          "Budget status",
+          null
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Inputs",
+      "rows": [
+        [
+          "Parameter",
+          "Value"
+        ],
+        [
+          "Crew days remaining",
+          7
+        ],
+        [
+          "Future repair multiplier",
+          1
+        ],
+        [
+          "Retention fraction",
+          0.2
+        ],
+        [
+          "Programme budget",
+          250000
+        ],
+        [
+          "Opening cash after historical payments",
+          190000
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Facts",
+      "rows": [
+        [
+          "Company",
+          "2013/14 aligned leakage",
+          "2024/25 observed leakage",
+          "2024/25 observed input",
+          "2024/25 dry-year leakage",
+          "Observed leakage ratio",
+          "Observed historical change"
+        ],
+        [
+          "South West Water Ltd",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Bristol Water",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Cambridge Water",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Essex & Suffolk Water",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Projects",
+      "rows": [
+        [
+          "Project",
+          "Company",
+          "Survey record",
+          "Survey status",
+          "Repair record",
+          "Repair status",
+          "Survey cost",
+          "Repair price",
+          "Crew days",
+          "Forecast saving",
+          "Paid repair",
+          "Ready",
+          "Allocated",
+          "Future cost",
+          "Verified saving",
+          "Forecast saving selected",
+          "Unreleased retention",
+          "Total eventual commitment"
+        ],
+        [
+          "P01",
+          "South West Water Ltd",
+          null,
+          null,
+          null,
+          null,
+          2000,
+          18000,
+          1,
+          0.32328,
+          14400.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P02",
+          "South West Water Ltd",
+          null,
+          null,
+          null,
+          null,
+          2200,
+          20500,
+          2,
+          0.43104,
+          16400.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P03",
+          "South West Water Ltd",
+          null,
+          null,
+          null,
+          null,
+          2400,
+          23000,
+          1,
+          0.5388,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P04",
+          "Bristol Water",
+          null,
+          null,
+          null,
+          null,
+          2000,
+          25500,
+          2,
+          0.110144,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P05",
+          "Bristol Water",
+          null,
+          null,
+          null,
+          null,
+          2200,
+          18000,
+          1,
+          0.146859,
+          14400.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P06",
+          "Bristol Water",
+          null,
+          null,
+          null,
+          null,
+          2400,
+          20500,
+          2,
+          0.183574,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P07",
+          "Cambridge Water",
+          null,
+          null,
+          null,
+          null,
+          2000,
+          23000,
+          1,
+          0.03261,
+          18400.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P08",
+          "Cambridge Water",
+          null,
+          null,
+          null,
+          null,
+          2200,
+          25500,
+          2,
+          0.04348,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P09",
+          "Cambridge Water",
+          null,
+          null,
+          null,
+          null,
+          2400,
+          18000,
+          1,
+          0.05435,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P10",
+          "Essex & Suffolk Water",
+          null,
+          null,
+          null,
+          null,
+          2000,
+          20500,
+          2,
+          0.164247,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P11",
+          "Essex & Suffolk Water",
+          null,
+          null,
+          null,
+          null,
+          2200,
+          23000,
+          1,
+          0.218996,
+          18400.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P12",
+          "Essex & Suffolk Water",
+          null,
+          null,
+          null,
+          null,
+          2400,
+          25500,
+          2,
+          0.273745,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Company",
+      "rows": [
+        [
+          "Company",
+          "Verified saving",
+          "Future saving",
+          "Post-pilot leakage",
+          "Share of observed leakage"
+        ],
+        [
+          "South West Water Ltd",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Bristol Water",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Cambridge Water",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Essex & Suffolk Water",
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Audit",
+      "rows": [
+        [
+          "Evidence",
+          "Disposition"
+        ],
+        [
+          "P01-S1",
+          "unreviewed"
+        ],
+        [
+          "P01-R1",
+          "unreviewed"
+        ],
+        [
+          "P01-R2",
+          "unreviewed"
+        ],
+        [
+          "P02-S1",
+          "unreviewed"
+        ],
+        [
+          "P02-R1",
+          "unreviewed"
+        ],
+        [
+          "P02-R2",
+          "unreviewed"
+        ],
+        [
+          "P03-S1",
+          "unreviewed"
+        ],
+        [
+          "P04-S1",
+          "unreviewed"
+        ],
+        [
+          "P04-S2",
+          "unreviewed"
+        ],
+        [
+          "P05-S1",
+          "unreviewed"
+        ],
+        [
+          "P05-R1",
+          "unreviewed"
+        ],
+        [
+          "P05-R2",
+          "unreviewed"
+        ],
+        [
+          "P06-S1",
+          "unreviewed"
+        ],
+        [
+          "P07-S1",
+          "unreviewed"
+        ],
+        [
+          "P07-R1",
+          "unreviewed"
+        ],
+        [
+          "P07-R2",
+          "unreviewed"
+        ],
+        [
+          "P08-S1",
+          "unreviewed"
+        ],
+        [
+          "P09-S1",
+          "unreviewed"
+        ],
+        [
+          "P10-S1",
+          "unreviewed"
+        ],
+        [
+          "P11-S1",
+          "unreviewed"
+        ],
+        [
+          "P11-R1",
+          "unreviewed"
+        ],
+        [
+          "P12-S1",
+          "unreviewed"
+        ]
+      ],
+      "formulas": {}
+    }
+  ]
+}

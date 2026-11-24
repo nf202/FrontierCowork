@@ -1,0 +1,49 @@
+{
+  "status": "accepted_limited_scoring_revision",
+  "scope": "Exact isolated tests7\u201314 candidate only; complete assembled candidate review still required. Public task, source data, setup, actual trial and original score untouched.",
+  "reviewer": "real50_v2_source_review",
+  "independent_of_author": true,
+  "candidate_binding_sha256": "9356b3c0414db256e67ba4463a41849c84455e72ec3307937c330c8aafb8adde",
+  "checks": 144,
+  "blocking_findings": [],
+  "findings": [
+    "Public forecast Data does not require opening_musd; actual model uses SourceOpenings helper. New full/zero-inclusion probes mutate only required closing and deposits, preserve the original openings and still test all forecast, count and MAE dependencies.",
+    "Risk public contract protects human-added Review rows, not all model-authored current scope explanations. New filter protects known human job topics; separate exact expected human text checks and prior archive byte checks remain intact.",
+    "Independently ran actual immutable original model10/model14 outputs in new scoring images: both1. Independently replayed frozen-MAE and changed-human copied controls: both0 with relevant failures.",
+    "Verified actual payloads inside all8 scoring images against local sealed candidate contexts; no scorer-source or model-output edits. Original machine10/14 remains historical; acceptance does not authorize overwriting it."
+  ],
+  "replay_cases": [
+    {
+      "case": "model10",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:8e58300a381d75ee01fd53c74f1e076893493cbe606891f6b4d4d76e039482a3"
+    },
+    {
+      "case": "model14",
+      "expected": 1,
+      "actual": 1,
+      "image_id": "sha256:113356519867af9dfe4eb6c4fe21351e30c202b5dd50f72c7b2c2ba50137bdbd"
+    },
+    {
+      "case": "freeze_sensitivity_mae",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:8e58300a381d75ee01fd53c74f1e076893493cbe606891f6b4d4d76e039482a3"
+    },
+    {
+      "case": "change_human",
+      "expected": 0,
+      "actual": 0,
+      "image_id": "sha256:113356519867af9dfe4eb6c4fe21351e30c202b5dd50f72c7b2c2ba50137bdbd"
+    }
+  ],
+  "new_model_calls": 0,
+  "fresh_resets": 0,
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model033-contract-v7/prepare.py": "67f98b3c3f322ed615e6a8480fd6de5df89d84e792ab4b323ed2cca84ad8052f",
+    "docs/research/20261030-real50-completion/model033-contract-v7/candidate-binding.json": "9356b3c0414db256e67ba4463a41849c84455e72ec3307937c330c8aafb8adde",
+    "docs/research/20261030-real50-completion/model033-contract-v7/independent-review/remote_replay.py": "cc3cc2d766c48ab62306085495d002edc02b8e95b2d16b7d31e3482497427cdf",
+    "docs/research/20261030-real50-completion/model033-contract-v7/independent-review/actual-independent-replays.json": "18ae51d5394865b33ef2215b7b6410cd6eb3e7771c56bc63af66abad57387519"
+  }
+}

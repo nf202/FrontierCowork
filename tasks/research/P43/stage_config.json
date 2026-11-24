@@ -1,0 +1,26 @@
+{
+  "author_revision": "v5",
+  "controller": "scripts/harbor_entry.py",
+  "stages": [
+    {
+      "name": "draft",
+      "setup": "steps/draft/workdir/setup.sh",
+      "trigger": "readable editable workbook and independent report, incorrect allowed",
+      "future_absent": [
+        "/work/payload",
+        "/work/input/update",
+        "/work/inbox/revision.json"
+      ]
+    },
+    {
+      "name": "revision",
+      "setup": "steps/revision/workdir/setup.sh",
+      "payload": "steps/revision/workdir/payload",
+      "event_id": "LOCAL-P43-SF-SCOPE-02",
+      "dedup": "one business event, exact same-ID rows collapse; conflicts retained"
+    }
+  ],
+  "trusted_archive": "host collection and hashes plus root collected/draft receipt before delivery",
+  "formal_runtime_binding": "pending manager immutable per-content contract; this file is descriptive, not an extension silently consumed by Harbor",
+  "budget_shared": true
+}

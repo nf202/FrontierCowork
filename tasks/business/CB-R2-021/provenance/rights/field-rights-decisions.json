@@ -1,0 +1,95 @@
+{
+  "scope": "Only listed source fields; does not certify new fields, software/image redistribution or final task acceptance.",
+  "sources": [
+    {
+      "source_id": "rushmoor",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "provenance/rights/rushmoor-0-publisher-context.json",
+          "url": "https://www.data.gov.uk/dataset/rushmoor-250-spend",
+          "sha256": "a89086626e3940e8db11bc9f49b66836c87d679ca0cb4676cb591049fc226604"
+        }
+      ],
+      "reviewed_cleaned_sha256": "ec708a21fcf346353e710ca8da81c9832fa40ef3461631e3dbb8be45867d3254",
+      "public_release_fields": [
+        "source_id",
+        "source_record",
+        "source_line_start",
+        "source_line_end",
+        "source_month",
+        "service_area",
+        "cost_centre",
+        "expense_type",
+        "payment_date_as_published",
+        "transaction_no_as_published",
+        "amount_gbp",
+        "capital_revenue_as_published",
+        "publisher_supplier_name_status",
+        "supplier_alias"
+      ],
+      "training_fields": [
+        "source_id",
+        "source_record",
+        "source_line_start",
+        "source_line_end",
+        "source_month",
+        "service_area",
+        "cost_centre",
+        "expense_type",
+        "payment_date_as_published",
+        "transaction_no_as_published",
+        "amount_gbp",
+        "capital_revenue_as_published",
+        "publisher_supplier_name_status",
+        "supplier_alias"
+      ],
+      "internal_candidate_fields": [
+        "source_id",
+        "source_record",
+        "source_line_start",
+        "source_line_end",
+        "source_month",
+        "service_area",
+        "cost_centre",
+        "expense_type",
+        "payment_date_as_published",
+        "transaction_no_as_published",
+        "amount_gbp",
+        "capital_revenue_as_published",
+        "publisher_supplier_name_status",
+        "supplier_alias"
+      ],
+      "excluded_fields": [
+        "Original supplier names and IDs",
+        "Emails, phones, personal addresses",
+        "Unlicensed invoice attachments"
+      ],
+      "semantic_limits": [
+        "Amounts include non-recoverable VAT; no net VAT inference.",
+        "Repeated transaction IDs can be allocations; negatives do not prove refund.",
+        "Aliases preserve source equality but are not irreversible anonymisation."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      },
+      "license_text": {
+        "path": "provenance/rights/ogl-v3.html",
+        "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5"
+      }
+    }
+  ]
+}

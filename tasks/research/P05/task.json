@@ -1,0 +1,152 @@
+{
+  "schema_version": "CoworkBench-task-v0.2",
+  "task_id": "P05",
+  "family_id": "sec_hertz_cashflow_restatement",
+  "instance_id": "hertz_2012_2013_restatement",
+  "variant_id": "business_revision_v2_visual_repair",
+  "task_version": "3.0.1-candidate",
+  "status": "unfrozen_candidate_pending_independent_review",
+  "primary_scene": "research",
+  "features": [
+    "editability",
+    "professional_judgment"
+  ],
+  "research": {
+    "audit_features": {
+      "E": {
+        "status": "candidate",
+        "mechanism": "Reuse substantive prior native engineering with bounded edits/protection"
+      },
+      "X": {
+        "status": "candidate",
+        "mechanism": "Entity/year/metric/version and claim decisions propagate to independent difference workbook and memo"
+      },
+      "L": {
+        "status": "candidate_unmeasured",
+        "requirement": "real valid designated model execution >1200 seconds; no author time/wait counts"
+      },
+      "R": "not_claimed",
+      "M": "not_claimed_output_chart_only",
+      "D": "not_applicable_all_inputs_initial"
+    }
+  },
+  "source": {
+    "type": "synthetic_anchored",
+    "request_authenticity": "constructed_request",
+    "source_group_id": "SEC-HERTZ-CORP-2013-2014-restatement"
+  },
+  "rights": {
+    "view": "allowed",
+    "download": "allowed",
+    "internal_eval": "restricted",
+    "training": "pending",
+    "redistribution": "pending",
+    "evidence_path": "provenance/assets.json"
+  },
+  "prompt_path": "instruction.md",
+  "assets": [
+    {
+      "path": "environment/public/input/claims_register.docx",
+      "sha256": "47ea6d4a9a4dbf00f65677cf9cef7f38abfc050b8ec0af65658ff7ead3e9c2d7",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/commission.md",
+      "sha256": "88fa57fbb0a8d6a05fc0b559579583d8a078f93974350ea82fceadb2710b70c7",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/editing_contract.md",
+      "sha256": "76dcff05b97bb1078ac6469f64cf993804fa63033e3a93e867b1fd9ac81e8384",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/meeting_questions.docx",
+      "sha256": "e09d38d86b652c889f579a1acd3e41823b85217e99a40380f8e5c1f4b57221cd",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/project/differences.xlsx",
+      "sha256": "4961b992f2e8e0ec8023b97faeb396b2d064a64601728da7a7d2e12c72ee08a6",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/project/memo.docx",
+      "sha256": "30a089049f2fbef387c2de936aa6ce6d6198f26b6f965815d37a534bfc7e3258",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/project/research.xlsx",
+      "sha256": "ad346c165d555cbaf017d3be809ea8dcbaf7711b584c497f12039a41fbbe62b1",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/rubric.md",
+      "sha256": "c8f6951606c58893fbf00c8c0c7e5c21d9afdadce7b89f690abe0fef6d443536",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/sources/README.md",
+      "sha256": "8f32a7e8bef475fb7d4d994369e916964834f10ac63f38fda94fa5f6e48b7a93",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_original2013.html",
+      "sha256": "f912a68367bd0ce172dbb7c45c4d4fce4fe4f9c84096584f254aeeaf013ebd48",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_original2013_tables.txt",
+      "sha256": "013708ebf55fb7468e03b3b46987c6bef1145650a95680df5e16e6624a84a0a7",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_original2013_text.txt",
+      "sha256": "4af0fb5ddb561c0f4e7e856f6b73692c22b11735cb339be3009bf40decd026e9",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_restatement2014.html",
+      "sha256": "513ff14603535ec17ae0057421900a1d251b4d201801be14247bcbbb8228bd98",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_restatement2014_tables.txt",
+      "sha256": "c4bb6ce8a4cacca2b2d14908a2a157f85d2f165010ff19ad8aeb80d42f8f6fe8",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_restatement2014_text.txt",
+      "sha256": "8efa9b832a0ccc0aa5f2e5abbe0c626590758db9f035510e7e2e534451ace85f",
+      "visibility": "initial_agent"
+    }
+  ],
+  "deliverables": [
+    {
+      "path": "/work/out/research.xlsx",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "/work/out/differences.xlsx",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "/work/out/memo.docx",
+      "required": true,
+      "editable": true
+    }
+  ],
+  "execution": {
+    "mode": "hybrid",
+    "max_actions": 600,
+    "max_wall_seconds": 5400,
+    "network_policy": "no-network plus runtime inference exception"
+  },
+  "environment_ref": "execution_contract.json",
+  "evaluator_ref": "tests/assertions.json",
+  "split_group": "SEC-HERTZ-CORP-2013-2014-restatement",
+  "strict_pass": null,
+  "formal_sampling_authorized": false
+}

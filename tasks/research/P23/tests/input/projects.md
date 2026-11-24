@@ -1,0 +1,18 @@
+# Project evidence notes, frozen 8 January 2024
+CONSTRUCTED factual inputs, not real personal data. No participant-level records are included.
+
+P-A / R01: longitudinal public-health cohort; coded health measures and postcode sector, with a separate linkage key held by the same controller under restricted access. Follow-up analysis and reproducibility are the sole purposes of the R01 research copy. PI proposes retention until 31 December 2027, with annual necessity review; protocol requires a linkage step in the next wave. Public-interest justification is stated, but the instrument supporting the asserted public-task basis and the full Article 9 assessment have not been supplied. No individual triage occurs in this copy. Safeguard assessment must still be evidenced. R02 is a separate contact list, not the same copy.
+
+P-A-contact / R02: named phone/email list for invitations and appointment reminders; administrative delivery of participation, not itself the longitudinal analysis. It is used alongside R01. Current period is “project end + 2 years”. Planning suggests reviewing it at 18 months; no necessity assessment or other retention-law opinion is supplied.
+
+P-B / R03: service-evaluation dataset used to select which named patients receive follow-up care. The internal ethics panel approved the protocol, but no evidence shows it is a body listed in DPA s19(4). Team calls this “approved medical research”. Medical-research purpose and external approval status require confirmation; an internal signature alone does not answer those questions. Medical care may have a different legal route, outside authority to approve here.
+
+P-C / R04: exported interview table labelled “anonymous”; names removed, but exact ages, rare diagnoses, village and verbatim quotations remain. No key accompanies it, but public local information could link people. Identifiability has not been assessed. Original recordings contain voices and identifiers, and remain a separate personal-data resource; labelling the export does not change the recordings.
+
+P-D / R05: public aggregate annual counts. Signed assessment A-D confirms there are no identifiers or small/rare cells, linkage has been assessed against reasonably likely means (including by other persons), and the export does not relate to identifiable persons. Accept this supplied assessment for the exercise. The underlying identifiable source copy is R01; the assessment applies only to this export.
+
+P-E / R06: one identifiable project copy supports research reproducibility, grant audit and an active litigation hold. Counsel's note says “preserve relevant records pending release by Legal”, but does not define the exact subset or end date. Research team wants to call the whole copy a permanent research archive. No approval to lift the hold or to use the copy for additional purposes is given.
+
+P-F / R07: oral-history interviews contain living interviewees' ethnic-origin information and accounts of deceased relatives. Consent forms permit the study but contain no Article 9 analysis; the public-interest and necessity justification is incomplete. Proposed research is historical, not an established public-interest archiving programme. Being historical or referring to deceased relatives does not make all information anonymous or remove living people's data. Individual-impact safeguards and publication identifiability must be assessed. No evidence supports refusal of a specific access request.
+
+P-HR / R08: payroll administration. The factual row and recommendation are approved outside this commission. This exercise is not a review of payroll law.

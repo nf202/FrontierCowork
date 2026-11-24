@@ -1,0 +1,28 @@
+schema_version = "1.4"
+artifacts = ["/work/out"]
+[task]
+name = "research1030/p41"
+version = "1.0.0-author-v2-audit-r1-20261119"
+[metadata]
+primary_scene = "research"
+reward_scope = "technical_diagnostic_only"
+author_status = "v2_pending_fresh_independent_review"
+[agent]
+timeout_sec = 5400.0
+[environment]
+build_timeout_sec = 600.0
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+workdir = "/work"
+[verifier]
+timeout_sec = 900.0
+environment_mode = "separate"
+[verifier.environment]
+build_timeout_sec = 600.0
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+workdir = "/work"

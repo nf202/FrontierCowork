@@ -1,0 +1,133 @@
+{
+  "schema": "r2.standard_harbor_stage_adapter.v1",
+  "task": "P09",
+  "date": "2026-11-19",
+  "status": "local_adapter_pending_native_validation_and_user_decision",
+  "why": "Stock Harbor (0.24/0.25, HSched) uploads steps/<step>/workdir/. into /work as root and then runs /work/setup.sh as the step agent user (research). It has no business_stage host hook, so the author-shipped exit-78 stubs made the task unrunnable (P01/P04 draft, P06 revision) or silently skipped delivery (P09 revision).",
+  "deviation_from_author_contract": [
+    "execution_contract.json active_entry says \"business_stage host hook; no local fallback\"; this adapter IS a local fallback and is only active while no host hook exists.",
+    "Gate is a mechanical readability lower bound (+P01 pure-baseline-copy rejection); the semantic recognizable_overall_draft judgement, role budget proof, nonce, attestation and host double capture are NOT implemented.",
+    "Receipt /work/collected/receipt.json is written by the step setup inside the agent container (producer harbor_step_setup_nonroot when uid!=0) and is not protected custody."
+  ],
+  "exit_codes": {
+    "79": "not_triggered_gate (no business revision; not a business zero)",
+    "80": "repeat delivery",
+    "81": "draft contains link/special file",
+    "82": "history readback mismatch",
+    "83": "future material visible during draft",
+    "84": "/work/out not writable",
+    "85": "payload missing/hash mismatch/writable",
+    "86": "history target not writable"
+  },
+  "moved": {
+    "events/payload/editor_request.md": "steps/revision/workdir/inbox/editor_request.md"
+  },
+  "removed": [
+    "steps/revision/setup.sh"
+  ],
+  "added": [],
+  "binding_updates": [
+    {
+      "file": "execution_contract.json",
+      "field": "source",
+      "old": "events/payload/editor_request.md",
+      "new": "steps/revision/workdir/inbox/editor_request.md"
+    },
+    {
+      "file": "execution_contract.json",
+      "field": "sha256",
+      "path": "steps/revision/solution/solve.sh",
+      "old": "95c2fea0e1371c0216703c9a7afd52c28e7e8e3b9a023964270cba44d18f217a",
+      "new": "9213631e3b0e96288cd2e4008ff186e71038b8d0e9e34d7351bc5a20b1c6c712"
+    },
+    {
+      "file": "execution_contract.json",
+      "field": "sha256",
+      "path": "steps/revision/solution/actual_revision.py",
+      "old": "034440e83e226a0ab3a899f67f3b8437964ccd6988c0a8f4d8fcd6849b128f7f",
+      "new": "7f5aac5f7e67d6d21c0e1a40d3e4185d54bb9013af3806028b11242d6bd24034"
+    },
+    {
+      "file": "protocol/event.json",
+      "field": "source",
+      "old": "events/payload/editor_request.md",
+      "new": "steps/revision/workdir/inbox/editor_request.md"
+    },
+    {
+      "file": "events/events.json",
+      "field": "source",
+      "old": "events/payload/editor_request.md",
+      "new": "steps/revision/workdir/inbox/editor_request.md"
+    },
+    {
+      "file": "manifest.json",
+      "field": "sha256",
+      "path": "environment/Dockerfile",
+      "old": "4ab27789c27834be0a2868446d7420e879a2c94bafe3e9188c0ea2011187523b",
+      "new": "bdf1ffae33c0900401e9a4d44cf0c4ef73efc9c1927790046679a1704958c32c"
+    },
+    {
+      "file": "manifest.json",
+      "field": "path",
+      "old": "events/payload/editor_request.md",
+      "new": "steps/revision/workdir/inbox/editor_request.md"
+    },
+    {
+      "file": "manifest.json",
+      "field": "sha256",
+      "path": "steps/revision/solution/actual_revision.py",
+      "old": "034440e83e226a0ab3a899f67f3b8437964ccd6988c0a8f4d8fcd6849b128f7f",
+      "new": "7f5aac5f7e67d6d21c0e1a40d3e4185d54bb9013af3806028b11242d6bd24034"
+    },
+    {
+      "file": "manifest.json",
+      "field": "sha256",
+      "path": "steps/revision/solution/solve.sh",
+      "old": "95c2fea0e1371c0216703c9a7afd52c28e7e8e3b9a023964270cba44d18f217a",
+      "new": "9213631e3b0e96288cd2e4008ff186e71038b8d0e9e34d7351bc5a20b1c6c712"
+    },
+    {
+      "file": "manifest.json",
+      "field": "sha256",
+      "path": "task.toml",
+      "old": "8bf01d730513cf11f56e6b6d23e85594ad9d9bcf09fa74276b8b00c720e20fce",
+      "new": "8416baf022dd2728ec5cc5add4e9e6c535eb9ee9ab240097d4efb0ebd0d953c6"
+    },
+    {
+      "file": "manifest.json",
+      "removed_entry": "steps/revision/setup.sh"
+    },
+    {
+      "file": "manifest.json",
+      "added_entry": "steps/revision/workdir/setup.sh"
+    }
+  ],
+  "files_after_sha256": {
+    "environment/Dockerfile": "bdf1ffae33c0900401e9a4d44cf0c4ef73efc9c1927790046679a1704958c32c",
+    "steps/draft/instruction.md": "4f5844f09cd544af31dbdb6131caa7d0e7823cffb321e293bef7c1c3317f1080",
+    "steps/draft/solution/historical_core.py": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af",
+    "steps/draft/solution/native_io.py": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b",
+    "steps/draft/solution/reference.py": "8e8a7099d9b258301372c25ea61961270a1b0883608fd2577aa6882a7a8c2a8d",
+    "steps/draft/solution/solve.sh": "9b8c5afa4b34d9827fefbc9cea17d1cb867f5d713907a63995d28092e3a280db",
+    "steps/draft/tests/check.py": "bca8bcb4f715a6b5fe98e8ae664d476b6860bd8efe57fda76c02491c14aaf28f",
+    "steps/draft/tests/independent_core.py": "d64c04f145da1260ebe77f71a65194a873b87625aed0c4a1244ca8a5dc915f51",
+    "steps/draft/tests/replay.py": "f836db7758d33288bac992ee23090b97e08a53b1c115263bf1a322ee235cb872",
+    "steps/draft/tests/replay_spec.json": "173948f2f4305cf734dc3d0605c2d3a91f38587276b2d07374d550231c69f613",
+    "steps/draft/tests/test.sh": "385a6ae573eec8e9331e273b672bd8a5986c40d850f7e3abbefe9da22210ecea",
+    "steps/revision/instruction.md": "cb9b0cc16f91e19005c6adc6fa8ec1cdf96e420f98262f17b6705232e9fd045d",
+    "steps/revision/solution/actual_revision.py": "7f5aac5f7e67d6d21c0e1a40d3e4185d54bb9013af3806028b11242d6bd24034",
+    "steps/revision/solution/historical_core.py": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af",
+    "steps/revision/solution/native_io.py": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b",
+    "steps/revision/solution/reference.py": "dbe1f2b9c9e8ae88eeed88be28aafc5ef632dd97103d67f1c4468b49c964b91c",
+    "steps/revision/solution/solve.sh": "9213631e3b0e96288cd2e4008ff186e71038b8d0e9e34d7351bc5a20b1c6c712",
+    "steps/revision/tests/check.py": "bca8bcb4f715a6b5fe98e8ae664d476b6860bd8efe57fda76c02491c14aaf28f",
+    "steps/revision/tests/independent_core.py": "d64c04f145da1260ebe77f71a65194a873b87625aed0c4a1244ca8a5dc915f51",
+    "steps/revision/tests/replay.py": "f836db7758d33288bac992ee23090b97e08a53b1c115263bf1a322ee235cb872",
+    "steps/revision/tests/replay_spec.json": "173948f2f4305cf734dc3d0605c2d3a91f38587276b2d07374d550231c69f613",
+    "steps/revision/tests/test.sh": "71bf4cfdba075f3efcfe14f21d3c8e069208e28412a5d100088135cc9b29a995",
+    "steps/revision/workdir/inbox/editor_request.md": "e18252194093d6b28f2906e0cebd253c79fb8da3bb359a351ef489485ee7268c",
+    "steps/revision/workdir/setup.sh": "1b9f092cbf7a3793f82db686c62b9283e5291168adb0148e230744b6d63e2b85",
+    "task.toml": "8416baf022dd2728ec5cc5add4e9e6c535eb9ee9ab240097d4efb0ebd0d953c6"
+  },
+  "platform_alternative": "Provide the business_stage host hook (root prepare, gate, payload install+readback, notice, host receipt) or run step setup as uid 0; then revert to the author contract."
+}

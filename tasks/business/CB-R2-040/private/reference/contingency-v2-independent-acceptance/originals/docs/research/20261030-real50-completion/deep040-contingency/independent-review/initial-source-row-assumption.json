@@ -1,0 +1,73 @@
+{
+  "checks": 30,
+  "issues": [
+    "fsa-prin-29-2019:DescriptionOfIncident",
+    "fsa-prin-29-2019:RiskToConsumers",
+    "fsa-prin-29-2019:LinkToNotice",
+    "fsa-prin-29-2019:IssuedDate",
+    "fsa-prin-36-2019:DescriptionOfIncident",
+    "fsa-prin-36-2019:RiskToConsumers",
+    "fsa-prin-36-2019:LinkToNotice",
+    "fsa-prin-36-2019:IssuedDate",
+    "fsa-prin-38-2019:DescriptionOfIncident",
+    "fsa-prin-38-2019:RiskToConsumers",
+    "fsa-prin-38-2019:LinkToNotice",
+    "fsa-prin-38-2019:IssuedDate",
+    "fsa-prin-39-2019:DescriptionOfIncident",
+    "fsa-prin-39-2019:RiskToConsumers",
+    "fsa-prin-39-2019:LinkToNotice",
+    "fsa-prin-39-2019:IssuedDate"
+  ],
+  "source_rows": [
+    {
+      "notice_id": "fsa-prin-29-2019",
+      "source_file": "fsa-recalls-2019-q1.response",
+      "source_row": "19",
+      "description": "Homeland By Products Ltd recalls Frozen Raw Beef, Tripe and Turkey Pet Food due to the presence of salmonella",
+      "risk": "The presence of salmonella in the products listed above. Salmonella is a bacterium that can cause illness in humans and animals. The product could therefore carry a potential risk, because of the presence of salmonella, either through direct handling of the pet food, or indirectly, for example from pet feeding bowls, utensils or contact with the faeces of animals. In humans, symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps. Infected animals may not necessarily display signs of illness, but symptoms can include diarrhoea.",
+      "action": "Recalled",
+      "issued": "2019-06-27",
+      "url": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-29-2019"
+    },
+    {
+      "notice_id": "fsa-prin-36-2019",
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": "5",
+      "description": "Raw Treat Pet Food Ltd recalls Frozen Raw Beef, Chicken, Lamb, and Chicken & Tripe Pet Food due to the presence of Listeria monocytogenes",
+      "risk": "The presence of Listeria monocytogenes in the products listed above. Listeria monocytogenes is a bacterium that can cause illness in humans and animals. The product could therefore carry a potential risk either through direct handling of the pet food, or indirectly, for example from pet feeding bowls, utensils or contact with the faeces of animals.. In humans, symptoms caused by this organism can be similar to flu and include high temperature, muscle ache or pain, chills, feeling or being sick and diarrhoea. However, in rare cases, the infection can be more severe, causing serious complications, such as meningitis.. Some people are more vulnerable to listeria infections, including those over 65 years of age, pregnant women and their unborn babies, babies less than one month old and people with weakened immune systems.",
+      "action": "Recalled",
+      "issued": "2019-07-30",
+      "url": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-36-2019"
+    },
+    {
+      "notice_id": "fsa-prin-38-2019",
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": "7",
+      "description": "Raw Treat Pet Food Ltd recalls Varieties of Frozen Raw Pet Food due to the presence of Salmonella",
+      "risk": "The presence of Salmonella in the products listed above. Salmonella is a bacterium that can cause illness in humans and animals. The product could therefore carry a potential risk, because of the presence of Salmonella, either through direct handling of the pet food, or indirectly, for example from pet feeding bowls, utensils or contact with the faeces of animals. In humans, symptoms caused by Salmonella usually include fever, diarrhoea and abdominal cramps. Infected animals may not necessarily display signs of illness, but symptoms can include diarrhoea.",
+      "action": "Recalled",
+      "issued": "2019-08-13",
+      "url": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-38-2019"
+    },
+    {
+      "notice_id": "fsa-prin-39-2019",
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": "8",
+      "description": "Raw Treat Pet Food Ltd recalls varieties of frozen raw beef pet food due to the presence of salmonella",
+      "risk": "The presence of salmonella in the products listed above. Salmonella is a bacterium that can cause illness in humans and animals. The products could therefore carry a potential risk, because of the presence of salmonella, either through direct handling of the pet food, or indirectly, for example from pet feeding bowls, utensils or contact with the faeces of animals. In humans, symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps. Infected animals may not necessarily display signs of illness, but symptoms can include diarrhoea.",
+      "action": "Recalled",
+      "issued": "2019-08-30",
+      "url": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-39-2019"
+    }
+  ],
+  "status": "needs_fix",
+  "evidence_sha256": {
+    "bench/business-real50-v2/tasks/CB-R2-040/source_record.json": "27613f75b11cbb59b858d04f03fc43251538fb92f1eaa19215dd409c1f67a436",
+    "bench/business-real50-v2/tasks/CB-R2-040/public/input/notices.csv": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d",
+    "docs/research/20261030-real50-completion/deep040-contingency/contingency.json": "8167e3c11b1d5c22999102cdef263ad4d09ad92bb7c96a85e2a4212a82db7365",
+    "docs/materials/20261029-business-real50-v2/cleaned/fsa-recalls.csv": "656b0f4e0ac391e89941e0b0a7561a1f74e39cb68dcc130a08df9de29c6f1fa9",
+    "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q1.response": "1cd77eb6f3d73950a53bf857fbfd7f7e146707dafd61ff4628515b1ade3f0522",
+    "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q2.response": "3f904ff696a80c1ed8d88dc3d5fb1dd91ac9f8d82aca0f96e50da9e79baa3b4c",
+    "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q3.response": "61b0c4545c6445f039198b13700eeb2cc17a35abfca46706be74b52dcc7e0b8b"
+  }
+}

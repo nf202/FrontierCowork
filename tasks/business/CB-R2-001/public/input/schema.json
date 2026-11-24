@@ -1,0 +1,31 @@
+{
+  "task_id": "CB-R2-001",
+  "mode": "bridge",
+  "table": "Evidence",
+  "headers": [
+    "group_key",
+    "month",
+    "country",
+    "customer_scope",
+    "positive_gbp",
+    "negative_gbp",
+    "net_gbp",
+    "known_net_gbp",
+    "unknown_net_gbp",
+    "cancellation_review",
+    "review_note"
+  ],
+  "source_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "cross": true,
+  "visual": false,
+  "erp": true,
+  "limitations": "These are invoice/cancellation observations in GBP, not cash, stock or profit. Negative values and C-prefixed invoices do not prove a paid refund or identify the original sale. Missing CustomerID stays unknown; no real customer name is inferred.",
+  "native_mode": "invoice_drafts"
+}

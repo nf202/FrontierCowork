@@ -1,0 +1,120 @@
+{
+  "task_id": "P09",
+  "status": "formal_author_reviewed_pending_independent_judgment",
+  "source_type": "synthetic_anchored",
+  "request_authenticity": "constructed_request",
+  "legacy_task": "Q13",
+  "acquisition_date": "2026-10-31",
+  "components": [
+    {
+      "component": "Official native aggregate data and derived official-prose extracts",
+      "kind": "real_public",
+      "files": [
+        "environment/public/input/source_index.json",
+        "environment/public/input/waste.ods",
+        "environment/public/input/waste.txt",
+        "environment/public/input/waste_report.txt"
+      ],
+      "inherited_record": "provenance/legacy_source_record.json",
+      "source_catalog": [
+        {
+          "name": "UK Statistics on Waste 2026",
+          "provider": "Defra",
+          "license": "OGL v3.0",
+          "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+          "source_url": "https://www.gov.uk/government/statistics/uk-waste-data",
+          "conditions": "署名、链接许可、保留改动说明；仅官方表格/文本，排除个人资料、标识和单独标注第三方内容。"
+        }
+      ],
+      "rights": {
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "derivative_release": "pending"
+      },
+      "rights_evidence": "provenance/rights_evidence",
+      "transformations": "HTML main-text extraction; full HTML snapshots preserved author-only; ODS unchanged"
+    },
+    {
+      "component": "Office request and descriptive estimands",
+      "kind": "constructed",
+      "files": [
+        "instruction.md",
+        "environment/public/input/output_contract.json",
+        "environment/public/input/review_rubric.json"
+      ],
+      "rights": {
+        "internal_eval": "allowed",
+        "training": "pending",
+        "redistribution": "pending",
+        "derivative_release": "pending"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "path": "environment/public/input/output_contract.json",
+      "sha256": "07752a70b3f4858b549d64cc33d4b4aa3042bbba42ae16c83015a59e04923dbc",
+      "bytes": 25501,
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/review_rubric.json",
+      "sha256": "72688d0dd85e380c9aa39c0829a6b9557c065254e4221fcc09731e3fde66486d",
+      "bytes": 6064,
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/source_index.json",
+      "sha256": "dc79480bfb9fecd2668bc8a777ca55d7f317bde93c9e10124732593dd78ef50e",
+      "bytes": 1698,
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/waste.ods",
+      "sha256": "fad30f37a76d436d6cab6ebed14e226eea2ae6c4cc16f7712f55699684f831e3",
+      "bytes": 588186,
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/waste.txt",
+      "sha256": "612700b96b4e6db3d11e80c62366e1736d60d271090973b4b713f242516ba2c6",
+      "bytes": 3950,
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/waste_report.txt",
+      "sha256": "3c76cc9973752f8a29a6214e0818e441dad474986cde41edfe1f6671383b5fed",
+      "bytes": 56662,
+      "visibility": "agent"
+    },
+    {
+      "path": "provenance/legacy_source_record.json",
+      "sha256": "bdeddb2a7132daa5175f9a940c7a5eb4b17d515385512a764361b0defd91ba3d",
+      "bytes": 5484,
+      "visibility": "author_only"
+    },
+    {
+      "path": "provenance/rights_evidence/license_ogl.html",
+      "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5",
+      "bytes": 10450,
+      "visibility": "author_only"
+    },
+    {
+      "path": "provenance/snapshots/waste.html",
+      "sha256": "ccdb98bff2493834b3c123cca7acb4dad732ed1d5f7455cf35e396b8326f4ad1",
+      "bytes": 91401,
+      "visibility": "author_only"
+    },
+    {
+      "path": "provenance/snapshots/waste_report.html",
+      "sha256": "c251eb9de792e73fad0cabe5a6efb93302affd0470db725484666bf170efee20",
+      "bytes": 303745,
+      "visibility": "author_only"
+    }
+  ],
+  "task_version": 5,
+  "source_verification": "Offline byte-frozen verification; inherited acquisition 2026-09-24, local reuse 2026-10-31; no live source retrieval.",
+  "evaluator_version": "2.4",
+  "author_revision": "v3"
+}

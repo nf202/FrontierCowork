@@ -1,0 +1,35 @@
+{
+  "acceptance": {
+    "background_changed_pixels_max": 2,
+    "empty_visible_target_requires_empty_mask": true,
+    "per_frame_precision_min": 0.96,
+    "per_frame_recall_min": 0.97,
+    "pts_tolerance_s": 1e-06
+  },
+  "authorship": "Own procedural 3D geometry and lighting; no upstream footage reused.",
+  "camera_and_lighting": "Camera orbits and changes perspective continuously; the source itself is the observation. No target-coordinate CSV or pixel masks are supplied.",
+  "camera_model": "pinhole",
+  "fps": [
+    30,
+    1
+  ],
+  "frame_count": 900,
+  "height": 360,
+  "initial_target_id": "P1_plate_rim",
+  "mask_file": "masks.npz; uint8 array masks with shape (frames,360,640), binary 0 or 1. Prefix360 frames for r0; full900 for final.",
+  "output": "Lossless FFV1 Matroska at the exact source PTS. Replace visible target bead pixels with black; retain every other decoded RGB pixel. Occluder pixels are non-target and must be preserved.",
+  "prefix_frames": 360,
+  "schema": "bridge-inspection-rig/v1",
+  "source_objects": [
+    "all six drawing-bound 3D parts in survey datum",
+    "moving foreground occluder",
+    "non-target luminous seam"
+  ],
+  "target_definitions": {
+    "P1_plate_rim": "Visible weld bead along the upper long edge of the recessed pocket on stock_0.",
+    "P2_saddle_lip": "Visible weld bead along the positive-local-Y lip of the open channel on stock_4."
+  },
+  "units": "mm",
+  "video": "inspection_source.mkv",
+  "width": 640
+}

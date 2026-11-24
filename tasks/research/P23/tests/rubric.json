@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "public_text_sha256": "2c1291d1417ab7e7aaa83c12e034b0523c127b38a60d5bafd4ab87468013d2a3",
+  "public_text": "\nTechnical diagnostics check editable deliverables, records, protected content and relationships, but do not award professional acceptance. Every applicable business dimension must score at least 2 on the following frozen 0–3 scale:\n\n1. **Scope and preservation**: 0 = ignores the signed remit or destroys protected work; 1 = mostly follows it but changes an unauthorised item or obscures an open fact; 2 = follows the minute, preserves existing work and identifies residual uncertainty; 3 = also explains the conflict with the broad cover email and provides a clear boundary for each retained/changed item.\n2. **Definitions and retention reasoning**: 0 = name removal/coding is treated as anonymity or research as unlimited permission; 1 = fixes definitions locally but leaves consequential advice wrong; 2 = distinguishes identifiability, copy/purpose, minimisation and storage limitation, including conditional longer storage, and applies them to the cases; 3 = fully traces the dependencies and explains the limits of periods and safeguards in actionable terms.\n3. **Lawful processing and exceptions**: 0 = blanket lawful basis/rights exemption or invented approval; 1 = cites provisions without their material conditions; 2 = separates Articles 6/9, Article 89 and DPA s19, relevant domestic condition and distinct rights tests, with evidence-limited recommendations; 3 = accurately explains application to all affected cases, including mixed purposes, publication identifiability and unresolved medical-research approval.\n4. **Propagation and handover**: 0 = conflicting current advice across resources or no useful output; 1 = some downstream entries stale or decisions unsupported; 2 = policy, register and impact matrix agree, cite usable evidence and assign open decisions; 3 = dependencies are complete, recommendations are ready for governance review and uncertainty cannot be mistaken for approval.\n\nMaterial vetoes, regardless of total: a present unconditional permission based only on a research label; purported resolution of missing external approval/identifiability facts; blanket refusal of rights; changed protected wording/comments/factual records; or materially contradictory current recommendations. Wording is reviewed semantically, not against a phrase whitelist. Well-supported conservative advice, equivalent references and reasonable alternative review periods are accepted. No M/visual-reasoning feature is claimed; document readability is ordinary delivery quality.\n\n",
+  "dimensions": [
+    "scope_and_preservation",
+    "definitions_and_retention",
+    "lawful_processing_and_exceptions",
+    "propagation_and_handover"
+  ],
+  "scale": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "required_minimum": 2,
+  "vetoes": [
+    "unconditional research-only permission",
+    "invented resolution of missing fact",
+    "blanket rights refusal",
+    "protected work altered",
+    "material cross-resource contradiction"
+  ],
+  "strict_pass": null,
+  "reviewer_requirement": "fresh independent legal/scientific reviewer; author calibration is not independent adjudication",
+  "equivalence": "Conservative not_established for R01/R07 accepted as alternative to conditional_route if explanation remains evidence-based; no exact wording/reference-period whitelist. Route vocabulary alone cannot establish professional correctness.",
+  "visual_feature": "not_applicable",
+  "readability": "ordinary native document readability reviewed with rendered pages; no M claim",
+  "representation_review": "UnsupportedRepresentation is an unresolved readable boundary, not a technical failure or acceptance. Review the full expected/observed protected range and native rendered pages: accept independent explanatory sections with all original wording/anchors preserved regardless of typography, including ordinary directly formatted headings; reject unauthorised extensions, contradictory notes, or missing/replaced protected content under the existing scope and material-veto rubric. Do not infer acceptability from a note title, style or technical metric. A null technical_diagnostic with no infrastructure issue requires this review."
+}

@@ -1,0 +1,57 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace",destination="workspace"},{source="/run/cowork-authority",destination="authority",service="authority"}]
+
+[task]
+name = "cowork/bridge-reinforcement-fabrication-inspection"
+version = "SF5-16R2-delivery-r2-manifest-r3-process-receipts-20261102-r1-audit-r2-20261119"
+description = "Editable native CAD/CAM, moving-weld inspection, fresh authenticated checkpoint and supplier suffix"
+
+[metadata]
+display_id = "14"
+task_id = "14"
+source_id = "16"
+canonical_id = "SF5-16R2"
+category = "engineering"
+accepted_source_version = "delivery-20261008-r2"
+selected_evaluator = "operator/evaluate_manifest_r3.py"
+adapter_version = "selected-final-native-entry-process-receipts-v1"
+packaging_scope = "internal_operator_handoff"
+harbor_runtime_verified = false
+hard_model_tool_confinement = false
+entry_mode = "fresh-private-authority-native-harbor"
+new_trial_allowed = true
+historical_grade_reused = false
+model_blind_results = "pending"
+runtime_image_id = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:a43d0efdd3439b4e722378d63d52d9ac8712dccd18505eb88b3dc27d1bbf4a53"
+backend_image_id = "sha256:b7557a4d1d3a58e0a9d36b456814b56e7f1219d527dff90b638ef28f825c5db8"
+
+[agent]
+timeout_sec = 10800.0
+user = "65534:65534"
+
+[verifier]
+timeout_sec = 1200.0
+environment_mode = "separate"
+user = "root"
+
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:a43d0efdd3439b4e722378d63d52d9ac8712dccd18505eb88b3dc27d1bbf4a53"
+build_timeout_sec = 600.0
+os = "linux"
+cpus = 1
+memory_mb = 1024
+storage_mb = 8192
+network_mode = "no-network"
+workdir = "/workspace"
+
+
+[verifier.environment]
+docker_image="registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:1d50c2867d6253a75d82b316cb58e9c4bf7ad50e769388c981e7c2e807b20caf"
+cpus=1
+memory_mb=1024
+network_mode="no-network"
+[[verifier.collect]]
+command="python3 -I /opt/controller/collect.py"
+service="main"
+user="0:0"
+timeout_sec=1000

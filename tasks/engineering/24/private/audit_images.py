@@ -1,0 +1,9 @@
+import pathlib,subprocess,json,hashlib
+root=pathlib.Path(__file__).resolve().parents[1];review=root.parents[1]/'reviews/24'
+def run(cmd):return subprocess.run(cmd,capture_output=True,text=True,check=True,timeout=60).stdout
+images={}
+for kind,tag in [('main','replacement24-main:20261012-final'),('verifier','replacement24-verifier:20261012-final')]:
+    info=json.loads(run(['docker','image','inspect',tag]))[0];images[kind]=info['Id'];(review/(kind+'_image_inspect.json')).write_text(json.dumps(info,indent=2)+'\n');(review/(kind+'_image_history.txt')).write_text(run(['docker','history','--no-trunc',tag]))
+(root/'runtime/images.json').write_text(json.dumps(images,indent=2)+'\n')
+probe='import pathlib,json,hashlib,subprocess; root=pathlib.Path("/task"); assert all(not pathlib.Path(x).exists() for x in ["/private","/tests","/solution"]); print(json.dumps({"public_files":[dict(path=str(p.relative_to(root)),bytes=p.stat().st_size,sha256=hashlib.sha256(p.read_bytes()).hexdigest()) for p in sorted(root.rglob("*")) if p.is_file()],"private_paths_absent":True,"uid":__import__("os").getuid()})); subprocess.run(["scalarTransportFoam","-help"],check=True,stdout=subprocess.DEVNULL); subprocess.run(["blender","--version"],check=True,stdout=subprocess.DEVNULL)'
+data=json.loads(run(['docker','run','--rm','--network','none','--user','60000:60000',images['main'],'python3','-c',probe]));data['public_matches']=data['public_files']==json.loads((root/'PUBLIC_INVENTORY.json').read_text())['files'];assert data['public_matches'];data['main_image']=images['main'];data['base_image']='sha256:59328d3e2d71c87e2966d75402193fa2e8d9b6a7263c59e5f49ce513eb0380c9';data['base_review']='PREFLIGHT.md';data['base_has_only_os_apt_application_layers']=True;(review/'IMAGE_AUDIT.json').write_text(json.dumps(data,indent=2)+'\n');print(json.dumps(images))

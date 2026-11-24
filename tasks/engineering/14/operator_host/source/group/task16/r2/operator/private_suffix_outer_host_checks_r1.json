@@ -1,0 +1,23 @@
+{
+  "schema": "task16-private-suffix-outer-host-checks/v1",
+  "runner_sha256": "7b565b78c87256f3f3d51a33337d2fbdc89e88f60cf95d4c926f89e09f09fbfe",
+  "test_sha256": "05fbe81be422685e5b25c903fa576d0ed714145834869d3ed38ddb47ade6dd50",
+  "command": "python3 -B engineering_lab/_repairs/group09_16_delivery_20261008/task16/r2/operator/test_private_suffix_phase.py",
+  "unit_tests": 5,
+  "unit_result": "PASS",
+  "unit_reported_seconds": 0.003,
+  "checks": [
+    "Shared absolute deadline and work/cleanup/persistence reserves",
+    "Aggregate counts all session, flow, and setup roots; rejects nonordinary entries",
+    "Exact sidecar name, label, complete mount set, readonly flags, and extra-authority negatives",
+    "Exact participant name and label ownership",
+    "Completion requires clean process/sidecar and confirmed pause/unpause; failures do not qualify"
+  ],
+  "scope": "Host helper unit tests with synthetic temporary files and dictionaries. This is not a full Docker-control lifecycle mock, native execution, private suffix completion, or task goal.",
+  "preserved_first_source": "run_private_suffix_phase_r1_preserved.py",
+  "preserved_first_source_sha256": "582daff346b08ddbf730893bb5f0338358b92397ff0edd43724f62186682f4a6",
+  "pinned_inner_harness_sha256": "bf4dd40a4581b3e5636e0bbf3056962723da05a93ed46c1faa4f9dc55125b0e9",
+  "native_launched": false,
+  "candidate_mutated": false,
+  "independent_boundary_review_required": true
+}

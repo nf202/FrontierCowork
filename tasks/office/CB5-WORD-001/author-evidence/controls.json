@@ -1,0 +1,168 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "alternate_sequence_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "extra_file_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "furniture_runs_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "numbered_paragraph_split_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "furniture_parts_renamed_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "edition_spelling_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "frontmatter_helper_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "helper_masks_missing_reference",
+      "expected_pass": false
+    },
+    {
+      "name": "edition_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "header_unlinked",
+      "expected_pass": false
+    },
+    {
+      "name": "footer_unlinked",
+      "expected_pass": false
+    },
+    {
+      "name": "copyright_removed",
+      "expected_pass": false
+    },
+    {
+      "name": "unreferenced_number_removed",
+      "expected_pass": false
+    },
+    {
+      "name": "total_page_field_missing",
+      "expected_pass": false
+    },
+    {
+      "name": "missing_output",
+      "expected_pass": false
+    },
+    {
+      "name": "dangling_reference",
+      "expected_pass": false
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "draft_override",
+      "expected_pass": false
+    },
+    {
+      "name": "protected_text_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "missing_annex",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_choice",
+      "expected_pass": false
+    },
+    {
+      "name": "unused_body_hidden",
+      "expected_pass": false
+    },
+    {
+      "name": "static_references",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_numeric_target",
+      "expected_pass": false
+    },
+    {
+      "name": "fixed_annex_number",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_title_target",
+      "expected_pass": false
+    },
+    {
+      "name": "static_contents",
+      "expected_pass": false
+    },
+    {
+      "name": "missing_page_field",
+      "expected_pass": false
+    },
+    {
+      "name": "handoff_wrong_state",
+      "expected_pass": false
+    },
+    {
+      "name": "handoff_wrong_approval",
+      "expected_pass": false
+    },
+    {
+      "name": "no_cache_seq_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "static_sequence_number",
+      "expected_pass": false
+    },
+    {
+      "name": "whole_heading_as_number",
+      "expected_pass": false
+    },
+    {
+      "name": "parenthetical_live_complex_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "parenthetical_static",
+      "expected_pass": false
+    },
+    {
+      "name": "parenthetical_wrong_target",
+      "expected_pass": false
+    },
+    {
+      "name": "external_annex_redirect",
+      "expected_pass": false
+    }
+  ],
+  "control_roles": {
+    "reference": "reference",
+    "equivalent_valid": "equivalent_valid",
+    "unchanged": "unchanged",
+    "typical_wrong": "draft_override",
+    "broken_dependency": "fixed_annex_number",
+    "omitted_branch": "missing_annex"
+  }
+}

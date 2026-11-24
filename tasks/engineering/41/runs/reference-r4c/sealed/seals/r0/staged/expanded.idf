@@ -1,0 +1,251 @@
+! Independently authored CC0 geometry for fictional commissioning cells.
+Version,22.1;
+SimulationControl,No,No,No,No,Yes;
+Building,Reed commissioning cells,0,Suburbs,0.04,0.4,FullExterior,30,6;
+Timestep,4;
+Site:Location,Synthetic Reed Plain,38,-102,-7,450;
+RunPeriod,RETROFIT,1,1,2023,1,28,2023,Sunday,No,No,No,No,No;
+GlobalGeometryRules,UpperLeftCorner,CounterClockWise,World;
+ScheduleTypeLimits,Any;
+ScheduleTypeLimits,Temperature,-60,100,Continuous,Temperature;
+Schedule:Compact,HeatSchedule,Temperature,Through: 12/31,For: AllDays,Until: 06:00,20,Until: 10:00,22,Until: 16:00,21,Until: 20:00,22,Until: 24:00,20;
+Schedule:Constant,CoolSchedule,Temperature,40;
+Material,WallMass,MediumRough,0.16,0.75,1600,900,0.9,0.65,0.65;
+Material,Insulation,Rough,0.075,0.039,32,1400,0.9,0.65,0.65;
+Construction,Envelope,WallMass,Insulation;
+Material,Slab,MediumRough,0.15,1.4,2200,880,0.9,0.65,0.65;
+Construction,Floor,Slab;
+! Site:GroundTemperature:BuildingSurface,12,12,13,15,17,19,20,20,18,16,14,12;
+! HVACTemplate:Thermostat,Stat,HeatSchedule,,CoolSchedule;
+Zone,CELL1,0,0,0,0,1,1,3,90.0,30.0;
+Schedule:File,Gains0,Any,native_gains.csv,1,1,8760,Comma,No,15;
+ElectricEquipment,Devices0,CELL1,Gains0,EquipmentLevel,1,,,0,0.3,0;
+! HVACTemplate:Zone:IdealLoadsAirSystem,CELL1,Stat;
+BuildingSurface:Detailed,CELL1-south,Wall,Envelope,CELL1,,Outdoors,,SunExposed,WindExposed,0.5,4,0,0,3,0,0,0,6.0,0,0,6.0,0,3;
+BuildingSurface:Detailed,CELL1-east,Wall,Envelope,CELL1,,Outdoors,,SunExposed,WindExposed,0.5,4,6.0,0,3,6.0,0,0,6.0,5,0,6.0,5,3;
+BuildingSurface:Detailed,CELL1-north,Wall,Envelope,CELL1,,Outdoors,,SunExposed,WindExposed,0.5,4,6.0,5,3,6.0,5,0,0,5,0,0,5,3;
+BuildingSurface:Detailed,CELL1-west,Wall,Envelope,CELL1,,Outdoors,,SunExposed,WindExposed,0.5,4,0,5,3,0,5,0,0,0,0,0,0,3;
+BuildingSurface:Detailed,CELL1-roof,Roof,Envelope,CELL1,,Outdoors,,SunExposed,WindExposed,0.5,4,0,5,3,0,0,3,6.0,0,3,6.0,5,3;
+BuildingSurface:Detailed,CELL1-floor,Floor,Floor,CELL1,,Ground,,NoSun,NoWind,0.5,4,0,0,0,0,5,0,6.0,5,0,6.0,0,0;
+Zone,CELL2,0,0,0,0,1,1,3,97.5,32.5;
+Schedule:File,Gains1,Any,native_gains.csv,2,1,8760,Comma,No,15;
+ElectricEquipment,Devices1,CELL2,Gains1,EquipmentLevel,1,,,0,0.3,0;
+! HVACTemplate:Zone:IdealLoadsAirSystem,CELL2,Stat;
+BuildingSurface:Detailed,CELL2-south,Wall,Envelope,CELL2,,Outdoors,,SunExposed,WindExposed,0.5,4,9,0,3,9,0,0,15.5,0,0,15.5,0,3;
+BuildingSurface:Detailed,CELL2-east,Wall,Envelope,CELL2,,Outdoors,,SunExposed,WindExposed,0.5,4,15.5,0,3,15.5,0,0,15.5,5,0,15.5,5,3;
+BuildingSurface:Detailed,CELL2-north,Wall,Envelope,CELL2,,Outdoors,,SunExposed,WindExposed,0.5,4,15.5,5,3,15.5,5,0,9,5,0,9,5,3;
+BuildingSurface:Detailed,CELL2-west,Wall,Envelope,CELL2,,Outdoors,,SunExposed,WindExposed,0.5,4,9,5,3,9,5,0,9,0,0,9,0,3;
+BuildingSurface:Detailed,CELL2-roof,Roof,Envelope,CELL2,,Outdoors,,SunExposed,WindExposed,0.5,4,9,5,3,9,0,3,15.5,0,3,15.5,5,3;
+BuildingSurface:Detailed,CELL2-floor,Floor,Floor,CELL2,,Ground,,NoSun,NoWind,0.5,4,9,0,0,9,5,0,15.5,5,0,15.5,0,0;
+Zone,CELL3,0,0,0,0,1,1,3,105.0,35.0;
+Schedule:File,Gains2,Any,native_gains.csv,3,1,8760,Comma,No,15;
+ElectricEquipment,Devices2,CELL3,Gains2,EquipmentLevel,1,,,0,0.3,0;
+! HVACTemplate:Zone:IdealLoadsAirSystem,CELL3,Stat;
+BuildingSurface:Detailed,CELL3-south,Wall,Envelope,CELL3,,Outdoors,,SunExposed,WindExposed,0.5,4,18,0,3,18,0,0,25.0,0,0,25.0,0,3;
+BuildingSurface:Detailed,CELL3-east,Wall,Envelope,CELL3,,Outdoors,,SunExposed,WindExposed,0.5,4,25.0,0,3,25.0,0,0,25.0,5,0,25.0,5,3;
+BuildingSurface:Detailed,CELL3-north,Wall,Envelope,CELL3,,Outdoors,,SunExposed,WindExposed,0.5,4,25.0,5,3,25.0,5,0,18,5,0,18,5,3;
+BuildingSurface:Detailed,CELL3-west,Wall,Envelope,CELL3,,Outdoors,,SunExposed,WindExposed,0.5,4,18,5,3,18,5,0,18,0,0,18,0,3;
+BuildingSurface:Detailed,CELL3-roof,Roof,Envelope,CELL3,,Outdoors,,SunExposed,WindExposed,0.5,4,18,5,3,18,0,3,25.0,0,3,25.0,5,3;
+BuildingSurface:Detailed,CELL3-floor,Floor,Floor,CELL3,,Ground,,NoSun,NoWind,0.5,4,18,0,0,18,5,0,25.0,5,0,25.0,0,0;
+Output:SQLite,SimpleAndTabular;
+Output:Variable,*,Zone Mean Air Temperature,Timestep;
+Output:Variable,*,Site Outdoor Air Drybulb Temperature,Timestep;
+Output:Variable,*,Zone Ideal Loads Zone Sensible Heating Rate,Timestep;
+Output:Variable,*,Zone Ideal Loads Zone Sensible Cooling Rate,Timestep;
+! 
+! -------------------------------------------------------------
+! New objects created from ExpandObjects
+! -------------------------------------------------------------
+! 
+
+ThermostatSetpoint:DualSetpoint,
+  Stat Dual SP Control,                                    !- Name
+  HeatSchedule,                                            !- Heating Setpoint Temperature Schedule Name
+  CoolSchedule;                                            !- Cooling Setpoint Temperature Schedule Name
+
+ScheduleTypeLimits,
+  HVACTemplate Any Number;                                 !- Name
+
+Schedule:Compact,
+  HVACTemplate-Always 4,                                   !- Name
+  HVACTemplate Any Number,                                 !- Schedule Type Limits Name
+  Through: 12/31,                                          !- Field 1
+  For: AllDays,                                            !- Field 2
+  Until: 24:00,                                            !- Field 3
+  4;                                                       !- Field 4
+
+ZoneControl:Thermostat,
+  CELL1 Thermostat,                                        !- Name
+  CELL1,                                                   !- Zone or ZoneList Name
+  HVACTemplate-Always 4,                                   !- Control Type Schedule Name
+  ThermostatSetpoint:DualSetpoint,                         !- Control Object Type
+  Stat Dual SP Control;                                    !- Control Name
+
+ZoneHVAC:EquipmentConnections,
+  CELL1,                                                   !- Zone Name
+  CELL1 Equipment,                                         !- Zone Conditioning Equipment List Name
+  CELL1 Ideal Loads Supply Inlet,                          !- Zone Air Inlet Node or NodeList Name
+  ,                                                        !- Zone Air Exhaust Node or NodeList Name
+  CELL1 Zone Air Node,                                     !- Zone Air Node Name
+  CELL1 Return Outlet;                                     !- Zone Return Air Node Name
+
+ZoneHVAC:EquipmentList,
+  CELL1 Equipment,                                         !- Name
+  SequentialLoad,                                          !- Load Distribution Scheme
+  ZoneHVAC:IdealLoadsAirSystem,                            !- Zone Equipment Object Type
+  CELL1 Ideal Loads Air System,                            !- Zone Equipment Name
+  1,                                                       !- Zone Equipment Cooling Sequence
+  1,                                                       !- Zone Equipment Heating or No-Load Sequence
+  ,                                                        !- Zone Equipment Sequential Cooling Fraction Schedule Name
+  ;                                                        !- Zone Equipment Sequential Heating Fraction Schedule Name
+
+ZoneHVAC:IdealLoadsAirSystem,
+  CELL1 Ideal Loads Air System,                            !- Name
+  ,                                                        !- Availability Schedule Name
+  CELL1 Ideal Loads Supply Inlet,                          !- Zone Supply Air Node Name
+  ,                                                        !- Zone Exhaust Air Node Name
+  ,                                                        !- System Inlet Air Node Name
+  50,                                                      !- Maximum Heating Supply Air Temperature [C]
+  13,                                                      !- Minimum Cooling Supply Air Temperature [C]
+  0.0156,                                                  !- Maximum Heating Supply Air Humidity Ratio [kg-H20/kg-air]
+  0.0077,                                                  !- Minimum Cooling Supply Air Humidity Ratio [kg-H20/kg-air]
+  NoLimit,                                                 !- Heating Limit
+  ,                                                        !- Maximum Heating Air Flow Rate {m3/s}
+  ,                                                        !- Maximum Sensible Heating Capacity {m3/s}
+  NoLimit,                                                 !- Cooling Limit
+  ,                                                        !- Maximum Cooling Air Flow Rate {m3/s}
+  ,                                                        !- Maximum Total Cooling Capacity {m3/s}
+  ,                                                        !- Heating Availability Schedule Name
+  ,                                                        !- Cooling Availability Schedule Name
+  ConstantSensibleHeatRatio,                               !- Dehumidification Control Type
+  0.7,                                                     !- Cooling Sensible Heat Ratio
+  None,                                                    !- Humidification Control Type
+  ,                                                        !- Design Specification Outdoor Air Object Name
+  ,                                                        !- Outdoor Air Inlet Node Name
+  None,                                                    !- Demand Controlled Ventilation Type
+  NoEconomizer,                                            !- Outdoor Air Economizer Type
+  None,                                                    !- Heat Recovery Type
+  0.7,                                                     !- Sensible Heat Recovery Effectiveness
+  0.65;                                                    !- Latent Heat Recovery Effectiveness
+
+ZoneControl:Thermostat,
+  CELL2 Thermostat,                                        !- Name
+  CELL2,                                                   !- Zone or ZoneList Name
+  HVACTemplate-Always 4,                                   !- Control Type Schedule Name
+  ThermostatSetpoint:DualSetpoint,                         !- Control Object Type
+  Stat Dual SP Control;                                    !- Control Name
+
+ZoneHVAC:EquipmentConnections,
+  CELL2,                                                   !- Zone Name
+  CELL2 Equipment,                                         !- Zone Conditioning Equipment List Name
+  CELL2 Ideal Loads Supply Inlet,                          !- Zone Air Inlet Node or NodeList Name
+  ,                                                        !- Zone Air Exhaust Node or NodeList Name
+  CELL2 Zone Air Node,                                     !- Zone Air Node Name
+  CELL2 Return Outlet;                                     !- Zone Return Air Node Name
+
+ZoneHVAC:EquipmentList,
+  CELL2 Equipment,                                         !- Name
+  SequentialLoad,                                          !- Load Distribution Scheme
+  ZoneHVAC:IdealLoadsAirSystem,                            !- Zone Equipment Object Type
+  CELL2 Ideal Loads Air System,                            !- Zone Equipment Name
+  1,                                                       !- Zone Equipment Cooling Sequence
+  1,                                                       !- Zone Equipment Heating or No-Load Sequence
+  ,                                                        !- Zone Equipment Sequential Cooling Fraction Schedule Name
+  ;                                                        !- Zone Equipment Sequential Heating Fraction Schedule Name
+
+ZoneHVAC:IdealLoadsAirSystem,
+  CELL2 Ideal Loads Air System,                            !- Name
+  ,                                                        !- Availability Schedule Name
+  CELL2 Ideal Loads Supply Inlet,                          !- Zone Supply Air Node Name
+  ,                                                        !- Zone Exhaust Air Node Name
+  ,                                                        !- System Inlet Air Node Name
+  50,                                                      !- Maximum Heating Supply Air Temperature [C]
+  13,                                                      !- Minimum Cooling Supply Air Temperature [C]
+  0.0156,                                                  !- Maximum Heating Supply Air Humidity Ratio [kg-H20/kg-air]
+  0.0077,                                                  !- Minimum Cooling Supply Air Humidity Ratio [kg-H20/kg-air]
+  NoLimit,                                                 !- Heating Limit
+  ,                                                        !- Maximum Heating Air Flow Rate {m3/s}
+  ,                                                        !- Maximum Sensible Heating Capacity {m3/s}
+  NoLimit,                                                 !- Cooling Limit
+  ,                                                        !- Maximum Cooling Air Flow Rate {m3/s}
+  ,                                                        !- Maximum Total Cooling Capacity {m3/s}
+  ,                                                        !- Heating Availability Schedule Name
+  ,                                                        !- Cooling Availability Schedule Name
+  ConstantSensibleHeatRatio,                               !- Dehumidification Control Type
+  0.7,                                                     !- Cooling Sensible Heat Ratio
+  None,                                                    !- Humidification Control Type
+  ,                                                        !- Design Specification Outdoor Air Object Name
+  ,                                                        !- Outdoor Air Inlet Node Name
+  None,                                                    !- Demand Controlled Ventilation Type
+  NoEconomizer,                                            !- Outdoor Air Economizer Type
+  None,                                                    !- Heat Recovery Type
+  0.7,                                                     !- Sensible Heat Recovery Effectiveness
+  0.65;                                                    !- Latent Heat Recovery Effectiveness
+
+ZoneControl:Thermostat,
+  CELL3 Thermostat,                                        !- Name
+  CELL3,                                                   !- Zone or ZoneList Name
+  HVACTemplate-Always 4,                                   !- Control Type Schedule Name
+  ThermostatSetpoint:DualSetpoint,                         !- Control Object Type
+  Stat Dual SP Control;                                    !- Control Name
+
+ZoneHVAC:EquipmentConnections,
+  CELL3,                                                   !- Zone Name
+  CELL3 Equipment,                                         !- Zone Conditioning Equipment List Name
+  CELL3 Ideal Loads Supply Inlet,                          !- Zone Air Inlet Node or NodeList Name
+  ,                                                        !- Zone Air Exhaust Node or NodeList Name
+  CELL3 Zone Air Node,                                     !- Zone Air Node Name
+  CELL3 Return Outlet;                                     !- Zone Return Air Node Name
+
+ZoneHVAC:EquipmentList,
+  CELL3 Equipment,                                         !- Name
+  SequentialLoad,                                          !- Load Distribution Scheme
+  ZoneHVAC:IdealLoadsAirSystem,                            !- Zone Equipment Object Type
+  CELL3 Ideal Loads Air System,                            !- Zone Equipment Name
+  1,                                                       !- Zone Equipment Cooling Sequence
+  1,                                                       !- Zone Equipment Heating or No-Load Sequence
+  ,                                                        !- Zone Equipment Sequential Cooling Fraction Schedule Name
+  ;                                                        !- Zone Equipment Sequential Heating Fraction Schedule Name
+
+ZoneHVAC:IdealLoadsAirSystem,
+  CELL3 Ideal Loads Air System,                            !- Name
+  ,                                                        !- Availability Schedule Name
+  CELL3 Ideal Loads Supply Inlet,                          !- Zone Supply Air Node Name
+  ,                                                        !- Zone Exhaust Air Node Name
+  ,                                                        !- System Inlet Air Node Name
+  50,                                                      !- Maximum Heating Supply Air Temperature [C]
+  13,                                                      !- Minimum Cooling Supply Air Temperature [C]
+  0.0156,                                                  !- Maximum Heating Supply Air Humidity Ratio [kg-H20/kg-air]
+  0.0077,                                                  !- Minimum Cooling Supply Air Humidity Ratio [kg-H20/kg-air]
+  NoLimit,                                                 !- Heating Limit
+  ,                                                        !- Maximum Heating Air Flow Rate {m3/s}
+  ,                                                        !- Maximum Sensible Heating Capacity {m3/s}
+  NoLimit,                                                 !- Cooling Limit
+  ,                                                        !- Maximum Cooling Air Flow Rate {m3/s}
+  ,                                                        !- Maximum Total Cooling Capacity {m3/s}
+  ,                                                        !- Heating Availability Schedule Name
+  ,                                                        !- Cooling Availability Schedule Name
+  ConstantSensibleHeatRatio,                               !- Dehumidification Control Type
+  0.7,                                                     !- Cooling Sensible Heat Ratio
+  None,                                                    !- Humidification Control Type
+  ,                                                        !- Design Specification Outdoor Air Object Name
+  ,                                                        !- Outdoor Air Inlet Node Name
+  None,                                                    !- Demand Controlled Ventilation Type
+  NoEconomizer,                                            !- Outdoor Air Economizer Type
+  None,                                                    !- Heat Recovery Type
+  0.7,                                                     !- Sensible Heat Recovery Effectiveness
+  0.65;                                                    !- Latent Heat Recovery Effectiveness
+
+Site:GroundTemperature:BuildingSurface,
+  12,                                                      !- January Ground Temperature
+  12,                                                      !- February Ground Temperature
+  13,                                                      !- March Ground Temperature
+  15,                                                      !- April Ground Temperature
+  17,                                                      !- May Ground Temperature
+  19,                                                      !- June Ground Temperature
+  20,                                                      !- July Ground Temperature
+  20,                                                      !- August Ground Temperature
+  18,                                                      !- September Ground Temperature
+  16,                                                      !- October Ground Temperature
+  14,                                                      !- November Ground Temperature
+  12;                                                      !- December Ground Temperature

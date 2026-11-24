@@ -1,0 +1,172 @@
+{
+  "months": [
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03",
+    "2026-04",
+    "2026-05",
+    "2026-06",
+    "2026-07"
+  ],
+  "opening_cash": 1000,
+  "opening_ahfs": 20,
+  "opening_reserve": 1020,
+  "monthly_operating_cash": 20,
+  "workshop_april_gbp": 95000,
+  "completion": "2026-06-30",
+  "june_receipt_gbp": 15000,
+  "source_records": [
+    [
+      "W-AUG",
+      "WORKSHOP",
+      "2025-08-31",
+      "Posted",
+      "invoice",
+      120000,
+      0.05,
+      "2025-08-31",
+      ""
+    ],
+    [
+      "W-SEP",
+      "WORKSHOP",
+      "2025-09-30",
+      "Posted",
+      "invoice",
+      180000,
+      0.05,
+      "2025-09-30",
+      ""
+    ],
+    [
+      "W-APR-v1",
+      "WORKSHOP",
+      "2026-04-30",
+      "Superseded",
+      "invoice",
+      70000,
+      0.05,
+      "2026-03-18",
+      "W-APR-v2"
+    ],
+    [
+      "W-APR-v2",
+      "WORKSHOP",
+      "2026-04-30",
+      "Approved",
+      "invoice",
+      95000,
+      0.05,
+      "2026-03-28",
+      ""
+    ],
+    [
+      "W-MAY",
+      "WORKSHOP",
+      "2026-05-31",
+      "Approved",
+      "invoice",
+      65000,
+      0.05,
+      "2026-03-28",
+      ""
+    ],
+    [
+      "W-EXTRA",
+      "WORKSHOP",
+      "2026-06-30",
+      "Draft",
+      "invoice",
+      50000,
+      0.05,
+      "2026-03-29",
+      ""
+    ],
+    [
+      "L-JUN",
+      "LIBRARY",
+      "2026-06-30",
+      "Approved",
+      "invoice",
+      48000,
+      0.1,
+      "2026-03-22",
+      ""
+    ],
+    [
+      "L-JUL",
+      "LIBRARY",
+      "2026-07-31",
+      "Approved",
+      "invoice",
+      12000,
+      0.1,
+      "2026-03-22",
+      ""
+    ],
+    [
+      "I-MAY-v1",
+      "IT",
+      "2026-05-31",
+      "Approved",
+      "invoice",
+      30000,
+      0,
+      "2026-03-20",
+      ""
+    ],
+    [
+      "I-MAY-v2",
+      "IT",
+      "2026-05-31",
+      "Withdrawn",
+      "invoice",
+      36000,
+      0,
+      "2026-03-29",
+      ""
+    ],
+    [
+      "L-GRANT",
+      "LIBRARY",
+      "2026-05-31",
+      "Approved",
+      "grant_receipt",
+      48000,
+      0,
+      "2026-03-22",
+      ""
+    ],
+    [
+      "SALE-1",
+      "OLD-ASSET",
+      "2026-06-30",
+      "Approved",
+      "gross_disposal",
+      30000,
+      0,
+      "2026-03-25",
+      ""
+    ]
+  ],
+  "scenarios": {
+    "baseline": {},
+    "cost_and_completion": {
+      "workshop_april_gbp": 105000,
+      "completion": "2026-07-31"
+    },
+    "sale_collection": {
+      "june_receipt_gbp": 20000
+    }
+  },
+  "controls": {
+    "E10": "workshop_april_gbp",
+    "E11": "completion",
+    "E12": "june_receipt_gbp"
+  }
+}

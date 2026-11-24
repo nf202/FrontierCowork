@@ -1,0 +1,16 @@
+{
+  "version": "P09-reference_dependency_repair_v1",
+  "status": "pending_fresh_independent_content_native_and_runtime_review",
+  "source_task": "authoring/batch01/stage_protocol_revision_v1/P09/task",
+  "source_task_hash": "21cd4bb98ce046e41dc3aaf3407f34fdfaae0d59ca0deb6c56a434887ef13b3a",
+  "actual_old_candidate_snapshot": "authoring/infrastructure/business_release_composition_v4/state/releases/batch01-business-v1/snapshots/P09/task",
+  "stable_reference": "authoring/batch01/business_revision_v2/P09",
+  "previous_judge": "runs/model_jobs/b01-v4-p09-oracle-contract-judge-v1",
+  "old_reference_artifacts": "solution/reference_artifacts (historical evidence only; not output of repaired code)",
+  "new_code": "steps/revision/solution/actual_revision.py",
+  "public_business_rules_changed": false,
+  "new_transport_dependency": "execution_contract.json roles.oracle.public_delivery_receipt; integration pending",
+  "qualification_inherited": false,
+  "strict_pass": null,
+  "formal_sampling_eligible": false
+}

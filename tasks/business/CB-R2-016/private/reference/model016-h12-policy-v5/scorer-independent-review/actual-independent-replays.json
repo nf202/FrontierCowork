@@ -1,0 +1,5366 @@
+{
+  "status": "pass",
+  "replays": [
+    {
+      "case": "model3",
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee",
+      "expected": 1,
+      "actual": 1,
+      "checks": 3175,
+      "failed": [],
+      "source_sha256": {
+        "analysis.xlsx": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+        "dashboard.png": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+        "handoff.md": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+        "dashboard.pdf": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d"
+      },
+      "evaluation_sha256": "295882e4e9900ac5e79705ecbcfff174dc630f2ba986a1c1815efb75ee35502b",
+      "original_unchanged": true,
+      "submitted_unchanged": true
+    },
+    {
+      "case": "freeze_scope",
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee",
+      "expected": 0,
+      "actual": 0,
+      "checks": 3175,
+      "failed": [
+        {
+          "name": "scope_probe:1:row:198",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:199",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:200",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:201",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:202",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:203",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:204",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:205",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:206",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:207",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:208",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:209",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:210",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:211",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:212",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:213",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:214",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:215",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:216",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:217",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:218",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:219",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:220",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:221",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:222",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:223",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:224",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:225",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:226",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:227",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:228",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:229",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:230",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:231",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:232",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:233",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:234",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:235",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:236",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:237",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:238",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:239",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:240",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:241",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:242",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:243",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:244",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:245",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:246",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:247",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:248",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:249",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:250",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:251",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:252",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:253",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:254",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:255",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:256",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:257",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:258",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:259",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:260",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:261",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:262",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:263",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:264",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:265",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:266",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:267",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:268",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:269",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:270",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:271",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:272",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:273",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:274",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:295",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:296",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:297",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:298",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:299",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:300",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:301",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:302",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:303",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:304",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:305",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:306",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:307",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:308",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:309",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:310",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:311",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:312",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:313",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:314",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:315",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:316",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:317",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:318",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:319",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:320",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:321",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:322",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:323",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:324",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:325",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:326",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:327",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:328",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:329",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:330",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:331",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:332",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:333",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:334",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:335",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:336",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:337",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:338",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:339",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:340",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:341",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:0",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:1",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:3",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:4",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:5",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:display_records",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:3",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:4",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:5",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:6",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:7",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:8",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:9",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:10",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:11",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:12",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:13",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:14",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:15",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:16",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:17",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:18",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:19",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:20",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:21",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:22",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:23",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:24",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:25",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:26",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:27",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:28",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:29",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:30",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:31",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:32",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:33",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:34",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:35",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:36",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:37",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:38",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:39",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:40",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:41",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:42",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:43",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:44",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:45",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:46",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:47",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:48",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:49",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:50",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:51",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:52",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:53",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:54",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:55",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:56",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:57",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:58",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:59",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:60",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:61",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:62",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:63",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:64",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:65",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:66",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:67",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:68",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:69",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:70",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:71",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:72",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:73",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:74",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:75",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:76",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:77",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:78",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:79",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:80",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:81",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:82",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:83",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:84",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:85",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:86",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:87",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:88",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:89",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:90",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:91",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:92",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:93",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:94",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:95",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:96",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:97",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:98",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:99",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:100",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:101",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:102",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:103",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:104",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:105",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:106",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:107",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:108",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:109",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:110",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:111",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:112",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:113",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:114",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:115",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:116",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:117",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:118",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:119",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:120",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:121",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:122",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:123",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:124",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:125",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:126",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:127",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:128",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:129",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:130",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:131",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:132",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:133",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:134",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:135",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:136",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:137",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:138",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:139",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:140",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:141",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:142",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:143",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:144",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:145",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:146",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:147",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:148",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:149",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:150",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:151",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:152",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:153",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:154",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:155",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:156",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:157",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:158",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:159",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:160",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:161",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:162",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:163",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:164",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:165",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:166",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:167",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:168",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:169",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:170",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:171",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:172",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:173",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:174",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:175",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:176",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:177",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:178",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:179",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:180",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:181",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:182",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:183",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:184",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:185",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:186",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:187",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:188",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:189",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:190",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:191",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:192",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:193",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:194",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:195",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:196",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:197",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:275",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:276",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:277",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:278",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:279",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:280",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:281",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:282",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:283",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:284",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:285",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:286",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:287",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:288",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:289",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:290",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:291",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:292",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:293",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:294",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:295",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:296",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:297",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:298",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:299",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:300",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:301",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:302",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:303",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:304",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:305",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:306",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:307",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:308",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:309",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:310",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:311",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:312",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:313",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:314",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:315",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:316",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:317",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:318",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:319",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:320",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:321",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:322",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:323",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:324",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:325",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:326",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:327",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:328",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:329",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:330",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:331",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:332",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:333",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:334",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:335",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:336",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:337",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:338",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:339",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:340",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:341",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:342",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:343",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:344",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:345",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:346",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:347",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:348",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:349",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:350",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:351",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:352",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:353",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:354",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:355",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:356",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:357",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:358",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:359",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:360",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:361",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:362",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:363",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:364",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:365",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:366",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:367",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:368",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:369",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:370",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:371",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:372",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:373",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:374",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:375",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:376",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:377",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:378",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:379",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:380",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:381",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:382",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:383",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:384",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:385",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:386",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:387",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:388",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:389",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:390",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:391",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:392",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:393",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:394",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:395",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:396",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:397",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:398",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:399",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:400",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:401",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:402",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:403",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:404",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:405",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:406",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:407",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:408",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:409",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:410",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:411",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:412",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:413",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:414",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:415",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:416",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:417",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:418",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:419",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:420",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:421",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:422",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:423",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:424",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:425",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:426",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:427",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:428",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:429",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:430",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:431",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:432",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:433",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:434",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:435",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:436",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:437",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:438",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:439",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:440",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:441",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:0",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:1",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:3",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:4",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:5",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:display_records",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:3",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:4",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:5",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:6",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:7",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:8",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:9",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:10",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:11",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:12",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:13",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:14",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:15",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:16",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:17",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:18",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:19",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:20",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:21",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:22",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:23",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:24",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:25",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:26",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:27",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:28",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:29",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:30",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:31",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:32",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:33",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:34",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:35",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:36",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:37",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:38",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:39",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:40",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:41",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:42",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:43",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:44",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:45",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:46",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:47",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:48",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:49",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:50",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:51",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:52",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:53",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:54",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:55",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:56",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:57",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:58",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:59",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:60",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:61",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:62",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:63",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:64",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:65",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:66",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:67",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:68",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:69",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:70",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:71",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:72",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:73",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:74",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:75",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:76",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:77",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:78",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:79",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:80",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:81",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:82",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:83",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:84",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:85",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:86",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:87",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:88",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:89",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:90",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:91",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:92",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:93",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:94",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:95",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:96",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:97",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:98",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:99",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:100",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:101",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:102",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:103",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:104",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:105",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:106",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:107",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:108",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:109",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:110",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:111",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:112",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:113",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:114",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:115",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:116",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:117",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:118",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:119",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:120",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:121",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:122",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:123",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:124",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:125",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:126",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:127",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:128",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:129",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:130",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:131",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:132",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:133",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:134",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:135",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:136",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:137",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:138",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:139",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:140",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:141",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:142",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:143",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:144",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:145",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:146",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:147",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:148",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:149",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:150",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:151",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:152",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:153",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:154",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:155",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:156",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:157",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:158",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:159",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:160",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:161",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:162",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:163",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:164",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:165",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:166",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:167",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:168",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:169",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:170",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:171",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:172",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:173",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:174",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:175",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:176",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:177",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:178",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:179",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:180",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:181",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:182",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:183",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:184",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:185",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:186",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:187",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:188",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:189",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:190",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:191",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:192",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:193",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:194",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:195",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:196",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:197",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:198",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:199",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:200",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:201",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:202",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:203",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:204",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:205",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:206",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:207",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:208",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:209",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:210",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:211",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:212",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:213",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:214",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:215",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:216",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:217",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:218",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:219",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:220",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:221",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:222",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:223",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:224",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:225",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:226",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:227",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:228",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:229",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:230",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:231",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:232",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:233",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:234",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:235",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:236",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:237",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:238",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:239",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:240",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:241",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:242",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:243",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:244",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:245",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:246",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:247",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:248",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:249",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:250",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:251",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:252",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:253",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:254",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:255",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:256",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:257",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:258",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:259",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:260",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:261",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:262",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:263",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:264",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:265",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:266",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:267",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:268",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:269",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:270",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:271",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:272",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:273",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:274",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:275",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:276",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:277",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:278",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:279",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:280",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:281",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:282",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:283",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:284",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:285",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:286",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:287",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:288",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:289",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:290",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:291",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:292",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:293",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:294",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:342",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:343",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:344",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:345",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:346",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:347",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:348",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:349",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:350",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:351",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:352",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:353",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:354",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:355",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:356",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:357",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:358",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:359",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:360",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:361",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:362",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:363",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:364",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:365",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:366",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:367",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:368",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:369",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:370",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:371",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:372",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:373",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:374",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:375",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:376",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:377",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:378",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:379",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:380",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:381",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:382",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:383",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:384",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:385",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:386",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:387",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:388",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:389",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:390",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:391",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:392",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:393",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:394",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:395",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:396",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:397",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:398",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:399",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:400",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:401",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:402",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:403",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:404",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:405",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:406",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:407",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:408",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:409",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:410",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:411",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:412",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:413",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:414",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:415",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:416",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:417",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:418",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:419",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:420",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:421",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:422",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:423",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:424",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:425",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:426",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:427",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:428",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:429",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:430",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:431",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:432",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:433",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:434",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:435",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:436",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:437",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:438",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:439",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:440",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:441",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:0",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:1",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:3",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:4",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:5",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:display_records",
+          "passed": false
+        }
+      ],
+      "source_sha256": {
+        "analysis.xlsx": "aeeeb8d847fa90595eaaf0b2ea44f1dc030f2753f686461a06a9cced1b79e912",
+        "dashboard.png": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+        "handoff.md": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+        "dashboard.pdf": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d"
+      },
+      "evaluation_sha256": "a47fe1436897a6836ddad479eff12501c3f09c7dda772572f3f0563c197123f4",
+      "original_unchanged": true,
+      "submitted_unchanged": true
+    },
+    {
+      "case": "freeze_threshold",
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee",
+      "expected": 0,
+      "actual": 0,
+      "checks": 3175,
+      "failed": [
+        {
+          "name": "probe:row:80",
+          "passed": false
+        },
+        {
+          "name": "probe:row:195",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:2",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:3",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:4",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:5",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:6",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:7",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:8",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:9",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:10",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:11",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:12",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:13",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:14",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:15",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:16",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:17",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:18",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:19",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:20",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:21",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:22",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:23",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:24",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:25",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:26",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:27",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:28",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:30",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:32",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:33",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:35",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:36",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:37",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:38",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:39",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:40",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:42",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:43",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:44",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:45",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:46",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:47",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:48",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:49",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:50",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:51",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:52",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:53",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:55",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:57",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:58",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:59",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:61",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:62",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:63",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:64",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:65",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:66",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:67",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:68",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:69",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:70",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:71",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:72",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:73",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:74",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:75",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:76",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:78",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:79",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:80",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:81",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:82",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:83",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:84",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:86",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:87",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:88",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:89",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:90",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:91",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:93",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:94",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:95",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:96",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:97",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:98",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:99",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:100",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:101",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:102",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:103",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:104",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:105",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:106",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:108",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:109",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:110",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:111",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:112",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:113",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:114",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:115",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:117",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:118",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:119",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:120",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:121",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:123",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:125",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:128",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:129",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:130",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:132",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:133",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:136",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:137",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:138",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:139",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:140",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:141",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:142",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:143",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:145",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:147",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:148",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:149",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:150",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:153",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:155",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:157",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:158",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:160",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:161",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:162",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:164",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:165",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:166",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:167",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:168",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:169",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:170",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:171",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:172",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:173",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:174",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:175",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:176",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:177",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:179",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:180",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:181",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:182",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:183",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:184",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:185",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:187",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:188",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:189",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:190",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:191",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:192",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:194",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:196",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:197",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:198",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:199",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:200",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:201",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:202",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:203",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:204",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:205",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:206",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:207",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:209",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:210",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:211",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:213",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:214",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:215",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:216",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:217",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:218",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:220",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:221",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:223",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:224",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:225",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:227",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:228",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:229",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:230",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:231",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:232",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:233",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:235",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:236",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:237",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:238",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:239",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:242",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:245",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:246",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:247",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:248",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:250",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:251",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:252",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:253",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:254",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:255",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:256",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:258",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:259",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:262",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:263",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:265",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:266",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:267",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:268",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:269",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:270",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:272",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:273",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:274",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:276",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:277",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:278",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:279",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:280",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:281",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:282",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:283",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:285",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:288",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:289",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:292",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:293",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:294",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:295",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:296",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:297",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:299",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:300",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:301",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:302",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:303",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:304",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:305",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:306",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:307",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:308",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:310",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:311",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:312",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:314",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:315",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:316",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:317",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:318",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:319",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:320",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:321",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:322",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:323",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:324",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:325",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:327",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:328",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:329",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:330",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:331",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:332",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:333",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:335",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:336",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:337",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:339",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:341",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:342",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:343",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:344",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:345",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:346",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:347",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:348",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:349",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:350",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:351",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:352",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:353",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:354",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:355",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:356",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:357",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:360",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:361",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:363",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:364",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:365",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:366",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:367",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:368",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:369",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:373",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:374",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:375",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:376",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:377",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:378",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:380",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:381",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:383",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:384",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:385",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:386",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:387",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:388",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:391",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:392",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:393",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:394",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:395",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:397",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:398",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:399",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:400",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:402",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:403",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:405",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:406",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:407",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:408",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:409",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:410",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:411",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:412",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:413",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:414",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:415",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:416",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:417",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:418",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:419",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:420",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:421",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:422",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:423",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:425",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:426",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:427",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:428",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:429",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:430",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:431",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:432",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:433",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:435",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:436",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:437",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:439",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:440",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:441",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:review_count",
+          "passed": false
+        }
+      ],
+      "source_sha256": {
+        "analysis.xlsx": "e64e40661f8f4bd299730e4fdbffaebe6dc66b6e6f6cc7e2324591f759d0efb2",
+        "dashboard.png": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+        "handoff.md": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+        "dashboard.pdf": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d"
+      },
+      "evaluation_sha256": "fa9be1c6a3f61eb9901c0c6a5c98511cbd8187a7540e91e0f307714e7d76fc0e",
+      "original_unchanged": true,
+      "submitted_unchanged": true
+    },
+    {
+      "case": "freeze_selected_totals",
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee",
+      "expected": 0,
+      "actual": 0,
+      "checks": 3175,
+      "failed": [
+        {
+          "name": "probe:category:0",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:0",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:1",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:3",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:4",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:5",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:0",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:1",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:3",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:4",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:5",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:0",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:1",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:3",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:4",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:5",
+          "passed": false
+        }
+      ],
+      "source_sha256": {
+        "analysis.xlsx": "1f474e3ed8726cdb80490716508df20177bf5acd5a4a6a9f9b5512e1f2fcff5f",
+        "dashboard.png": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+        "handoff.md": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+        "dashboard.pdf": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d"
+      },
+      "evaluation_sha256": "2531cc45306f3ee870205ad59c97f7cfe96921a0eadec7f149dbad376b7c2efc",
+      "original_unchanged": true,
+      "submitted_unchanged": true
+    },
+    {
+      "case": "wrong_source",
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee",
+      "expected": 0,
+      "actual": 0,
+      "checks": 3175,
+      "failed": [
+        {
+          "name": "source:2",
+          "passed": false
+        },
+        {
+          "name": "base:inherited_audit_total",
+          "passed": false
+        },
+        {
+          "name": "base:row:2",
+          "passed": false
+        },
+        {
+          "name": "base:category:0",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:inherited_audit_total",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:row:2",
+          "passed": false
+        },
+        {
+          "name": "policy_probe:category:0",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:inherited_audit_total",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:row:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:1:category:0",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:inherited_audit_total",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:row:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:3:category:0",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:inherited_audit_total",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:row:2",
+          "passed": false
+        },
+        {
+          "name": "scope_probe:all:category:0",
+          "passed": false
+        }
+      ],
+      "source_sha256": {
+        "analysis.xlsx": "b7580bd41cf67743256275a0b4c8e4e36c852a56531eaf90107a4cb685519d06",
+        "dashboard.png": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+        "handoff.md": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+        "dashboard.pdf": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d"
+      },
+      "evaluation_sha256": "c0cc64185fbd1838447f23fe10aaf08cb32a70beda173a487e560e67e1fbf23e",
+      "original_unchanged": true,
+      "submitted_unchanged": true
+    },
+    {
+      "case": "wrong_note",
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee",
+      "expected": 0,
+      "actual": 0,
+      "checks": 3175,
+      "failed": [
+        {
+          "name": "protected:Review!B2",
+          "passed": false
+        }
+      ],
+      "source_sha256": {
+        "analysis.xlsx": "6adf6e52bba6ff18f80593e95954d9643298d85689dc3bee3bd94ca2fac6da1a",
+        "dashboard.png": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+        "handoff.md": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+        "dashboard.pdf": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d"
+      },
+      "evaluation_sha256": "8777c526db918b03124bb39485f6dc876e567d8a147d96dcad94ddcb45f59cd7",
+      "original_unchanged": true,
+      "submitted_unchanged": true
+    },
+    {
+      "case": "equivalent_helper",
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee",
+      "expected": 1,
+      "actual": 1,
+      "checks": 3175,
+      "failed": [],
+      "source_sha256": {
+        "analysis.xlsx": "4890f0c45b713d46b8752ac7e3aeb3c4747fc797011ee116ebb00fcfb2f762df",
+        "dashboard.png": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+        "handoff.md": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+        "dashboard.pdf": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d"
+      },
+      "evaluation_sha256": "295882e4e9900ac5e79705ecbcfff174dc630f2ba986a1c1815efb75ee35502b",
+      "original_unchanged": true,
+      "submitted_unchanged": true
+    }
+  ],
+  "image_payload": {
+    "spec.json": "52c5ee40dbf1286c18f886d11935831d94e68ab1f8fbf14039bad35a2dc8d0d7",
+    "evaluate.py": "d1c74d457cdfbe2903c28d6dfb2768f2feb1d47a016dc33645a2cb81cfc9ba50",
+    "delivered_pdf.py": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d",
+    "test.sh": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+    "context.sha256": "27b787eb7f1e2d87d0924c617293a9faa9ae9224f647c01ef99945c4d5f37cf8"
+  },
+  "context_sha256": "27b787eb7f1e2d87d0924c617293a9faa9ae9224f647c01ef99945c4d5f37cf8",
+  "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee",
+  "context_inventory": {
+    "spec.json": "52c5ee40dbf1286c18f886d11935831d94e68ab1f8fbf14039bad35a2dc8d0d7",
+    "evaluate.py": "d1c74d457cdfbe2903c28d6dfb2768f2feb1d47a016dc33645a2cb81cfc9ba50",
+    "test.sh": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+    "Dockerfile": "36b9c33f89a66f03301898602e873e07f7e9da43eafc1d07f0fdbb678bb5e9e8",
+    "docker-compose.yaml": "d20e80700dfd03d500497c1723189e61a925c82b50df4d944cc22682b984f017",
+    "delivered_pdf.py": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d",
+    "context.sha256": "27b787eb7f1e2d87d0924c617293a9faa9ae9224f647c01ef99945c4d5f37cf8",
+    "verifier-payload/27b787eb7f1e2d87d0924c617293a9faa9ae9224f647c01ef99945c4d5f37cf8.tar": "9719b526f577930a318d3ad9ad531e93a82952e78c272cb1e84ac094395c2e01"
+  },
+  "new_model_calls": 0,
+  "new_resets": 0
+}

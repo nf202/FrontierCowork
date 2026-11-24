@@ -1,0 +1,71 @@
+{
+  "schema_version": "CoworkBench-task-v0.2",
+  "task_id": "P09-stage-protocol-revision-v1",
+  "task_version": "1.0.0-stage-protocol-candidate",
+  "family_id": "F05-Q13-waste-composition",
+  "instance_id": "P09-stage-protocol-revision-v1",
+  "variant_id": "scope-led-editorial-update",
+  "prompt_path": "instruction.md",
+  "primary_scene": "research",
+  "status": "unfrozen_pending_independent_review",
+  "features": [],
+  "feature_candidates": {
+    "D": "首稿归档后可信编辑需求投递；尚未实际投递",
+    "X": "原生ODT两轮保存保留表格/全文/嵌入图；三组精确输入及包含失败台账有作者证据。独立专业/视觉裁决及真实运行仍pending。",
+    "L": "待指定级别模型真实有效执行>1200秒；未测，不保证",
+    "R": "not_claimed",
+    "M": "not_claimed_output_graph_only",
+    "E": "not_claimed_own_draft"
+  },
+  "source": {
+    "type": "synthetic_anchored",
+    "source_group": "F05/Q13",
+    "request_authenticity": "constructed_request",
+    "facts": "inherited Defra ODS and official prose",
+    "network_acquisition_this_authoring": false
+  },
+  "rights": {
+    "internal_eval": "restricted",
+    "training": "pending",
+    "derivative_release": "pending",
+    "redistribution": "pending"
+  },
+  "execution": {
+    "mode": "hybrid_cli_allowed",
+    "max_actions": 600,
+    "action_601": "actual exhaustion",
+    "network_policy": "no-network plus controlled project inference exception",
+    "effective_agent_seconds": 5400,
+    "shared_across_stages": true,
+    "agent_user": "research",
+    "role_contract": "execution_contract.json#roles"
+  },
+  "environment_ref": "environment/Dockerfile",
+  "evaluator_ref": "tests/check.py",
+  "execution_contract": "execution_contract.json",
+  "split_group": "F05-Q13-waste-composition",
+  "deliverables": [
+    "research.ods or research.xlsx",
+    "report.odt or report.docx",
+    "figure.svg or figure.png",
+    "existing six CSV audit interfaces",
+    "claims.csv or equivalent located native ledger",
+    "analysis.py and modules",
+    "run_manifest.json"
+  ],
+  "previous_results": {
+    "P09_original_valid_business_failure_preserved": true,
+    "correct_core_preserved": true,
+    "old_score_inherited": false,
+    "retry_allowance_reset": false
+  },
+  "formal_sampling_authorized": false,
+  "independent_strict_pass": null,
+  "revision_of": {
+    "task_id": "P09-business-v1",
+    "content_sha256": "7a6af222c7955fae19dc3d5d3809ab6d39b1a6ad863148abadf58f0c08bf0617",
+    "decision": "needs_revision",
+    "score_or_retry_inherited": false
+  },
+  "stage_protocol": "business_stage"
+}

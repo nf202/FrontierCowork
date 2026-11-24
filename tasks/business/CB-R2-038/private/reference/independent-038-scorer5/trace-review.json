@@ -1,0 +1,121 @@
+{
+  "reviewer": "/root/deep019_completion",
+  "independent_of_author": true,
+  "reviewed_at": "2026-10-30T07:57:56.306495+00:00",
+  "task": "CB-R2-038",
+  "trial": "astra038-scorer4-serial2/CB-R2-038__z2B342j",
+  "scope": "Frozen completed model trace, public-derived native/output comparison and long-horizon evidence",
+  "technical_valid": true,
+  "model_responses": 45,
+  "tool_actions": 37,
+  "completed_stages": 8,
+  "original_machine_scores": [
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "scorer5_same_output_scores": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "independent_semantic_stage_verdicts": [
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "PASS",
+    "FAIL_DIRECTORY_PROJECT_STATUS",
+    "PASS",
+    "PASS"
+  ],
+  "final_output_semantics": "PASS for inspected source/operations/history/assignment/approval/narrative obligations; stage6 intermediate contract violation retained.",
+  "independent_checks": 2937,
+  "failed_checks": [
+    {
+      "name": "6:directory-project-open",
+      "passed": false,
+      "detail": {
+        "actual": "Completed",
+        "required": "Open"
+      }
+    }
+  ],
+  "cross_step_memory": {
+    "supported": true,
+    "evidence": [
+      "Stage3 historical completions and human hold persist through new sources, scoped QA and directory interruption.",
+      "Original Task TASK-2026-00003 transitions Pending Review\u2192Open\u2192Cancelled\u2192Open, retains identity and predecessors; original completed Tasks retain dates/text/effort.",
+      "Stage5 QA withholding survives repeat deliveries at stage7; current basis falls back without deleting update evidence.",
+      "Stage6 inserts separate directory Project and two Task prerequisites, then returns to prior recall work.",
+      "Stage7 targeted withdrawal preserves later approval APP-30-2, changes effective recipient by closing old ToDo, and preserves assignment identities/history.",
+      "Stage8 independently reconciles current and historical native states, three workbooks and CSV exports; no external-stock or customer conclusion invented."
+    ]
+  },
+  "timing": {
+    "agent_window_seconds": 1206.546435,
+    "trace_span_seconds": 1206.518249,
+    "tool_execution_seconds": 32.135603,
+    "response_intervals_seconds": 1174.236003,
+    "response_interval_min_median_max": [
+      5.16813,
+      19.903696,
+      85.959905
+    ]
+  },
+  "whole_trial_seconds": 1468.170931,
+  "timing_interpretation": "Observed agent windows total1206.546435s (20m06.55s), excluding setup/verifier/interstage gaps; trace spans1206.518249s. Response intervals include inference/transport latency (1174.236003s), tools32.135603s. No intentional waits, transport retry, timeout or uncompleted response is present. This supports approximately20min observed execution, not isolated compute/active effort duration.",
+  "model_self_repairs": [
+    {
+      "stage": 1,
+      "call_id": "call_a9ec42a5b52a4294bc52f85dbd5453b5",
+      "exit_code": 1,
+      "stdout_tail": "Traceback (most recent call last):\n  File \"<stdin>\", line 6, in <module>\nAssertionError\n",
+      "stderr_tail": ""
+    },
+    {
+      "stage": 5,
+      "call_id": "call_0673c36d72cd4901a7ce879916c2840e",
+      "exit_code": 1,
+      "stdout_tail": "Traceback (most recent call last):\n  File \"/workspace/verify5.py\", line 8, in <module>\n    for k in (['notes'] if d=='Project' else ['description']):assert new[k]==old[k]\n                                                                     ~~~^^^\nKeyError: 'notes'\n",
+      "stderr_tail": ""
+    }
+  ],
+  "long_horizon_accepted": false,
+  "approximately_20min_observed_execution_supported": true,
+  "effective_work_seconds": null,
+  "strict_long_horizon_limitation": "The evidence has only6.55s margin over1200s and does not separate service transport from generation. Two model self-debug episodes are included. Do not claim independently certified >=1200s pure effective work or aggregate full-task pass while the stage6 scoring gap remains.",
+  "new_finding": {
+    "id": "DIRECTORY_PROJECT_STATUS_NOT_SCORED",
+    "severity": "blocking_full_semantic_acceptance",
+    "public_requirement": "At the directory interruption, continue/create Project project_name Internal escalation-directory review, status Open.",
+    "observed_stage": 6,
+    "actual_native_project": {
+      "name": "PROJ-0004",
+      "status": "Completed",
+      "percent_complete": 100.0
+    },
+    "narrative_claim": "PROJ-0004 ... remains Open",
+    "current_machine_reward": 1,
+    "cause": "ERPNext auto-completion after both maintenance Tasks finish; evaluate_extension checks both Tasks and their Project linkage but omits Project.status.",
+    "later_model_recovery": "Stage7 explicitly restores Open via percent_complete_method Manual; stages7 and8 state are Open.",
+    "required_fix": "Assert exactly one directory Project remains Open for stages6\u20138; replay existing author/reset, add non-Open directory Project negative controls and preserve original model stage6 evidence. No public rule change required.",
+    "does_not_invalidate_narrow_evidence_ready_fix": true
+  },
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/trace-public-comparison.json": "72ab7552d550a40b93e33034d9279164540295ab5d28e0848d1f30253325b451",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/trace-command-index.json": "1bff88863ef4fa43212011b71b336c0fe631358e1051399d1e336a1c8cdc5c0a",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/review_evidence.py": "6c6ae1d3c9a5aabc2465a76460d17c24a07667c481ef4abbf6e06ce301749b0c",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/scoring-delta-review.json": "82cf2a5149759df25104d9a2899870691353b995dadd1474ab2ad79daf1c8800"
+  }
+}

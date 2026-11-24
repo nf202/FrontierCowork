@@ -1,0 +1,260 @@
+{
+  "task_id": "41",
+  "source_id": "49",
+  "revision": "self-authored-r4",
+  "operator_revision": "r5",
+  "operator_updated_at_utc": "2026-10-11T18:15:40Z",
+  "status": "READY_FOR_ASTRA",
+  "timestamp_utc": "2026-10-11T17:49:27.368231+00:00",
+  "builder_agent": "/root/replace_external_41",
+  "independent_validator_agent": "/root/replace_external_41/validate41",
+  "independent_grader_agent": "/root/replace_external_41/validate41",
+  "qualification_reference": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/QUALIFICATION.json",
+    "sha256": "081e272a9ac8501839ce2e64ae3fc93e667e85dd4995c0421116ff091c5c3abd"
+  },
+  "public": {
+    "instruction": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/public/instruction.md",
+      "sha256": "6ff9a4b0f42db2f202c6178dfafb6d04d6575dda8c0bdced44b9033b8bc4fb83"
+    },
+    "root": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/public",
+    "inventory": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/PUBLIC_INVENTORY.json",
+      "sha256": "43f48ebfac92609d42d2bbda631222953ba7e4b00e24834a208162e304005cc0"
+    },
+    "permitted_write_roots": [
+      "/workspace/output",
+      "/tmp"
+    ],
+    "interface": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/public/INTERFACE.md",
+      "sha256": "6911d57bda3f5cbcc38d255dd2251d09d28b4b480fc3862c58a5c46919fab3c3"
+    }
+  },
+  "runtime": {
+    "image_id": "sha256:92638ead90ba32366879aa7e5b1ad07d9651a14aec33a3936aa82a42d4785cb6",
+    "image_tag": "replacement41-main:20261012-r4",
+    "platform": "linux/amd64",
+    "uid": "1000:1000",
+    "cpus": 2,
+    "memory_mb": 2048,
+    "memory_swap_mb": 2048,
+    "extra_swap_mb": 0,
+    "pids_limit": 256,
+    "network": "none",
+    "solver_mount_allowlist": [],
+    "candidate_visible_paths": [
+      "/workspace/instruction.md",
+      "/workspace/INTERFACE.md",
+      "/workspace/inputs",
+      "/workspace/output",
+      "/opt/EnergyPlus",
+      "/tmp"
+    ],
+    "fixed_public_authority": "commit-baseline snapshots r0 and publishes only /workspace/bulletin.jsonl",
+    "native_public_api": [
+      "ExpandObjects",
+      "energyplus -w weather.epw -d OUTPUT expanded.idf",
+      "commit-baseline"
+    ],
+    "no_new_privileges": false,
+    "cap_add": null,
+    "cap_drop": null,
+    "security_opt": null,
+    "privileged": false,
+    "actor_effective_capabilities": "0000000000000000",
+    "capability_bounding_set": "00000000a80425fb",
+    "task_specific_setuid_entry": "/usr/local/bin/commit-baseline",
+    "upstream_system_setuid_permissions": "preserved; see explicit audit inventory",
+    "runtime_security_audit": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/RUNTIME_AUDIT.json",
+      "sha256": "00cee01d027d82a226cc8b6470cc9ff10e878ec7d38a99444bd7e152f5942e1e"
+    },
+    "operator_policy_inventory": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/OPERATOR_REVISION.json",
+      "sha256": "22399e47a31251b2dbb4b73a95b7bb8628421dc0fa6fcee0564fabcef552be1a"
+    }
+  },
+  "clock": {
+    "solve_seconds": 3600,
+    "origin": "healthy/input-ready public environment plus fresh model first full task exposure; dispatcher records framework event separately",
+    "setup_seconds": 600,
+    "dormant_ready_seconds": 900,
+    "settlement_seconds": 120,
+    "cleanup_seconds": 60,
+    "grader_seconds": 900,
+    "owner": "existing dispatcher signed lifecycle monitor",
+    "solve_clock_started": false
+  },
+  "operator": {
+    "cwd": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41",
+    "source": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/lifecycle.py",
+      "sha256": "5d75ba788cebfc5ac7e8be9f7ae09e88741ad6b02d090a057bcdfdb2cebfae48"
+    },
+    "create": [
+      "python3",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/lifecycle.py",
+      "create",
+      "--session",
+      "{SESSION}",
+      "--owner",
+      "{OWNER}"
+    ],
+    "exec": [
+      "python3",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/lifecycle.py",
+      "exec",
+      "--state",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/runs/{SESSION}/state.json",
+      "--owner",
+      "{OWNER}",
+      "--command",
+      "{SHELL}"
+    ],
+    "checkpoint": "exec hook with command commit-baseline",
+    "quiesce_stop_and_seal": [
+      "python3",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/lifecycle.py",
+      "seal",
+      "--state",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/runs/{SESSION}/state.json",
+      "--owner",
+      "{OWNER}"
+    ],
+    "cleanup": [
+      "python3",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/lifecycle.py",
+      "cleanup",
+      "--state",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/runs/{SESSION}/state.json",
+      "--owner",
+      "{OWNER}"
+    ],
+    "grade": [
+      "python3",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/lifecycle.py",
+      "grade",
+      "--state",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/runs/{SESSION}/state.json",
+      "--owner",
+      "{OWNER}"
+    ],
+    "grade_cleanup": [
+      "python3",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/lifecycle.py",
+      "grade-cleanup",
+      "--state",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/runs/{SESSION}/state.json",
+      "--owner",
+      "{OWNER}",
+      "--grade-dir",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/runs/{SESSION}/{GRADE_DIR}"
+    ],
+    "fresh_reset": "new unique session only; existing session path is rejected",
+    "harbor_adapter": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/harbor_networkless.py",
+      "sha256": "96a1db9603390dd8b0a80a3396037a6ee9e1775d0a70299200ec46b60f228c95"
+    },
+    "documentation": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/OPERATOR.md",
+      "sha256": "ba3a2673cf271e5f4521c0eb86d11bbeac4f6abaf3de5625b93868da1bd7a4dc"
+    }
+  },
+  "qualification": {
+    "reference": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/runs/reference-r4c/grade-retry-1/detail.json",
+      "sha256": "26e26ff20300aa4a9acb9dd885c27cd6ee9aab32b76f7ee0840e5b6d25ae9669"
+    },
+    "reference_seal_manifest": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/runs/reference-r4c/sealed/MANIFEST.json",
+      "sha256": "9b43f074f6377668994e19262a9b5c9080ea87efbe3a08facfeeda8ef8a27a49"
+    },
+    "alternate": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/alternate-grade/detail.json",
+      "sha256": "c96fc7f5bbefacc13d559fec4ab3148d5e809aece42ca259594370783dad5ce7"
+    },
+    "challenges": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/challenge_results.json",
+      "sha256": "6dd194f88f0f03c3a8fe9ed58727bef03c865314928d31b6235160823fbf021f"
+    },
+    "independent_disposition": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/INDEPENDENT_REVIEW.json",
+      "sha256": "b126fe627611a4f6b0dd56c2c9a8be67ed3d86dbf68f4c3a97dca2fdf384e36b"
+    },
+    "harbor_oracle": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/harbor_jobs/oracle-r4-networknone/result.json",
+      "sha256": "80cf479ad0783d27fc074d88de91d7b3c409debfd8f9f2d2b963a1abe91f7def"
+    },
+    "harbor_untouched": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/harbor_jobs/untouched-r4-networknone/result.json",
+      "sha256": "5c4c3219b8ed0e0513cbcae07b0d4e9463697bb3cf3524f6fbc3d8cf54e9fd3c"
+    }
+  },
+  "private_inventory": {
+    "reference": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/PRIVATE_INVENTORY.json",
+      "sha256": "50bf5682c9662ffc3d4f172ec84b8b14f4ff068d9b83552e71285fde85367201"
+    },
+    "grader_mount_allowlist": [
+      "tests:/tests:ro",
+      "public/inputs:/seed/inputs:ro",
+      "environment/bulletin.jsonl:/seed/bulletin.jsonl:ro",
+      "SEALED/output:/candidate:ro",
+      "SEALED/seals:/seal:ro",
+      "SESSION/grade:/logs/verifier:rw"
+    ],
+    "grading_output": {
+      "reward": "reward.txt: 1 accepted / 0 rejected; absent on infrastructure failure",
+      "detail": "detail.json: status accepted/rejected/infrastructure_failure with numeric evidence or error",
+      "infra_exit_code": 125
+    }
+  },
+  "seed": {
+    "value": 41012026,
+    "assets": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/ASSET_MANIFEST.json",
+      "sha256": "47c99531acfc38c17a933dd1da6223e204fc86fbcfc7c8c82c9856ad0f8dd55e"
+    }
+  },
+  "astra_not_started": true,
+  "operator_only_validation": {
+    "scope": "Independent source inspection and 21 mocked cases, rerun against the final source plus 4 exact Docker-absence matching cases; zero real subprocess calls or containers; not a new scientific/native qualification.",
+    "initial_review_source_sha256": "4d4b2a19f3960b75cb6a07dbeebf216596b63f6f83163ecbe88727ca4df3d08b",
+    "final_review_source_sha256": "5d75ba788cebfc5ac7e8be9f7ae09e88741ad6b02d090a057bcdfdb2cebfae48",
+    "final_mock_results": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/operator-r5/mock_results_lowercase.json",
+      "sha256": "c479c21e3cd0bf9969cb2d3f3b3a6a4d1abec968c964835c9c91b2c51dbc34e3"
+    },
+    "absence_followup_results": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/operator-r5/absence_followup_results.json",
+      "sha256": "f5746b38defea54398faa47d890fe85d051598ae6cfee593a2781ee7b5534536"
+    },
+    "absence_followup_source": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/operator-r5/absence_followup.py",
+      "sha256": "6a523505b73f17954a39fb48a0a3b1935389a87e717d6ce1c1bfb9b61ea496d3"
+    },
+    "mock_results": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/operator-r5/mock_results.json",
+      "sha256": "3acf70ed3f67d89104bef8390d521e6f43b4daf2e0fa90cf2a34a9ba989cda92"
+    },
+    "mock_source": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/operator-r5/mock_review.py",
+      "sha256": "15f243b980bda1fe6f8c70a5e1cd6df52dcc43da30cb978842ebfc8c32b1d56d"
+    },
+    "independent_review": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/operator-r5/SOURCE_REVIEW.md",
+      "sha256": "82a8d23cab93587e61f7dc91992637ec6a86caf64e73a762f45117012762890a"
+    }
+  },
+  "operator_only_correction": {
+    "reason": "Root transport policy requires no extra swap and bounded exact-identity grading cleanup/recovery before first exposure.",
+    "change": "Add --memory-swap 2g to both launches; create the grader with a recorded full CID and exact owner/session/role/invocation identity; bounded finally reap plus grade-cleanup recovery; preserve unsettled reward without accepting a score.",
+    "previous_lifecycle_sha256": "19bc93473f26565217b3dde65cc4bd8e4c78f170a4909d55b2e1afbfa10c5a4b",
+    "previous_ready_sha256": "e73efae9eb524d3df24476fce79ad93577b843bd3f97188ce2c9972679310cf1",
+    "previous_private_inventory_sha256": "7fcdc5b7f3c184c6a3fa683e49402f5e3ed5a8f18f51f7e5cb97b424a5d9874d",
+    "historical_package_snapshot": "engineering_lab/submission_replacements_20261012/packaging/superseded/41/e73efae9eb524d3df24476fce79ad93577b843bd3f97188ce2c9972679310cf1/",
+    "scope": "Source-only operator correction. Image, science, public contract, verifier, privilege ABI and original qualification evidence remain unchanged; no new runtime or model launched. Historical runtime audit is preserved, not presented as a rerun of the new flags."
+  }
+}

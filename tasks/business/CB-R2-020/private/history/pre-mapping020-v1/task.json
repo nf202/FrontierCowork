@@ -1,0 +1,46 @@
+{
+  "task_id": "CB-R2-020",
+  "schema_version": "CoworkBench-task-v0.2",
+  "construction_status": "promoted_scope_material_native_controls_independent_review_pass",
+  "features_accepted": {
+    "long_horizon": false,
+    "clarification": true,
+    "multimodal": false,
+    "dynamic_adaptation": false,
+    "continuation": true,
+    "cross_resource": true
+  },
+  "title": "成本中心服务映射核验",
+  "apps": [
+    "LibreOffice Calc",
+    "ERPNext"
+  ],
+  "design_targets": [
+    "clarification",
+    "continuation",
+    "cross_resource"
+  ],
+  "long_horizon": "not_measured_not_claimed",
+  "execution": {
+    "stage_count": 2,
+    "mode": "tool_api"
+  },
+  "validation_evidence": "private/validation/scope-combined-equivalence-v2",
+  "independent_reference": {
+    "path": "private/reference/independent-scope-derived",
+    "kind": "independently_derived_source_and_scope_reference_with_actual_author_reset_output_comparison",
+    "actual_artifacts_checked": 4,
+    "selected_by_stage": [
+      4,
+      5
+    ],
+    "new_native_independent_execution": false
+  },
+  "promotion": {
+    "promoted_at": "2026-10-30T01:33:20.358271+00:00",
+    "source": "construction/candidates/group-c-scope020/CB-R2-020",
+    "prior_version_archive": "construction/superseded/before-scope-020021-20261030/CB-R2-020",
+    "independent_review": "private/construction-review.json",
+    "scope": "Source/material inference and continuation accepted; no target-model difficulty or 20-minute claim."
+  }
+}

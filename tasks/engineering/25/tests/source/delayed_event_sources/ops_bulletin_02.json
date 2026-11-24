@@ -1,0 +1,11 @@
+{
+  "revision": "r1",
+  "authority": "flight_ops",
+  "issued_after": "r00",
+  "non_retroactive": true,
+  "effective_after_s": 90,
+  "keepout_radius_m": 18,
+  "first_pass_no_fire_s": 90,
+  "affected_stages": ["trajectory_suffix", "thermal_feedback", "cad_clearance", "release"],
+  "release_requires": ["revision-01", "previous_receipt", "native_cad_readback"]
+}

@@ -1,0 +1,490 @@
+{
+  "origin": "reconstructed_complete_published_invoice_unit_not_original_document",
+  "source_dataset": "UCI Online Retail",
+  "source_family": "retail",
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "citation": "Daqing Chen, Online Retail, DOI10.24432/C5BW33, CC BY4.0",
+  "invoice_id": "573511",
+  "complete_in_published_table": true,
+  "line_count": 47,
+  "row_locator": "source_row is the 1-based logical CSV record ordinal including the header; embedded line breaks are not separate records.",
+  "limits": [
+    "No original invoice PDF or company ledger obtained.",
+    "No invented payment, refund, shipment, tax, stock or invoice-to-cancellation link.",
+    "Published missing values and duplicate-looking lines retained; product descriptions excluded under existing reviewed projection scope."
+  ],
+  "lines": [
+    {
+      "source_row": "428959",
+      "InvoiceNo": "573511",
+      "StockCode": "23480",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "3.75",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428960",
+      "InvoiceNo": "573511",
+      "StockCode": "21265",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428961",
+      "InvoiceNo": "573511",
+      "StockCode": "21636",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.75",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428962",
+      "InvoiceNo": "573511",
+      "StockCode": "22372",
+      "Quantity": "4",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "4.25",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428963",
+      "InvoiceNo": "573511",
+      "StockCode": "22375",
+      "Quantity": "8",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "4.25",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428964",
+      "InvoiceNo": "573511",
+      "StockCode": "22371",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "3.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428965",
+      "InvoiceNo": "573511",
+      "StockCode": "22374",
+      "Quantity": "8",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "4.25",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428966",
+      "InvoiceNo": "573511",
+      "StockCode": "22252",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.25",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428967",
+      "InvoiceNo": "573511",
+      "StockCode": "22945",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.85",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428968",
+      "InvoiceNo": "573511",
+      "StockCode": "22423",
+      "Quantity": "6",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "12.75",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428969",
+      "InvoiceNo": "573511",
+      "StockCode": "23173",
+      "Quantity": "2",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "9.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428970",
+      "InvoiceNo": "573511",
+      "StockCode": "47580",
+      "Quantity": "6",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "2.55",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428971",
+      "InvoiceNo": "573511",
+      "StockCode": "47567B",
+      "Quantity": "6",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "5.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428972",
+      "InvoiceNo": "573511",
+      "StockCode": "47559B",
+      "Quantity": "10",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.25",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428973",
+      "InvoiceNo": "573511",
+      "StockCode": "22698",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "2.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428974",
+      "InvoiceNo": "573511",
+      "StockCode": "22697",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "2.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428975",
+      "InvoiceNo": "573511",
+      "StockCode": "84558A",
+      "Quantity": "36",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "2.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428976",
+      "InvoiceNo": "573511",
+      "StockCode": "23084",
+      "Quantity": "48",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.79",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428977",
+      "InvoiceNo": "573511",
+      "StockCode": "21731",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.65",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428978",
+      "InvoiceNo": "573511",
+      "StockCode": "23177",
+      "Quantity": "8",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "2.25",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428979",
+      "InvoiceNo": "573511",
+      "StockCode": "21791",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.25",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428980",
+      "InvoiceNo": "573511",
+      "StockCode": "23508",
+      "Quantity": "20",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.42",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428981",
+      "InvoiceNo": "573511",
+      "StockCode": "23506",
+      "Quantity": "20",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.42",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428982",
+      "InvoiceNo": "573511",
+      "StockCode": "23503",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.25",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428983",
+      "InvoiceNo": "573511",
+      "StockCode": "22992",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428984",
+      "InvoiceNo": "573511",
+      "StockCode": "22561",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.65",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428985",
+      "InvoiceNo": "573511",
+      "StockCode": "22492",
+      "Quantity": "36",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.65",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428986",
+      "InvoiceNo": "573511",
+      "StockCode": "22621",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.65",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428987",
+      "InvoiceNo": "573511",
+      "StockCode": "23146",
+      "Quantity": "8",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "3.29",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428988",
+      "InvoiceNo": "573511",
+      "StockCode": "23421",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "2.08",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428989",
+      "InvoiceNo": "573511",
+      "StockCode": "23422",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "2.08",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428990",
+      "InvoiceNo": "573511",
+      "StockCode": "23420",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "2.08",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428991",
+      "InvoiceNo": "573511",
+      "StockCode": "22699",
+      "Quantity": "18",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "2.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428992",
+      "InvoiceNo": "573511",
+      "StockCode": "22725",
+      "Quantity": "8",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "3.75",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428993",
+      "InvoiceNo": "573511",
+      "StockCode": "22728",
+      "Quantity": "8",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "3.75",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428994",
+      "InvoiceNo": "573511",
+      "StockCode": "22726",
+      "Quantity": "8",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "3.75",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428995",
+      "InvoiceNo": "573511",
+      "StockCode": "22727",
+      "Quantity": "12",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "3.75",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428996",
+      "InvoiceNo": "573511",
+      "StockCode": "21976",
+      "Quantity": "24",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.55",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428997",
+      "InvoiceNo": "573511",
+      "StockCode": "22417",
+      "Quantity": "24",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.55",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428998",
+      "InvoiceNo": "573511",
+      "StockCode": "23308",
+      "Quantity": "24",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.55",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "428999",
+      "InvoiceNo": "573511",
+      "StockCode": "84991",
+      "Quantity": "24",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.55",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "429000",
+      "InvoiceNo": "573511",
+      "StockCode": "84992",
+      "Quantity": "24",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.55",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "429001",
+      "InvoiceNo": "573511",
+      "StockCode": "22196",
+      "Quantity": "24",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.85",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "429002",
+      "InvoiceNo": "573511",
+      "StockCode": "22195",
+      "Quantity": "24",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.65",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "429003",
+      "InvoiceNo": "573511",
+      "StockCode": "20719",
+      "Quantity": "10",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "0.85",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "429004",
+      "InvoiceNo": "573511",
+      "StockCode": "23162",
+      "Quantity": "8",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "3.75",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    },
+    {
+      "source_row": "429005",
+      "InvoiceNo": "573511",
+      "StockCode": "22131",
+      "Quantity": "6",
+      "InvoiceDate": "10/31/2011 12:25",
+      "UnitPrice": "1.95",
+      "CustomerID": "12347",
+      "Country": "Iceland"
+    }
+  ]
+}

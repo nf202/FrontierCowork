@@ -1,0 +1,47 @@
+{
+  "apps": [
+    {
+      "id": "LibreOffice Calc",
+      "version": "7.4.7.2"
+    }
+  ],
+  "candidate_version": "new-report-candidates-v1",
+  "construction_status": "author_candidate_pending_delta_review_and_host",
+  "continuation": false,
+  "current_version_model_runs": 0,
+  "deliverables": [
+    "output/reports/stage-01/sales_report.xlsx",
+    "output/reports/stage-02/sales_report.xlsx",
+    "output/reports/stage-03/sales_report.xlsx",
+    "output/reports/stage-04/sales_report.xlsx"
+  ],
+  "design_targets": [],
+  "dynamic_adaptation": false,
+  "execution": {
+    "mode": "tool_api",
+    "network": "none",
+    "stage_count": 4
+  },
+  "features_accepted": [],
+  "historical_acceptance_reference": {
+    "not_transferred": true,
+    "path": "docs/research/20261101-real50-standard-v2/single-commission-candidates-v1/CB-R2-005/task.json",
+    "sha256": "4c34bdbb3c9eeeed96f1dc2bd10b5b55970f835765162c5bd9434fa86c19dcd9"
+  },
+  "historical_features_accepted": [],
+  "long_horizon": "not_measured_under_h13",
+  "long_horizon_accepted": false,
+  "long_horizon_claim": false,
+  "measurement_protocol": "h13_step_only",
+  "model_measurement": "not_run_under_h13",
+  "previous_acceptance_is_historical": true,
+  "schema_version": "CoworkBench-task-v0.2",
+  "source_ref": "source_record.json",
+  "task_id": "CB-R2-005",
+  "title": "真实销售逐月结账、未知客户与管理口径独立新报告",
+  "validation_scope": {
+    "business_values_formulas_scenarios": "preserved; delta controls only",
+    "native_model": 0,
+    "source_host": "not_executed"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "purpose": "Close final immutable source bindings before canonical promotion. Earlier source-review.json names the then-current canonical metadata; exact historical bytes are now retained here. Current candidate retains the same source/raw fields and only adds disclosed constructed contingency requirements.",
+  "historical_rebindings": {
+    "bench/business-real50-v2/tasks/CB-R2-040/source_record.json": {
+      "immutable_copy": "docs/research/20261030-real50-completion/deep040-contingency/independent-review/frozen-prior-source_record.json",
+      "sha256": "27613f75b11cbb59b858d04f03fc43251538fb92f1eaa19215dd409c1f67a436"
+    },
+    "bench/business-real50-v2/tasks/CB-R2-040/private/construction-review.json": {
+      "immutable_copy": "docs/research/20261030-real50-completion/deep040-contingency/independent-review/frozen-prior-construction-review.json",
+      "sha256": "be72b195337a2147426171bb1aeda6e8865d742eaec084af2a718a3dbaa4e5f2"
+    }
+  },
+  "current_source_metadata": "bench/business-real50-v2/construction/candidates/root040-contingency-ready-v3/CB-R2-040/source_record.json",
+  "current_source_metadata_sha256": "49518ae668d351338cd7a1445f1f669460a2b8dfef77afb1a1ccdc64abea44d8",
+  "current_excerpt": "bench/business-real50-v2/construction/candidates/root040-contingency-ready-v3/CB-R2-040/public/input/notices.csv",
+  "current_excerpt_sha256": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d",
+  "unchanged_original_fields": true,
+  "only_added_constructed_requirements": [
+    "prospective mutually exclusive deadline branches and slot6 information boundary",
+    "hypothetical warehouse capacity packages and fee units, not actual procurement",
+    "nonanticipative minimum-fee/minimax-movement commission and date-planning-only preauthorization"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "private_handler_sha256": "5ce3d0b59b7c6c57bb27c1347cda7ee0f694d553cec562ef1d0bf040ddf6eec4",
+  "private_evaluator_sha256": "b53bc08c144e3a014706be2a05b47460986939e57cc83212839095187748fed5",
+  "public_freeze_sha256": "1887a099cc51884b038ba277ec7ea1bca1fd5266f15c8af8337c37f7fd573688",
+  "declared_runtime_config": {
+    "revision": "isolated-compose-authority/v2",
+    "base_config_id": "sha256:39ee9a91ee6d77e0db04e5f28b890c22884553da6deeb64880e30c9297a57698",
+    "native_worker_cpus": 1,
+    "native_worker_memory_mb": 1024,
+    "native_worker_pids": 256,
+    "candidate_cpus": 1,
+    "candidate_memory_mb": 1024,
+    "candidate_storage_mb": 2048,
+    "candidate_uid": 65534,
+    "candidate_network": "none",
+    "authority_service": "authority",
+    "candidate_has_private_mount": false,
+    "native_science_unchanged": true,
+    "native_execution_budget_sec": 1800,
+    "baseline_execution_budget_sec": 900,
+    "external_Docker_lifecycle_admission_claimed": false,
+    "native_worker_config_id": "sha256:b3575d55c4bf988d92bc7e090602a1d23ffd45f2ea7e4aad34e74a19a1ef6f12",
+    "candidate_config_id": "sha256:4ebd05499853a985b1959aa6fe53a8615b5d799ed1835deb168bf5b7c5c2dab7"
+  }
+}

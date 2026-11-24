@@ -1,0 +1,20 @@
+{
+  "stage": 9,
+  "source_sha256": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d",
+  "scenarios_sha256": "ce93dcebad40ac6673d7135667e1cc62cddecbd5533dc6fcbafdc5c573f0192a",
+  "baseline_sha256": "f313212ead89b09b64253ee4c9f6bc341fb33bd1162e50e8db0ffaa2ce3ec1f8",
+  "selected_scenario": "extended_day",
+  "implemented": true,
+  "workbook_sha256": "3bbcb5f89b27efb9be71cc5672e37125d0f4627f2effb8580f1dafe8053db1c3",
+  "feasible": [
+    "current",
+    "extended_day",
+    "extra_warehouse_cover",
+    "two_slot_extension"
+  ],
+  "infeasible": [
+    "warehouse_outage",
+    "approval_deadline_conflict",
+    "warehouse_outage_and_late_comms"
+  ]
+}

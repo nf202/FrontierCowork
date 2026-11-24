@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "project_id": "collections-centre",
+  "zones": {
+    "Archive": {
+      "equipment": [
+        {
+          "id": "scanner-01",
+          "watts": 700,
+          "radiant_fraction": 0.25,
+          "lost_fraction": 0,
+          "latent_fraction": 0
+        }
+      ],
+      "cooling_capacity_w": 900
+    },
+    "Preparation": {
+      "equipment": [
+        {
+          "id": "drying-rack-01",
+          "watts": 2200,
+          "radiant_fraction": 0.25,
+          "lost_fraction": 0,
+          "latent_fraction": 0
+        }
+      ],
+      "cooling_capacity_w": 1758.4264210333333
+    }
+  },
+  "adjacent_surfaces": [
+    [
+      "Archive_East",
+      "Preparation_West"
+    ]
+  ]
+}

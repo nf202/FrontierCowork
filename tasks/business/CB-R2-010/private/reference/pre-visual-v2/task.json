@@ -1,0 +1,43 @@
+{
+  "task_id": "CB-R2-010",
+  "schema_version": "CoworkBench-task-v0.2",
+  "construction_status": "independently_accepted_scoring_erratum_and_model_evidence",
+  "features_accepted": [
+    "continuation",
+    "dynamic_adaptation",
+    "long_horizon",
+    "multimodal"
+  ],
+  "software": [
+    "LibreOffice Calc",
+    "native PDF renderer"
+  ],
+  "source_group": "bank",
+  "design_targets": [
+    "multimodal",
+    "continuation",
+    "editability",
+    "common_support_analysis",
+    "persistent_human_exclusion"
+  ],
+  "long_horizon_claim": true,
+  "deliverables": [
+    "output/channels.xlsx",
+    "output/dashboard.pdf",
+    "output/dashboard.png",
+    "output/handoff.md",
+    "output/comparison.pdf",
+    "output/comparison.png"
+  ],
+  "runtime_acceptance": {
+    "status": "PASS_SIX_STAGE_AUTHOR_NOP_RESET_PLUS_SCORING_DELTA",
+    "native_version": "standardization-v2",
+    "scoring_version": "standardization-v4",
+    "evidence": "private/validation/standardization-v3/native-binding.json",
+    "independent_review": "pass_limited_construction_review"
+  },
+  "candidate_version": "delivered-pdf-ready-v5",
+  "current_scorer_revision": "chart-equivalence-v4",
+  "long_horizon_accepted": true,
+  "measurement_trial": "astra010-standardization-v4-h11-serial1"
+}

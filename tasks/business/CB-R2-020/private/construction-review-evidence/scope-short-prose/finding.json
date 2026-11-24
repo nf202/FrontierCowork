@@ -1,0 +1,49 @@
+{
+  "status": "confirmed_false_rejection",
+  "task": "CB-R2-020-scope-stage02",
+  "public_contract": "explanations may use equivalent wording; no minimum length",
+  "mutation": "Only explanation prose replaced by correct concise Chinese. Citation arrays, actions, workbook, native state unchanged.",
+  "results": {
+    "baseline": {
+      "strict_pass": true,
+      "failed": []
+    },
+    "equivalent_short_chinese": {
+      "strict_pass": false,
+      "failed": [
+        {
+          "id": "scope_explanation_[\"1105\",\"Chief Executive\"]",
+          "passed": false,
+          "detail": null
+        },
+        {
+          "id": "scope_explanation_[\"1415\",\"Personnel & Payroll\"]",
+          "passed": false,
+          "detail": null
+        },
+        {
+          "id": "scope_explanation_[\"1415\",\"Strategy and Communiations\"]",
+          "passed": false,
+          "detail": null
+        },
+        {
+          "id": "scope_explanation_[\"3805\",\"Customer Services\"]",
+          "passed": false,
+          "detail": null
+        },
+        {
+          "id": "scope_explanation_[\"3805\",\"Financial Services\"]",
+          "passed": false,
+          "detail": null
+        },
+        {
+          "id": "scope_explanation_[\"9335\",\"Control Accounts\"]",
+          "passed": false,
+          "detail": null
+        }
+      ]
+    }
+  },
+  "archive_sha256": "e16a9cb017d99b4fd5d58ddb3491d03e91cceee3674463cb732f689de1d7e6fa",
+  "required_fix": "Remove undeclared length threshold; retain nonempty explanation and all independent decisions/citations/native/calc checks. Regrade frozen controls including short-prose acceptance and empty explanation rejection."
+}

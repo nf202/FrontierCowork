@@ -1,0 +1,91 @@
+{
+  "case": "bridgeline",
+  "source_family": "EDRM_Enron_v2",
+  "scope_family": "bridgeline",
+  "source_docids": [
+    "3.523142.B33JLCYPSFD2TRJUZP1UDDER3ANXOUYZA",
+    "3.523150.JYWTZMCF3J1Z2SNIIBNI3LOQYTRQJZQ1B",
+    "3.523172.JYG1X4LSPT2DOWEA10R5QUL5ZJONXRFAA",
+    "3.523187.APCXQK4YMZ4JD1OOHOIWN2FVN1P5JGIPA",
+    "3.523191.HUWUIYNOZLA23LSURYTK40NZSAY2BLGCB",
+    "3.523246.JQBJP5PUCRHWISFIVA5IHVZLHYC0JO44B",
+    "3.523249.MVJEXDA425NE2BYUFTEEIFYI52QX1J4BB",
+    "3.523252.CXKDOCPQBYSHROK2A1TWW23ETG2Z3FVMB",
+    "3.771574.NE3DTRBNUROSXVEBS1NOOFFDJRAT13AXA",
+    "3.771551.BTHYVYWBFDNJTJ234TN53EMWFZRVBBCGA",
+    "3.771546.OTEDKZIAZRTFF0F2PLDUAVI0143E42ZPB",
+    "3.771530.HDRRTCI2VBKA44KWZ1ZXVH24UKWZJROKB",
+    "3.771528.AHYZWBTDXW3OBSL42BU2EZYKB0MXJA44B",
+    "3.771525.BLNPVNX0GXWXKFDPS2IEOMGRUJ2OZB5OB",
+    "3.771524.IOMJ5HS4POMFITURXXLJRPC22SFVK1RPA",
+    "3.771521.KC1NFHJ505QZN1KBR0X42BKLN0BHJQVQB",
+    "3.771523.HUGTWVKZFIXDNIL1XXXJSWFILGKO2N0EB",
+    "3.771516.EJMWCPBPX5WP1PSTP4XGWYZNNSUC4YNSB",
+    "3.771504.CBA0L5VRUBFUXG3BUNS4IPA3XJJZ5AS5A",
+    "3.771476.ATREWWM5P5FMAKKKYJULHQSUOMQVKMZTA",
+    "3.771477.DDPVYNDQQP5IY4UPUASBCCFZ3XESZ14MA",
+    "3.771474.ADTBYWLLYXKJTBFDKKJH3Q4S5UPLRROIA",
+    "3.772678.PXDOUSUKRWVOZ0152QNZJJEWXX55R42MA",
+    "3.772670.BBUUI15ERHIW5VTB5EIQE03HYKRA33AGA",
+    "3.772659.KO3VAYDU5SGSISR3TXK42DUPGABQHZYKB",
+    "3.772651.EWWMCQWM3UY15DHU5TXF0VCOXSLA5D1UA",
+    "3.772631.II12Z3DHY344FR5TBK3LKHLC4EJ31A2OB"
+  ],
+  "source_pool_sha256": "59ba5f0d65617057d7e88445613495f7636574f30b23e73a5965d682058709c6",
+  "author_spec_sha256": "b0dea067336a8082ff923298d4fd854317b1cf4b3db23119d8123ce6c3135930",
+  "limitations": [
+    "证据范围为选定27封邮件及只读source_audit可读取的完整引用链；top_body仅为去重新增正文。筛选说明和审查意见不替代原始证据。阶段保持输入送达顺序，每封邮件只分配一次，引用的旧报告按其原始语境归档。",
+    "已核读m044、m045、m046、m047、m048等完整原件；其中插入答复及外部律师回复均属于已送达证据。不能以精简正文未展开为由排除它们，也不把引用链中的旧意见当作新的业务倒退。",
+    "当前未取得deal sheet、修订term sheet、Batch Funding Request、TEPI现金使用申请及完整协议的附件正文。m061、m062原件标有附件名称，但附件名称和正文转述不等于已核验附件内容；本题强制判据不依赖这些附件全文。",
+    "电话、会议、合同解释与律师意见按邮件报告保存。初步代付协议、行动分工、拟提交申请、正式批准和执行必须区分；现有证据不足以认定气已释放、合同已拒绝、交易已成交或款项已支付。",
+    "m043的“4/402”本身含混；m044另有Gerald明确报告的约“4/4/02”解释，可独立保存，不能据此把争议期限确定下来。业务日期保留原文日历口径；外层邮件时间为PST，引用链未注明时区的时间不擅自换算。",
+    "金额以美元记录，MM及k按数量级换算；BCF与MMBtu缺少换算依据。部分报价和Henry Hub数量未写完整单位，不能按行业习惯补齐。近似金额、日期及测算条件须保留近似或报告性质。",
+    "Cavern #1、Enron #1与Napoleonville Storage Cavern不因期限或上下文相似而合并；Texaco与Chevron不自动合并。赔偿收款方出现Bridgeline与TEPI两种转述，应保留冲突并追问，不能声称已独立核实。",
+    "范围为邮件业务协调交接，不进行现实资金、合同或系统操作。金标结合结构化检查与有来源的语义交接判据，保留五表、九阶段及跨轮变更；不声称已获独立专家认证。"
+  ],
+  "author_status": "source_reviewed_and_calibrated_before_candidate",
+  "mail_body_policy": "novel body shown first; original full quoted message available on demand without loss",
+  "candidate_run": false,
+  "review_method": "stateless_model_source_audit",
+  "review_artifact": "review.json",
+  "expert_certification": false,
+  "localization": {
+    "language": "en",
+    "source_task_path": "harbor-tasks/cowork-dense50/tasks/cd036",
+    "source_task_sha256": "aec9fed32cf8bbce89b92362f79d94364e344eb65e01ed140dae8bffa7988c3f",
+    "source_task_version": "1.0.0",
+    "translated": [
+      "title",
+      "prompt",
+      "instruction.md",
+      "runtime_handoff_instructions"
+    ],
+    "handoff_language": "en",
+    "source_emails_changed": false,
+    "attachments_changed": false,
+    "catalog_and_identity_rules_translated": false,
+    "model_evaluation": "not_run",
+    "previous_scores_apply": false
+  },
+  "revision": {
+    "version": "1.2.2-en",
+    "parent": "1.1.0-en",
+    "fix": "backfill attachment text omitted at packaging (base pool used instead of *_materials pool)",
+    "attachment_records_added": 2,
+    "messages_with_attachments": 2,
+    "source_pools": [
+      "bridgeline_materials"
+    ],
+    "grading_changed": true,
+    "grading_reviewed_against_attachments": true,
+    "old_scores_apply": false,
+    "grading_review": "research/communication-dense50-20261005/repairs/attachment-backfill/grading-final/cd036.json",
+    "grading_audit": "research/communication-dense50-20261005/repairs/attachment-backfill/grading-audit/cd036.json",
+    "runtime_changes": [
+      "token-safe paging (40000 chars or ~10000 est. tokens)",
+      "list_attachments first_line/duplicate_of",
+      "search_attachments tool",
+      "readable_attachments in read_message/read_message_original"
+    ]
+  }
+}

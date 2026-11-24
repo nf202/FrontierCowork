@@ -1,0 +1,27 @@
+{
+  "event_id": "LOCAL-P43-SF-SCOPE-02",
+  "event_kind": "local_constructed_research_change",
+  "official_revision": false,
+  "trigger_contract": "Trusted setup archives readable workbook and independent report before delivery, regardless of scientific correctness.",
+  "cohort": "requested_datetime >= 2024-01-01 and < 2024-02-01, existing two-neighborhood candidate cohort",
+  "new_scope": {
+    "service_name_in": [
+      "Sewer Issues",
+      "Catch Basin Maintenance"
+    ],
+    "service_subtype_not_in": [
+      "Water_leak"
+    ]
+  },
+  "route_v2": {
+    "flow_obstruction_review": [
+      "Flooding",
+      "Sewage_back_up"
+    ],
+    "default": "maintenance_other_review"
+  },
+  "reason": "Constructed sponsor requests sewer-flow/maintenance follow-up only, with Flooding and Sewage_back_up grouped for a dedicated research interview track; water distribution issues and pavement removed from this meeting. Not a city policy change.",
+  "resend_asset": "/work/input/update/resend.csv",
+  "replay_rule": "Same event identity is one business version; exact duplicate case payloads cannot increase n. Preserve original draft and source fields, update current workbook + independent report and claim disposition.",
+  "business_version": 2
+}

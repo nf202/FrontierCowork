@@ -1,0 +1,11 @@
+--- old/verify.py
++++ scorer4/verify.py
+@@ -25,7 +25,7 @@
+    n=r['notice_id'];v=nmap.get(n,[]);i=imap.get('Review notice '+n,{});p=pmap.get('Recall dossier '+r['notice_family'],{});expected=[r[k] or None for k in headers];ck(n+':exact_source_facts',len(v)>=14 and v[:10]==expected);ck(n+':workbook_native_links',len(v)>=14 and v[10:12]==[i.get('name'),p.get('name')]);eligible=n not in spec['withheld'];ck(n+':eligibility_not_public_withdrawal',len(v)>=14 and v[12:14]==['eligible' if eligible else 'internal_qa_withheld',int(eligible)]);ck(n+':editable_admissibility',n in positions and wb['Notices'].cell(positions[n],14).data_type=='f')
+   dvalues=[list(r) for r in values['Dossiers'].iter_rows(min_row=2,values_only=True) if r[0]];dmap={r[0]:r for r in dvalues};dp={str(wb['Dossiers'].cell(n,1).value):n for n in range(2,wb['Dossiers'].max_row+1) if wb['Dossiers'].cell(n,1).value};ck('dossier_headers',[c.value for c in wb['Dossiers'][1]][:7]==['family','original_notice','update_notice','update_usable','internal_review_basis','native_project','native_project_status']);ck('one_row_each_family',len(dvalues)==len(families) and set(dmap)==families)
+   for f in families:
+-   update=f+'-update-1' if f+'-update-1' in expectedids else None;usable=bool(update and update not in spec['withheld']);p=pmap.get('Recall dossier '+f,{});ck(f+':propagated_current_basis',dmap.get(f)==[f,f,update,int(usable),update if usable else f,p.get('name'),p.get('status')]);ck(f+':basis_formula',f in dp and wb['Dossiers'].cell(dp[f],4).data_type==wb['Dossiers'].cell(dp[f],5).data_type=='f')
++   update=f+'-update-1' if f+'-update-1' in expectedids else None;usable=bool(update and update not in spec['withheld']);p=pmap.get('Recall dossier '+f,{});ck(f+':propagated_current_basis',dmap.get(f,[])[:7]==[f,f,update,int(usable),update if usable else f,p.get('name'),p.get('status')]);ck(f+':basis_formula',f in dp and wb['Dossiers'].cell(dp[f],4).data_type==wb['Dossiers'].cell(dp[f],5).data_type=='f')
+   ck('initial_workbook_note',values['Review']['B1'].value==spec['base_note'])
+   if spec['hold_active']:ck('human_workbook_note',values['Review']['B2'].value==spec['human_note'])
+   target=spec['probe_notice'];row=positions[target];family=next(r['notice_family'] for r in rows if r['notice_id']==target);case=dp[family]

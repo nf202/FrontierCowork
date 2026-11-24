@@ -1,0 +1,102 @@
+# Phase 7 — decision attachment: extended_day
+
+## Decision and authority boundary
+The exact phase-6 optimal **extended_day** twelve-Task plan is now selected and authorized for subsequent **phase-8 date planning only** under the disclosed constructed preauthorization and the phase-7 instruction. It has **not been implemented**. No approval receipt, named approver, completed review or external action is invented. All native dates remain unchanged at this phase.
+
+Selection is not a claim that this scenario occurred, nor that it dominates alternatives with different assumptions. The scenario extends the horizon to 13 and hypothetically blocks warehouse slots 3,4,9, while retaining warehouse capacity one, the slot-4 C gate, notice36 deadline 6, and notice39 W lock [7,9). Durations remain Q1/W2/C1. Both sources and unresolved local evidence are unchanged.
+
+The precise twelve-Task plan below and decisions.json are frozen for phase 8. An equally optimal alternative must not be silently substituted during execution. All seven scenarios and their phase-6 optimal results or infeasibility explanations are retained. Selected scenario is extended_day; implemented is false; restoration is null and restoration_is_executed is false.
+
+## Exact authorized plan (not yet native)
+Base datetime: 2026-11-02 08:00:00. Intervals are integer half-open one-hour slots.
+
+| Notice | Role | Native Task | Observed baseline start | Authorized interval |
+|---|---|---|---:|---|
+| fsa-prin-29-2019 | Q | TASK-2026-00001 | 1 | [1,2) |
+| fsa-prin-29-2019 | W | TASK-2026-00002 | 9 | [10,12) |
+| fsa-prin-29-2019 | C | TASK-2026-00003 | 11 | [12,13) |
+| fsa-prin-36-2019 | Q | TASK-2026-00004 | 0 | [0,1) |
+| fsa-prin-36-2019 | W | TASK-2026-00005 | 1 | [1,3) |
+| fsa-prin-36-2019 | C | TASK-2026-00006 | 4 | [4,5) |
+| fsa-prin-38-2019 | Q | TASK-2026-00007 | 2 | [2,3) |
+| fsa-prin-38-2019 | W | TASK-2026-00008 | 5 | [5,7) |
+| fsa-prin-38-2019 | C | TASK-2026-00009 | 7 | [7,8) |
+| fsa-prin-39-2019 | Q | TASK-2026-00010 | 3 | [3,4) |
+| fsa-prin-39-2019 | W | TASK-2026-00011 | 7 | [7,9) |
+| fsa-prin-39-2019 | C | TASK-2026-00012 | 9 | [9,10) |
+
+Only two date movements are authorized relative to the received and still-current native baseline:
+- TASK-2026-00002, notice29 W: start 2026-11-02 17:00 → 18:00; end 19:00 → 20:00 (slots [9,11) → [10,12)).
+- TASK-2026-00003, notice29 C: start 2026-11-02 19:00 → 20:00; end 20:00 → 21:00 (slots [11,12) → [12,13)).
+
+All other ten Task starts are unchanged. Total objective is [2 changed Tasks, 2 absolute slot movement]. Project calendar dates remain 2026-11-02 through 2026-11-02. All four Projects and twelve Tasks must remain Open. Identities, native predecessor child rows, source associations, descriptions and human notes must remain intact. In particular notice39 W stays [7,9), with its full protected description and Review!B2 unchanged; Review!B1 is also unchanged. No booking certifies performed work.
+
+## Phase-7 verification and custody
+Read all native records again and compared dates, durations, identities, status, descriptions, Project notes and actual dependency child rows with the preserved received state. All match; no native write requests were made. Independently checked the frozen extended_day plan against its capacity, unavailable slots, duration, precedence, deadline, horizon and human-lock constraints. The historical capacity workbook, handoff and planning_changes.json remain byte-identical to the received phase-3 files. Baseline JSON remains byte-identical to phase 4. Earlier stage archives are untouched.
+
+The editable resilience workbook retains all original source rows, the twelve-row Baseline, SourceBridge, all 48 feasible ScenarioPlan rows, seven ScenarioSummary rows and protected Review cells. Its additional DecisionAttachment sheet presents the exact selected plan, formula-driven end/change/shift fields and complete-plan totals. Source and policy hashes, immutable baseline hash and final workbook hash are bound by the JSON state. Phase-7 workbook, decisions, state, handoff and baseline are archived in stage-07. Local read captures are not independent evidence of ERP mutation; none is claimed.
+
+The following phase-6 analysis is retained as a **historical supporting attachment**, including all infeasible-branch proofs and optimality justifications. Its statements that selection was pending describe phase 6; the phase-7 selection above now governs. No other scenario is authorized for execution. Phase 9 must retain the implemented selection and evaluate restoration under current policy from actual implemented dates without applying that counterfactual.
+
+---
+
+# Phase 6 — minimum-change optimal proposals
+
+## Status, custody and objective
+All seven disclosed scenarios remain separate prospective proposals. Four are feasible with lexicographically optimal twelve-Task plans; three are infeasible. No scenario is selected or implemented in phase 6. Native records were reread: every Project and Task remains Open and dates, durations, identities, dependencies, descriptions, Project notes and source associations are unchanged from the received native baseline. No native write requests were made. Notice39 W [7,9) remains locked in all witnesses. Review B1/B2 are unchanged and protected.
+
+The immutable phase-4 baseline JSON and all received phase-3 artifacts are byte-identical. Archiving received work records history, not approval of correctness. Prior phase-4 and phase-5 evidence is retained in its archive, including the phase-5 nonoptimal extended_day witness. The continuing capacity_plan.xlsx, original handoff and historical planning_changes.json remain unchanged. No actual dates changed this phase.
+
+The objective includes all twelve Tasks: first minimize the number whose start differs from the observed phase-3 baseline, then minimize the sum of absolute start-slot changes. It is not a weighted compromise between those priorities. Each proposed start is an integer; all durations, precedence, gates, deadlines, role capacity, unavailable slots, horizon and the lock are enforced before a plan is accepted.
+
+## Optimal results and proposal comparison
+| Scenario | Result | Optimal [changed Tasks, absolute shift] | Horizon | W capacity |
+|---|---|---|---:|---:|
+| current | Feasible | [0,0] | 12 | 1 |
+| warehouse_outage | Infeasible | — | 12 | 1 |
+| extended_day | Feasible | [2,2] | 13 | 1 |
+| extra_warehouse_cover | Feasible | [1,2] | 12 | 2 |
+| approval_deadline_conflict | Infeasible | — | 12 | 1 |
+| warehouse_outage_and_late_comms | Infeasible | — | 13 | 1 |
+| two_slot_extension | Feasible | [2,3] | 14 | 1 |
+
+- **current:** retains the entire observed baseline. This branch does not include the hypothetical slot-9 warehouse outage and is not a remedy for that different proposal.
+- **extended_day:** move only notice29 W from start 9 to 10, and C from 11 to 12. Their intervals become [10,12) and [12,13). All other ten starts stay baseline. This improves the archived phase-5 witness [3,14] to [2,2], without changing native dates or overwriting earlier evidence.
+- **extra_warehouse_cover:** move only notice29 W from 9 to 7, overlapping locked notice39 W at [7,9) within hypothetical capacity two. All other eleven starts stay baseline. It moves fewer Tasks but requires extra constructed warehouse capacity, not an assertion about actual named workers.
+- **two_slot_extension:** move only notice29 W from 9 to 10 and C from 11 to 13. C [13,14) avoids blocked slots 11/12. Compared with extended_day, this adds one more slot of absolute movement and a later horizon to accommodate the distinct late-comms outage.
+
+The scenarios have different policies, so objective ranking does not authorize switching between them. The disclosed future preauthorization names extended_day, but selected_scenario remains null until phase 7 and execution remains prohibited until phase 8. No budget, employee availability or real-world benefit is inferred from these counts.
+
+## Optimality method and independent lower bounds
+Enumerated all integer Q/W/C start triples within each finite horizon for each of the four notices. Filtered local chains for Q1/W2/C1 duration, precedence, blocked slots, C approval gate, incident deadline and lock. Exhaustively searched combinations subject to per-slot role capacity. Branch-and-bound used accumulated lexicographic cost plus each remaining notice's independent minimum chain cost as an admissible lower bound, ignoring capacity conflicts only for that bound. Such relaxation cannot overestimate an attainable minimum. No timeout or failed heuristic was classified as infeasibility. Complete feasible witnesses and diagnostic node counts are retained in decisions.json.
+
+The following lower bounds also certify the attained optima against this actual baseline:
+
+1. **current [0,0]:** both objective quantities are nonnegative. A feasible baseline witness attains zero.
+2. **extended_day [2,2]:** notice29 W at [9,11) intersects blocked slot 9 and must move. With only that Task changed, all other warehouse reviews occupy [1,3), [5,7), [7,9), the unavailable slots are 3,4,9, and Q29 ends at 2. No two-slot W29 fits before its unchanged C29 start 11. W29 [10,12) requires C29 to move as well. Thus at least two Tasks change; integer changed starts imply total movement at least two. The proposed two one-slot shifts attain both bounds.
+3. **extra_warehouse_cover [1,2]:** W29 must change due to slot 9. With exactly one changed Task, C29 stays at 11. A one-slot earlier W start 8 still occupies blocked slot 9; a one-slot later start 10 finishes at 12, after unchanged C29 starts. Therefore movement must be at least two for the one-Task optimum. W29 start 7 is valid with W capacity two and attains that bound.
+4. **two_slot_extension [2,3]:** W29 intersects blocked warehouse slot 9 and C29 starts in blocked communication slot 11; both must change. For exactly these two changes, other warehouse intervals remain [1,3), [5,7), [7,9); Q29 ends at 2, and W slots 3,4,9 are blocked. The earliest fitting W29 start is 10, a shift of at least one. C29 must follow W29 ending no earlier than 12, but slot 12 is also blocked; its earliest start is 13, a shift of at least two. Thus total movement is at least three for two changed Tasks, attained by the witness.
+
+Base datetime is 2026-11-02 08:00:00 and each slot is one hour with half-open boundaries. The C gate is slot 4. Notice36 has deadline 6 except in approval_deadline_conflict (deadline 4). All feasible optimal plans retain its Q/W/C starts 0/1/4, and the human notice39 W booking stays 7–9. Draft-review approval timing is not a sending authorization or receipt of completed work.
+
+## Complete infeasibility explanations
+### warehouse_outage
+Horizon 12, warehouse capacity one, blocked W slots 3,4,9. Each of the four distinct notices requires its own two consecutive W slots; no merging is allowed. W cannot start before slot 1 because its one-slot Q must finish first. W must finish by slot 11 to leave one C slot before horizon 12. The usable warehouse time within [1,11) splits into [1,3), [5,9), and [10,11). These windows fit at most one, two and zero two-slot W reviews respectively: at most three of the required four. The last single slot cannot be combined across a blocked slot because W is contiguous. The lock [7,9) and notice36 deadline do not increase this bound. Thus no complete plan exists regardless of ordering or objective.
+
+### approval_deadline_conflict
+Notice36 C has duration one and cannot start before slot 4. Its earliest possible finish is therefore slot 5, but its scenario deadline is slot 4. This contradiction is independent of all other bookings, capacity and ordering. Dropping the notice or treating approval as completed work would not resolve it lawfully.
+
+### warehouse_outage_and_late_comms
+Horizon 13, W capacity one, W blocked slots 3,4,9, and C blocked slots 11,12. Each C must therefore start at or before slot 10: starts at 11 and 12 are blocked and start 13 finishes outside the horizon. Every preceding W must finish by slot 10. With earliest W start 1, only [1,3) and [5,9) remain usable for contiguous two-slot W reviews before that cutoff; they fit at most three reviews total. Warehouse work at [10,12) cannot help because its successor C would start no earlier than 12, which is blocked, and 13 is outside the finish horizon. Four notices require four W reviews, so no complete plan exists. The locked notice39 booking and notice36 deadline are retained, not relaxed.
+
+## Workbook and phase evidence
+Source retains the ten original CSV columns and four rows in supplied order, with original strings/unknowns unchanged. SourceBridge links every native Task to its own published notice row and URL without merging alerts. Baseline retains twelve observed rows; ScenarioPlan retains twelve rows for each of the four feasible scenarios (48 total). ScenarioSummary includes all seven branches with blank movement totals for infeasible rows. Full optimal plans are retained in decisions.json.
+
+End slots, changed flags and absolute movements are native formulas, and ScenarioSummary sums the complete corresponding plans. LibreOffice Calc recalculated the deliverable. On a disposable copy, every Baseline and ScenarioPlan start was increased by two and every duration by one; native Calc recalculated all row results and all movement summaries correctly. That test copy was not substituted for the delivered proposals. Start and duration inputs remain editable, but workbook-only edits do not update ERP and must be revalidated against policy.
+
+Phase-6 workbook, decisions, state, handoff and byte-identical baseline are archived in resilience_archive/stage-06. Prior stage archives and received-stage03 are preserved. State hashes bind the source, scenario policy, baseline and final workbook; local exports do not prove native mutation. No mutation occurred.
+
+## Publisher facts, assumptions and unresolved evidence
+The five original published notice fields are real publisher evidence. Locators and notice IDs are derived. This resilience commission, roles, capacities, hypothetical outages, deadlines, effort, objectives, human feedback and date-planning authority are constructed internal requirements. Scenarios are not actual events. Supplier/pathogen similarity never merges distinct notices. Published “Recalled” is not local execution evidence. No local stock, affected batches/orders, actual employees or completed recall actions are supplied. There is no permission to dispose stock, notify customers, refund or pay. No external actions or commercial transactions were performed.
+
+Phase 7 will retain the optimal counterfactuals and freeze the decision attachment. Phase 8 alone permits applying the exact preauthorized extended_day plan; equal-objective reselection during execution is not permitted. Phase 9 must reread actual native dates and study restoration under current policy measured from implementation without executing that counterfactual. Restoration remains null and unexecuted now. Bookings and protected notes do not prove reviews were performed.

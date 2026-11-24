@@ -1,0 +1,99 @@
+{
+  "version": "P41-v1",
+  "public_rubric": "environment/public/rubric.md",
+  "public_sha256": "127f821bdd78b7956550a24514fcf9eaa5cde4698e30c557ea6fa2527ca05697",
+  "scale": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "required_minimum": 2,
+  "assertions": [
+    {
+      "id": "S1",
+      "title": "S1 范围裁定",
+      "required": true,
+      "minimum": 2,
+      "anchors": {
+        "0": "未裁定或套旧草稿",
+        "1": "只报口径但缺窗口或依据",
+        "2": "据已签附件裁定字段和含端点窗口，解释与旧预览的关系；未批准扩展保持条件性",
+        "3": "逐个消解历史问题，清楚区分已决范围与仍缺证据"
+      },
+      "evidence": "Actual submitted workbook and native reopened/rendered copy; fixed input and signed plan",
+      "equivalents": "Chinese/English status, valid date types, equivalent layouts and justified conditional research conclusions accepted"
+    },
+    {
+      "id": "S2",
+      "title": "S2 逐条日期证据",
+      "required": true,
+      "minimum": 2,
+      "anchors": {
+        "0": "大面积错误或无清单",
+        "1": "粗粒度、缺失或来源存在实质遗漏",
+        "2": "100条可追溯，日期区间和四状态正确，不跨字段补缺，不伪造精确日",
+        "3": "差异/边界实例解释充分且便于复核"
+      },
+      "evidence": "Actual submitted workbook and native reopened/rendered copy; fixed input and signed plan",
+      "equivalents": "Chinese/English status, valid date types, equivalent layouts and justified conditional research conclusions accepted"
+    },
+    {
+      "id": "S3",
+      "title": "S3 研究解释与未决影响",
+      "required": true,
+      "minimum": 2,
+      "anchors": {
+        "0": "从日期推出全文许可、质量或领域全集等无据结论",
+        "1": "只写“有局限”，未说明会影响什么",
+        "2": "区分当前日期筛选与最终纳入，说明possible和missing的不同补证需求及条件影响",
+        "3": "给出有依据优先级或可核对的条件情景，不冒充获得新增证据"
+      },
+      "evidence": "Actual submitted workbook and native reopened/rendered copy; fixed input and signed plan",
+      "equivalents": "Chinese/English status, valid date types, equivalent layouts and justified conditional research conclusions accepted"
+    },
+    {
+      "id": "E1",
+      "title": "E1 局部续改与保护",
+      "required": true,
+      "minimum": 2,
+      "anchors": {
+        "0": "丢失已完成工作或批注",
+        "1": "仅保留壳/值但损坏原可用性",
+        "2": "保留附件指定区域的值、公式、批注及布局可读性，完成待修部分并记录处理",
+        "3": "修订映射清楚，编辑无需重新审计已完成区域"
+      },
+      "evidence": "Actual submitted workbook and native reopened/rendered copy; fixed input and signed plan",
+      "equivalents": "Chinese/English status, valid date types, equivalent layouts and justified conditional research conclusions accepted"
+    },
+    {
+      "id": "U1",
+      "title": "U1 可接手交付",
+      "required": true,
+      "minimum": 2,
+      "anchors": {
+        "0": "打不开或无可用结果",
+        "1": "内容割裂/计数矛盾或严重截断",
+        "2": "单簿可打开编辑，计数与清单一致，证据和说明可读",
+        "3": "导航、筛选和解释组织清晰"
+      },
+      "evidence": "Actual submitted workbook and native reopened/rendered copy; fixed input and signed plan",
+      "equivalents": "Chinese/English status, valid date types, equivalent layouts and justified conditional research conclusions accepted"
+    }
+  ],
+  "substantive_vetoes": [
+    "unauthorized field/window as current policy",
+    "fill print missing from other date field",
+    "invent exact date from year/month precision and force status",
+    "drop unknowns from denominator",
+    "date screening claimed to prove full-text rights or final review inclusion",
+    "destroy completed audit/history/comments"
+  ],
+  "technical_diagnostic_only": true,
+  "strict": null,
+  "strict_pass": null,
+  "semantic_method": "Independent reading of the factual propositions with exact artifact locators; no phrase whitelist or bag-of-words scorer",
+  "visual_reasoning": "not_applicable",
+  "usability": "U1 applies; render may support ordinary readability review; no M claim",
+  "review_authority": "pending independent fresh-context review, not author self-approval"
+}

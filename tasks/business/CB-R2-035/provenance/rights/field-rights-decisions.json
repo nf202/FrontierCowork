@@ -1,0 +1,71 @@
+{
+  "scope": "Only listed source fields; does not certify new fields, software/image redistribution or final task acceptance.",
+  "sources": [
+    {
+      "source_id": "treasury",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "Treasury explicit commercial reuse permission",
+      "evidence": [
+        {
+          "path": "provenance/rights/treasury-0-treasury-about.html",
+          "url": "https://fiscaldata.treasury.gov/about-us/",
+          "sha256": "e57acb676d3939f229a61d3e50a6849fa9f4aa57ceb77ce9fe833e1022b48efa"
+        }
+      ],
+      "reviewed_cleaned_sha256": "94b07fe62f766f75df24409ade9e934db7b070da07a28509c6d3c0bb3bc86b49",
+      "public_release_fields": [
+        "source_row",
+        "record_date",
+        "account_type",
+        "open_today_bal",
+        "open_month_bal",
+        "open_fiscal_year_bal",
+        "close_today_bal"
+      ],
+      "training_fields": [
+        "source_row",
+        "record_date",
+        "account_type",
+        "open_today_bal",
+        "open_month_bal",
+        "open_fiscal_year_bal",
+        "close_today_bal"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "record_date",
+        "account_type",
+        "open_today_bal",
+        "open_month_bal",
+        "open_fiscal_year_bal",
+        "close_today_bal"
+      ],
+      "excluded_fields": [
+        "Government logos",
+        "Unrelated third-party material"
+      ],
+      "semantic_limits": [
+        "USD millions rounded independently; preserve null, do not make it zero.",
+        "Use account_type with open_today_bal in this 2025 table; close_today_bal is null.",
+        "61 day arithmetic residuals are 0 (40), +1 (11), -1 (10) million; no forced balancing.",
+        "Table II category and total rows must not all be summed together; cumulative MTD/FYTD are not daily flows.",
+        "Federal TGA public accounts, not a company bank account."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    }
+  ]
+}

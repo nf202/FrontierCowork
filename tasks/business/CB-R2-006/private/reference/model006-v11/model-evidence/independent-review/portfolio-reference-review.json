@@ -1,0 +1,158 @@
+{
+  "checks": 54562,
+  "issues": [],
+  "stages": [
+    {
+      "stage": 1,
+      "source_rows": 704,
+      "feasible_subsets": 881,
+      "optimum": {
+        "selected": [
+          "12346",
+          "12347",
+          "12352",
+          "12356",
+          "12365"
+        ],
+        "analyst_hours": 14,
+        "qa_hours": 8,
+        "cost_gbp": 1150,
+        "value": 7910354
+      },
+      "options": {},
+      "native_tasks": 22
+    },
+    {
+      "stage": 2,
+      "source_rows": 704,
+      "feasible_subsets": 88,
+      "optimum": {
+        "selected": [
+          "12346",
+          "12352",
+          "12356",
+          "12359"
+        ],
+        "analyst_hours": 13,
+        "qa_hours": 7,
+        "cost_gbp": 1040,
+        "value": 7892468
+      },
+      "options": {},
+      "native_tasks": 22
+    },
+    {
+      "stage": 3,
+      "source_rows": 1180,
+      "feasible_subsets": 124,
+      "optimum": {
+        "selected": [
+          "12346",
+          "12352",
+          "12357",
+          "12365"
+        ],
+        "analyst_hours": 16,
+        "qa_hours": 7,
+        "cost_gbp": 1175,
+        "value": 7927228
+      },
+      "options": {},
+      "native_tasks": 38
+    },
+    {
+      "stage": 4,
+      "source_rows": 1180,
+      "feasible_subsets": 124,
+      "optimum": {
+        "selected": [
+          "12346",
+          "12352",
+          "12357",
+          "12365"
+        ],
+        "analyst_hours": 16,
+        "qa_hours": 7,
+        "cost_gbp": 1175,
+        "value": 7927228
+      },
+      "options": {
+        "analyst_extension": {
+          "selected": [
+            "12346",
+            "12352",
+            "12357",
+            "12359",
+            "12365"
+          ],
+          "analyst_hours": 24,
+          "qa_hours": 9,
+          "cost_gbp": 1665,
+          "value": 7994175
+        },
+        "qa_extension": {
+          "selected": [
+            "12346",
+            "12348",
+            "12352",
+            "12357",
+            "12365"
+          ],
+          "analyst_hours": 18,
+          "qa_hours": 8,
+          "cost_gbp": 1330,
+          "value": 7936272
+        }
+      },
+      "native_tasks": 38
+    },
+    {
+      "stage": 5,
+      "source_rows": 1180,
+      "feasible_subsets": 202,
+      "optimum": {
+        "selected": [
+          "12346",
+          "12348",
+          "12352",
+          "12357",
+          "12365"
+        ],
+        "analyst_hours": 18,
+        "qa_hours": 8,
+        "cost_gbp": 1330,
+        "value": 7936272
+      },
+      "options": {
+        "analyst_extension": {
+          "selected": [
+            "12346",
+            "12352",
+            "12357",
+            "12359",
+            "12365"
+          ],
+          "analyst_hours": 24,
+          "qa_hours": 9,
+          "cost_gbp": 1665,
+          "value": 7994175
+        },
+        "qa_extension": {
+          "selected": [
+            "12346",
+            "12348",
+            "12352",
+            "12357",
+            "12365"
+          ],
+          "analyst_hours": 18,
+          "qa_hours": 8,
+          "cost_gbp": 1330,
+          "value": 7936272
+        }
+      },
+      "native_tasks": 38
+    }
+  ],
+  "status": "pass"
+}

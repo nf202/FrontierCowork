@@ -1,0 +1,60 @@
+{
+  "task_id": "41",
+  "operator_revision": "r5",
+  "science_revision": "self-authored-r4",
+  "scope": "Host/operator source-only correction before first model exposure. No runtime, model, image build or scientific qualification was rerun for this revision.",
+  "previous_ready_sha256": "e73efae9eb524d3df24476fce79ad93577b843bd3f97188ce2c9972679310cf1",
+  "previous_lifecycle_sha256": "19bc93473f26565217b3dde65cc4bd8e4c78f170a4909d55b2e1afbfa10c5a4b",
+  "previous_private_inventory_sha256": "7fcdc5b7f3c184c6a3fa683e49402f5e3ed5a8f18f51f7e5cb97b424a5d9874d",
+  "historical_package_snapshot": "engineering_lab/submission_replacements_20261012/packaging/superseded/41/e73efae9eb524d3df24476fce79ad93577b843bd3f97188ce2c9972679310cf1/",
+  "source_pins": {
+    "lifecycle.py": "5d75ba788cebfc5ac7e8be9f7ae09e88741ad6b02d090a057bcdfdb2cebfae48",
+    "OPERATOR.md": "ba3a2673cf271e5f4521c0eb86d11bbeac4f6abaf3de5625b93868da1bd7a4dc"
+  },
+  "unchanged_pins": {
+    "image_id": "sha256:92638ead90ba32366879aa7e5b1ad07d9651a14aec33a3936aa82a42d4785cb6",
+    "PUBLIC_INVENTORY.json": "43f48ebfac92609d42d2bbda631222953ba7e4b00e24834a208162e304005cc0",
+    "QUALIFICATION.json": "081e272a9ac8501839ce2e64ae3fc93e667e85dd4995c0421116ff091c5c3abd",
+    "RUNTIME_AUDIT.json": "00cee01d027d82a226cc8b6470cc9ff10e878ec7d38a99444bd7e152f5942e1e",
+    "tests/verify.py": "af06ab09a7c3dd42c3ecc1ced643f98c0a2198dd0c464d44e090795620f9239e"
+  },
+  "runtime_policy": {
+    "validation_scope": "source-only; original runtime audit remains a historical observation, not a claim that new flags were rerun",
+    "memory_bytes": 2147483648,
+    "memory_swap_total_bytes": 2147483648,
+    "extra_swap_bytes": 0,
+    "applies_to": ["actor create", "independent grader create"],
+    "no_new_privileges": false,
+    "cap_add": null,
+    "cap_drop": null,
+    "security_opt": null,
+    "privileged": false,
+    "network": "none",
+    "actor_host_mounts": [],
+    "privilege_abi_changed": false
+  },
+  "grader_lifecycle": {
+    "total_budget_seconds": 900,
+    "includes_sealed_manifest_verification": true,
+    "create_seconds_max": 120,
+    "cleanup_reserve_seconds": 60,
+    "cleanup_subprocess_wait_seconds_max": 55,
+    "identity_required": ["full 64-hex CID", "fixed image ID", "owner", "session", "role=grader", "invocation"],
+    "cleanup": "finally inspect identity, rm --force by full CID, inspect absence; absence recognizes only case-normalized exact Docker no-such-object/container error forms plus exact target; grade-cleanup is a bounded recovery hook",
+    "outer_interruption": "dispatcher must invoke grade-cleanup with exact state/owner/grade directory before settlement",
+    "unknown_create_without_cid": "current absent name does not prove daemon completion; remain cleanup pending and infrastructure-unsettled",
+    "unsettled_score": "exit 125; any reward preserved as reward.unsettled.txt; no scientific score"
+  },
+  "export_policy": {
+    "outer_seal_seconds": 120,
+    "existing_r0_per_file_bytes_exclusive": 100000000,
+    "native_file_count_limit": null,
+    "native_aggregate_bytes_limit": null,
+    "optional_dispatcher_safety_fence": {
+      "max_files": 20000,
+      "aggregate_bytes": 2147483648,
+      "per_file_bytes": 536870912,
+      "disposition": "only if explicitly recorded by dispatcher; exceeding is infrastructure-unsettled with evidence retained, never truncation or scientific rejection"
+    }
+  }
+}

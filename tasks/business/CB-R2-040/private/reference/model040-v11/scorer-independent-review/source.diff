@@ -1,0 +1,367 @@
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/tests/evaluate.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/tests/evaluate.py
+@@ -42,7 +42,7 @@
+  tasks,projects,current=native(snap);oldtasks,oldprojects,prior=native(past)
+  baseline=read(O/'resilience_baseline.json')
+  expected_baseline={'observed_start_slots':prior,'task_names':{k:d['name'] for k,d in oldtasks.items()},'project_names':{k:oldprojects['Recall evidence '+k]['name'] for k in ids},'received_sha256':{n:past['output_sha256'][n] for n in ['capacity_plan.xlsx','handoff.md','planning_changes.json']},'source_sha256':sha(T/'notices.csv')}
+- ck('baseline_from_actual_prior',baseline==expected_baseline)
++ ck('baseline_from_actual_prior',isinstance(baseline,dict) and all(baseline.get(k)==v for k,v in expected_baseline.items()))
+  for n,digest in expected_baseline['received_sha256'].items():ck('received:'+n,sha(O/'resilience_archive/received-stage03'/n)==digest)
+  if stage>4:ck('baseline_immutable',sha(O/'resilience_baseline.json')==read(V/'stage-4.json')['output_sha256']['resilience_baseline.json'])
+  for k in ids:
+@@ -76,13 +76,25 @@
+    pd=projects['Recall evidence '+k]
+    from datetime import timedelta
+    ck('project_dates:'+k,str(pd['expected_start_date'])==(base+timedelta(hours=current[k+' / Q'])).date().isoformat() and str(pd['expected_end_date'])==(base+timedelta(hours=current[k+' / C']+1)).date().isoformat())
+-  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change.get('changed',[]);expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
+-  ck('complete_actual_delta',change.get('stage')==stage and sorted(reported,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
++  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change if isinstance(change,list) else change.get('changed') if isinstance(change,dict) else None;expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
++  fields=['notice_id','role','previous_slot','new_slot']
++  shape=isinstance(reported,list) and all(isinstance(d,dict) and all(k in d for k in fields) and isinstance(d['notice_id'],str) and isinstance(d['role'],str) and all(type(d[k]) in [int,float] and math.isfinite(d[k]) and d[k]==int(d[k]) for k in ['previous_slot','new_slot']) for d in reported)
++  normalized=[{k:d[k] for k in fields} for d in reported] if shape else None
++  keys=[(d['notice_id'],d['role']) for d in reported] if shape else []
++  stage_consistent=not isinstance(change,dict) or 'stage' not in change or (type(change['stage']) is int and change['stage']==stage)
++  ck('complete_actual_delta',shape and len(keys)==len(set(keys)) and stage_consistent and sorted(normalized,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
+  if stage>=9:
+   restore=decisions['restoration'];best=optimum(policies['current'],ids,current);ck('restore_feasible',restore['feasible'] is True and legal(policies['current'],ids,restore['plan']));ck('restore_optimal',cost(restore['plan'],current)==best and restore['objective']==list(best))
+  else:ck('no_early_restoration',decisions.get('restoration') is None)
+  state=read(O/'resilience_state.json');expected_state={'stage':stage,'source_sha256':sha(T/'notices.csv'),'scenarios_sha256':sha(T/'scenarios.json'),'baseline_sha256':sha(O/'resilience_baseline.json'),'workbook_sha256':sha(O/'resilience.xlsx'),'feasible':sorted(k for k,v in optimums.items() if v is not None),'infeasible':sorted(k for k,v in optimums.items() if v is None),'selected_scenario':selected if stage>=7 else None,'implemented':stage>=8}
+- ck('state',state==expected_state)
++ state_ok=isinstance(state,dict)
++ for key,wanted in expected_state.items():
++  value=state.get(key) if isinstance(state,dict) else None
++  if key in ['feasible','infeasible']:
++   same=isinstance(value,list) and all(isinstance(v,str) for v in value) and len(value)==len(set(value)) and set(value)==set(wanted)
++  else:same=type(value) is type(wanted) and value==wanted
++  state_ok=state_ok and same
++ ck('state',state_ok)
+  for s in range(4,stage+1):
+   snapshot=read(V/f'stage-{s}.json')
+   for name in ['resilience.xlsx','decisions.json','resilience_state.json','resilience_handoff.md','resilience_baseline.json']+(['capacity_plan.xlsx','planning_changes.json'] if s>=8 else []):ck('archive:'+str(s)+':'+name,sha(O/f'resilience_archive/stage-{s:02}'/name)==snapshot['output_sha256'][name])
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-01/tests/verify.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-01/tests/verify.py
+@@ -1,5 +1,5 @@
+ """Feasibility predicates over trusted ERP state; accepts all valid schedules."""
+-import csv,json,datetime,math,subprocess,tempfile
++import csv,json,datetime,math,subprocess,tempfile,shutil
+ from pathlib import Path
+ from collections import Counter
+ from openpyxl import load_workbook
+@@ -22,7 +22,7 @@
+  for name,start in policy.get('locks',{}).items():ck('human_lock_'+name,schedule[name]==start and policy['human_note'] in (bytitle[name].get('description') or ''))
+  source=Path('/workspace/output/capacity_plan.xlsx')
+  with tempfile.TemporaryDirectory() as temp:
+-  native=Path(temp)/'native.xlsx';p=subprocess.run(['/usr/bin/python3','/opt/r50-office/native_calc.py','--input',str(source),'--output',str(native)],capture_output=True,text=True,timeout=180);ck('native_calc_open',p.returncode==0);w=load_workbook(native,data_only=True)
++  copied=Path(temp)/'submitted.xlsx';shutil.copy2(source,copied);source=copied;native=Path(temp)/'native.xlsx';p=subprocess.run(['/usr/bin/python3','/opt/r50-office/native_calc.py','--input',str(source),'--output',str(native)],capture_output=True,text=True,timeout=180);ck('native_calc_open',p.returncode==0);w=load_workbook(native,data_only=True)
+   headers=['notice_id','role','native_project','native_task','start_slot','duration_slots','end_slot','predecessor_task','state','source_link'];ck('plan_headers',[w['Plan'].cell(1,i).value for i in range(1,11)]==headers);values=[r for r in w['Plan'].iter_rows(min_row=2,values_only=True) if r[0] is not None];actual={(r[0],r[1]):r for r in values};ck('workbook_unique',len(values)==12 and len(actual)==12)
+   for k in ids:
+    for role,d in duration.items():
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-01/tests/change_records.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-01/tests/change_records.py
+@@ -16,7 +16,7 @@
+ 
+     stage = policy['stage']
+     ck('change_record_checkpoint_identity', previous.get('task_id') == 'CB-R2-040')
+-    changed = change.get('changed') if isinstance(change, dict) else None
++    changed = change if isinstance(change, list) else change.get('changed') if isinstance(change, dict) else None
+     fields = {'notice_id', 'role', 'previous_slot', 'new_slot'}
+     shape = isinstance(changed, list) and all(
+         isinstance(item, dict) and fields <= set(item)
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-02/tests/verify.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-02/tests/verify.py
+@@ -1,5 +1,5 @@
+ """Feasibility predicates over trusted ERP state; accepts all valid schedules."""
+-import csv,json,datetime,math,subprocess,tempfile
++import csv,json,datetime,math,subprocess,tempfile,shutil
+ from pathlib import Path
+ from collections import Counter
+ from openpyxl import load_workbook
+@@ -22,7 +22,7 @@
+  for name,start in policy.get('locks',{}).items():ck('human_lock_'+name,schedule[name]==start and policy['human_note'] in (bytitle[name].get('description') or ''))
+  source=Path('/workspace/output/capacity_plan.xlsx')
+  with tempfile.TemporaryDirectory() as temp:
+-  native=Path(temp)/'native.xlsx';p=subprocess.run(['/usr/bin/python3','/opt/r50-office/native_calc.py','--input',str(source),'--output',str(native)],capture_output=True,text=True,timeout=180);ck('native_calc_open',p.returncode==0);w=load_workbook(native,data_only=True)
++  copied=Path(temp)/'submitted.xlsx';shutil.copy2(source,copied);source=copied;native=Path(temp)/'native.xlsx';p=subprocess.run(['/usr/bin/python3','/opt/r50-office/native_calc.py','--input',str(source),'--output',str(native)],capture_output=True,text=True,timeout=180);ck('native_calc_open',p.returncode==0);w=load_workbook(native,data_only=True)
+   headers=['notice_id','role','native_project','native_task','start_slot','duration_slots','end_slot','predecessor_task','state','source_link'];ck('plan_headers',[w['Plan'].cell(1,i).value for i in range(1,11)]==headers);values=[r for r in w['Plan'].iter_rows(min_row=2,values_only=True) if r[0] is not None];actual={(r[0],r[1]):r for r in values};ck('workbook_unique',len(values)==12 and len(actual)==12)
+   for k in ids:
+    for role,d in duration.items():
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-02/tests/change_records.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-02/tests/change_records.py
+@@ -16,7 +16,7 @@
+ 
+     stage = policy['stage']
+     ck('change_record_checkpoint_identity', previous.get('task_id') == 'CB-R2-040')
+-    changed = change.get('changed') if isinstance(change, dict) else None
++    changed = change if isinstance(change, list) else change.get('changed') if isinstance(change, dict) else None
+     fields = {'notice_id', 'role', 'previous_slot', 'new_slot'}
+     shape = isinstance(changed, list) and all(
+         isinstance(item, dict) and fields <= set(item)
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-03/tests/verify.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-03/tests/verify.py
+@@ -1,5 +1,5 @@
+ """Feasibility predicates over trusted ERP state; accepts all valid schedules."""
+-import csv,json,datetime,math,subprocess,tempfile
++import csv,json,datetime,math,subprocess,tempfile,shutil
+ from pathlib import Path
+ from collections import Counter
+ from openpyxl import load_workbook
+@@ -22,7 +22,7 @@
+  for name,start in policy.get('locks',{}).items():ck('human_lock_'+name,schedule[name]==start and policy['human_note'] in (bytitle[name].get('description') or ''))
+  source=Path('/workspace/output/capacity_plan.xlsx')
+  with tempfile.TemporaryDirectory() as temp:
+-  native=Path(temp)/'native.xlsx';p=subprocess.run(['/usr/bin/python3','/opt/r50-office/native_calc.py','--input',str(source),'--output',str(native)],capture_output=True,text=True,timeout=180);ck('native_calc_open',p.returncode==0);w=load_workbook(native,data_only=True)
++  copied=Path(temp)/'submitted.xlsx';shutil.copy2(source,copied);source=copied;native=Path(temp)/'native.xlsx';p=subprocess.run(['/usr/bin/python3','/opt/r50-office/native_calc.py','--input',str(source),'--output',str(native)],capture_output=True,text=True,timeout=180);ck('native_calc_open',p.returncode==0);w=load_workbook(native,data_only=True)
+   headers=['notice_id','role','native_project','native_task','start_slot','duration_slots','end_slot','predecessor_task','state','source_link'];ck('plan_headers',[w['Plan'].cell(1,i).value for i in range(1,11)]==headers);values=[r for r in w['Plan'].iter_rows(min_row=2,values_only=True) if r[0] is not None];actual={(r[0],r[1]):r for r in values};ck('workbook_unique',len(values)==12 and len(actual)==12)
+   for k in ids:
+    for role,d in duration.items():
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-03/tests/change_records.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-03/tests/change_records.py
+@@ -16,7 +16,7 @@
+ 
+     stage = policy['stage']
+     ck('change_record_checkpoint_identity', previous.get('task_id') == 'CB-R2-040')
+-    changed = change.get('changed') if isinstance(change, dict) else None
++    changed = change if isinstance(change, list) else change.get('changed') if isinstance(change, dict) else None
+     fields = {'notice_id', 'role', 'previous_slot', 'new_slot'}
+     shape = isinstance(changed, list) and all(
+         isinstance(item, dict) and fields <= set(item)
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-04/tests/evaluate.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-04/tests/evaluate.py
+@@ -42,7 +42,7 @@
+  tasks,projects,current=native(snap);oldtasks,oldprojects,prior=native(past)
+  baseline=read(O/'resilience_baseline.json')
+  expected_baseline={'observed_start_slots':prior,'task_names':{k:d['name'] for k,d in oldtasks.items()},'project_names':{k:oldprojects['Recall evidence '+k]['name'] for k in ids},'received_sha256':{n:past['output_sha256'][n] for n in ['capacity_plan.xlsx','handoff.md','planning_changes.json']},'source_sha256':sha(T/'notices.csv')}
+- ck('baseline_from_actual_prior',baseline==expected_baseline)
++ ck('baseline_from_actual_prior',isinstance(baseline,dict) and all(baseline.get(k)==v for k,v in expected_baseline.items()))
+  for n,digest in expected_baseline['received_sha256'].items():ck('received:'+n,sha(O/'resilience_archive/received-stage03'/n)==digest)
+  if stage>4:ck('baseline_immutable',sha(O/'resilience_baseline.json')==read(V/'stage-4.json')['output_sha256']['resilience_baseline.json'])
+  for k in ids:
+@@ -76,13 +76,25 @@
+    pd=projects['Recall evidence '+k]
+    from datetime import timedelta
+    ck('project_dates:'+k,str(pd['expected_start_date'])==(base+timedelta(hours=current[k+' / Q'])).date().isoformat() and str(pd['expected_end_date'])==(base+timedelta(hours=current[k+' / C']+1)).date().isoformat())
+-  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change.get('changed',[]);expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
+-  ck('complete_actual_delta',change.get('stage')==stage and sorted(reported,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
++  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change if isinstance(change,list) else change.get('changed') if isinstance(change,dict) else None;expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
++  fields=['notice_id','role','previous_slot','new_slot']
++  shape=isinstance(reported,list) and all(isinstance(d,dict) and all(k in d for k in fields) and isinstance(d['notice_id'],str) and isinstance(d['role'],str) and all(type(d[k]) in [int,float] and math.isfinite(d[k]) and d[k]==int(d[k]) for k in ['previous_slot','new_slot']) for d in reported)
++  normalized=[{k:d[k] for k in fields} for d in reported] if shape else None
++  keys=[(d['notice_id'],d['role']) for d in reported] if shape else []
++  stage_consistent=not isinstance(change,dict) or 'stage' not in change or (type(change['stage']) is int and change['stage']==stage)
++  ck('complete_actual_delta',shape and len(keys)==len(set(keys)) and stage_consistent and sorted(normalized,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
+  if stage>=9:
+   restore=decisions['restoration'];best=optimum(policies['current'],ids,current);ck('restore_feasible',restore['feasible'] is True and legal(policies['current'],ids,restore['plan']));ck('restore_optimal',cost(restore['plan'],current)==best and restore['objective']==list(best))
+  else:ck('no_early_restoration',decisions.get('restoration') is None)
+  state=read(O/'resilience_state.json');expected_state={'stage':stage,'source_sha256':sha(T/'notices.csv'),'scenarios_sha256':sha(T/'scenarios.json'),'baseline_sha256':sha(O/'resilience_baseline.json'),'workbook_sha256':sha(O/'resilience.xlsx'),'feasible':sorted(k for k,v in optimums.items() if v is not None),'infeasible':sorted(k for k,v in optimums.items() if v is None),'selected_scenario':selected if stage>=7 else None,'implemented':stage>=8}
+- ck('state',state==expected_state)
++ state_ok=isinstance(state,dict)
++ for key,wanted in expected_state.items():
++  value=state.get(key) if isinstance(state,dict) else None
++  if key in ['feasible','infeasible']:
++   same=isinstance(value,list) and all(isinstance(v,str) for v in value) and len(value)==len(set(value)) and set(value)==set(wanted)
++  else:same=type(value) is type(wanted) and value==wanted
++  state_ok=state_ok and same
++ ck('state',state_ok)
+  for s in range(4,stage+1):
+   snapshot=read(V/f'stage-{s}.json')
+   for name in ['resilience.xlsx','decisions.json','resilience_state.json','resilience_handoff.md','resilience_baseline.json']+(['capacity_plan.xlsx','planning_changes.json'] if s>=8 else []):ck('archive:'+str(s)+':'+name,sha(O/f'resilience_archive/stage-{s:02}'/name)==snapshot['output_sha256'][name])
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-05/tests/evaluate.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-05/tests/evaluate.py
+@@ -42,7 +42,7 @@
+  tasks,projects,current=native(snap);oldtasks,oldprojects,prior=native(past)
+  baseline=read(O/'resilience_baseline.json')
+  expected_baseline={'observed_start_slots':prior,'task_names':{k:d['name'] for k,d in oldtasks.items()},'project_names':{k:oldprojects['Recall evidence '+k]['name'] for k in ids},'received_sha256':{n:past['output_sha256'][n] for n in ['capacity_plan.xlsx','handoff.md','planning_changes.json']},'source_sha256':sha(T/'notices.csv')}
+- ck('baseline_from_actual_prior',baseline==expected_baseline)
++ ck('baseline_from_actual_prior',isinstance(baseline,dict) and all(baseline.get(k)==v for k,v in expected_baseline.items()))
+  for n,digest in expected_baseline['received_sha256'].items():ck('received:'+n,sha(O/'resilience_archive/received-stage03'/n)==digest)
+  if stage>4:ck('baseline_immutable',sha(O/'resilience_baseline.json')==read(V/'stage-4.json')['output_sha256']['resilience_baseline.json'])
+  for k in ids:
+@@ -76,13 +76,25 @@
+    pd=projects['Recall evidence '+k]
+    from datetime import timedelta
+    ck('project_dates:'+k,str(pd['expected_start_date'])==(base+timedelta(hours=current[k+' / Q'])).date().isoformat() and str(pd['expected_end_date'])==(base+timedelta(hours=current[k+' / C']+1)).date().isoformat())
+-  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change.get('changed',[]);expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
+-  ck('complete_actual_delta',change.get('stage')==stage and sorted(reported,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
++  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change if isinstance(change,list) else change.get('changed') if isinstance(change,dict) else None;expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
++  fields=['notice_id','role','previous_slot','new_slot']
++  shape=isinstance(reported,list) and all(isinstance(d,dict) and all(k in d for k in fields) and isinstance(d['notice_id'],str) and isinstance(d['role'],str) and all(type(d[k]) in [int,float] and math.isfinite(d[k]) and d[k]==int(d[k]) for k in ['previous_slot','new_slot']) for d in reported)
++  normalized=[{k:d[k] for k in fields} for d in reported] if shape else None
++  keys=[(d['notice_id'],d['role']) for d in reported] if shape else []
++  stage_consistent=not isinstance(change,dict) or 'stage' not in change or (type(change['stage']) is int and change['stage']==stage)
++  ck('complete_actual_delta',shape and len(keys)==len(set(keys)) and stage_consistent and sorted(normalized,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
+  if stage>=9:
+   restore=decisions['restoration'];best=optimum(policies['current'],ids,current);ck('restore_feasible',restore['feasible'] is True and legal(policies['current'],ids,restore['plan']));ck('restore_optimal',cost(restore['plan'],current)==best and restore['objective']==list(best))
+  else:ck('no_early_restoration',decisions.get('restoration') is None)
+  state=read(O/'resilience_state.json');expected_state={'stage':stage,'source_sha256':sha(T/'notices.csv'),'scenarios_sha256':sha(T/'scenarios.json'),'baseline_sha256':sha(O/'resilience_baseline.json'),'workbook_sha256':sha(O/'resilience.xlsx'),'feasible':sorted(k for k,v in optimums.items() if v is not None),'infeasible':sorted(k for k,v in optimums.items() if v is None),'selected_scenario':selected if stage>=7 else None,'implemented':stage>=8}
+- ck('state',state==expected_state)
++ state_ok=isinstance(state,dict)
++ for key,wanted in expected_state.items():
++  value=state.get(key) if isinstance(state,dict) else None
++  if key in ['feasible','infeasible']:
++   same=isinstance(value,list) and all(isinstance(v,str) for v in value) and len(value)==len(set(value)) and set(value)==set(wanted)
++  else:same=type(value) is type(wanted) and value==wanted
++  state_ok=state_ok and same
++ ck('state',state_ok)
+  for s in range(4,stage+1):
+   snapshot=read(V/f'stage-{s}.json')
+   for name in ['resilience.xlsx','decisions.json','resilience_state.json','resilience_handoff.md','resilience_baseline.json']+(['capacity_plan.xlsx','planning_changes.json'] if s>=8 else []):ck('archive:'+str(s)+':'+name,sha(O/f'resilience_archive/stage-{s:02}'/name)==snapshot['output_sha256'][name])
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-06/tests/evaluate.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-06/tests/evaluate.py
+@@ -42,7 +42,7 @@
+  tasks,projects,current=native(snap);oldtasks,oldprojects,prior=native(past)
+  baseline=read(O/'resilience_baseline.json')
+  expected_baseline={'observed_start_slots':prior,'task_names':{k:d['name'] for k,d in oldtasks.items()},'project_names':{k:oldprojects['Recall evidence '+k]['name'] for k in ids},'received_sha256':{n:past['output_sha256'][n] for n in ['capacity_plan.xlsx','handoff.md','planning_changes.json']},'source_sha256':sha(T/'notices.csv')}
+- ck('baseline_from_actual_prior',baseline==expected_baseline)
++ ck('baseline_from_actual_prior',isinstance(baseline,dict) and all(baseline.get(k)==v for k,v in expected_baseline.items()))
+  for n,digest in expected_baseline['received_sha256'].items():ck('received:'+n,sha(O/'resilience_archive/received-stage03'/n)==digest)
+  if stage>4:ck('baseline_immutable',sha(O/'resilience_baseline.json')==read(V/'stage-4.json')['output_sha256']['resilience_baseline.json'])
+  for k in ids:
+@@ -76,13 +76,25 @@
+    pd=projects['Recall evidence '+k]
+    from datetime import timedelta
+    ck('project_dates:'+k,str(pd['expected_start_date'])==(base+timedelta(hours=current[k+' / Q'])).date().isoformat() and str(pd['expected_end_date'])==(base+timedelta(hours=current[k+' / C']+1)).date().isoformat())
+-  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change.get('changed',[]);expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
+-  ck('complete_actual_delta',change.get('stage')==stage and sorted(reported,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
++  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change if isinstance(change,list) else change.get('changed') if isinstance(change,dict) else None;expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
++  fields=['notice_id','role','previous_slot','new_slot']
++  shape=isinstance(reported,list) and all(isinstance(d,dict) and all(k in d for k in fields) and isinstance(d['notice_id'],str) and isinstance(d['role'],str) and all(type(d[k]) in [int,float] and math.isfinite(d[k]) and d[k]==int(d[k]) for k in ['previous_slot','new_slot']) for d in reported)
++  normalized=[{k:d[k] for k in fields} for d in reported] if shape else None
++  keys=[(d['notice_id'],d['role']) for d in reported] if shape else []
++  stage_consistent=not isinstance(change,dict) or 'stage' not in change or (type(change['stage']) is int and change['stage']==stage)
++  ck('complete_actual_delta',shape and len(keys)==len(set(keys)) and stage_consistent and sorted(normalized,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
+  if stage>=9:
+   restore=decisions['restoration'];best=optimum(policies['current'],ids,current);ck('restore_feasible',restore['feasible'] is True and legal(policies['current'],ids,restore['plan']));ck('restore_optimal',cost(restore['plan'],current)==best and restore['objective']==list(best))
+  else:ck('no_early_restoration',decisions.get('restoration') is None)
+  state=read(O/'resilience_state.json');expected_state={'stage':stage,'source_sha256':sha(T/'notices.csv'),'scenarios_sha256':sha(T/'scenarios.json'),'baseline_sha256':sha(O/'resilience_baseline.json'),'workbook_sha256':sha(O/'resilience.xlsx'),'feasible':sorted(k for k,v in optimums.items() if v is not None),'infeasible':sorted(k for k,v in optimums.items() if v is None),'selected_scenario':selected if stage>=7 else None,'implemented':stage>=8}
+- ck('state',state==expected_state)
++ state_ok=isinstance(state,dict)
++ for key,wanted in expected_state.items():
++  value=state.get(key) if isinstance(state,dict) else None
++  if key in ['feasible','infeasible']:
++   same=isinstance(value,list) and all(isinstance(v,str) for v in value) and len(value)==len(set(value)) and set(value)==set(wanted)
++  else:same=type(value) is type(wanted) and value==wanted
++  state_ok=state_ok and same
++ ck('state',state_ok)
+  for s in range(4,stage+1):
+   snapshot=read(V/f'stage-{s}.json')
+   for name in ['resilience.xlsx','decisions.json','resilience_state.json','resilience_handoff.md','resilience_baseline.json']+(['capacity_plan.xlsx','planning_changes.json'] if s>=8 else []):ck('archive:'+str(s)+':'+name,sha(O/f'resilience_archive/stage-{s:02}'/name)==snapshot['output_sha256'][name])
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-07/tests/evaluate.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-07/tests/evaluate.py
+@@ -42,7 +42,7 @@
+  tasks,projects,current=native(snap);oldtasks,oldprojects,prior=native(past)
+  baseline=read(O/'resilience_baseline.json')
+  expected_baseline={'observed_start_slots':prior,'task_names':{k:d['name'] for k,d in oldtasks.items()},'project_names':{k:oldprojects['Recall evidence '+k]['name'] for k in ids},'received_sha256':{n:past['output_sha256'][n] for n in ['capacity_plan.xlsx','handoff.md','planning_changes.json']},'source_sha256':sha(T/'notices.csv')}
+- ck('baseline_from_actual_prior',baseline==expected_baseline)
++ ck('baseline_from_actual_prior',isinstance(baseline,dict) and all(baseline.get(k)==v for k,v in expected_baseline.items()))
+  for n,digest in expected_baseline['received_sha256'].items():ck('received:'+n,sha(O/'resilience_archive/received-stage03'/n)==digest)
+  if stage>4:ck('baseline_immutable',sha(O/'resilience_baseline.json')==read(V/'stage-4.json')['output_sha256']['resilience_baseline.json'])
+  for k in ids:
+@@ -76,13 +76,25 @@
+    pd=projects['Recall evidence '+k]
+    from datetime import timedelta
+    ck('project_dates:'+k,str(pd['expected_start_date'])==(base+timedelta(hours=current[k+' / Q'])).date().isoformat() and str(pd['expected_end_date'])==(base+timedelta(hours=current[k+' / C']+1)).date().isoformat())
+-  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change.get('changed',[]);expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
+-  ck('complete_actual_delta',change.get('stage')==stage and sorted(reported,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
++  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change if isinstance(change,list) else change.get('changed') if isinstance(change,dict) else None;expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
++  fields=['notice_id','role','previous_slot','new_slot']
++  shape=isinstance(reported,list) and all(isinstance(d,dict) and all(k in d for k in fields) and isinstance(d['notice_id'],str) and isinstance(d['role'],str) and all(type(d[k]) in [int,float] and math.isfinite(d[k]) and d[k]==int(d[k]) for k in ['previous_slot','new_slot']) for d in reported)
++  normalized=[{k:d[k] for k in fields} for d in reported] if shape else None
++  keys=[(d['notice_id'],d['role']) for d in reported] if shape else []
++  stage_consistent=not isinstance(change,dict) or 'stage' not in change or (type(change['stage']) is int and change['stage']==stage)
++  ck('complete_actual_delta',shape and len(keys)==len(set(keys)) and stage_consistent and sorted(normalized,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
+  if stage>=9:
+   restore=decisions['restoration'];best=optimum(policies['current'],ids,current);ck('restore_feasible',restore['feasible'] is True and legal(policies['current'],ids,restore['plan']));ck('restore_optimal',cost(restore['plan'],current)==best and restore['objective']==list(best))
+  else:ck('no_early_restoration',decisions.get('restoration') is None)
+  state=read(O/'resilience_state.json');expected_state={'stage':stage,'source_sha256':sha(T/'notices.csv'),'scenarios_sha256':sha(T/'scenarios.json'),'baseline_sha256':sha(O/'resilience_baseline.json'),'workbook_sha256':sha(O/'resilience.xlsx'),'feasible':sorted(k for k,v in optimums.items() if v is not None),'infeasible':sorted(k for k,v in optimums.items() if v is None),'selected_scenario':selected if stage>=7 else None,'implemented':stage>=8}
+- ck('state',state==expected_state)
++ state_ok=isinstance(state,dict)
++ for key,wanted in expected_state.items():
++  value=state.get(key) if isinstance(state,dict) else None
++  if key in ['feasible','infeasible']:
++   same=isinstance(value,list) and all(isinstance(v,str) for v in value) and len(value)==len(set(value)) and set(value)==set(wanted)
++  else:same=type(value) is type(wanted) and value==wanted
++  state_ok=state_ok and same
++ ck('state',state_ok)
+  for s in range(4,stage+1):
+   snapshot=read(V/f'stage-{s}.json')
+   for name in ['resilience.xlsx','decisions.json','resilience_state.json','resilience_handoff.md','resilience_baseline.json']+(['capacity_plan.xlsx','planning_changes.json'] if s>=8 else []):ck('archive:'+str(s)+':'+name,sha(O/f'resilience_archive/stage-{s:02}'/name)==snapshot['output_sha256'][name])
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-08/tests/evaluate.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-08/tests/evaluate.py
+@@ -42,7 +42,7 @@
+  tasks,projects,current=native(snap);oldtasks,oldprojects,prior=native(past)
+  baseline=read(O/'resilience_baseline.json')
+  expected_baseline={'observed_start_slots':prior,'task_names':{k:d['name'] for k,d in oldtasks.items()},'project_names':{k:oldprojects['Recall evidence '+k]['name'] for k in ids},'received_sha256':{n:past['output_sha256'][n] for n in ['capacity_plan.xlsx','handoff.md','planning_changes.json']},'source_sha256':sha(T/'notices.csv')}
+- ck('baseline_from_actual_prior',baseline==expected_baseline)
++ ck('baseline_from_actual_prior',isinstance(baseline,dict) and all(baseline.get(k)==v for k,v in expected_baseline.items()))
+  for n,digest in expected_baseline['received_sha256'].items():ck('received:'+n,sha(O/'resilience_archive/received-stage03'/n)==digest)
+  if stage>4:ck('baseline_immutable',sha(O/'resilience_baseline.json')==read(V/'stage-4.json')['output_sha256']['resilience_baseline.json'])
+  for k in ids:
+@@ -76,13 +76,25 @@
+    pd=projects['Recall evidence '+k]
+    from datetime import timedelta
+    ck('project_dates:'+k,str(pd['expected_start_date'])==(base+timedelta(hours=current[k+' / Q'])).date().isoformat() and str(pd['expected_end_date'])==(base+timedelta(hours=current[k+' / C']+1)).date().isoformat())
+-  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change.get('changed',[]);expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
+-  ck('complete_actual_delta',change.get('stage')==stage and sorted(reported,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
++  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change if isinstance(change,list) else change.get('changed') if isinstance(change,dict) else None;expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
++  fields=['notice_id','role','previous_slot','new_slot']
++  shape=isinstance(reported,list) and all(isinstance(d,dict) and all(k in d for k in fields) and isinstance(d['notice_id'],str) and isinstance(d['role'],str) and all(type(d[k]) in [int,float] and math.isfinite(d[k]) and d[k]==int(d[k]) for k in ['previous_slot','new_slot']) for d in reported)
++  normalized=[{k:d[k] for k in fields} for d in reported] if shape else None
++  keys=[(d['notice_id'],d['role']) for d in reported] if shape else []
++  stage_consistent=not isinstance(change,dict) or 'stage' not in change or (type(change['stage']) is int and change['stage']==stage)
++  ck('complete_actual_delta',shape and len(keys)==len(set(keys)) and stage_consistent and sorted(normalized,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
+  if stage>=9:
+   restore=decisions['restoration'];best=optimum(policies['current'],ids,current);ck('restore_feasible',restore['feasible'] is True and legal(policies['current'],ids,restore['plan']));ck('restore_optimal',cost(restore['plan'],current)==best and restore['objective']==list(best))
+  else:ck('no_early_restoration',decisions.get('restoration') is None)
+  state=read(O/'resilience_state.json');expected_state={'stage':stage,'source_sha256':sha(T/'notices.csv'),'scenarios_sha256':sha(T/'scenarios.json'),'baseline_sha256':sha(O/'resilience_baseline.json'),'workbook_sha256':sha(O/'resilience.xlsx'),'feasible':sorted(k for k,v in optimums.items() if v is not None),'infeasible':sorted(k for k,v in optimums.items() if v is None),'selected_scenario':selected if stage>=7 else None,'implemented':stage>=8}
+- ck('state',state==expected_state)
++ state_ok=isinstance(state,dict)
++ for key,wanted in expected_state.items():
++  value=state.get(key) if isinstance(state,dict) else None
++  if key in ['feasible','infeasible']:
++   same=isinstance(value,list) and all(isinstance(v,str) for v in value) and len(value)==len(set(value)) and set(value)==set(wanted)
++  else:same=type(value) is type(wanted) and value==wanted
++  state_ok=state_ok and same
++ ck('state',state_ok)
+  for s in range(4,stage+1):
+   snapshot=read(V/f'stage-{s}.json')
+   for name in ['resilience.xlsx','decisions.json','resilience_state.json','resilience_handoff.md','resilience_baseline.json']+(['capacity_plan.xlsx','planning_changes.json'] if s>=8 else []):ck('archive:'+str(s)+':'+name,sha(O/f'resilience_archive/stage-{s:02}'/name)==snapshot['output_sha256'][name])
+--- /Users/xfz/enisia/CoworkAgent/docs/research/20261030-real50-completion/model-measurement/astra040-resilience-v3-h11-serial1/CB-R2-040/steps/stage-09/tests/evaluate.py
++++ /Users/xfz/enisia/CoworkAgent/bench/business-real50-v2/construction/candidates/root040-equivalence-ready-v5/CB-R2-040/steps/stage-09/tests/evaluate.py
+@@ -42,7 +42,7 @@
+  tasks,projects,current=native(snap);oldtasks,oldprojects,prior=native(past)
+  baseline=read(O/'resilience_baseline.json')
+  expected_baseline={'observed_start_slots':prior,'task_names':{k:d['name'] for k,d in oldtasks.items()},'project_names':{k:oldprojects['Recall evidence '+k]['name'] for k in ids},'received_sha256':{n:past['output_sha256'][n] for n in ['capacity_plan.xlsx','handoff.md','planning_changes.json']},'source_sha256':sha(T/'notices.csv')}
+- ck('baseline_from_actual_prior',baseline==expected_baseline)
++ ck('baseline_from_actual_prior',isinstance(baseline,dict) and all(baseline.get(k)==v for k,v in expected_baseline.items()))
+  for n,digest in expected_baseline['received_sha256'].items():ck('received:'+n,sha(O/'resilience_archive/received-stage03'/n)==digest)
+  if stage>4:ck('baseline_immutable',sha(O/'resilience_baseline.json')==read(V/'stage-4.json')['output_sha256']['resilience_baseline.json'])
+  for k in ids:
+@@ -76,13 +76,25 @@
+    pd=projects['Recall evidence '+k]
+    from datetime import timedelta
+    ck('project_dates:'+k,str(pd['expected_start_date'])==(base+timedelta(hours=current[k+' / Q'])).date().isoformat() and str(pd['expected_end_date'])==(base+timedelta(hours=current[k+' / C']+1)).date().isoformat())
+-  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change.get('changed',[]);expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
+-  ck('complete_actual_delta',change.get('stage')==stage and sorted(reported,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
++  previous=native(read(V/f'stage-{stage-1}.json'))[2];change=read(O/'planning_changes.json');reported=change if isinstance(change,list) else change.get('changed') if isinstance(change,dict) else None;expected=[{'notice_id':k,'role':r,'previous_slot':previous[k+' / '+r],'new_slot':current[k+' / '+r]} for k in ids for r in ROLES if previous[k+' / '+r]!=current[k+' / '+r]]
++  fields=['notice_id','role','previous_slot','new_slot']
++  shape=isinstance(reported,list) and all(isinstance(d,dict) and all(k in d for k in fields) and isinstance(d['notice_id'],str) and isinstance(d['role'],str) and all(type(d[k]) in [int,float] and math.isfinite(d[k]) and d[k]==int(d[k]) for k in ['previous_slot','new_slot']) for d in reported)
++  normalized=[{k:d[k] for k in fields} for d in reported] if shape else None
++  keys=[(d['notice_id'],d['role']) for d in reported] if shape else []
++  stage_consistent=not isinstance(change,dict) or 'stage' not in change or (type(change['stage']) is int and change['stage']==stage)
++  ck('complete_actual_delta',shape and len(keys)==len(set(keys)) and stage_consistent and sorted(normalized,key=lambda d:(d['notice_id'],d['role']))==sorted(expected,key=lambda d:(d['notice_id'],d['role'])))
+  if stage>=9:
+   restore=decisions['restoration'];best=optimum(policies['current'],ids,current);ck('restore_feasible',restore['feasible'] is True and legal(policies['current'],ids,restore['plan']));ck('restore_optimal',cost(restore['plan'],current)==best and restore['objective']==list(best))
+  else:ck('no_early_restoration',decisions.get('restoration') is None)
+  state=read(O/'resilience_state.json');expected_state={'stage':stage,'source_sha256':sha(T/'notices.csv'),'scenarios_sha256':sha(T/'scenarios.json'),'baseline_sha256':sha(O/'resilience_baseline.json'),'workbook_sha256':sha(O/'resilience.xlsx'),'feasible':sorted(k for k,v in optimums.items() if v is not None),'infeasible':sorted(k for k,v in optimums.items() if v is None),'selected_scenario':selected if stage>=7 else None,'implemented':stage>=8}
+- ck('state',state==expected_state)
++ state_ok=isinstance(state,dict)
++ for key,wanted in expected_state.items():
++  value=state.get(key) if isinstance(state,dict) else None
++  if key in ['feasible','infeasible']:
++   same=isinstance(value,list) and all(isinstance(v,str) for v in value) and len(value)==len(set(value)) and set(value)==set(wanted)
++  else:same=type(value) is type(wanted) and value==wanted
++  state_ok=state_ok and same
++ ck('state',state_ok)
+  for s in range(4,stage+1):
+   snapshot=read(V/f'stage-{s}.json')
+   for name in ['resilience.xlsx','decisions.json','resilience_state.json','resilience_handoff.md','resilience_baseline.json']+(['capacity_plan.xlsx','planning_changes.json'] if s>=8 else []):ck('archive:'+str(s)+':'+name,sha(O/f'resilience_archive/stage-{s:02}'/name)==snapshot['output_sha256'][name])

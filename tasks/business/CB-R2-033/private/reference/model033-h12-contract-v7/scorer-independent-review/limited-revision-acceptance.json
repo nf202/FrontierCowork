@@ -1,0 +1,50 @@
+{
+  "status": "accepted",
+  "reviewer": "real50_v2_source_review",
+  "independent_of_author": true,
+  "task_id": "CB-R2-033",
+  "candidate": "bench/business-real50-v2/construction/candidates/root033-contract-ready-v7/CB-R2-033",
+  "candidate_manifest_sha256": "8d5b212d5ffb97dc7beba59cc6e10db9145621b2c94183875d33c96634633bf2",
+  "scope": "Limited scorer erratum and full assembled candidate binding. Exact public instructions, sources, setup and author reference unchanged; original h12 machine score remains10/14. No new model trial, reset or replacement of original traces.",
+  "blocking_findings": [],
+  "closed_findings": [
+    "RESULT033-PRIMITIVE-01",
+    "RESULT033-AUTHORNOTE-01"
+  ],
+  "validation": {
+    "assembly_checks": 12195,
+    "scoring_paths_changed": 48,
+    "execution_files": 302,
+    "frozen_control_cases": 21,
+    "independent_actual_docker_replays": 4,
+    "actual_scoring_image_payloads_checked": 8,
+    "same_original_model_stages_regraded": 8,
+    "same_original_model_7_through_14_regraded_scores": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "prior_signed_v6_construction_preserved": true,
+  "model_visible_bytes_unchanged": true,
+  "original_machine_scores_preserved": true,
+  "new_model_calls": 0,
+  "fresh_resets": 0,
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model033-contract-v7/independent-review/limited-scoring-review.json": "731d34fe86c3cbe4c59539e3a330a376f3a3ef537a835b9fb7b4ce98d1085f05",
+    "docs/research/20261030-real50-completion/model033-contract-v7/independent-review/assembly_audit.py": "9146779b151b95ed790e1d8cdaa444aad71443515aaa6f833b131b26f3e92fd1",
+    "docs/research/20261030-real50-completion/model033-contract-v7/independent-review/assembly-review.json": "01aa929eed7c5aba8a54760606012a684cc3f42e30be3263ce66b2862827c80a",
+    "docs/research/20261030-real50-completion/model033-contract-v7/independent-review/remote_replay.py": "cc3cc2d766c48ab62306085495d002edc02b8e95b2d16b7d31e3482497427cdf",
+    "docs/research/20261030-real50-completion/model033-contract-v7/independent-review/actual-independent-replays.json": "18ae51d5394865b33ef2215b7b6410cd6eb3e7771c56bc63af66abad57387519",
+    "docs/research/20261030-real50-completion/model033-contract-v7/READY-FOR-REVIEW.json": "af8779f174452acec98298b315ed1e09ce764c6a9fc2566fcb5711d397ba97bd",
+    "docs/research/20261030-real50-completion/model033-contract-v7/candidate-binding.json": "9356b3c0414db256e67ba4463a41849c84455e72ec3307937c330c8aafb8adde",
+    "docs/research/20261030-real50-completion/model033-contract-v7/evidence/download-binding.json": "0f5104fee91361cb758daeec2552222b6a849a40eab272120aedd68b7733ed80",
+    "docs/research/20261030-real50-completion/model033-contract-v7/evidence/controls/results.json": "1ed0e4f02c6aadada41a7ddf79275b735834137522ab33dc782d1e4fca6ab8b6",
+    "docs/research/20261030-real50-completion/model033-contract-v7/evidence/controls/complete.json": "bb1c3402c1871665ca58cfaad4ea44c8db075acd923159197bc715b0a22c04f9"
+  }
+}

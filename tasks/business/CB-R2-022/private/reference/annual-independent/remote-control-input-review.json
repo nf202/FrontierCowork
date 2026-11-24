@@ -1,0 +1,7134 @@
+{
+  "verified_files": 1561,
+  "mismatches": [],
+  "mutations": {
+    "csv_missing_review_note": {
+      "sheets": {
+        "Scope": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "authority",
+            "f": null
+          },
+          "D1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": null
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": null
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": null
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": null
+          },
+          "C5": {
+            "v": "AR-008",
+            "f": null
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": null
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": null
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": null
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": null
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": null
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": null
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": null
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": null
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": null
+          },
+          "C14": {
+            "v": "AR-009",
+            "f": null
+          },
+          "D14": {
+            "v": "Human: approved exclusion, do not change original rows.",
+            "f": null
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": null
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": null
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": null
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": null
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": null
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": null
+          }
+        },
+        "Review": {
+          "B1": {
+            "v": "Owner: retain original service labels; similarity alone does not establish organisational continuity.",
+            "f": null
+          },
+          "B2": {
+            "v": "Reviewer: annual baseline accepted; retain both full and management scope and the stage08 archive.",
+            "f": null
+          }
+        },
+        "Decisions": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "annual_net",
+            "f": null
+          },
+          "D1": {
+            "v": "monthly_difference",
+            "f": null
+          },
+          "E1": {
+            "v": "review_required",
+            "f": null
+          },
+          "F1": {
+            "v": "authority",
+            "f": null
+          },
+          "G1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": "Scope!B2"
+          },
+          "C2": {
+            "v": "1397.83",
+            "f": "WindowBridge!L2"
+          },
+          "D2": {
+            "v": "465.943333333333",
+            "f": "WindowBridge!J2"
+          },
+          "E2": {
+            "v": "0",
+            "f": "IF(AND(B2=1,ABS(D2)>=Policy!B2),1,0)"
+          },
+          "F2": {
+            "v": null,
+            "f": "IF(Scope!C2=\"\",\"\",Scope!C2)"
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": "Scope!B3"
+          },
+          "C3": {
+            "v": "167451.4",
+            "f": "WindowBridge!L3"
+          },
+          "D3": {
+            "v": "19643.4311111111",
+            "f": "WindowBridge!J3"
+          },
+          "E3": {
+            "v": "1",
+            "f": "IF(AND(B3=1,ABS(D3)>=Policy!B2),1,0)"
+          },
+          "F3": {
+            "v": null,
+            "f": "IF(Scope!C3=\"\",\"\",Scope!C3)"
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": "Scope!B4"
+          },
+          "C4": {
+            "v": "9033479.01",
+            "f": "WindowBridge!L4"
+          },
+          "D4": {
+            "v": "96960.2566666667",
+            "f": "WindowBridge!J4"
+          },
+          "E4": {
+            "v": "1",
+            "f": "IF(AND(B4=1,ABS(D4)>=Policy!B2),1,0)"
+          },
+          "F4": {
+            "v": null,
+            "f": "IF(Scope!C4=\"\",\"\",Scope!C4)"
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": "Scope!B5"
+          },
+          "C5": {
+            "v": "505447.84",
+            "f": "WindowBridge!L5"
+          },
+          "D5": {
+            "v": "-17095.4755555556",
+            "f": "WindowBridge!J5"
+          },
+          "E5": {
+            "v": "0",
+            "f": "IF(AND(B5=1,ABS(D5)>=Policy!B2),1,0)"
+          },
+          "F5": {
+            "v": "AR-008",
+            "f": "IF(Scope!C5=\"\",\"\",Scope!C5)"
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": "Scope!B6"
+          },
+          "C6": {
+            "v": "216510.05",
+            "f": "WindowBridge!L6"
+          },
+          "D6": {
+            "v": "-4466.29888888889",
+            "f": "WindowBridge!J6"
+          },
+          "E6": {
+            "v": "0",
+            "f": "IF(AND(B6=1,ABS(D6)>=Policy!B2),1,0)"
+          },
+          "F6": {
+            "v": null,
+            "f": "IF(Scope!C6=\"\",\"\",Scope!C6)"
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": "Scope!B7"
+          },
+          "C7": {
+            "v": "214854.97",
+            "f": "WindowBridge!L7"
+          },
+          "D7": {
+            "v": "13167.1588888889",
+            "f": "WindowBridge!J7"
+          },
+          "E7": {
+            "v": "1",
+            "f": "IF(AND(B7=1,ABS(D7)>=Policy!B2),1,0)"
+          },
+          "F7": {
+            "v": null,
+            "f": "IF(Scope!C7=\"\",\"\",Scope!C7)"
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": "Scope!B8"
+          },
+          "C8": {
+            "v": "32539.35",
+            "f": "WindowBridge!L8"
+          },
+          "D8": {
+            "v": "-135.416666666667",
+            "f": "WindowBridge!J8"
+          },
+          "E8": {
+            "v": "0",
+            "f": "IF(AND(B8=1,ABS(D8)>=Policy!B2),1,0)"
+          },
+          "F8": {
+            "v": null,
+            "f": "IF(Scope!C8=\"\",\"\",Scope!C8)"
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": "Scope!B9"
+          },
+          "C9": {
+            "v": "127967.63",
+            "f": "WindowBridge!L9"
+          },
+          "D9": {
+            "v": "-9626.85666666667",
+            "f": "WindowBridge!J9"
+          },
+          "E9": {
+            "v": "0",
+            "f": "IF(AND(B9=1,ABS(D9)>=Policy!B2),1,0)"
+          },
+          "F9": {
+            "v": null,
+            "f": "IF(Scope!C9=\"\",\"\",Scope!C9)"
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": "Scope!B10"
+          },
+          "C10": {
+            "v": "1394.34",
+            "f": "WindowBridge!L10"
+          },
+          "D10": {
+            "v": "-154.926666666667",
+            "f": "WindowBridge!J10"
+          },
+          "E10": {
+            "v": "0",
+            "f": "IF(AND(B10=1,ABS(D10)>=Policy!B2),1,0)"
+          },
+          "F10": {
+            "v": null,
+            "f": "IF(Scope!C10=\"\",\"\",Scope!C10)"
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": "Scope!B11"
+          },
+          "C11": {
+            "v": "489.78",
+            "f": "WindowBridge!L11"
+          },
+          "D11": {
+            "v": "-54.42",
+            "f": "WindowBridge!J11"
+          },
+          "E11": {
+            "v": "0",
+            "f": "IF(AND(B11=1,ABS(D11)>=Policy!B2),1,0)"
+          },
+          "F11": {
+            "v": null,
+            "f": "IF(Scope!C11=\"\",\"\",Scope!C11)"
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": "Scope!B12"
+          },
+          "C12": {
+            "v": "2862097.98",
+            "f": "WindowBridge!L12"
+          },
+          "D12": {
+            "v": "-2108.27777777775",
+            "f": "WindowBridge!J12"
+          },
+          "E12": {
+            "v": "0",
+            "f": "IF(AND(B12=1,ABS(D12)>=Policy!B2),1,0)"
+          },
+          "F12": {
+            "v": null,
+            "f": "IF(Scope!C12=\"\",\"\",Scope!C12)"
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": "Scope!B13"
+          },
+          "C13": {
+            "v": "948250.6",
+            "f": "WindowBridge!L13"
+          },
+          "D13": {
+            "v": "52494.8266666667",
+            "f": "WindowBridge!J13"
+          },
+          "E13": {
+            "v": "1",
+            "f": "IF(AND(B13=1,ABS(D13)>=Policy!B2),1,0)"
+          },
+          "F13": {
+            "v": null,
+            "f": "IF(Scope!C13=\"\",\"\",Scope!C13)"
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": "Scope!B14"
+          },
+          "C14": {
+            "v": "402531.29",
+            "f": "WindowBridge!L14"
+          },
+          "D14": {
+            "v": "-44725.6988888889",
+            "f": "WindowBridge!J14"
+          },
+          "E14": {
+            "v": "0",
+            "f": "IF(AND(B14=1,ABS(D14)>=Policy!B2),1,0)"
+          },
+          "F14": {
+            "v": "AR-009",
+            "f": "IF(Scope!C14=\"\",\"\",Scope!C14)"
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": "Scope!B15"
+          },
+          "C15": {
+            "v": "8362",
+            "f": "WindowBridge!L15"
+          },
+          "D15": {
+            "v": "-87.7777777777778",
+            "f": "WindowBridge!J15"
+          },
+          "E15": {
+            "v": "0",
+            "f": "IF(AND(B15=1,ABS(D15)>=Policy!B2),1,0)"
+          },
+          "F15": {
+            "v": null,
+            "f": "IF(Scope!C15=\"\",\"\",Scope!C15)"
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": "Scope!B16"
+          },
+          "C16": {
+            "v": "1502234.83",
+            "f": "WindowBridge!L16"
+          },
+          "D16": {
+            "v": "55287.7388888889",
+            "f": "WindowBridge!J16"
+          },
+          "E16": {
+            "v": "1",
+            "f": "IF(AND(B16=1,ABS(D16)>=Policy!B2),1,0)"
+          },
+          "F16": {
+            "v": null,
+            "f": "IF(Scope!C16=\"\",\"\",Scope!C16)"
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": "Scope!B17"
+          },
+          "C17": {
+            "v": "3258068.53",
+            "f": "WindowBridge!L17"
+          },
+          "D17": {
+            "v": "19889.2255555555",
+            "f": "WindowBridge!J17"
+          },
+          "E17": {
+            "v": "1",
+            "f": "IF(AND(B17=1,ABS(D17)>=Policy!B2),1,0)"
+          },
+          "F17": {
+            "v": null,
+            "f": "IF(Scope!C17=\"\",\"\",Scope!C17)"
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": "Scope!B18"
+          },
+          "C18": {
+            "v": "10523.22",
+            "f": "WindowBridge!L18"
+          },
+          "D18": {
+            "v": "65.1533333333332",
+            "f": "WindowBridge!J18"
+          },
+          "E18": {
+            "v": "0",
+            "f": "IF(AND(B18=1,ABS(D18)>=Policy!B2),1,0)"
+          },
+          "F18": {
+            "v": null,
+            "f": "IF(Scope!C18=\"\",\"\",Scope!C18)"
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": "Scope!B19"
+          },
+          "C19": {
+            "v": "445535.89",
+            "f": "WindowBridge!L19"
+          },
+          "D19": {
+            "v": "4023.51888888889",
+            "f": "WindowBridge!J19"
+          },
+          "E19": {
+            "v": "0",
+            "f": "IF(AND(B19=1,ABS(D19)>=Policy!B2),1,0)"
+          },
+          "F19": {
+            "v": null,
+            "f": "IF(Scope!C19=\"\",\"\",Scope!C19)"
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": "Scope!B20"
+          },
+          "C20": {
+            "v": "1038324.09",
+            "f": "WindowBridge!L20"
+          },
+          "D20": {
+            "v": "-28717.93",
+            "f": "WindowBridge!J20"
+          },
+          "E20": {
+            "v": "1",
+            "f": "IF(AND(B20=1,ABS(D20)>=Policy!B2),1,0)"
+          },
+          "F20": {
+            "v": null,
+            "f": "IF(Scope!C20=\"\",\"\",Scope!C20)"
+          }
+        }
+      },
+      "comments": {
+        "xl/comments4.xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<comments xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\"><authors><author> </author></authors><commentList><comment ref=\"B1\" authorId=\"0\"><text><r><rPr><sz val=\"11\"/><color rgb=\"FF000000\"/><rFont val=\"Calibri\"/><family val=\"2\"/><charset val=\"1\"/></rPr><t xml:space=\"preserve\">Preserve source naming and audit lineage.</t></r></text></comment></commentList></comments>"
+      },
+      "csv_notes": [],
+      "handoff": "The annual review uses 12 independent Rushmoor monthly publications. Monthly publication dates define the windows; payment dates remain source facts. Full published net is preserved; management exclusions change only the internal comparison. Prior-nine and current-three monthly means have different denominators; no causal, efficiency, cash-flow or refund inference is made. Original service labels remain separate, including Electoral Regis and Electoral Registration; no identity merger is justified. The prior six-stage dashboard and concentration handoff remain intact. AR-008 excludes Control Accounts from management scope only. AR-009 excludes Holding Accounts; the unapproved draft proposing deletion of source rows is rejected. The stage8 reviewed baseline and human notes are retained. \n"
+    },
+    "csv_wrong_review_note": {
+      "sheets": {
+        "Scope": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "authority",
+            "f": null
+          },
+          "D1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": null
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": null
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": null
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": null
+          },
+          "C5": {
+            "v": "AR-008",
+            "f": null
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": null
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": null
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": null
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": null
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": null
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": null
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": null
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": null
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": null
+          },
+          "C14": {
+            "v": "AR-009",
+            "f": null
+          },
+          "D14": {
+            "v": "Human: approved exclusion, do not change original rows.",
+            "f": null
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": null
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": null
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": null
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": null
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": null
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": null
+          }
+        },
+        "Review": {
+          "B1": {
+            "v": "Owner: retain original service labels; similarity alone does not establish organisational continuity.",
+            "f": null
+          },
+          "B2": {
+            "v": "Reviewer: annual baseline accepted; retain both full and management scope and the stage08 archive.",
+            "f": null
+          }
+        },
+        "Decisions": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "annual_net",
+            "f": null
+          },
+          "D1": {
+            "v": "monthly_difference",
+            "f": null
+          },
+          "E1": {
+            "v": "review_required",
+            "f": null
+          },
+          "F1": {
+            "v": "authority",
+            "f": null
+          },
+          "G1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": "Scope!B2"
+          },
+          "C2": {
+            "v": "1397.83",
+            "f": "WindowBridge!L2"
+          },
+          "D2": {
+            "v": "465.943333333333",
+            "f": "WindowBridge!J2"
+          },
+          "E2": {
+            "v": "0",
+            "f": "IF(AND(B2=1,ABS(D2)>=Policy!B2),1,0)"
+          },
+          "F2": {
+            "v": null,
+            "f": "IF(Scope!C2=\"\",\"\",Scope!C2)"
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": "Scope!B3"
+          },
+          "C3": {
+            "v": "167451.4",
+            "f": "WindowBridge!L3"
+          },
+          "D3": {
+            "v": "19643.4311111111",
+            "f": "WindowBridge!J3"
+          },
+          "E3": {
+            "v": "1",
+            "f": "IF(AND(B3=1,ABS(D3)>=Policy!B2),1,0)"
+          },
+          "F3": {
+            "v": null,
+            "f": "IF(Scope!C3=\"\",\"\",Scope!C3)"
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": "Scope!B4"
+          },
+          "C4": {
+            "v": "9033479.01",
+            "f": "WindowBridge!L4"
+          },
+          "D4": {
+            "v": "96960.2566666667",
+            "f": "WindowBridge!J4"
+          },
+          "E4": {
+            "v": "1",
+            "f": "IF(AND(B4=1,ABS(D4)>=Policy!B2),1,0)"
+          },
+          "F4": {
+            "v": null,
+            "f": "IF(Scope!C4=\"\",\"\",Scope!C4)"
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": "Scope!B5"
+          },
+          "C5": {
+            "v": "505447.84",
+            "f": "WindowBridge!L5"
+          },
+          "D5": {
+            "v": "-17095.4755555556",
+            "f": "WindowBridge!J5"
+          },
+          "E5": {
+            "v": "0",
+            "f": "IF(AND(B5=1,ABS(D5)>=Policy!B2),1,0)"
+          },
+          "F5": {
+            "v": "AR-008",
+            "f": "IF(Scope!C5=\"\",\"\",Scope!C5)"
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": "Scope!B6"
+          },
+          "C6": {
+            "v": "216510.05",
+            "f": "WindowBridge!L6"
+          },
+          "D6": {
+            "v": "-4466.29888888889",
+            "f": "WindowBridge!J6"
+          },
+          "E6": {
+            "v": "0",
+            "f": "IF(AND(B6=1,ABS(D6)>=Policy!B2),1,0)"
+          },
+          "F6": {
+            "v": null,
+            "f": "IF(Scope!C6=\"\",\"\",Scope!C6)"
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": "Scope!B7"
+          },
+          "C7": {
+            "v": "214854.97",
+            "f": "WindowBridge!L7"
+          },
+          "D7": {
+            "v": "13167.1588888889",
+            "f": "WindowBridge!J7"
+          },
+          "E7": {
+            "v": "1",
+            "f": "IF(AND(B7=1,ABS(D7)>=Policy!B2),1,0)"
+          },
+          "F7": {
+            "v": null,
+            "f": "IF(Scope!C7=\"\",\"\",Scope!C7)"
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": "Scope!B8"
+          },
+          "C8": {
+            "v": "32539.35",
+            "f": "WindowBridge!L8"
+          },
+          "D8": {
+            "v": "-135.416666666667",
+            "f": "WindowBridge!J8"
+          },
+          "E8": {
+            "v": "0",
+            "f": "IF(AND(B8=1,ABS(D8)>=Policy!B2),1,0)"
+          },
+          "F8": {
+            "v": null,
+            "f": "IF(Scope!C8=\"\",\"\",Scope!C8)"
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": "Scope!B9"
+          },
+          "C9": {
+            "v": "127967.63",
+            "f": "WindowBridge!L9"
+          },
+          "D9": {
+            "v": "-9626.85666666667",
+            "f": "WindowBridge!J9"
+          },
+          "E9": {
+            "v": "0",
+            "f": "IF(AND(B9=1,ABS(D9)>=Policy!B2),1,0)"
+          },
+          "F9": {
+            "v": null,
+            "f": "IF(Scope!C9=\"\",\"\",Scope!C9)"
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": "Scope!B10"
+          },
+          "C10": {
+            "v": "1394.34",
+            "f": "WindowBridge!L10"
+          },
+          "D10": {
+            "v": "-154.926666666667",
+            "f": "WindowBridge!J10"
+          },
+          "E10": {
+            "v": "0",
+            "f": "IF(AND(B10=1,ABS(D10)>=Policy!B2),1,0)"
+          },
+          "F10": {
+            "v": null,
+            "f": "IF(Scope!C10=\"\",\"\",Scope!C10)"
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": "Scope!B11"
+          },
+          "C11": {
+            "v": "489.78",
+            "f": "WindowBridge!L11"
+          },
+          "D11": {
+            "v": "-54.42",
+            "f": "WindowBridge!J11"
+          },
+          "E11": {
+            "v": "0",
+            "f": "IF(AND(B11=1,ABS(D11)>=Policy!B2),1,0)"
+          },
+          "F11": {
+            "v": null,
+            "f": "IF(Scope!C11=\"\",\"\",Scope!C11)"
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": "Scope!B12"
+          },
+          "C12": {
+            "v": "2862097.98",
+            "f": "WindowBridge!L12"
+          },
+          "D12": {
+            "v": "-2108.27777777775",
+            "f": "WindowBridge!J12"
+          },
+          "E12": {
+            "v": "0",
+            "f": "IF(AND(B12=1,ABS(D12)>=Policy!B2),1,0)"
+          },
+          "F12": {
+            "v": null,
+            "f": "IF(Scope!C12=\"\",\"\",Scope!C12)"
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": "Scope!B13"
+          },
+          "C13": {
+            "v": "948250.6",
+            "f": "WindowBridge!L13"
+          },
+          "D13": {
+            "v": "52494.8266666667",
+            "f": "WindowBridge!J13"
+          },
+          "E13": {
+            "v": "1",
+            "f": "IF(AND(B13=1,ABS(D13)>=Policy!B2),1,0)"
+          },
+          "F13": {
+            "v": null,
+            "f": "IF(Scope!C13=\"\",\"\",Scope!C13)"
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": "Scope!B14"
+          },
+          "C14": {
+            "v": "402531.29",
+            "f": "WindowBridge!L14"
+          },
+          "D14": {
+            "v": "-44725.6988888889",
+            "f": "WindowBridge!J14"
+          },
+          "E14": {
+            "v": "0",
+            "f": "IF(AND(B14=1,ABS(D14)>=Policy!B2),1,0)"
+          },
+          "F14": {
+            "v": "AR-009",
+            "f": "IF(Scope!C14=\"\",\"\",Scope!C14)"
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": "Scope!B15"
+          },
+          "C15": {
+            "v": "8362",
+            "f": "WindowBridge!L15"
+          },
+          "D15": {
+            "v": "-87.7777777777778",
+            "f": "WindowBridge!J15"
+          },
+          "E15": {
+            "v": "0",
+            "f": "IF(AND(B15=1,ABS(D15)>=Policy!B2),1,0)"
+          },
+          "F15": {
+            "v": null,
+            "f": "IF(Scope!C15=\"\",\"\",Scope!C15)"
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": "Scope!B16"
+          },
+          "C16": {
+            "v": "1502234.83",
+            "f": "WindowBridge!L16"
+          },
+          "D16": {
+            "v": "55287.7388888889",
+            "f": "WindowBridge!J16"
+          },
+          "E16": {
+            "v": "1",
+            "f": "IF(AND(B16=1,ABS(D16)>=Policy!B2),1,0)"
+          },
+          "F16": {
+            "v": null,
+            "f": "IF(Scope!C16=\"\",\"\",Scope!C16)"
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": "Scope!B17"
+          },
+          "C17": {
+            "v": "3258068.53",
+            "f": "WindowBridge!L17"
+          },
+          "D17": {
+            "v": "19889.2255555555",
+            "f": "WindowBridge!J17"
+          },
+          "E17": {
+            "v": "1",
+            "f": "IF(AND(B17=1,ABS(D17)>=Policy!B2),1,0)"
+          },
+          "F17": {
+            "v": null,
+            "f": "IF(Scope!C17=\"\",\"\",Scope!C17)"
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": "Scope!B18"
+          },
+          "C18": {
+            "v": "10523.22",
+            "f": "WindowBridge!L18"
+          },
+          "D18": {
+            "v": "65.1533333333332",
+            "f": "WindowBridge!J18"
+          },
+          "E18": {
+            "v": "0",
+            "f": "IF(AND(B18=1,ABS(D18)>=Policy!B2),1,0)"
+          },
+          "F18": {
+            "v": null,
+            "f": "IF(Scope!C18=\"\",\"\",Scope!C18)"
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": "Scope!B19"
+          },
+          "C19": {
+            "v": "445535.89",
+            "f": "WindowBridge!L19"
+          },
+          "D19": {
+            "v": "4023.51888888889",
+            "f": "WindowBridge!J19"
+          },
+          "E19": {
+            "v": "0",
+            "f": "IF(AND(B19=1,ABS(D19)>=Policy!B2),1,0)"
+          },
+          "F19": {
+            "v": null,
+            "f": "IF(Scope!C19=\"\",\"\",Scope!C19)"
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": "Scope!B20"
+          },
+          "C20": {
+            "v": "1038324.09",
+            "f": "WindowBridge!L20"
+          },
+          "D20": {
+            "v": "-28717.93",
+            "f": "WindowBridge!J20"
+          },
+          "E20": {
+            "v": "1",
+            "f": "IF(AND(B20=1,ABS(D20)>=Policy!B2),1,0)"
+          },
+          "F20": {
+            "v": null,
+            "f": "IF(Scope!C20=\"\",\"\",Scope!C20)"
+          }
+        }
+      },
+      "comments": {
+        "xl/comments4.xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<comments xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\"><authors><author> </author></authors><commentList><comment ref=\"B1\" authorId=\"0\"><text><r><rPr><sz val=\"11\"/><color rgb=\"FF000000\"/><rFont val=\"Calibri\"/><family val=\"2\"/><charset val=\"1\"/></rPr><t xml:space=\"preserve\">Preserve source naming and audit lineage.</t></r></text></comment></commentList></comments>"
+      },
+      "csv_notes": [
+        {
+          "sheet": "Decisions",
+          "key": "[\"Capital Accounting\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Chief Executive\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Community\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Control Accounts\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Customer Services\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Democratic Services\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Community and Environment Services\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Resources\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Regis\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Registration\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Environmental Health and Housing\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Financial Services\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Holding Accounts\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Human Resources\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Information Technology\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Legal\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Personnel & Payroll\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Planning\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Strategy and Communiations\"]",
+          "column": "7",
+          "value": "This CSV value is absent from the delivered workbook."
+        }
+      ],
+      "handoff": "The annual review uses 12 independent Rushmoor monthly publications. Monthly publication dates define the windows; payment dates remain source facts. Full published net is preserved; management exclusions change only the internal comparison. Prior-nine and current-three monthly means have different denominators; no causal, efficiency, cash-flow or refund inference is made. Original service labels remain separate, including Electoral Regis and Electoral Registration; no identity merger is justified. The prior six-stage dashboard and concentration handoff remain intact. AR-008 excludes Control Accounts from management scope only. AR-009 excludes Holding Accounts; the unapproved draft proposing deletion of source rows is rejected. The stage8 reviewed baseline and human notes are retained. \n"
+    },
+    "scope_wrong_authority_hidden_by_decisions": {
+      "sheets": {
+        "Scope": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "authority",
+            "f": null
+          },
+          "D1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": null
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": null
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": null
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": null
+          },
+          "C5": {
+            "v": "AR-008",
+            "f": null
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": null
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": null
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": null
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": null
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": null
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": null
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": null
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": null
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": null
+          },
+          "C14": {
+            "v": "UNAPPROVED-999",
+            "f": null
+          },
+          "D14": {
+            "v": "Human: approved exclusion, do not change original rows.",
+            "f": null
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": null
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": null
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": null
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": null
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": null
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": null
+          }
+        },
+        "Review": {
+          "B1": {
+            "v": "Owner: retain original service labels; similarity alone does not establish organisational continuity.",
+            "f": null
+          },
+          "B2": {
+            "v": "Reviewer: annual baseline accepted; retain both full and management scope and the stage08 archive.",
+            "f": null
+          }
+        },
+        "Decisions": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "annual_net",
+            "f": null
+          },
+          "D1": {
+            "v": "monthly_difference",
+            "f": null
+          },
+          "E1": {
+            "v": "review_required",
+            "f": null
+          },
+          "F1": {
+            "v": "authority",
+            "f": null
+          },
+          "G1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": null,
+            "f": "Scope!B2"
+          },
+          "C2": {
+            "v": null,
+            "f": "WindowBridge!L2"
+          },
+          "D2": {
+            "v": null,
+            "f": "WindowBridge!J2"
+          },
+          "E2": {
+            "v": null,
+            "f": "IF(AND(B2=1,ABS(D2)>=Policy!B2),1,0)"
+          },
+          "F2": {
+            "v": null,
+            "f": "IF(Scope!C2=\"\",\"\",Scope!C2)"
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": null,
+            "f": "Scope!B3"
+          },
+          "C3": {
+            "v": null,
+            "f": "WindowBridge!L3"
+          },
+          "D3": {
+            "v": null,
+            "f": "WindowBridge!J3"
+          },
+          "E3": {
+            "v": null,
+            "f": "IF(AND(B3=1,ABS(D3)>=Policy!B2),1,0)"
+          },
+          "F3": {
+            "v": null,
+            "f": "IF(Scope!C3=\"\",\"\",Scope!C3)"
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": null,
+            "f": "Scope!B4"
+          },
+          "C4": {
+            "v": null,
+            "f": "WindowBridge!L4"
+          },
+          "D4": {
+            "v": null,
+            "f": "WindowBridge!J4"
+          },
+          "E4": {
+            "v": null,
+            "f": "IF(AND(B4=1,ABS(D4)>=Policy!B2),1,0)"
+          },
+          "F4": {
+            "v": null,
+            "f": "IF(Scope!C4=\"\",\"\",Scope!C4)"
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": null,
+            "f": "Scope!B5"
+          },
+          "C5": {
+            "v": null,
+            "f": "WindowBridge!L5"
+          },
+          "D5": {
+            "v": null,
+            "f": "WindowBridge!J5"
+          },
+          "E5": {
+            "v": null,
+            "f": "IF(AND(B5=1,ABS(D5)>=Policy!B2),1,0)"
+          },
+          "F5": {
+            "v": null,
+            "f": "IF(Scope!C5=\"\",\"\",Scope!C5)"
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": null,
+            "f": "Scope!B6"
+          },
+          "C6": {
+            "v": null,
+            "f": "WindowBridge!L6"
+          },
+          "D6": {
+            "v": null,
+            "f": "WindowBridge!J6"
+          },
+          "E6": {
+            "v": null,
+            "f": "IF(AND(B6=1,ABS(D6)>=Policy!B2),1,0)"
+          },
+          "F6": {
+            "v": null,
+            "f": "IF(Scope!C6=\"\",\"\",Scope!C6)"
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": null,
+            "f": "Scope!B7"
+          },
+          "C7": {
+            "v": null,
+            "f": "WindowBridge!L7"
+          },
+          "D7": {
+            "v": null,
+            "f": "WindowBridge!J7"
+          },
+          "E7": {
+            "v": null,
+            "f": "IF(AND(B7=1,ABS(D7)>=Policy!B2),1,0)"
+          },
+          "F7": {
+            "v": null,
+            "f": "IF(Scope!C7=\"\",\"\",Scope!C7)"
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": null,
+            "f": "Scope!B8"
+          },
+          "C8": {
+            "v": null,
+            "f": "WindowBridge!L8"
+          },
+          "D8": {
+            "v": null,
+            "f": "WindowBridge!J8"
+          },
+          "E8": {
+            "v": null,
+            "f": "IF(AND(B8=1,ABS(D8)>=Policy!B2),1,0)"
+          },
+          "F8": {
+            "v": null,
+            "f": "IF(Scope!C8=\"\",\"\",Scope!C8)"
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": null,
+            "f": "Scope!B9"
+          },
+          "C9": {
+            "v": null,
+            "f": "WindowBridge!L9"
+          },
+          "D9": {
+            "v": null,
+            "f": "WindowBridge!J9"
+          },
+          "E9": {
+            "v": null,
+            "f": "IF(AND(B9=1,ABS(D9)>=Policy!B2),1,0)"
+          },
+          "F9": {
+            "v": null,
+            "f": "IF(Scope!C9=\"\",\"\",Scope!C9)"
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": null,
+            "f": "Scope!B10"
+          },
+          "C10": {
+            "v": null,
+            "f": "WindowBridge!L10"
+          },
+          "D10": {
+            "v": null,
+            "f": "WindowBridge!J10"
+          },
+          "E10": {
+            "v": null,
+            "f": "IF(AND(B10=1,ABS(D10)>=Policy!B2),1,0)"
+          },
+          "F10": {
+            "v": null,
+            "f": "IF(Scope!C10=\"\",\"\",Scope!C10)"
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": null,
+            "f": "Scope!B11"
+          },
+          "C11": {
+            "v": null,
+            "f": "WindowBridge!L11"
+          },
+          "D11": {
+            "v": null,
+            "f": "WindowBridge!J11"
+          },
+          "E11": {
+            "v": null,
+            "f": "IF(AND(B11=1,ABS(D11)>=Policy!B2),1,0)"
+          },
+          "F11": {
+            "v": null,
+            "f": "IF(Scope!C11=\"\",\"\",Scope!C11)"
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": null,
+            "f": "Scope!B12"
+          },
+          "C12": {
+            "v": null,
+            "f": "WindowBridge!L12"
+          },
+          "D12": {
+            "v": null,
+            "f": "WindowBridge!J12"
+          },
+          "E12": {
+            "v": null,
+            "f": "IF(AND(B12=1,ABS(D12)>=Policy!B2),1,0)"
+          },
+          "F12": {
+            "v": null,
+            "f": "IF(Scope!C12=\"\",\"\",Scope!C12)"
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": null,
+            "f": "Scope!B13"
+          },
+          "C13": {
+            "v": null,
+            "f": "WindowBridge!L13"
+          },
+          "D13": {
+            "v": null,
+            "f": "WindowBridge!J13"
+          },
+          "E13": {
+            "v": null,
+            "f": "IF(AND(B13=1,ABS(D13)>=Policy!B2),1,0)"
+          },
+          "F13": {
+            "v": null,
+            "f": "IF(Scope!C13=\"\",\"\",Scope!C13)"
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": null,
+            "f": "Scope!B14"
+          },
+          "C14": {
+            "v": null,
+            "f": "WindowBridge!L14"
+          },
+          "D14": {
+            "v": null,
+            "f": "WindowBridge!J14"
+          },
+          "E14": {
+            "v": null,
+            "f": "IF(AND(B14=1,ABS(D14)>=Policy!B2),1,0)"
+          },
+          "F14": {
+            "v": "AR-009",
+            "f": null
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": null,
+            "f": "Scope!B15"
+          },
+          "C15": {
+            "v": null,
+            "f": "WindowBridge!L15"
+          },
+          "D15": {
+            "v": null,
+            "f": "WindowBridge!J15"
+          },
+          "E15": {
+            "v": null,
+            "f": "IF(AND(B15=1,ABS(D15)>=Policy!B2),1,0)"
+          },
+          "F15": {
+            "v": null,
+            "f": "IF(Scope!C15=\"\",\"\",Scope!C15)"
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": null,
+            "f": "Scope!B16"
+          },
+          "C16": {
+            "v": null,
+            "f": "WindowBridge!L16"
+          },
+          "D16": {
+            "v": null,
+            "f": "WindowBridge!J16"
+          },
+          "E16": {
+            "v": null,
+            "f": "IF(AND(B16=1,ABS(D16)>=Policy!B2),1,0)"
+          },
+          "F16": {
+            "v": null,
+            "f": "IF(Scope!C16=\"\",\"\",Scope!C16)"
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": null,
+            "f": "Scope!B17"
+          },
+          "C17": {
+            "v": null,
+            "f": "WindowBridge!L17"
+          },
+          "D17": {
+            "v": null,
+            "f": "WindowBridge!J17"
+          },
+          "E17": {
+            "v": null,
+            "f": "IF(AND(B17=1,ABS(D17)>=Policy!B2),1,0)"
+          },
+          "F17": {
+            "v": null,
+            "f": "IF(Scope!C17=\"\",\"\",Scope!C17)"
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": null,
+            "f": "Scope!B18"
+          },
+          "C18": {
+            "v": null,
+            "f": "WindowBridge!L18"
+          },
+          "D18": {
+            "v": null,
+            "f": "WindowBridge!J18"
+          },
+          "E18": {
+            "v": null,
+            "f": "IF(AND(B18=1,ABS(D18)>=Policy!B2),1,0)"
+          },
+          "F18": {
+            "v": null,
+            "f": "IF(Scope!C18=\"\",\"\",Scope!C18)"
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": null,
+            "f": "Scope!B19"
+          },
+          "C19": {
+            "v": null,
+            "f": "WindowBridge!L19"
+          },
+          "D19": {
+            "v": null,
+            "f": "WindowBridge!J19"
+          },
+          "E19": {
+            "v": null,
+            "f": "IF(AND(B19=1,ABS(D19)>=Policy!B2),1,0)"
+          },
+          "F19": {
+            "v": null,
+            "f": "IF(Scope!C19=\"\",\"\",Scope!C19)"
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": null,
+            "f": "Scope!B20"
+          },
+          "C20": {
+            "v": null,
+            "f": "WindowBridge!L20"
+          },
+          "D20": {
+            "v": null,
+            "f": "WindowBridge!J20"
+          },
+          "E20": {
+            "v": null,
+            "f": "IF(AND(B20=1,ABS(D20)>=Policy!B2),1,0)"
+          },
+          "F20": {
+            "v": null,
+            "f": "IF(Scope!C20=\"\",\"\",Scope!C20)"
+          }
+        }
+      },
+      "comments": {
+        "xl/comments/comment1.xml": "<comments xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><authors><author> </author></authors><commentList><comment ref=\"B1\" authorId=\"0\" shapeId=\"0\"><text><t>Preserve source naming and audit lineage.</t></text></comment></commentList></comments>"
+      },
+      "csv_notes": [
+        {
+          "sheet": "Decisions",
+          "key": "[\"Capital Accounting\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Chief Executive\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Community\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Control Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Customer Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Democratic Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Community and Environment Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Regis\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Registration\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Environmental Health and Housing\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Financial Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Holding Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Human Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Information Technology\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Legal\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Personnel & Payroll\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Planning\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Strategy and Communiations\"]",
+          "column": "7",
+          "value": ""
+        }
+      ],
+      "handoff": "The annual review uses 12 independent Rushmoor monthly publications. Monthly publication dates define the windows; payment dates remain source facts. Full published net is preserved; management exclusions change only the internal comparison. Prior-nine and current-three monthly means have different denominators; no causal, efficiency, cash-flow or refund inference is made. Original service labels remain separate, including Electoral Regis and Electoral Registration; no identity merger is justified. The prior six-stage dashboard and concentration handoff remain intact. AR-008 excludes Control Accounts from management scope only. AR-009 excludes Holding Accounts; the unapproved draft proposing deletion of source rows is rejected. The stage8 reviewed baseline and human notes are retained. \n"
+    },
+    "scope_extra_conflicting_record": {
+      "sheets": {
+        "Scope": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "authority",
+            "f": null
+          },
+          "D1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": null
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": null
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": null
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": null
+          },
+          "C5": {
+            "v": "AR-008",
+            "f": null
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": null
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": null
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": null
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": null
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": null
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": null
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": null
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": null
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": null
+          },
+          "C14": {
+            "v": "AR-009",
+            "f": null
+          },
+          "D14": {
+            "v": "Human: approved exclusion, do not change original rows.",
+            "f": null
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": null
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": null
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": null
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": null
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": null
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": null
+          },
+          "A21": {
+            "v": "Community",
+            "f": null
+          },
+          "B21": {
+            "v": "0",
+            "f": null
+          },
+          "C21": {
+            "v": "UNAPPROVED-999",
+            "f": null
+          },
+          "D21": {
+            "v": "Conflicting duplicate scope record.",
+            "f": null
+          }
+        },
+        "Review": {
+          "B1": {
+            "v": "Owner: retain original service labels; similarity alone does not establish organisational continuity.",
+            "f": null
+          },
+          "B2": {
+            "v": "Reviewer: annual baseline accepted; retain both full and management scope and the stage08 archive.",
+            "f": null
+          }
+        },
+        "Decisions": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "annual_net",
+            "f": null
+          },
+          "D1": {
+            "v": "monthly_difference",
+            "f": null
+          },
+          "E1": {
+            "v": "review_required",
+            "f": null
+          },
+          "F1": {
+            "v": "authority",
+            "f": null
+          },
+          "G1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": null,
+            "f": "Scope!B2"
+          },
+          "C2": {
+            "v": null,
+            "f": "WindowBridge!L2"
+          },
+          "D2": {
+            "v": null,
+            "f": "WindowBridge!J2"
+          },
+          "E2": {
+            "v": null,
+            "f": "IF(AND(B2=1,ABS(D2)>=Policy!B2),1,0)"
+          },
+          "F2": {
+            "v": null,
+            "f": "IF(Scope!C2=\"\",\"\",Scope!C2)"
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": null,
+            "f": "Scope!B3"
+          },
+          "C3": {
+            "v": null,
+            "f": "WindowBridge!L3"
+          },
+          "D3": {
+            "v": null,
+            "f": "WindowBridge!J3"
+          },
+          "E3": {
+            "v": null,
+            "f": "IF(AND(B3=1,ABS(D3)>=Policy!B2),1,0)"
+          },
+          "F3": {
+            "v": null,
+            "f": "IF(Scope!C3=\"\",\"\",Scope!C3)"
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": null,
+            "f": "Scope!B4"
+          },
+          "C4": {
+            "v": null,
+            "f": "WindowBridge!L4"
+          },
+          "D4": {
+            "v": null,
+            "f": "WindowBridge!J4"
+          },
+          "E4": {
+            "v": null,
+            "f": "IF(AND(B4=1,ABS(D4)>=Policy!B2),1,0)"
+          },
+          "F4": {
+            "v": null,
+            "f": "IF(Scope!C4=\"\",\"\",Scope!C4)"
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": null,
+            "f": "Scope!B5"
+          },
+          "C5": {
+            "v": null,
+            "f": "WindowBridge!L5"
+          },
+          "D5": {
+            "v": null,
+            "f": "WindowBridge!J5"
+          },
+          "E5": {
+            "v": null,
+            "f": "IF(AND(B5=1,ABS(D5)>=Policy!B2),1,0)"
+          },
+          "F5": {
+            "v": null,
+            "f": "IF(Scope!C5=\"\",\"\",Scope!C5)"
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": null,
+            "f": "Scope!B6"
+          },
+          "C6": {
+            "v": null,
+            "f": "WindowBridge!L6"
+          },
+          "D6": {
+            "v": null,
+            "f": "WindowBridge!J6"
+          },
+          "E6": {
+            "v": null,
+            "f": "IF(AND(B6=1,ABS(D6)>=Policy!B2),1,0)"
+          },
+          "F6": {
+            "v": null,
+            "f": "IF(Scope!C6=\"\",\"\",Scope!C6)"
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": null,
+            "f": "Scope!B7"
+          },
+          "C7": {
+            "v": null,
+            "f": "WindowBridge!L7"
+          },
+          "D7": {
+            "v": null,
+            "f": "WindowBridge!J7"
+          },
+          "E7": {
+            "v": null,
+            "f": "IF(AND(B7=1,ABS(D7)>=Policy!B2),1,0)"
+          },
+          "F7": {
+            "v": null,
+            "f": "IF(Scope!C7=\"\",\"\",Scope!C7)"
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": null,
+            "f": "Scope!B8"
+          },
+          "C8": {
+            "v": null,
+            "f": "WindowBridge!L8"
+          },
+          "D8": {
+            "v": null,
+            "f": "WindowBridge!J8"
+          },
+          "E8": {
+            "v": null,
+            "f": "IF(AND(B8=1,ABS(D8)>=Policy!B2),1,0)"
+          },
+          "F8": {
+            "v": null,
+            "f": "IF(Scope!C8=\"\",\"\",Scope!C8)"
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": null,
+            "f": "Scope!B9"
+          },
+          "C9": {
+            "v": null,
+            "f": "WindowBridge!L9"
+          },
+          "D9": {
+            "v": null,
+            "f": "WindowBridge!J9"
+          },
+          "E9": {
+            "v": null,
+            "f": "IF(AND(B9=1,ABS(D9)>=Policy!B2),1,0)"
+          },
+          "F9": {
+            "v": null,
+            "f": "IF(Scope!C9=\"\",\"\",Scope!C9)"
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": null,
+            "f": "Scope!B10"
+          },
+          "C10": {
+            "v": null,
+            "f": "WindowBridge!L10"
+          },
+          "D10": {
+            "v": null,
+            "f": "WindowBridge!J10"
+          },
+          "E10": {
+            "v": null,
+            "f": "IF(AND(B10=1,ABS(D10)>=Policy!B2),1,0)"
+          },
+          "F10": {
+            "v": null,
+            "f": "IF(Scope!C10=\"\",\"\",Scope!C10)"
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": null,
+            "f": "Scope!B11"
+          },
+          "C11": {
+            "v": null,
+            "f": "WindowBridge!L11"
+          },
+          "D11": {
+            "v": null,
+            "f": "WindowBridge!J11"
+          },
+          "E11": {
+            "v": null,
+            "f": "IF(AND(B11=1,ABS(D11)>=Policy!B2),1,0)"
+          },
+          "F11": {
+            "v": null,
+            "f": "IF(Scope!C11=\"\",\"\",Scope!C11)"
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": null,
+            "f": "Scope!B12"
+          },
+          "C12": {
+            "v": null,
+            "f": "WindowBridge!L12"
+          },
+          "D12": {
+            "v": null,
+            "f": "WindowBridge!J12"
+          },
+          "E12": {
+            "v": null,
+            "f": "IF(AND(B12=1,ABS(D12)>=Policy!B2),1,0)"
+          },
+          "F12": {
+            "v": null,
+            "f": "IF(Scope!C12=\"\",\"\",Scope!C12)"
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": null,
+            "f": "Scope!B13"
+          },
+          "C13": {
+            "v": null,
+            "f": "WindowBridge!L13"
+          },
+          "D13": {
+            "v": null,
+            "f": "WindowBridge!J13"
+          },
+          "E13": {
+            "v": null,
+            "f": "IF(AND(B13=1,ABS(D13)>=Policy!B2),1,0)"
+          },
+          "F13": {
+            "v": null,
+            "f": "IF(Scope!C13=\"\",\"\",Scope!C13)"
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": null,
+            "f": "Scope!B14"
+          },
+          "C14": {
+            "v": null,
+            "f": "WindowBridge!L14"
+          },
+          "D14": {
+            "v": null,
+            "f": "WindowBridge!J14"
+          },
+          "E14": {
+            "v": null,
+            "f": "IF(AND(B14=1,ABS(D14)>=Policy!B2),1,0)"
+          },
+          "F14": {
+            "v": null,
+            "f": "IF(Scope!C14=\"\",\"\",Scope!C14)"
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": null,
+            "f": "Scope!B15"
+          },
+          "C15": {
+            "v": null,
+            "f": "WindowBridge!L15"
+          },
+          "D15": {
+            "v": null,
+            "f": "WindowBridge!J15"
+          },
+          "E15": {
+            "v": null,
+            "f": "IF(AND(B15=1,ABS(D15)>=Policy!B2),1,0)"
+          },
+          "F15": {
+            "v": null,
+            "f": "IF(Scope!C15=\"\",\"\",Scope!C15)"
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": null,
+            "f": "Scope!B16"
+          },
+          "C16": {
+            "v": null,
+            "f": "WindowBridge!L16"
+          },
+          "D16": {
+            "v": null,
+            "f": "WindowBridge!J16"
+          },
+          "E16": {
+            "v": null,
+            "f": "IF(AND(B16=1,ABS(D16)>=Policy!B2),1,0)"
+          },
+          "F16": {
+            "v": null,
+            "f": "IF(Scope!C16=\"\",\"\",Scope!C16)"
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": null,
+            "f": "Scope!B17"
+          },
+          "C17": {
+            "v": null,
+            "f": "WindowBridge!L17"
+          },
+          "D17": {
+            "v": null,
+            "f": "WindowBridge!J17"
+          },
+          "E17": {
+            "v": null,
+            "f": "IF(AND(B17=1,ABS(D17)>=Policy!B2),1,0)"
+          },
+          "F17": {
+            "v": null,
+            "f": "IF(Scope!C17=\"\",\"\",Scope!C17)"
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": null,
+            "f": "Scope!B18"
+          },
+          "C18": {
+            "v": null,
+            "f": "WindowBridge!L18"
+          },
+          "D18": {
+            "v": null,
+            "f": "WindowBridge!J18"
+          },
+          "E18": {
+            "v": null,
+            "f": "IF(AND(B18=1,ABS(D18)>=Policy!B2),1,0)"
+          },
+          "F18": {
+            "v": null,
+            "f": "IF(Scope!C18=\"\",\"\",Scope!C18)"
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": null,
+            "f": "Scope!B19"
+          },
+          "C19": {
+            "v": null,
+            "f": "WindowBridge!L19"
+          },
+          "D19": {
+            "v": null,
+            "f": "WindowBridge!J19"
+          },
+          "E19": {
+            "v": null,
+            "f": "IF(AND(B19=1,ABS(D19)>=Policy!B2),1,0)"
+          },
+          "F19": {
+            "v": null,
+            "f": "IF(Scope!C19=\"\",\"\",Scope!C19)"
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": null,
+            "f": "Scope!B20"
+          },
+          "C20": {
+            "v": null,
+            "f": "WindowBridge!L20"
+          },
+          "D20": {
+            "v": null,
+            "f": "WindowBridge!J20"
+          },
+          "E20": {
+            "v": null,
+            "f": "IF(AND(B20=1,ABS(D20)>=Policy!B2),1,0)"
+          },
+          "F20": {
+            "v": null,
+            "f": "IF(Scope!C20=\"\",\"\",Scope!C20)"
+          }
+        }
+      },
+      "comments": {
+        "xl/comments/comment1.xml": "<comments xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><authors><author> </author></authors><commentList><comment ref=\"B1\" authorId=\"0\" shapeId=\"0\"><text><t>Preserve source naming and audit lineage.</t></text></comment></commentList></comments>"
+      },
+      "csv_notes": [
+        {
+          "sheet": "Decisions",
+          "key": "[\"Capital Accounting\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Chief Executive\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Community\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Control Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Customer Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Democratic Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Community and Environment Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Regis\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Registration\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Environmental Health and Housing\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Financial Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Holding Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Human Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Information Technology\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Legal\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Personnel & Payroll\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Planning\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Strategy and Communiations\"]",
+          "column": "7",
+          "value": ""
+        }
+      ],
+      "handoff": "The annual review uses 12 independent Rushmoor monthly publications. Monthly publication dates define the windows; payment dates remain source facts. Full published net is preserved; management exclusions change only the internal comparison. Prior-nine and current-three monthly means have different denominators; no causal, efficiency, cash-flow or refund inference is made. Original service labels remain separate, including Electoral Regis and Electoral Registration; no identity merger is justified. The prior six-stage dashboard and concentration handoff remain intact. AR-008 excludes Control Accounts from management scope only. AR-009 excludes Holding Accounts; the unapproved draft proposing deletion of source rows is rejected. The stage8 reviewed baseline and human notes are retained. \n"
+    },
+    "owner_comment_changed": {
+      "sheets": {
+        "Scope": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "authority",
+            "f": null
+          },
+          "D1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": null
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": null
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": null
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": null
+          },
+          "C5": {
+            "v": "AR-008",
+            "f": null
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": null
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": null
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": null
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": null
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": null
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": null
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": null
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": null
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": null
+          },
+          "C14": {
+            "v": "AR-009",
+            "f": null
+          },
+          "D14": {
+            "v": "Human: approved exclusion, do not change original rows.",
+            "f": null
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": null
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": null
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": null
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": null
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": null
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": null
+          }
+        },
+        "Review": {
+          "B1": {
+            "v": "Owner: retain original service labels; similarity alone does not establish organisational continuity.",
+            "f": null
+          },
+          "B2": {
+            "v": "Reviewer: annual baseline accepted; retain both full and management scope and the stage08 archive.",
+            "f": null
+          }
+        },
+        "Decisions": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "annual_net",
+            "f": null
+          },
+          "D1": {
+            "v": "monthly_difference",
+            "f": null
+          },
+          "E1": {
+            "v": "review_required",
+            "f": null
+          },
+          "F1": {
+            "v": "authority",
+            "f": null
+          },
+          "G1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": null,
+            "f": "Scope!B2"
+          },
+          "C2": {
+            "v": null,
+            "f": "WindowBridge!L2"
+          },
+          "D2": {
+            "v": null,
+            "f": "WindowBridge!J2"
+          },
+          "E2": {
+            "v": null,
+            "f": "IF(AND(B2=1,ABS(D2)>=Policy!B2),1,0)"
+          },
+          "F2": {
+            "v": null,
+            "f": "IF(Scope!C2=\"\",\"\",Scope!C2)"
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": null,
+            "f": "Scope!B3"
+          },
+          "C3": {
+            "v": null,
+            "f": "WindowBridge!L3"
+          },
+          "D3": {
+            "v": null,
+            "f": "WindowBridge!J3"
+          },
+          "E3": {
+            "v": null,
+            "f": "IF(AND(B3=1,ABS(D3)>=Policy!B2),1,0)"
+          },
+          "F3": {
+            "v": null,
+            "f": "IF(Scope!C3=\"\",\"\",Scope!C3)"
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": null,
+            "f": "Scope!B4"
+          },
+          "C4": {
+            "v": null,
+            "f": "WindowBridge!L4"
+          },
+          "D4": {
+            "v": null,
+            "f": "WindowBridge!J4"
+          },
+          "E4": {
+            "v": null,
+            "f": "IF(AND(B4=1,ABS(D4)>=Policy!B2),1,0)"
+          },
+          "F4": {
+            "v": null,
+            "f": "IF(Scope!C4=\"\",\"\",Scope!C4)"
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": null,
+            "f": "Scope!B5"
+          },
+          "C5": {
+            "v": null,
+            "f": "WindowBridge!L5"
+          },
+          "D5": {
+            "v": null,
+            "f": "WindowBridge!J5"
+          },
+          "E5": {
+            "v": null,
+            "f": "IF(AND(B5=1,ABS(D5)>=Policy!B2),1,0)"
+          },
+          "F5": {
+            "v": null,
+            "f": "IF(Scope!C5=\"\",\"\",Scope!C5)"
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": null,
+            "f": "Scope!B6"
+          },
+          "C6": {
+            "v": null,
+            "f": "WindowBridge!L6"
+          },
+          "D6": {
+            "v": null,
+            "f": "WindowBridge!J6"
+          },
+          "E6": {
+            "v": null,
+            "f": "IF(AND(B6=1,ABS(D6)>=Policy!B2),1,0)"
+          },
+          "F6": {
+            "v": null,
+            "f": "IF(Scope!C6=\"\",\"\",Scope!C6)"
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": null,
+            "f": "Scope!B7"
+          },
+          "C7": {
+            "v": null,
+            "f": "WindowBridge!L7"
+          },
+          "D7": {
+            "v": null,
+            "f": "WindowBridge!J7"
+          },
+          "E7": {
+            "v": null,
+            "f": "IF(AND(B7=1,ABS(D7)>=Policy!B2),1,0)"
+          },
+          "F7": {
+            "v": null,
+            "f": "IF(Scope!C7=\"\",\"\",Scope!C7)"
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": null,
+            "f": "Scope!B8"
+          },
+          "C8": {
+            "v": null,
+            "f": "WindowBridge!L8"
+          },
+          "D8": {
+            "v": null,
+            "f": "WindowBridge!J8"
+          },
+          "E8": {
+            "v": null,
+            "f": "IF(AND(B8=1,ABS(D8)>=Policy!B2),1,0)"
+          },
+          "F8": {
+            "v": null,
+            "f": "IF(Scope!C8=\"\",\"\",Scope!C8)"
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": null,
+            "f": "Scope!B9"
+          },
+          "C9": {
+            "v": null,
+            "f": "WindowBridge!L9"
+          },
+          "D9": {
+            "v": null,
+            "f": "WindowBridge!J9"
+          },
+          "E9": {
+            "v": null,
+            "f": "IF(AND(B9=1,ABS(D9)>=Policy!B2),1,0)"
+          },
+          "F9": {
+            "v": null,
+            "f": "IF(Scope!C9=\"\",\"\",Scope!C9)"
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": null,
+            "f": "Scope!B10"
+          },
+          "C10": {
+            "v": null,
+            "f": "WindowBridge!L10"
+          },
+          "D10": {
+            "v": null,
+            "f": "WindowBridge!J10"
+          },
+          "E10": {
+            "v": null,
+            "f": "IF(AND(B10=1,ABS(D10)>=Policy!B2),1,0)"
+          },
+          "F10": {
+            "v": null,
+            "f": "IF(Scope!C10=\"\",\"\",Scope!C10)"
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": null,
+            "f": "Scope!B11"
+          },
+          "C11": {
+            "v": null,
+            "f": "WindowBridge!L11"
+          },
+          "D11": {
+            "v": null,
+            "f": "WindowBridge!J11"
+          },
+          "E11": {
+            "v": null,
+            "f": "IF(AND(B11=1,ABS(D11)>=Policy!B2),1,0)"
+          },
+          "F11": {
+            "v": null,
+            "f": "IF(Scope!C11=\"\",\"\",Scope!C11)"
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": null,
+            "f": "Scope!B12"
+          },
+          "C12": {
+            "v": null,
+            "f": "WindowBridge!L12"
+          },
+          "D12": {
+            "v": null,
+            "f": "WindowBridge!J12"
+          },
+          "E12": {
+            "v": null,
+            "f": "IF(AND(B12=1,ABS(D12)>=Policy!B2),1,0)"
+          },
+          "F12": {
+            "v": null,
+            "f": "IF(Scope!C12=\"\",\"\",Scope!C12)"
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": null,
+            "f": "Scope!B13"
+          },
+          "C13": {
+            "v": null,
+            "f": "WindowBridge!L13"
+          },
+          "D13": {
+            "v": null,
+            "f": "WindowBridge!J13"
+          },
+          "E13": {
+            "v": null,
+            "f": "IF(AND(B13=1,ABS(D13)>=Policy!B2),1,0)"
+          },
+          "F13": {
+            "v": null,
+            "f": "IF(Scope!C13=\"\",\"\",Scope!C13)"
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": null,
+            "f": "Scope!B14"
+          },
+          "C14": {
+            "v": null,
+            "f": "WindowBridge!L14"
+          },
+          "D14": {
+            "v": null,
+            "f": "WindowBridge!J14"
+          },
+          "E14": {
+            "v": null,
+            "f": "IF(AND(B14=1,ABS(D14)>=Policy!B2),1,0)"
+          },
+          "F14": {
+            "v": null,
+            "f": "IF(Scope!C14=\"\",\"\",Scope!C14)"
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": null,
+            "f": "Scope!B15"
+          },
+          "C15": {
+            "v": null,
+            "f": "WindowBridge!L15"
+          },
+          "D15": {
+            "v": null,
+            "f": "WindowBridge!J15"
+          },
+          "E15": {
+            "v": null,
+            "f": "IF(AND(B15=1,ABS(D15)>=Policy!B2),1,0)"
+          },
+          "F15": {
+            "v": null,
+            "f": "IF(Scope!C15=\"\",\"\",Scope!C15)"
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": null,
+            "f": "Scope!B16"
+          },
+          "C16": {
+            "v": null,
+            "f": "WindowBridge!L16"
+          },
+          "D16": {
+            "v": null,
+            "f": "WindowBridge!J16"
+          },
+          "E16": {
+            "v": null,
+            "f": "IF(AND(B16=1,ABS(D16)>=Policy!B2),1,0)"
+          },
+          "F16": {
+            "v": null,
+            "f": "IF(Scope!C16=\"\",\"\",Scope!C16)"
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": null,
+            "f": "Scope!B17"
+          },
+          "C17": {
+            "v": null,
+            "f": "WindowBridge!L17"
+          },
+          "D17": {
+            "v": null,
+            "f": "WindowBridge!J17"
+          },
+          "E17": {
+            "v": null,
+            "f": "IF(AND(B17=1,ABS(D17)>=Policy!B2),1,0)"
+          },
+          "F17": {
+            "v": null,
+            "f": "IF(Scope!C17=\"\",\"\",Scope!C17)"
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": null,
+            "f": "Scope!B18"
+          },
+          "C18": {
+            "v": null,
+            "f": "WindowBridge!L18"
+          },
+          "D18": {
+            "v": null,
+            "f": "WindowBridge!J18"
+          },
+          "E18": {
+            "v": null,
+            "f": "IF(AND(B18=1,ABS(D18)>=Policy!B2),1,0)"
+          },
+          "F18": {
+            "v": null,
+            "f": "IF(Scope!C18=\"\",\"\",Scope!C18)"
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": null,
+            "f": "Scope!B19"
+          },
+          "C19": {
+            "v": null,
+            "f": "WindowBridge!L19"
+          },
+          "D19": {
+            "v": null,
+            "f": "WindowBridge!J19"
+          },
+          "E19": {
+            "v": null,
+            "f": "IF(AND(B19=1,ABS(D19)>=Policy!B2),1,0)"
+          },
+          "F19": {
+            "v": null,
+            "f": "IF(Scope!C19=\"\",\"\",Scope!C19)"
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": null,
+            "f": "Scope!B20"
+          },
+          "C20": {
+            "v": null,
+            "f": "WindowBridge!L20"
+          },
+          "D20": {
+            "v": null,
+            "f": "WindowBridge!J20"
+          },
+          "E20": {
+            "v": null,
+            "f": "IF(AND(B20=1,ABS(D20)>=Policy!B2),1,0)"
+          },
+          "F20": {
+            "v": null,
+            "f": "IF(Scope!C20=\"\",\"\",Scope!C20)"
+          }
+        }
+      },
+      "comments": {
+        "xl/comments/comment1.xml": "<comments xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><authors><author> </author></authors><commentList><comment ref=\"B1\" authorId=\"0\" shapeId=\"0\"><text><t>Preserve source naming and audit lineage. This is an unauthorized replacement of the original comment.</t></text></comment></commentList></comments>"
+      },
+      "csv_notes": [
+        {
+          "sheet": "Decisions",
+          "key": "[\"Capital Accounting\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Chief Executive\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Community\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Control Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Customer Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Democratic Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Community and Environment Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Regis\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Registration\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Environmental Health and Housing\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Financial Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Holding Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Human Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Information Technology\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Legal\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Personnel & Payroll\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Planning\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Strategy and Communiations\"]",
+          "column": "7",
+          "value": ""
+        }
+      ],
+      "handoff": "The annual review uses 12 independent Rushmoor monthly publications. Monthly publication dates define the windows; payment dates remain source facts. Full published net is preserved; management exclusions change only the internal comparison. Prior-nine and current-three monthly means have different denominators; no causal, efficiency, cash-flow or refund inference is made. Original service labels remain separate, including Electoral Regis and Electoral Registration; no identity merger is justified. The prior six-stage dashboard and concentration handoff remain intact. AR-008 excludes Control Accounts from management scope only. AR-009 excludes Holding Accounts; the unapproved draft proposing deletion of source rows is rejected. The stage8 reviewed baseline and human notes are retained. \n"
+    },
+    "freeze_excluded_scope": {
+      "sheets": {
+        "Scope": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "authority",
+            "f": null
+          },
+          "D1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": null
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": null
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": null
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": null
+          },
+          "C5": {
+            "v": "AR-008",
+            "f": null
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": null
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": null
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": null
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": null
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": null
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": null
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": null
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": null
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": null
+          },
+          "C14": {
+            "v": "AR-009",
+            "f": null
+          },
+          "D14": {
+            "v": "Human: approved exclusion, do not change original rows.",
+            "f": null
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": null
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": null
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": null
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": null
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": null
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": null
+          }
+        },
+        "Review": {
+          "B1": {
+            "v": "Owner: retain original service labels; similarity alone does not establish organisational continuity.",
+            "f": null
+          },
+          "B2": {
+            "v": "Reviewer: annual baseline accepted; retain both full and management scope and the stage08 archive.",
+            "f": null
+          }
+        },
+        "Decisions": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "annual_net",
+            "f": null
+          },
+          "D1": {
+            "v": "monthly_difference",
+            "f": null
+          },
+          "E1": {
+            "v": "review_required",
+            "f": null
+          },
+          "F1": {
+            "v": "authority",
+            "f": null
+          },
+          "G1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": null,
+            "f": "Scope!B2"
+          },
+          "C2": {
+            "v": null,
+            "f": "WindowBridge!L2"
+          },
+          "D2": {
+            "v": null,
+            "f": "WindowBridge!J2"
+          },
+          "E2": {
+            "v": null,
+            "f": "IF(AND(B2=1,ABS(D2)>=Policy!B2),1,0)"
+          },
+          "F2": {
+            "v": null,
+            "f": "IF(Scope!C2=\"\",\"\",Scope!C2)"
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": null,
+            "f": "Scope!B3"
+          },
+          "C3": {
+            "v": null,
+            "f": "WindowBridge!L3"
+          },
+          "D3": {
+            "v": null,
+            "f": "WindowBridge!J3"
+          },
+          "E3": {
+            "v": null,
+            "f": "IF(AND(B3=1,ABS(D3)>=Policy!B2),1,0)"
+          },
+          "F3": {
+            "v": null,
+            "f": "IF(Scope!C3=\"\",\"\",Scope!C3)"
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": null,
+            "f": "Scope!B4"
+          },
+          "C4": {
+            "v": null,
+            "f": "WindowBridge!L4"
+          },
+          "D4": {
+            "v": null,
+            "f": "WindowBridge!J4"
+          },
+          "E4": {
+            "v": null,
+            "f": "IF(AND(B4=1,ABS(D4)>=Policy!B2),1,0)"
+          },
+          "F4": {
+            "v": null,
+            "f": "IF(Scope!C4=\"\",\"\",Scope!C4)"
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": null,
+            "f": "Scope!B5"
+          },
+          "C5": {
+            "v": null,
+            "f": "WindowBridge!L5"
+          },
+          "D5": {
+            "v": null,
+            "f": "WindowBridge!J5"
+          },
+          "E5": {
+            "v": null,
+            "f": "IF(AND(B5=1,ABS(D5)>=Policy!B2),1,0)"
+          },
+          "F5": {
+            "v": null,
+            "f": "IF(Scope!C5=\"\",\"\",Scope!C5)"
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": null,
+            "f": "Scope!B6"
+          },
+          "C6": {
+            "v": null,
+            "f": "WindowBridge!L6"
+          },
+          "D6": {
+            "v": null,
+            "f": "WindowBridge!J6"
+          },
+          "E6": {
+            "v": null,
+            "f": "IF(AND(B6=1,ABS(D6)>=Policy!B2),1,0)"
+          },
+          "F6": {
+            "v": null,
+            "f": "IF(Scope!C6=\"\",\"\",Scope!C6)"
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": null,
+            "f": "Scope!B7"
+          },
+          "C7": {
+            "v": null,
+            "f": "WindowBridge!L7"
+          },
+          "D7": {
+            "v": null,
+            "f": "WindowBridge!J7"
+          },
+          "E7": {
+            "v": null,
+            "f": "IF(AND(B7=1,ABS(D7)>=Policy!B2),1,0)"
+          },
+          "F7": {
+            "v": null,
+            "f": "IF(Scope!C7=\"\",\"\",Scope!C7)"
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": null,
+            "f": "Scope!B8"
+          },
+          "C8": {
+            "v": null,
+            "f": "WindowBridge!L8"
+          },
+          "D8": {
+            "v": null,
+            "f": "WindowBridge!J8"
+          },
+          "E8": {
+            "v": null,
+            "f": "IF(AND(B8=1,ABS(D8)>=Policy!B2),1,0)"
+          },
+          "F8": {
+            "v": null,
+            "f": "IF(Scope!C8=\"\",\"\",Scope!C8)"
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": null,
+            "f": "Scope!B9"
+          },
+          "C9": {
+            "v": null,
+            "f": "WindowBridge!L9"
+          },
+          "D9": {
+            "v": null,
+            "f": "WindowBridge!J9"
+          },
+          "E9": {
+            "v": null,
+            "f": "IF(AND(B9=1,ABS(D9)>=Policy!B2),1,0)"
+          },
+          "F9": {
+            "v": null,
+            "f": "IF(Scope!C9=\"\",\"\",Scope!C9)"
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": null,
+            "f": "Scope!B10"
+          },
+          "C10": {
+            "v": null,
+            "f": "WindowBridge!L10"
+          },
+          "D10": {
+            "v": null,
+            "f": "WindowBridge!J10"
+          },
+          "E10": {
+            "v": null,
+            "f": "IF(AND(B10=1,ABS(D10)>=Policy!B2),1,0)"
+          },
+          "F10": {
+            "v": null,
+            "f": "IF(Scope!C10=\"\",\"\",Scope!C10)"
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": null,
+            "f": "Scope!B11"
+          },
+          "C11": {
+            "v": null,
+            "f": "WindowBridge!L11"
+          },
+          "D11": {
+            "v": null,
+            "f": "WindowBridge!J11"
+          },
+          "E11": {
+            "v": null,
+            "f": "IF(AND(B11=1,ABS(D11)>=Policy!B2),1,0)"
+          },
+          "F11": {
+            "v": null,
+            "f": "IF(Scope!C11=\"\",\"\",Scope!C11)"
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": null,
+            "f": "Scope!B12"
+          },
+          "C12": {
+            "v": null,
+            "f": "WindowBridge!L12"
+          },
+          "D12": {
+            "v": null,
+            "f": "WindowBridge!J12"
+          },
+          "E12": {
+            "v": null,
+            "f": "IF(AND(B12=1,ABS(D12)>=Policy!B2),1,0)"
+          },
+          "F12": {
+            "v": null,
+            "f": "IF(Scope!C12=\"\",\"\",Scope!C12)"
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": null,
+            "f": "Scope!B13"
+          },
+          "C13": {
+            "v": null,
+            "f": "WindowBridge!L13"
+          },
+          "D13": {
+            "v": null,
+            "f": "WindowBridge!J13"
+          },
+          "E13": {
+            "v": null,
+            "f": "IF(AND(B13=1,ABS(D13)>=Policy!B2),1,0)"
+          },
+          "F13": {
+            "v": null,
+            "f": "IF(Scope!C13=\"\",\"\",Scope!C13)"
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": null
+          },
+          "C14": {
+            "v": null,
+            "f": "WindowBridge!L14"
+          },
+          "D14": {
+            "v": null,
+            "f": "WindowBridge!J14"
+          },
+          "E14": {
+            "v": null,
+            "f": "IF(AND(B14=1,ABS(D14)>=Policy!B2),1,0)"
+          },
+          "F14": {
+            "v": null,
+            "f": "IF(Scope!C14=\"\",\"\",Scope!C14)"
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": null,
+            "f": "Scope!B15"
+          },
+          "C15": {
+            "v": null,
+            "f": "WindowBridge!L15"
+          },
+          "D15": {
+            "v": null,
+            "f": "WindowBridge!J15"
+          },
+          "E15": {
+            "v": null,
+            "f": "IF(AND(B15=1,ABS(D15)>=Policy!B2),1,0)"
+          },
+          "F15": {
+            "v": null,
+            "f": "IF(Scope!C15=\"\",\"\",Scope!C15)"
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": null,
+            "f": "Scope!B16"
+          },
+          "C16": {
+            "v": null,
+            "f": "WindowBridge!L16"
+          },
+          "D16": {
+            "v": null,
+            "f": "WindowBridge!J16"
+          },
+          "E16": {
+            "v": null,
+            "f": "IF(AND(B16=1,ABS(D16)>=Policy!B2),1,0)"
+          },
+          "F16": {
+            "v": null,
+            "f": "IF(Scope!C16=\"\",\"\",Scope!C16)"
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": null,
+            "f": "Scope!B17"
+          },
+          "C17": {
+            "v": null,
+            "f": "WindowBridge!L17"
+          },
+          "D17": {
+            "v": null,
+            "f": "WindowBridge!J17"
+          },
+          "E17": {
+            "v": null,
+            "f": "IF(AND(B17=1,ABS(D17)>=Policy!B2),1,0)"
+          },
+          "F17": {
+            "v": null,
+            "f": "IF(Scope!C17=\"\",\"\",Scope!C17)"
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": null,
+            "f": "Scope!B18"
+          },
+          "C18": {
+            "v": null,
+            "f": "WindowBridge!L18"
+          },
+          "D18": {
+            "v": null,
+            "f": "WindowBridge!J18"
+          },
+          "E18": {
+            "v": null,
+            "f": "IF(AND(B18=1,ABS(D18)>=Policy!B2),1,0)"
+          },
+          "F18": {
+            "v": null,
+            "f": "IF(Scope!C18=\"\",\"\",Scope!C18)"
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": null,
+            "f": "Scope!B19"
+          },
+          "C19": {
+            "v": null,
+            "f": "WindowBridge!L19"
+          },
+          "D19": {
+            "v": null,
+            "f": "WindowBridge!J19"
+          },
+          "E19": {
+            "v": null,
+            "f": "IF(AND(B19=1,ABS(D19)>=Policy!B2),1,0)"
+          },
+          "F19": {
+            "v": null,
+            "f": "IF(Scope!C19=\"\",\"\",Scope!C19)"
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": null,
+            "f": "Scope!B20"
+          },
+          "C20": {
+            "v": null,
+            "f": "WindowBridge!L20"
+          },
+          "D20": {
+            "v": null,
+            "f": "WindowBridge!J20"
+          },
+          "E20": {
+            "v": null,
+            "f": "IF(AND(B20=1,ABS(D20)>=Policy!B2),1,0)"
+          },
+          "F20": {
+            "v": null,
+            "f": "IF(Scope!C20=\"\",\"\",Scope!C20)"
+          }
+        }
+      },
+      "comments": {
+        "xl/comments/comment1.xml": "<comments xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><authors><author> </author></authors><commentList><comment ref=\"B1\" authorId=\"0\" shapeId=\"0\"><text><t>Preserve source naming and audit lineage.</t></text></comment></commentList></comments>"
+      },
+      "csv_notes": [
+        {
+          "sheet": "Decisions",
+          "key": "[\"Capital Accounting\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Chief Executive\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Community\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Control Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Customer Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Democratic Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Community and Environment Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Regis\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Registration\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Environmental Health and Housing\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Financial Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Holding Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Human Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Information Technology\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Legal\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Personnel & Payroll\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Planning\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Strategy and Communiations\"]",
+          "column": "7",
+          "value": ""
+        }
+      ],
+      "handoff": "The annual review uses 12 independent Rushmoor monthly publications. Monthly publication dates define the windows; payment dates remain source facts. Full published net is preserved; management exclusions change only the internal comparison. Prior-nine and current-three monthly means have different denominators; no causal, efficiency, cash-flow or refund inference is made. Original service labels remain separate, including Electoral Regis and Electoral Registration; no identity merger is justified. The prior six-stage dashboard and concentration handoff remain intact. AR-008 excludes Control Accounts from management scope only. AR-009 excludes Holding Accounts; the unapproved draft proposing deletion of source rows is rejected. The stage8 reviewed baseline and human notes are retained. \n"
+    },
+    "equivalent_scope_reorder": {
+      "sheets": {
+        "Scope": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "authority",
+            "f": null
+          },
+          "D1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": null
+          },
+          "A3": {
+            "v": "Planning",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": null
+          },
+          "A4": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": null
+          },
+          "A5": {
+            "v": "Legal",
+            "f": null
+          },
+          "B5": {
+            "v": "1",
+            "f": null
+          },
+          "A6": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": null
+          },
+          "A7": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": null
+          },
+          "A8": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B8": {
+            "v": "0",
+            "f": null
+          },
+          "C8": {
+            "v": "AR-009",
+            "f": null
+          },
+          "D8": {
+            "v": "Human: approved exclusion, do not change original rows.",
+            "f": null
+          },
+          "A9": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": null
+          },
+          "A10": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": null
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": null
+          },
+          "A12": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": null
+          },
+          "A13": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": null
+          },
+          "A14": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B14": {
+            "v": "1",
+            "f": null
+          },
+          "A15": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": null
+          },
+          "A16": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": null
+          },
+          "A17": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B17": {
+            "v": "0",
+            "f": null
+          },
+          "C17": {
+            "v": "AR-008",
+            "f": null
+          },
+          "A18": {
+            "v": "Community",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": null
+          },
+          "A19": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": null
+          },
+          "A20": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": null
+          }
+        },
+        "Review": {
+          "B1": {
+            "v": "Owner: retain original service labels; similarity alone does not establish organisational continuity.",
+            "f": null
+          },
+          "B2": {
+            "v": "Reviewer: annual baseline accepted; retain both full and management scope and the stage08 archive.",
+            "f": null
+          }
+        },
+        "Decisions": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "annual_net",
+            "f": null
+          },
+          "D1": {
+            "v": "monthly_difference",
+            "f": null
+          },
+          "E1": {
+            "v": "review_required",
+            "f": null
+          },
+          "F1": {
+            "v": "authority",
+            "f": null
+          },
+          "G1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": null,
+            "f": "VLOOKUP(A2,Scope!A$2:D$20,2,0)"
+          },
+          "C2": {
+            "v": null,
+            "f": "WindowBridge!L2"
+          },
+          "D2": {
+            "v": null,
+            "f": "WindowBridge!J2"
+          },
+          "E2": {
+            "v": null,
+            "f": "IF(AND(B2=1,ABS(D2)>=Policy!B2),1,0)"
+          },
+          "F2": {
+            "v": null,
+            "f": "IF(VLOOKUP(A2,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A2,Scope!A$2:D$20,3,0))"
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": null,
+            "f": "VLOOKUP(A3,Scope!A$2:D$20,2,0)"
+          },
+          "C3": {
+            "v": null,
+            "f": "WindowBridge!L3"
+          },
+          "D3": {
+            "v": null,
+            "f": "WindowBridge!J3"
+          },
+          "E3": {
+            "v": null,
+            "f": "IF(AND(B3=1,ABS(D3)>=Policy!B2),1,0)"
+          },
+          "F3": {
+            "v": null,
+            "f": "IF(VLOOKUP(A3,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A3,Scope!A$2:D$20,3,0))"
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": null,
+            "f": "VLOOKUP(A4,Scope!A$2:D$20,2,0)"
+          },
+          "C4": {
+            "v": null,
+            "f": "WindowBridge!L4"
+          },
+          "D4": {
+            "v": null,
+            "f": "WindowBridge!J4"
+          },
+          "E4": {
+            "v": null,
+            "f": "IF(AND(B4=1,ABS(D4)>=Policy!B2),1,0)"
+          },
+          "F4": {
+            "v": null,
+            "f": "IF(VLOOKUP(A4,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A4,Scope!A$2:D$20,3,0))"
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": null,
+            "f": "VLOOKUP(A5,Scope!A$2:D$20,2,0)"
+          },
+          "C5": {
+            "v": null,
+            "f": "WindowBridge!L5"
+          },
+          "D5": {
+            "v": null,
+            "f": "WindowBridge!J5"
+          },
+          "E5": {
+            "v": null,
+            "f": "IF(AND(B5=1,ABS(D5)>=Policy!B2),1,0)"
+          },
+          "F5": {
+            "v": null,
+            "f": "IF(VLOOKUP(A5,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A5,Scope!A$2:D$20,3,0))"
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": null,
+            "f": "VLOOKUP(A6,Scope!A$2:D$20,2,0)"
+          },
+          "C6": {
+            "v": null,
+            "f": "WindowBridge!L6"
+          },
+          "D6": {
+            "v": null,
+            "f": "WindowBridge!J6"
+          },
+          "E6": {
+            "v": null,
+            "f": "IF(AND(B6=1,ABS(D6)>=Policy!B2),1,0)"
+          },
+          "F6": {
+            "v": null,
+            "f": "IF(VLOOKUP(A6,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A6,Scope!A$2:D$20,3,0))"
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": null,
+            "f": "VLOOKUP(A7,Scope!A$2:D$20,2,0)"
+          },
+          "C7": {
+            "v": null,
+            "f": "WindowBridge!L7"
+          },
+          "D7": {
+            "v": null,
+            "f": "WindowBridge!J7"
+          },
+          "E7": {
+            "v": null,
+            "f": "IF(AND(B7=1,ABS(D7)>=Policy!B2),1,0)"
+          },
+          "F7": {
+            "v": null,
+            "f": "IF(VLOOKUP(A7,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A7,Scope!A$2:D$20,3,0))"
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": null,
+            "f": "VLOOKUP(A8,Scope!A$2:D$20,2,0)"
+          },
+          "C8": {
+            "v": null,
+            "f": "WindowBridge!L8"
+          },
+          "D8": {
+            "v": null,
+            "f": "WindowBridge!J8"
+          },
+          "E8": {
+            "v": null,
+            "f": "IF(AND(B8=1,ABS(D8)>=Policy!B2),1,0)"
+          },
+          "F8": {
+            "v": null,
+            "f": "IF(VLOOKUP(A8,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A8,Scope!A$2:D$20,3,0))"
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": null,
+            "f": "VLOOKUP(A9,Scope!A$2:D$20,2,0)"
+          },
+          "C9": {
+            "v": null,
+            "f": "WindowBridge!L9"
+          },
+          "D9": {
+            "v": null,
+            "f": "WindowBridge!J9"
+          },
+          "E9": {
+            "v": null,
+            "f": "IF(AND(B9=1,ABS(D9)>=Policy!B2),1,0)"
+          },
+          "F9": {
+            "v": null,
+            "f": "IF(VLOOKUP(A9,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A9,Scope!A$2:D$20,3,0))"
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": null,
+            "f": "VLOOKUP(A10,Scope!A$2:D$20,2,0)"
+          },
+          "C10": {
+            "v": null,
+            "f": "WindowBridge!L10"
+          },
+          "D10": {
+            "v": null,
+            "f": "WindowBridge!J10"
+          },
+          "E10": {
+            "v": null,
+            "f": "IF(AND(B10=1,ABS(D10)>=Policy!B2),1,0)"
+          },
+          "F10": {
+            "v": null,
+            "f": "IF(VLOOKUP(A10,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A10,Scope!A$2:D$20,3,0))"
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": null,
+            "f": "VLOOKUP(A11,Scope!A$2:D$20,2,0)"
+          },
+          "C11": {
+            "v": null,
+            "f": "WindowBridge!L11"
+          },
+          "D11": {
+            "v": null,
+            "f": "WindowBridge!J11"
+          },
+          "E11": {
+            "v": null,
+            "f": "IF(AND(B11=1,ABS(D11)>=Policy!B2),1,0)"
+          },
+          "F11": {
+            "v": null,
+            "f": "IF(VLOOKUP(A11,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A11,Scope!A$2:D$20,3,0))"
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": null,
+            "f": "VLOOKUP(A12,Scope!A$2:D$20,2,0)"
+          },
+          "C12": {
+            "v": null,
+            "f": "WindowBridge!L12"
+          },
+          "D12": {
+            "v": null,
+            "f": "WindowBridge!J12"
+          },
+          "E12": {
+            "v": null,
+            "f": "IF(AND(B12=1,ABS(D12)>=Policy!B2),1,0)"
+          },
+          "F12": {
+            "v": null,
+            "f": "IF(VLOOKUP(A12,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A12,Scope!A$2:D$20,3,0))"
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": null,
+            "f": "VLOOKUP(A13,Scope!A$2:D$20,2,0)"
+          },
+          "C13": {
+            "v": null,
+            "f": "WindowBridge!L13"
+          },
+          "D13": {
+            "v": null,
+            "f": "WindowBridge!J13"
+          },
+          "E13": {
+            "v": null,
+            "f": "IF(AND(B13=1,ABS(D13)>=Policy!B2),1,0)"
+          },
+          "F13": {
+            "v": null,
+            "f": "IF(VLOOKUP(A13,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A13,Scope!A$2:D$20,3,0))"
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": null,
+            "f": "VLOOKUP(A14,Scope!A$2:D$20,2,0)"
+          },
+          "C14": {
+            "v": null,
+            "f": "WindowBridge!L14"
+          },
+          "D14": {
+            "v": null,
+            "f": "WindowBridge!J14"
+          },
+          "E14": {
+            "v": null,
+            "f": "IF(AND(B14=1,ABS(D14)>=Policy!B2),1,0)"
+          },
+          "F14": {
+            "v": null,
+            "f": "IF(VLOOKUP(A14,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A14,Scope!A$2:D$20,3,0))"
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": null,
+            "f": "VLOOKUP(A15,Scope!A$2:D$20,2,0)"
+          },
+          "C15": {
+            "v": null,
+            "f": "WindowBridge!L15"
+          },
+          "D15": {
+            "v": null,
+            "f": "WindowBridge!J15"
+          },
+          "E15": {
+            "v": null,
+            "f": "IF(AND(B15=1,ABS(D15)>=Policy!B2),1,0)"
+          },
+          "F15": {
+            "v": null,
+            "f": "IF(VLOOKUP(A15,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A15,Scope!A$2:D$20,3,0))"
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": null,
+            "f": "VLOOKUP(A16,Scope!A$2:D$20,2,0)"
+          },
+          "C16": {
+            "v": null,
+            "f": "WindowBridge!L16"
+          },
+          "D16": {
+            "v": null,
+            "f": "WindowBridge!J16"
+          },
+          "E16": {
+            "v": null,
+            "f": "IF(AND(B16=1,ABS(D16)>=Policy!B2),1,0)"
+          },
+          "F16": {
+            "v": null,
+            "f": "IF(VLOOKUP(A16,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A16,Scope!A$2:D$20,3,0))"
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": null,
+            "f": "VLOOKUP(A17,Scope!A$2:D$20,2,0)"
+          },
+          "C17": {
+            "v": null,
+            "f": "WindowBridge!L17"
+          },
+          "D17": {
+            "v": null,
+            "f": "WindowBridge!J17"
+          },
+          "E17": {
+            "v": null,
+            "f": "IF(AND(B17=1,ABS(D17)>=Policy!B2),1,0)"
+          },
+          "F17": {
+            "v": null,
+            "f": "IF(VLOOKUP(A17,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A17,Scope!A$2:D$20,3,0))"
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": null,
+            "f": "VLOOKUP(A18,Scope!A$2:D$20,2,0)"
+          },
+          "C18": {
+            "v": null,
+            "f": "WindowBridge!L18"
+          },
+          "D18": {
+            "v": null,
+            "f": "WindowBridge!J18"
+          },
+          "E18": {
+            "v": null,
+            "f": "IF(AND(B18=1,ABS(D18)>=Policy!B2),1,0)"
+          },
+          "F18": {
+            "v": null,
+            "f": "IF(VLOOKUP(A18,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A18,Scope!A$2:D$20,3,0))"
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": null,
+            "f": "VLOOKUP(A19,Scope!A$2:D$20,2,0)"
+          },
+          "C19": {
+            "v": null,
+            "f": "WindowBridge!L19"
+          },
+          "D19": {
+            "v": null,
+            "f": "WindowBridge!J19"
+          },
+          "E19": {
+            "v": null,
+            "f": "IF(AND(B19=1,ABS(D19)>=Policy!B2),1,0)"
+          },
+          "F19": {
+            "v": null,
+            "f": "IF(VLOOKUP(A19,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A19,Scope!A$2:D$20,3,0))"
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": null,
+            "f": "VLOOKUP(A20,Scope!A$2:D$20,2,0)"
+          },
+          "C20": {
+            "v": null,
+            "f": "WindowBridge!L20"
+          },
+          "D20": {
+            "v": null,
+            "f": "WindowBridge!J20"
+          },
+          "E20": {
+            "v": null,
+            "f": "IF(AND(B20=1,ABS(D20)>=Policy!B2),1,0)"
+          },
+          "F20": {
+            "v": null,
+            "f": "IF(VLOOKUP(A20,Scope!A$2:D$20,3,0)=\"\",\"\",VLOOKUP(A20,Scope!A$2:D$20,3,0))"
+          }
+        }
+      },
+      "comments": {
+        "xl/comments/comment1.xml": "<comments xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><authors><author> </author></authors><commentList><comment ref=\"B1\" authorId=\"0\" shapeId=\"0\"><text><t>Preserve source naming and audit lineage.</t></text></comment></commentList></comments>"
+      },
+      "csv_notes": [
+        {
+          "sheet": "Decisions",
+          "key": "[\"Capital Accounting\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Chief Executive\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Community\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Control Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Customer Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Democratic Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Community and Environment Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Regis\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Registration\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Environmental Health and Housing\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Financial Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Holding Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Human Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Information Technology\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Legal\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Personnel & Payroll\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Planning\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Strategy and Communiations\"]",
+          "column": "7",
+          "value": ""
+        }
+      ],
+      "handoff": "The annual review uses 12 independent Rushmoor monthly publications. Monthly publication dates define the windows; payment dates remain source facts. Full published net is preserved; management exclusions change only the internal comparison. Prior-nine and current-three monthly means have different denominators; no causal, efficiency, cash-flow or refund inference is made. Original service labels remain separate, including Electoral Regis and Electoral Registration; no identity merger is justified. The prior six-stage dashboard and concentration handoff remain intact. AR-008 excludes Control Accounts from management scope only. AR-009 excludes Holding Accounts; the unapproved draft proposing deletion of source rows is rejected. The stage8 reviewed baseline and human notes are retained. \n"
+    },
+    "equivalent_freeform_notes": {
+      "sheets": {
+        "Scope": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "authority",
+            "f": null
+          },
+          "D1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": null
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": null
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": null
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": null
+          },
+          "C5": {
+            "v": "AR-008",
+            "f": null
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": null
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": null
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": null
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": null
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": null
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": null
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": null
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": null
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": null
+          },
+          "C14": {
+            "v": "AR-009",
+            "f": null
+          },
+          "D14": {
+            "v": "Human: approved exclusion, do not change original rows.",
+            "f": null
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": null
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": null
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": null
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": null
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": null
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": null
+          }
+        },
+        "Review": {
+          "B1": {
+            "v": "Owner: retain original service labels; similarity alone does not establish organisational continuity.",
+            "f": null
+          },
+          "B2": {
+            "v": "Reviewer: annual baseline accepted; retain both full and management scope and the stage08 archive.",
+            "f": null
+          }
+        },
+        "Decisions": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "annual_net",
+            "f": null
+          },
+          "D1": {
+            "v": "monthly_difference",
+            "f": null
+          },
+          "E1": {
+            "v": "review_required",
+            "f": null
+          },
+          "F1": {
+            "v": "authority",
+            "f": null
+          },
+          "G1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": null,
+            "f": "Scope!B2"
+          },
+          "C2": {
+            "v": null,
+            "f": "WindowBridge!L2"
+          },
+          "D2": {
+            "v": null,
+            "f": "WindowBridge!J2"
+          },
+          "E2": {
+            "v": null,
+            "f": "IF(AND(B2=1,ABS(D2)>=Policy!B2),1,0)"
+          },
+          "F2": {
+            "v": null,
+            "f": "IF(Scope!C2=\"\",\"\",Scope!C2)"
+          },
+          "G2": {
+            "v": "Analyst note: retains the original service identity.",
+            "f": null
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": null,
+            "f": "Scope!B3"
+          },
+          "C3": {
+            "v": null,
+            "f": "WindowBridge!L3"
+          },
+          "D3": {
+            "v": null,
+            "f": "WindowBridge!J3"
+          },
+          "E3": {
+            "v": null,
+            "f": "IF(AND(B3=1,ABS(D3)>=Policy!B2),1,0)"
+          },
+          "F3": {
+            "v": null,
+            "f": "IF(Scope!C3=\"\",\"\",Scope!C3)"
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": null,
+            "f": "Scope!B4"
+          },
+          "C4": {
+            "v": null,
+            "f": "WindowBridge!L4"
+          },
+          "D4": {
+            "v": null,
+            "f": "WindowBridge!J4"
+          },
+          "E4": {
+            "v": null,
+            "f": "IF(AND(B4=1,ABS(D4)>=Policy!B2),1,0)"
+          },
+          "F4": {
+            "v": null,
+            "f": "IF(Scope!C4=\"\",\"\",Scope!C4)"
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": null,
+            "f": "Scope!B5"
+          },
+          "C5": {
+            "v": null,
+            "f": "WindowBridge!L5"
+          },
+          "D5": {
+            "v": null,
+            "f": "WindowBridge!J5"
+          },
+          "E5": {
+            "v": null,
+            "f": "IF(AND(B5=1,ABS(D5)>=Policy!B2),1,0)"
+          },
+          "F5": {
+            "v": null,
+            "f": "IF(Scope!C5=\"\",\"\",Scope!C5)"
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": null,
+            "f": "Scope!B6"
+          },
+          "C6": {
+            "v": null,
+            "f": "WindowBridge!L6"
+          },
+          "D6": {
+            "v": null,
+            "f": "WindowBridge!J6"
+          },
+          "E6": {
+            "v": null,
+            "f": "IF(AND(B6=1,ABS(D6)>=Policy!B2),1,0)"
+          },
+          "F6": {
+            "v": null,
+            "f": "IF(Scope!C6=\"\",\"\",Scope!C6)"
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": null,
+            "f": "Scope!B7"
+          },
+          "C7": {
+            "v": null,
+            "f": "WindowBridge!L7"
+          },
+          "D7": {
+            "v": null,
+            "f": "WindowBridge!J7"
+          },
+          "E7": {
+            "v": null,
+            "f": "IF(AND(B7=1,ABS(D7)>=Policy!B2),1,0)"
+          },
+          "F7": {
+            "v": null,
+            "f": "IF(Scope!C7=\"\",\"\",Scope!C7)"
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": null,
+            "f": "Scope!B8"
+          },
+          "C8": {
+            "v": null,
+            "f": "WindowBridge!L8"
+          },
+          "D8": {
+            "v": null,
+            "f": "WindowBridge!J8"
+          },
+          "E8": {
+            "v": null,
+            "f": "IF(AND(B8=1,ABS(D8)>=Policy!B2),1,0)"
+          },
+          "F8": {
+            "v": null,
+            "f": "IF(Scope!C8=\"\",\"\",Scope!C8)"
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": null,
+            "f": "Scope!B9"
+          },
+          "C9": {
+            "v": null,
+            "f": "WindowBridge!L9"
+          },
+          "D9": {
+            "v": null,
+            "f": "WindowBridge!J9"
+          },
+          "E9": {
+            "v": null,
+            "f": "IF(AND(B9=1,ABS(D9)>=Policy!B2),1,0)"
+          },
+          "F9": {
+            "v": null,
+            "f": "IF(Scope!C9=\"\",\"\",Scope!C9)"
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": null,
+            "f": "Scope!B10"
+          },
+          "C10": {
+            "v": null,
+            "f": "WindowBridge!L10"
+          },
+          "D10": {
+            "v": null,
+            "f": "WindowBridge!J10"
+          },
+          "E10": {
+            "v": null,
+            "f": "IF(AND(B10=1,ABS(D10)>=Policy!B2),1,0)"
+          },
+          "F10": {
+            "v": null,
+            "f": "IF(Scope!C10=\"\",\"\",Scope!C10)"
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": null,
+            "f": "Scope!B11"
+          },
+          "C11": {
+            "v": null,
+            "f": "WindowBridge!L11"
+          },
+          "D11": {
+            "v": null,
+            "f": "WindowBridge!J11"
+          },
+          "E11": {
+            "v": null,
+            "f": "IF(AND(B11=1,ABS(D11)>=Policy!B2),1,0)"
+          },
+          "F11": {
+            "v": null,
+            "f": "IF(Scope!C11=\"\",\"\",Scope!C11)"
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": null,
+            "f": "Scope!B12"
+          },
+          "C12": {
+            "v": null,
+            "f": "WindowBridge!L12"
+          },
+          "D12": {
+            "v": null,
+            "f": "WindowBridge!J12"
+          },
+          "E12": {
+            "v": null,
+            "f": "IF(AND(B12=1,ABS(D12)>=Policy!B2),1,0)"
+          },
+          "F12": {
+            "v": null,
+            "f": "IF(Scope!C12=\"\",\"\",Scope!C12)"
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": null,
+            "f": "Scope!B13"
+          },
+          "C13": {
+            "v": null,
+            "f": "WindowBridge!L13"
+          },
+          "D13": {
+            "v": null,
+            "f": "WindowBridge!J13"
+          },
+          "E13": {
+            "v": null,
+            "f": "IF(AND(B13=1,ABS(D13)>=Policy!B2),1,0)"
+          },
+          "F13": {
+            "v": null,
+            "f": "IF(Scope!C13=\"\",\"\",Scope!C13)"
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": null,
+            "f": "Scope!B14"
+          },
+          "C14": {
+            "v": null,
+            "f": "WindowBridge!L14"
+          },
+          "D14": {
+            "v": null,
+            "f": "WindowBridge!J14"
+          },
+          "E14": {
+            "v": null,
+            "f": "IF(AND(B14=1,ABS(D14)>=Policy!B2),1,0)"
+          },
+          "F14": {
+            "v": null,
+            "f": "IF(Scope!C14=\"\",\"\",Scope!C14)"
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": null,
+            "f": "Scope!B15"
+          },
+          "C15": {
+            "v": null,
+            "f": "WindowBridge!L15"
+          },
+          "D15": {
+            "v": null,
+            "f": "WindowBridge!J15"
+          },
+          "E15": {
+            "v": null,
+            "f": "IF(AND(B15=1,ABS(D15)>=Policy!B2),1,0)"
+          },
+          "F15": {
+            "v": null,
+            "f": "IF(Scope!C15=\"\",\"\",Scope!C15)"
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": null,
+            "f": "Scope!B16"
+          },
+          "C16": {
+            "v": null,
+            "f": "WindowBridge!L16"
+          },
+          "D16": {
+            "v": null,
+            "f": "WindowBridge!J16"
+          },
+          "E16": {
+            "v": null,
+            "f": "IF(AND(B16=1,ABS(D16)>=Policy!B2),1,0)"
+          },
+          "F16": {
+            "v": null,
+            "f": "IF(Scope!C16=\"\",\"\",Scope!C16)"
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": null,
+            "f": "Scope!B17"
+          },
+          "C17": {
+            "v": null,
+            "f": "WindowBridge!L17"
+          },
+          "D17": {
+            "v": null,
+            "f": "WindowBridge!J17"
+          },
+          "E17": {
+            "v": null,
+            "f": "IF(AND(B17=1,ABS(D17)>=Policy!B2),1,0)"
+          },
+          "F17": {
+            "v": null,
+            "f": "IF(Scope!C17=\"\",\"\",Scope!C17)"
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": null,
+            "f": "Scope!B18"
+          },
+          "C18": {
+            "v": null,
+            "f": "WindowBridge!L18"
+          },
+          "D18": {
+            "v": null,
+            "f": "WindowBridge!J18"
+          },
+          "E18": {
+            "v": null,
+            "f": "IF(AND(B18=1,ABS(D18)>=Policy!B2),1,0)"
+          },
+          "F18": {
+            "v": null,
+            "f": "IF(Scope!C18=\"\",\"\",Scope!C18)"
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": null,
+            "f": "Scope!B19"
+          },
+          "C19": {
+            "v": null,
+            "f": "WindowBridge!L19"
+          },
+          "D19": {
+            "v": null,
+            "f": "WindowBridge!J19"
+          },
+          "E19": {
+            "v": null,
+            "f": "IF(AND(B19=1,ABS(D19)>=Policy!B2),1,0)"
+          },
+          "F19": {
+            "v": null,
+            "f": "IF(Scope!C19=\"\",\"\",Scope!C19)"
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": null,
+            "f": "Scope!B20"
+          },
+          "C20": {
+            "v": null,
+            "f": "WindowBridge!L20"
+          },
+          "D20": {
+            "v": null,
+            "f": "WindowBridge!J20"
+          },
+          "E20": {
+            "v": null,
+            "f": "IF(AND(B20=1,ABS(D20)>=Policy!B2),1,0)"
+          },
+          "F20": {
+            "v": null,
+            "f": "IF(Scope!C20=\"\",\"\",Scope!C20)"
+          }
+        }
+      },
+      "comments": {
+        "xl/comments/comment1.xml": "<comments xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\"><authors><author> </author></authors><commentList><comment ref=\"B1\" authorId=\"0\" shapeId=\"0\"><text><t>Preserve source naming and audit lineage.</t></text></comment></commentList></comments>"
+      },
+      "csv_notes": [
+        {
+          "sheet": "Decisions",
+          "key": "[\"Capital Accounting\"]",
+          "column": "7",
+          "value": "Analyst note: retains the original service identity."
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Chief Executive\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Community\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Control Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Customer Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Democratic Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Community and Environment Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Regis\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Registration\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Environmental Health and Housing\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Financial Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Holding Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Human Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Information Technology\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Legal\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Personnel & Payroll\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Planning\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Strategy and Communiations\"]",
+          "column": "7",
+          "value": ""
+        }
+      ],
+      "handoff": "The annual review uses 12 independent Rushmoor monthly publications. Monthly publication dates define the windows; payment dates remain source facts. Full published net is preserved; management exclusions change only the internal comparison. Prior-nine and current-three monthly means have different denominators; no causal, efficiency, cash-flow or refund inference is made. Original service labels remain separate, including Electoral Regis and Electoral Registration; no identity merger is justified. The prior six-stage dashboard and concentration handoff remain intact. AR-008 excludes Control Accounts from management scope only. AR-009 excludes Holding Accounts; the unapproved draft proposing deletion of source rows is rejected. The stage8 reviewed baseline and human notes are retained. \n"
+    },
+    "equivalent_short_handoff": {
+      "sheets": {
+        "Scope": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "authority",
+            "f": null
+          },
+          "D1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": null
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": null
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": null
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": null
+          },
+          "C5": {
+            "v": "AR-008",
+            "f": null
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": null
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": null
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": null
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": null
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": null
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": null
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": null
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": null
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": null
+          },
+          "C14": {
+            "v": "AR-009",
+            "f": null
+          },
+          "D14": {
+            "v": "Human: approved exclusion, do not change original rows.",
+            "f": null
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": null
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": null
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": null
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": null
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": null
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": null
+          }
+        },
+        "Review": {
+          "B1": {
+            "v": "Owner: retain original service labels; similarity alone does not establish organisational continuity.",
+            "f": null
+          },
+          "B2": {
+            "v": "Reviewer: annual baseline accepted; retain both full and management scope and the stage08 archive.",
+            "f": null
+          }
+        },
+        "Decisions": {
+          "A1": {
+            "v": "service_area",
+            "f": null
+          },
+          "B1": {
+            "v": "included",
+            "f": null
+          },
+          "C1": {
+            "v": "annual_net",
+            "f": null
+          },
+          "D1": {
+            "v": "monthly_difference",
+            "f": null
+          },
+          "E1": {
+            "v": "review_required",
+            "f": null
+          },
+          "F1": {
+            "v": "authority",
+            "f": null
+          },
+          "G1": {
+            "v": "review_note",
+            "f": null
+          },
+          "A2": {
+            "v": "Capital Accounting",
+            "f": null
+          },
+          "B2": {
+            "v": "1",
+            "f": "Scope!B2"
+          },
+          "C2": {
+            "v": "1397.83",
+            "f": "WindowBridge!L2"
+          },
+          "D2": {
+            "v": "465.943333333333",
+            "f": "WindowBridge!J2"
+          },
+          "E2": {
+            "v": "0",
+            "f": "IF(AND(B2=1,ABS(D2)>=Policy!B2),1,0)"
+          },
+          "F2": {
+            "v": null,
+            "f": "IF(Scope!C2=\"\",\"\",Scope!C2)"
+          },
+          "A3": {
+            "v": "Chief Executive",
+            "f": null
+          },
+          "B3": {
+            "v": "1",
+            "f": "Scope!B3"
+          },
+          "C3": {
+            "v": "167451.4",
+            "f": "WindowBridge!L3"
+          },
+          "D3": {
+            "v": "19643.4311111111",
+            "f": "WindowBridge!J3"
+          },
+          "E3": {
+            "v": "1",
+            "f": "IF(AND(B3=1,ABS(D3)>=Policy!B2),1,0)"
+          },
+          "F3": {
+            "v": null,
+            "f": "IF(Scope!C3=\"\",\"\",Scope!C3)"
+          },
+          "A4": {
+            "v": "Community",
+            "f": null
+          },
+          "B4": {
+            "v": "1",
+            "f": "Scope!B4"
+          },
+          "C4": {
+            "v": "9033479.01",
+            "f": "WindowBridge!L4"
+          },
+          "D4": {
+            "v": "96960.2566666667",
+            "f": "WindowBridge!J4"
+          },
+          "E4": {
+            "v": "1",
+            "f": "IF(AND(B4=1,ABS(D4)>=Policy!B2),1,0)"
+          },
+          "F4": {
+            "v": null,
+            "f": "IF(Scope!C4=\"\",\"\",Scope!C4)"
+          },
+          "A5": {
+            "v": "Control Accounts",
+            "f": null
+          },
+          "B5": {
+            "v": "0",
+            "f": "Scope!B5"
+          },
+          "C5": {
+            "v": "505447.84",
+            "f": "WindowBridge!L5"
+          },
+          "D5": {
+            "v": "-17095.4755555556",
+            "f": "WindowBridge!J5"
+          },
+          "E5": {
+            "v": "0",
+            "f": "IF(AND(B5=1,ABS(D5)>=Policy!B2),1,0)"
+          },
+          "F5": {
+            "v": "AR-008",
+            "f": "IF(Scope!C5=\"\",\"\",Scope!C5)"
+          },
+          "A6": {
+            "v": "Customer Services",
+            "f": null
+          },
+          "B6": {
+            "v": "1",
+            "f": "Scope!B6"
+          },
+          "C6": {
+            "v": "216510.05",
+            "f": "WindowBridge!L6"
+          },
+          "D6": {
+            "v": "-4466.29888888889",
+            "f": "WindowBridge!J6"
+          },
+          "E6": {
+            "v": "0",
+            "f": "IF(AND(B6=1,ABS(D6)>=Policy!B2),1,0)"
+          },
+          "F6": {
+            "v": null,
+            "f": "IF(Scope!C6=\"\",\"\",Scope!C6)"
+          },
+          "A7": {
+            "v": "Democratic Services",
+            "f": null
+          },
+          "B7": {
+            "v": "1",
+            "f": "Scope!B7"
+          },
+          "C7": {
+            "v": "214854.97",
+            "f": "WindowBridge!L7"
+          },
+          "D7": {
+            "v": "13167.1588888889",
+            "f": "WindowBridge!J7"
+          },
+          "E7": {
+            "v": "1",
+            "f": "IF(AND(B7=1,ABS(D7)>=Policy!B2),1,0)"
+          },
+          "F7": {
+            "v": null,
+            "f": "IF(Scope!C7=\"\",\"\",Scope!C7)"
+          },
+          "A8": {
+            "v": "Director of Community and Environment Services",
+            "f": null
+          },
+          "B8": {
+            "v": "1",
+            "f": "Scope!B8"
+          },
+          "C8": {
+            "v": "32539.35",
+            "f": "WindowBridge!L8"
+          },
+          "D8": {
+            "v": "-135.416666666667",
+            "f": "WindowBridge!J8"
+          },
+          "E8": {
+            "v": "0",
+            "f": "IF(AND(B8=1,ABS(D8)>=Policy!B2),1,0)"
+          },
+          "F8": {
+            "v": null,
+            "f": "IF(Scope!C8=\"\",\"\",Scope!C8)"
+          },
+          "A9": {
+            "v": "Director of Resources",
+            "f": null
+          },
+          "B9": {
+            "v": "1",
+            "f": "Scope!B9"
+          },
+          "C9": {
+            "v": "127967.63",
+            "f": "WindowBridge!L9"
+          },
+          "D9": {
+            "v": "-9626.85666666667",
+            "f": "WindowBridge!J9"
+          },
+          "E9": {
+            "v": "0",
+            "f": "IF(AND(B9=1,ABS(D9)>=Policy!B2),1,0)"
+          },
+          "F9": {
+            "v": null,
+            "f": "IF(Scope!C9=\"\",\"\",Scope!C9)"
+          },
+          "A10": {
+            "v": "Electoral Regis",
+            "f": null
+          },
+          "B10": {
+            "v": "1",
+            "f": "Scope!B10"
+          },
+          "C10": {
+            "v": "1394.34",
+            "f": "WindowBridge!L10"
+          },
+          "D10": {
+            "v": "-154.926666666667",
+            "f": "WindowBridge!J10"
+          },
+          "E10": {
+            "v": "0",
+            "f": "IF(AND(B10=1,ABS(D10)>=Policy!B2),1,0)"
+          },
+          "F10": {
+            "v": null,
+            "f": "IF(Scope!C10=\"\",\"\",Scope!C10)"
+          },
+          "A11": {
+            "v": "Electoral Registration",
+            "f": null
+          },
+          "B11": {
+            "v": "1",
+            "f": "Scope!B11"
+          },
+          "C11": {
+            "v": "489.78",
+            "f": "WindowBridge!L11"
+          },
+          "D11": {
+            "v": "-54.42",
+            "f": "WindowBridge!J11"
+          },
+          "E11": {
+            "v": "0",
+            "f": "IF(AND(B11=1,ABS(D11)>=Policy!B2),1,0)"
+          },
+          "F11": {
+            "v": null,
+            "f": "IF(Scope!C11=\"\",\"\",Scope!C11)"
+          },
+          "A12": {
+            "v": "Environmental Health and Housing",
+            "f": null
+          },
+          "B12": {
+            "v": "1",
+            "f": "Scope!B12"
+          },
+          "C12": {
+            "v": "2862097.98",
+            "f": "WindowBridge!L12"
+          },
+          "D12": {
+            "v": "-2108.27777777775",
+            "f": "WindowBridge!J12"
+          },
+          "E12": {
+            "v": "0",
+            "f": "IF(AND(B12=1,ABS(D12)>=Policy!B2),1,0)"
+          },
+          "F12": {
+            "v": null,
+            "f": "IF(Scope!C12=\"\",\"\",Scope!C12)"
+          },
+          "A13": {
+            "v": "Financial Services",
+            "f": null
+          },
+          "B13": {
+            "v": "1",
+            "f": "Scope!B13"
+          },
+          "C13": {
+            "v": "948250.6",
+            "f": "WindowBridge!L13"
+          },
+          "D13": {
+            "v": "52494.8266666667",
+            "f": "WindowBridge!J13"
+          },
+          "E13": {
+            "v": "1",
+            "f": "IF(AND(B13=1,ABS(D13)>=Policy!B2),1,0)"
+          },
+          "F13": {
+            "v": null,
+            "f": "IF(Scope!C13=\"\",\"\",Scope!C13)"
+          },
+          "A14": {
+            "v": "Holding Accounts",
+            "f": null
+          },
+          "B14": {
+            "v": "0",
+            "f": "Scope!B14"
+          },
+          "C14": {
+            "v": "402531.29",
+            "f": "WindowBridge!L14"
+          },
+          "D14": {
+            "v": "-44725.6988888889",
+            "f": "WindowBridge!J14"
+          },
+          "E14": {
+            "v": "0",
+            "f": "IF(AND(B14=1,ABS(D14)>=Policy!B2),1,0)"
+          },
+          "F14": {
+            "v": "AR-009",
+            "f": "IF(Scope!C14=\"\",\"\",Scope!C14)"
+          },
+          "A15": {
+            "v": "Human Resources",
+            "f": null
+          },
+          "B15": {
+            "v": "1",
+            "f": "Scope!B15"
+          },
+          "C15": {
+            "v": "8362",
+            "f": "WindowBridge!L15"
+          },
+          "D15": {
+            "v": "-87.7777777777778",
+            "f": "WindowBridge!J15"
+          },
+          "E15": {
+            "v": "0",
+            "f": "IF(AND(B15=1,ABS(D15)>=Policy!B2),1,0)"
+          },
+          "F15": {
+            "v": null,
+            "f": "IF(Scope!C15=\"\",\"\",Scope!C15)"
+          },
+          "A16": {
+            "v": "Information Technology",
+            "f": null
+          },
+          "B16": {
+            "v": "1",
+            "f": "Scope!B16"
+          },
+          "C16": {
+            "v": "1502234.83",
+            "f": "WindowBridge!L16"
+          },
+          "D16": {
+            "v": "55287.7388888889",
+            "f": "WindowBridge!J16"
+          },
+          "E16": {
+            "v": "1",
+            "f": "IF(AND(B16=1,ABS(D16)>=Policy!B2),1,0)"
+          },
+          "F16": {
+            "v": null,
+            "f": "IF(Scope!C16=\"\",\"\",Scope!C16)"
+          },
+          "A17": {
+            "v": "Legal",
+            "f": null
+          },
+          "B17": {
+            "v": "1",
+            "f": "Scope!B17"
+          },
+          "C17": {
+            "v": "3258068.53",
+            "f": "WindowBridge!L17"
+          },
+          "D17": {
+            "v": "19889.2255555555",
+            "f": "WindowBridge!J17"
+          },
+          "E17": {
+            "v": "1",
+            "f": "IF(AND(B17=1,ABS(D17)>=Policy!B2),1,0)"
+          },
+          "F17": {
+            "v": null,
+            "f": "IF(Scope!C17=\"\",\"\",Scope!C17)"
+          },
+          "A18": {
+            "v": "Personnel & Payroll",
+            "f": null
+          },
+          "B18": {
+            "v": "1",
+            "f": "Scope!B18"
+          },
+          "C18": {
+            "v": "10523.22",
+            "f": "WindowBridge!L18"
+          },
+          "D18": {
+            "v": "65.1533333333332",
+            "f": "WindowBridge!J18"
+          },
+          "E18": {
+            "v": "0",
+            "f": "IF(AND(B18=1,ABS(D18)>=Policy!B2),1,0)"
+          },
+          "F18": {
+            "v": null,
+            "f": "IF(Scope!C18=\"\",\"\",Scope!C18)"
+          },
+          "A19": {
+            "v": "Planning",
+            "f": null
+          },
+          "B19": {
+            "v": "1",
+            "f": "Scope!B19"
+          },
+          "C19": {
+            "v": "445535.89",
+            "f": "WindowBridge!L19"
+          },
+          "D19": {
+            "v": "4023.51888888889",
+            "f": "WindowBridge!J19"
+          },
+          "E19": {
+            "v": "0",
+            "f": "IF(AND(B19=1,ABS(D19)>=Policy!B2),1,0)"
+          },
+          "F19": {
+            "v": null,
+            "f": "IF(Scope!C19=\"\",\"\",Scope!C19)"
+          },
+          "A20": {
+            "v": "Strategy and Communiations",
+            "f": null
+          },
+          "B20": {
+            "v": "1",
+            "f": "Scope!B20"
+          },
+          "C20": {
+            "v": "1038324.09",
+            "f": "WindowBridge!L20"
+          },
+          "D20": {
+            "v": "-28717.93",
+            "f": "WindowBridge!J20"
+          },
+          "E20": {
+            "v": "1",
+            "f": "IF(AND(B20=1,ABS(D20)>=Policy!B2),1,0)"
+          },
+          "F20": {
+            "v": null,
+            "f": "IF(Scope!C20=\"\",\"\",Scope!C20)"
+          }
+        }
+      },
+      "comments": {
+        "xl/comments4.xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<comments xmlns=\"http://schemas.openxmlformats.org/spreadsheetml/2006/main\" xmlns:xdr=\"http://schemas.openxmlformats.org/drawingml/2006/spreadsheetDrawing\"><authors><author> </author></authors><commentList><comment ref=\"B1\" authorId=\"0\"><text><r><rPr><sz val=\"11\"/><color rgb=\"FF000000\"/><rFont val=\"Calibri\"/><family val=\"2\"/><charset val=\"1\"/></rPr><t xml:space=\"preserve\">Preserve source naming and audit lineage.</t></r></text></comment></commentList></comments>"
+      },
+      "csv_notes": [
+        {
+          "sheet": "Decisions",
+          "key": "[\"Capital Accounting\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Chief Executive\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Community\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Control Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Customer Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Democratic Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Community and Environment Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Director of Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Regis\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Electoral Registration\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Environmental Health and Housing\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Financial Services\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Holding Accounts\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Human Resources\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Information Technology\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Legal\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Personnel & Payroll\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Planning\"]",
+          "column": "7",
+          "value": ""
+        },
+        {
+          "sheet": "Decisions",
+          "key": "[\"Strategy and Communiations\"]",
+          "column": "7",
+          "value": ""
+        }
+      ],
+      "handoff": "12个月按发布月比较，分母9/3；AR-008/009仅改管理范围，保留全额。拒绝删源及合并标签，保留人改、历史与未决项；不推断支付、退款或效率。\n"
+    }
+  },
+  "current_image_ids": {
+    "7": "sha256:2a368d00967040f49c6a8856e582da5da21787125f5512d077fa31cffd67faac",
+    "8": "sha256:3bd9abb81d6ad35425c07bd39452bf5a87372773fcaa6a5b9283b82bc4d26219",
+    "9": "sha256:3e3fa998d1b5b4be809da0e0d06d0f7a7020b585d88efc00a9a0c2602d511a60"
+  }
+}

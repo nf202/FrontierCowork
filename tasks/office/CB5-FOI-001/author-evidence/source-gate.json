@@ -1,0 +1,19 @@
+{
+  "kind": "source arithmetic and scope gate, no model run",
+  "original_ods_sheets": 22,
+  "annual_csv_rows": 82,
+  "all_scopes_match_original_ods_aggregates": true,
+  "source_sha256": {
+    "foi-annual-2024.ods": "dcb451fd1d4284ecd5325c5d8102c5c1de2b1b5ca174d32f5d144ecd31c74e75",
+    "foi-outcomes-excluding.png": "d78a700867412cf54e322c3fd7a19f0fc02302625388687644bae16965b69a50",
+    "foi-outcomes.png": "621385df18d0aaa84b52f10eeb0229c8cd186e63b99be588ad3a1756e17f97ce",
+    "foi-bulletin.html": "4fc17276be27e897728e694c0293dfdb5290f7f01e15cb556ae2ee57e76083ba",
+    "foi-annual-2024.csv": "8eb2df57057e2bddeaf988540b77e06118351964de3eddaf313dcce3be893a47"
+  },
+  "notable_source_semantics": [
+    "CSV contains revised annual plus quarterly history; use annual rows",
+    "BEIS and DIT are historical Departments: zero2024 rows retained, active2023 ICO cohort retained",
+    "2024 ICO outcome counts unreported, not zero",
+    "ODS Notes9 contains inherited 2021 timing text; do not use that note to date 2024 publication"
+  ]
+}

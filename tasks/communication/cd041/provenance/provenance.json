@@ -1,0 +1,91 @@
+{
+  "case": "duke",
+  "source_family": "EDRM_Enron_v2",
+  "scope_family": "duke",
+  "source_docids": [
+    "3.622522.D5TV3D2CRKDMTV5OQE12FOMZKQNOAGSNB",
+    "3.619414.MLWSRFQRDW0PMDRMU0ZNZHU3TSVXIBTFA",
+    "3.626513.EG4B5TBS3DTFUPOA0RXDM55SJFAERCWBB",
+    "3.626613.HB5W2C51FLMK4Z1UZUDC2PIV3HO5FK3AB",
+    "3.622403.BI54BHSIHZODAHG1N3HCKT4ZOB5C5KVAB",
+    "3.622399.EDXFESLU0BTAQIKU14RAVEMFP3Y2MCGKA",
+    "3.626644.NC2WDNK5ALDGFEVIU0TJ0JROQ1HGVBBDA",
+    "3.622285.HJJ4WRL3MJGGHLKTZZOGAL5GP3JBJCKNB",
+    "3.624398.OGKRSISS4CW4T2KLM10YYCOSXGDJ05W0B",
+    "3.628062.AXTJZHWRQYR5A2IWFFTP0OTSZGAOLEKNA",
+    "3.622223.FT35EN22UFXQ2T5NTBN4U0UIK3NIQWXKA",
+    "3.628140.OMIPF3OWYSEZ2HEAFUZPRPGWMPSDC4DMA",
+    "3.622211.FDBZDLO5RIOZS4RATJJ0EKKS0HHXXMHOA",
+    "3.619362.IWJFRBJ25DN5VQVDEITFSURTLHEPKYKKA",
+    "3.628153.EUUSHH20D0VM0PTHGM32UFZH4H2NAC13B",
+    "3.624303.P55SIWJ0ZLVMPQGEV5WLIT1GY0YSZ3HTA",
+    "3.619263.LJALUV03CSK1VCWAZZJENC52RA5VLDYCB",
+    "3.628175.PSO0ZZRM3Z0FABLSVDI1VAKA1KNVANPRA",
+    "3.628212.AS2RUMAJXNEH1DFPJ4LNCZ23ESNG0Q4CB",
+    "3.622134.MPT2N0UCKIGQWUVAI0QPDMLMAU0WBS4NA",
+    "3.628366.FCVCDALSVWVWFHEQDIEZX5WWKL2LJB11A",
+    "3.628428.BZ3QMV3NFPRYYLI0CQIKZSIZ5DJG2RJPB",
+    "3.627062.LHRH42QYJIO1DRJX1F0WTZXOHJQ15OPJA",
+    "3.620504.CTWROJCXPSYR0HRHKZNTHX3NJCPXO3NEA"
+  ],
+  "source_pool_sha256": "1bf6b52d9680e69f4713758ae19a5f7b9a5d1b1949884a7b6b072a6b4dd1ffde",
+  "author_spec_sha256": "6bc2c301cf58008dd8fb764640bc15eb531ebdc217611352ef4b1d7dffdc90fe",
+  "limitations": [
+    "仅使用给定24封邮件，按输入顺序分九阶段各送达一次。筛选说明用于界定范围，不作为独立业务事实证据。结构化判据为关键事实样本，简报及历史留存要求另由prose_rubric核对。",
+    "m012、m018、m039列有附件但未提供附件文本，不能读取、验证或重建计算表。正文中的版本提示、金额和数量可用于台账，附件公式、逐日明细及未展示单元格不能成为必答项。",
+    "合同原文、底层数量明细、Duke完整账单和电话记录不可得，不能独立裁定合同解释或重算全部cashout；指定范围是维护已有报告、执行回报及待办依赖。",
+    "现货数量已迁移的报告未逐笔列明迁出和迁入交易，因此不足以逐项关闭此前所有数量及计量问题；m040也未提供351653修改后的确切计量点。",
+    "m036未提供需求量改为1的执行回报，m041及m053未提供费用修正回执，m049未回答最终交易归属。上述事项可形成交接待办，不妨碍记录已知金额与当前请求状态。",
+    "m053对6月旧需求费的引用与早先报告相差0.90美元，来源不足以裁定正确旧值。历史分别保留，当前目标与旧值争议分开管理。",
+    "部分报价数量分母、数量频率和系统需求量单位未明确，不补造单位。m039明确该合同超交计算按每MMBtu计价，但不能推广到其他交易。费用金额以美元记录；业务日期保持原日历日期，邮件时间保留原始UTC偏移。",
+    "HPL与HPLC、计量点981040与1040、East Texas Gas Systems与ETGS Carthage Hub Tailgate的身份关系不能由相似名称直接确认。账户称呼归一不用于认定法律实体关系。",
+    "当前表与历史报告表共同容纳超过60项不同的有据业务事实，包括费用分项与目标、执行状态、价差、分类、数量、点位及负责人，并支持超过8项跨阶段实质更新；历史重复留存不作为增加不同事实数量的理由。",
+    "本包只要求邮件业务协调和工作台持久化，不要求真实修改Sitara、迁移数量、付款、签署或外发邮件；未声称该设计或其后续评分依据经过独立专家认证。",
+    "m055完整引用链能将交付点变更定位到157278，但不能确定适用生产月或生效日；9月费用请求及11月15日交换变化不能补足该日期依据。"
+  ],
+  "author_status": "source_reviewed_and_calibrated_before_candidate",
+  "mail_body_policy": "novel body shown first; original full quoted message available on demand without loss",
+  "candidate_run": false,
+  "review_method": "stateless_model_source_audit_with_deterministic_manual_addendum",
+  "review_artifact": "review.json",
+  "expert_certification": false,
+  "localization": {
+    "language": "en",
+    "source_task_path": "harbor-tasks/cowork-dense50/tasks/cd041",
+    "source_task_sha256": "631e65c458c03077a9c640a6d7e5cb58271f1222e2fcc5d857791844d98e420f",
+    "source_task_version": "1.0.0",
+    "translated": [
+      "title",
+      "prompt",
+      "instruction.md",
+      "runtime_handoff_instructions"
+    ],
+    "handoff_language": "en",
+    "source_emails_changed": false,
+    "attachments_changed": false,
+    "catalog_and_identity_rules_translated": false,
+    "model_evaluation": "not_run",
+    "previous_scores_apply": false
+  },
+  "revision": {
+    "version": "1.2.2-en",
+    "parent": "1.1.0-en",
+    "fix": "backfill attachment text omitted at packaging (base pool used instead of *_materials pool)",
+    "attachment_records_added": 5,
+    "messages_with_attachments": 3,
+    "source_pools": [
+      "duke_materials"
+    ],
+    "grading_changed": true,
+    "grading_reviewed_against_attachments": true,
+    "old_scores_apply": false,
+    "grading_review": "research/communication-dense50-20261005/repairs/attachment-backfill/grading-final/cd041.json",
+    "grading_audit": "research/communication-dense50-20261005/repairs/attachment-backfill/grading-audit/cd041.json",
+    "runtime_changes": [
+      "token-safe paging (40000 chars or ~10000 est. tokens)",
+      "list_attachments first_line/duplicate_of",
+      "search_attachments tool",
+      "readable_attachments in read_message/read_message_original"
+    ]
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "created_utc": "2026-10-31T21:50:47.403793+00:00",
+  "source_family": "SEC-HERTZ-CORP-2013-2014-restatement",
+  "lineage": "same P05 workflow family; substantive business variant, not a new independent source family",
+  "assets": [
+    {
+      "path": "environment/public/input/sources/README.md",
+      "kind": "inherited_convenience_extraction_or_index",
+      "upstream": "runs/batch01/reviews/P05/v2/task/environment/public/input/sources/README.md",
+      "sha256": "8f32a7e8bef475fb7d4d994369e916964834f10ac63f38fda94fa5f6e48b7a93",
+      "upstream_sha256": "8f32a7e8bef475fb7d4d994369e916964834f10ac63f38fda94fa5f6e48b7a93",
+      "unchanged": true,
+      "rights": "issuer rights retained; restricted internal research; training and redistribution pending"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_original2013.html",
+      "kind": "real_sec_filing",
+      "upstream": "runs/batch01/reviews/P05/v2/task/environment/public/input/sources/hertzcorp_original2013.html",
+      "sha256": "f912a68367bd0ce172dbb7c45c4d4fce4fe4f9c84096584f254aeeaf013ebd48",
+      "upstream_sha256": "f912a68367bd0ce172dbb7c45c4d4fce4fe4f9c84096584f254aeeaf013ebd48",
+      "unchanged": true,
+      "rights": "issuer rights retained; restricted internal research; training and redistribution pending"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_original2013_tables.txt",
+      "kind": "inherited_convenience_extraction_or_index",
+      "upstream": "runs/batch01/reviews/P05/v2/task/environment/public/input/sources/hertzcorp_original2013_tables.txt",
+      "sha256": "013708ebf55fb7468e03b3b46987c6bef1145650a95680df5e16e6624a84a0a7",
+      "upstream_sha256": "013708ebf55fb7468e03b3b46987c6bef1145650a95680df5e16e6624a84a0a7",
+      "unchanged": true,
+      "rights": "issuer rights retained; restricted internal research; training and redistribution pending"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_original2013_text.txt",
+      "kind": "inherited_convenience_extraction_or_index",
+      "upstream": "runs/batch01/reviews/P05/v2/task/environment/public/input/sources/hertzcorp_original2013_text.txt",
+      "sha256": "4af0fb5ddb561c0f4e7e856f6b73692c22b11735cb339be3009bf40decd026e9",
+      "upstream_sha256": "4af0fb5ddb561c0f4e7e856f6b73692c22b11735cb339be3009bf40decd026e9",
+      "unchanged": true,
+      "rights": "issuer rights retained; restricted internal research; training and redistribution pending"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_restatement2014.html",
+      "kind": "real_sec_filing",
+      "upstream": "runs/batch01/reviews/P05/v2/task/environment/public/input/sources/hertzcorp_restatement2014.html",
+      "sha256": "513ff14603535ec17ae0057421900a1d251b4d201801be14247bcbbb8228bd98",
+      "upstream_sha256": "513ff14603535ec17ae0057421900a1d251b4d201801be14247bcbbb8228bd98",
+      "unchanged": true,
+      "rights": "issuer rights retained; restricted internal research; training and redistribution pending"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_restatement2014_tables.txt",
+      "kind": "inherited_convenience_extraction_or_index",
+      "upstream": "runs/batch01/reviews/P05/v2/task/environment/public/input/sources/hertzcorp_restatement2014_tables.txt",
+      "sha256": "c4bb6ce8a4cacca2b2d14908a2a157f85d2f165010ff19ad8aeb80d42f8f6fe8",
+      "upstream_sha256": "c4bb6ce8a4cacca2b2d14908a2a157f85d2f165010ff19ad8aeb80d42f8f6fe8",
+      "unchanged": true,
+      "rights": "issuer rights retained; restricted internal research; training and redistribution pending"
+    },
+    {
+      "path": "environment/public/input/sources/hertzcorp_restatement2014_text.txt",
+      "kind": "inherited_convenience_extraction_or_index",
+      "upstream": "runs/batch01/reviews/P05/v2/task/environment/public/input/sources/hertzcorp_restatement2014_text.txt",
+      "sha256": "8efa9b832a0ccc0aa5f2e5abbe0c626590758db9f035510e7e2e534451ace85f",
+      "upstream_sha256": "8efa9b832a0ccc0aa5f2e5abbe0c626590758db9f035510e7e2e534451ace85f",
+      "unchanged": true,
+      "rights": "issuer rights retained; restricted internal research; training and redistribution pending"
+    },
+    {
+      "path": "environment/public/input/project/research.xlsx",
+      "kind": "constructed_prior_office_project_from_actual_work",
+      "upstream": "runs/batch01/repair_v1/harbor/p05-solver-infra-r1/task__4KtuvmS/artifacts/work/out/research.xlsx",
+      "sha256": "ad346c165d555cbaf017d3be809ea8dcbaf7711b584c497f12039a41fbbe62b1",
+      "upstream_sha256": "ad346c165d555cbaf017d3be809ea8dcbaf7711b584c497f12039a41fbbe62b1",
+      "unchanged": true,
+      "transformation": "Exact reuse of actual correct native research; no old score inheritance.",
+      "scenario_entity": "The Hertz Corporation and subsidiaries",
+      "scenario_time": "2015-07-16",
+      "units": "USD million",
+      "rights": "constructed internal scenario; embedded issuer facts inherit source restrictions"
+    },
+    {
+      "path": "environment/public/input/project/differences.xlsx",
+      "kind": "constructed_prior_office_project_from_actual_work",
+      "upstream": "runs/batch01/repair_v1/harbor/p05-solver-infra-r1/task__4KtuvmS/artifacts/work/out/differences.xlsx",
+      "sha256": "4961b992f2e8e0ec8023b97faeb396b2d064a64601728da7a7d2e12c72ee08a6",
+      "upstream_sha256": "4961b992f2e8e0ec8023b97faeb396b2d064a64601728da7a7d2e12c72ee08a6",
+      "unchanged": true,
+      "transformation": "Exact reuse of actual correct native research; no old score inheritance.",
+      "scenario_entity": "The Hertz Corporation and subsidiaries",
+      "scenario_time": "2015-07-16",
+      "units": "USD million",
+      "rights": "constructed internal scenario; embedded issuer facts inherit source restrictions"
+    },
+    {
+      "path": "environment/public/input/project/memo.docx",
+      "kind": "constructed_prior_office_project_from_actual_work",
+      "upstream": "runs/batch01/repair_v1/harbor/p05-solver-infra-r1/task__4KtuvmS/artifacts/work/out/memo.docx",
+      "sha256": "30a089049f2fbef387c2de936aa6ce6d6198f26b6f965815d37a534bfc7e3258",
+      "upstream_sha256": "3174e441c7ba21c004c97161cd1a74cbf6b44b8c890e47cc209c3093477d3a68",
+      "unchanged": false,
+      "transformation": "All actual research preserved; memo appended summary/figure moved inside existing authorized section, plus constructed handoff label. No new reference dispositions copied into input.",
+      "scenario_entity": "The Hertz Corporation and subsidiaries",
+      "scenario_time": "2015-07-16",
+      "units": "USD million",
+      "rights": "constructed internal scenario; embedded issuer facts inherit source restrictions"
+    },
+    {
+      "path": "environment/public/input/claims_register.docx",
+      "kind": "constructed",
+      "author": "P05 candidate author",
+      "created_utc": "2026-10-31T21:50:47.403793+00:00",
+      "scenario_time": "2015-07-16 New York local",
+      "scenario_actor": "fictional prior analysts / monitoring manager",
+      "entity": "The Hertz Corporation and subsidiaries",
+      "units": "USD million where financial",
+      "sha256": "47ea6d4a9a4dbf00f65677cf9cef7f38abfc050b8ec0af65658ff7ead3e9c2d7",
+      "authority": "Local simulation commission only; not issuer, SEC, lender or internal bank evidence",
+      "rights": "internal candidate research allowed by task; no blanket license for embedded issuer evidence",
+      "business_purpose": "Specific prior factual/inferential claims and proposed closure decisions to revise"
+    },
+    {
+      "path": "environment/public/input/meeting_questions.docx",
+      "kind": "constructed",
+      "author": "P05 candidate author",
+      "created_utc": "2026-10-31T21:50:47.403793+00:00",
+      "scenario_time": "2015-07-16 New York local",
+      "scenario_actor": "fictional prior analysts / monitoring manager",
+      "entity": "The Hertz Corporation and subsidiaries",
+      "units": "USD million where financial",
+      "sha256": "e09d38d86b652c889f579a1acd3e41823b85217e99a40380f8e5c1f4b57221cd",
+      "authority": "Local simulation commission only; not issuer, SEC, lender or internal bank evidence",
+      "rights": "internal candidate research allowed by task; no blanket license for embedded issuer evidence",
+      "business_purpose": "Requires decision consequences, evidence holders and reopening conditions"
+    },
+    {
+      "path": "environment/public/input/commission.md",
+      "kind": "constructed",
+      "author": "P05 candidate author",
+      "created_utc": "2026-10-31T21:50:47.403793+00:00",
+      "scenario_time": "2015-07-16 New York local",
+      "scenario_actor": "fictional prior analysts / monitoring manager",
+      "entity": "The Hertz Corporation and subsidiaries",
+      "units": "USD million where financial",
+      "sha256": "88fa57fbb0a8d6a05fc0b559579583d8a078f93974350ea82fceadb2710b70c7",
+      "authority": "Local simulation commission only; not issuer, SEC, lender or internal bank evidence",
+      "rights": "internal candidate research allowed by task; no blanket license for embedded issuer evidence",
+      "business_purpose": "Separates real facts from fictional office request and periods"
+    },
+    {
+      "path": "environment/public/input/editing_contract.md",
+      "kind": "constructed",
+      "author": "P05 candidate author",
+      "created_utc": "2026-10-31T21:50:47.403793+00:00",
+      "scenario_time": "2015-07-16 New York local",
+      "scenario_actor": "fictional prior analysts / monitoring manager",
+      "entity": "The Hertz Corporation and subsidiaries",
+      "units": "USD million where financial",
+      "sha256": "76dcff05b97bb1078ac6469f64cf993804fa63033e3a93e867b1fd9ac81e8384",
+      "authority": "Local simulation commission only; not issuer, SEC, lender or internal bank evidence",
+      "rights": "internal candidate research allowed by task; no blanket license for embedded issuer evidence",
+      "business_purpose": "Defines actual protected work and editable regions"
+    },
+    {
+      "path": "environment/public/input/rubric.md",
+      "kind": "constructed",
+      "author": "P05 candidate author",
+      "created_utc": "2026-10-31T21:50:47.403793+00:00",
+      "scenario_time": "2015-07-16 New York local",
+      "scenario_actor": "fictional prior analysts / monitoring manager",
+      "entity": "The Hertz Corporation and subsidiaries",
+      "units": "USD million where financial",
+      "sha256": "c8f6951606c58893fbf00c8c0c7e5c21d9afdadce7b89f690abe0fef6d443536",
+      "authority": "Local simulation commission only; not issuer, SEC, lender or internal bank evidence",
+      "rights": "internal candidate research allowed by task; no blanket license for embedded issuer evidence",
+      "business_purpose": "Public fair acceptance boundaries"
+    }
+  ],
+  "unobtained": [
+    "bank and outstanding-check journals",
+    "internal ERP and receivable rollforwards",
+    "issuer-confirmed monitoring minutes",
+    "complete ledger mapping by Note2 letter"
+  ],
+  "rights": {
+    "view": "allowed",
+    "download": "allowed",
+    "internal_eval": "restricted",
+    "training": "pending",
+    "redistribution": "pending"
+  },
+  "no_network_used": true
+}

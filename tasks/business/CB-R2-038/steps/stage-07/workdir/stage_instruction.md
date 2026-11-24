@@ -1,0 +1,2 @@
+An approval withdrawal, later replacement grant and effective ownership change have arrived with old source receipts. Resolve their exact scope; reconcile open assignments while preserving earlier people, objects, completions and human holds.
+Persistent public contract: /workspace/contract.md. Read received events and maintained native/output state.

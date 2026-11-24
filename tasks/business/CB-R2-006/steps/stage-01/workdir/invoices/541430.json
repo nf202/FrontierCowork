@@ -1,0 +1,380 @@
+{
+  "origin": "reconstructed_complete_published_invoice_unit_not_original_document",
+  "source_dataset": "UCI Online Retail",
+  "source_family": "retail",
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "citation": "Daqing Chen, Online Retail, DOI10.24432/C5BW33, CC BY4.0",
+  "invoice_id": "541430",
+  "complete_in_published_table": true,
+  "line_count": 36,
+  "row_locator": "source_row is the 1-based logical CSV record ordinal including the header; embedded line breaks are not separate records.",
+  "limits": [
+    "No original invoice PDF or company ledger obtained.",
+    "No invented payment, refund, shipment, tax, stock or invoice-to-cancellation link.",
+    "Published missing values and duplicate-looking lines retained; product descriptions excluded under existing reviewed projection scope."
+  ],
+  "lines": [
+    {
+      "source_row": "61585",
+      "InvoiceNo": "541430",
+      "StockCode": "22138",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "4.25",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61586",
+      "InvoiceNo": "541430",
+      "StockCode": "21198",
+      "Quantity": "48",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "0.42",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61587",
+      "InvoiceNo": "541430",
+      "StockCode": "21114",
+      "Quantity": "40",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.25",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61588",
+      "InvoiceNo": "541430",
+      "StockCode": "21199",
+      "Quantity": "48",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "0.42",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61589",
+      "InvoiceNo": "541430",
+      "StockCode": "21231",
+      "Quantity": "72",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.06",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61590",
+      "InvoiceNo": "541430",
+      "StockCode": "22060",
+      "Quantity": "12",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "8.5",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61591",
+      "InvoiceNo": "541430",
+      "StockCode": "22062",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "2.95",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61592",
+      "InvoiceNo": "541430",
+      "StockCode": "22066",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.45",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61593",
+      "InvoiceNo": "541430",
+      "StockCode": "22132",
+      "Quantity": "48",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "0.85",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61594",
+      "InvoiceNo": "541430",
+      "StockCode": "22131",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.95",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61595",
+      "InvoiceNo": "541430",
+      "StockCode": "22195",
+      "Quantity": "12",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.65",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61596",
+      "InvoiceNo": "541430",
+      "StockCode": "22435",
+      "Quantity": "60",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.25",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61597",
+      "InvoiceNo": "541430",
+      "StockCode": "22937",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "2.55",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61598",
+      "InvoiceNo": "541430",
+      "StockCode": "84378",
+      "Quantity": "48",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.25",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61599",
+      "InvoiceNo": "541430",
+      "StockCode": "84569D",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.25",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61600",
+      "InvoiceNo": "541430",
+      "StockCode": "84992",
+      "Quantity": "120",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "0.42",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61601",
+      "InvoiceNo": "541430",
+      "StockCode": "85184C",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.25",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61602",
+      "InvoiceNo": "541430",
+      "StockCode": "22055",
+      "Quantity": "32",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.45",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61603",
+      "InvoiceNo": "541430",
+      "StockCode": "22059",
+      "Quantity": "48",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.25",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61604",
+      "InvoiceNo": "541430",
+      "StockCode": "22649",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "4.25",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61605",
+      "InvoiceNo": "541430",
+      "StockCode": "22646",
+      "Quantity": "12",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.45",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61606",
+      "InvoiceNo": "541430",
+      "StockCode": "37448",
+      "Quantity": "48",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.25",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61607",
+      "InvoiceNo": "541430",
+      "StockCode": "37450",
+      "Quantity": "18",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "2.55",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61608",
+      "InvoiceNo": "541430",
+      "StockCode": "37500",
+      "Quantity": "12",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "8.49",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61609",
+      "InvoiceNo": "541430",
+      "StockCode": "37501",
+      "Quantity": "12",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "6.95",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61610",
+      "InvoiceNo": "541430",
+      "StockCode": "84991",
+      "Quantity": "120",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "0.42",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61611",
+      "InvoiceNo": "541430",
+      "StockCode": "84987",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.45",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61612",
+      "InvoiceNo": "541430",
+      "StockCode": "84535B",
+      "Quantity": "32",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "0.65",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61613",
+      "InvoiceNo": "541430",
+      "StockCode": "22423",
+      "Quantity": "16",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "10.95",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61614",
+      "InvoiceNo": "541430",
+      "StockCode": "84375",
+      "Quantity": "36",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "2.1",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61615",
+      "InvoiceNo": "541430",
+      "StockCode": "84380",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "1.25",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61616",
+      "InvoiceNo": "541430",
+      "StockCode": "22951",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "0.55",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61617",
+      "InvoiceNo": "541430",
+      "StockCode": "21213",
+      "Quantity": "24",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "0.55",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61618",
+      "InvoiceNo": "541430",
+      "StockCode": "21527",
+      "Quantity": "12",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "6.95",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61619",
+      "InvoiceNo": "541430",
+      "StockCode": "21843",
+      "Quantity": "4",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "10.95",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    },
+    {
+      "source_row": "61620",
+      "InvoiceNo": "541430",
+      "StockCode": "POST",
+      "Quantity": "18",
+      "InvoiceDate": "1/18/2011 9:50",
+      "UnitPrice": "18",
+      "CustomerID": "12356",
+      "Country": "Portugal"
+    }
+  ]
+}

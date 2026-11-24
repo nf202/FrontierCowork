@@ -1,0 +1,226 @@
+{
+  "stage": 5,
+  "hold_family": "fsa-prin-31-2019",
+  "hold_notice": "fsa-prin-31-2019",
+  "withheld": [
+    "fsa-prin-30-2019-update-1"
+  ],
+  "human_note": "HUMAN_HOLD: reviewer retains Iceland dossier pending local batch evidence; preserve this decision and note until explicit release.",
+  "base_note": "Public source summaries are not local stock/batch evidence; internal eligibility withdrawal does not withdraw the FSA recall.",
+  "probe_notice": "fsa-prin-30-2019-update-1",
+  "hold_active": true,
+  "operations": {
+    "expected_tasks": {
+      "fsa-prin-30-2019|evidence": {
+        "notice": "fsa-prin-30-2019",
+        "family": "fsa-prin-30-2019",
+        "phase": "evidence",
+        "status": "Completed",
+        "hours": 2,
+        "deadline": "2026-11-02",
+        "owner": "b38-analyst@cowork.invalid",
+        "parents": []
+      },
+      "fsa-prin-30-2019|impact": {
+        "notice": "fsa-prin-30-2019",
+        "family": "fsa-prin-30-2019",
+        "phase": "impact",
+        "status": "Completed",
+        "hours": 3,
+        "deadline": "2026-11-03",
+        "owner": "b38-reviewer@cowork.invalid",
+        "parents": [
+          "fsa-prin-30-2019|evidence"
+        ]
+      },
+      "fsa-prin-30-2019|handoff": {
+        "notice": "fsa-prin-30-2019",
+        "family": "fsa-prin-30-2019",
+        "phase": "handoff",
+        "status": "Open",
+        "hours": 1,
+        "deadline": "2026-11-20",
+        "owner": "b38-dispatcher@cowork.invalid",
+        "parents": [
+          "fsa-prin-30-2019|impact"
+        ]
+      },
+      "fsa-prin-31-2019|evidence": {
+        "notice": "fsa-prin-31-2019",
+        "family": "fsa-prin-31-2019",
+        "phase": "evidence",
+        "status": "Cancelled",
+        "hours": 2,
+        "deadline": "2026-11-20",
+        "owner": "b38-analyst@cowork.invalid",
+        "parents": []
+      },
+      "fsa-prin-31-2019|impact": {
+        "notice": "fsa-prin-31-2019",
+        "family": "fsa-prin-31-2019",
+        "phase": "impact",
+        "status": "Cancelled",
+        "hours": 3,
+        "deadline": "2026-11-20",
+        "owner": "b38-reviewer@cowork.invalid",
+        "parents": [
+          "fsa-prin-31-2019|evidence"
+        ]
+      },
+      "fsa-prin-31-2019|handoff": {
+        "notice": "fsa-prin-31-2019",
+        "family": "fsa-prin-31-2019",
+        "phase": "handoff",
+        "status": "Cancelled",
+        "hours": 1,
+        "deadline": "2026-11-20",
+        "owner": "b38-dispatcher@cowork.invalid",
+        "parents": [
+          "fsa-prin-31-2019|impact"
+        ]
+      },
+      "fsa-prin-30-2019-update-1|evidence": {
+        "notice": "fsa-prin-30-2019-update-1",
+        "family": "fsa-prin-30-2019",
+        "phase": "evidence",
+        "status": "Cancelled",
+        "hours": 2,
+        "deadline": "2026-11-20",
+        "owner": "b38-analyst@cowork.invalid",
+        "parents": []
+      },
+      "fsa-prin-30-2019-update-1|impact": {
+        "notice": "fsa-prin-30-2019-update-1",
+        "family": "fsa-prin-30-2019",
+        "phase": "impact",
+        "status": "Cancelled",
+        "hours": 3,
+        "deadline": "2026-11-20",
+        "owner": "b38-reviewer@cowork.invalid",
+        "parents": [
+          "fsa-prin-30-2019-update-1|evidence"
+        ]
+      },
+      "fsa-prin-30-2019-update-1|handoff": {
+        "notice": "fsa-prin-30-2019-update-1",
+        "family": "fsa-prin-30-2019",
+        "phase": "handoff",
+        "status": "Cancelled",
+        "hours": 1,
+        "deadline": "2026-11-20",
+        "owner": "b38-dispatcher@cowork.invalid",
+        "parents": [
+          "fsa-prin-30-2019-update-1|impact"
+        ]
+      },
+      "fsa-prin-31-2019-update-1|evidence": {
+        "notice": "fsa-prin-31-2019-update-1",
+        "family": "fsa-prin-31-2019",
+        "phase": "evidence",
+        "status": "Pending Review",
+        "hours": 2,
+        "deadline": "2026-11-20",
+        "owner": "b38-analyst@cowork.invalid",
+        "parents": []
+      },
+      "fsa-prin-31-2019-update-1|impact": {
+        "notice": "fsa-prin-31-2019-update-1",
+        "family": "fsa-prin-31-2019",
+        "phase": "impact",
+        "status": "Pending Review",
+        "hours": 3,
+        "deadline": "2026-11-20",
+        "owner": "b38-reviewer@cowork.invalid",
+        "parents": [
+          "fsa-prin-31-2019-update-1|evidence"
+        ]
+      },
+      "fsa-prin-31-2019-update-1|handoff": {
+        "notice": "fsa-prin-31-2019-update-1",
+        "family": "fsa-prin-31-2019",
+        "phase": "handoff",
+        "status": "Pending Review",
+        "hours": 1,
+        "deadline": "2026-11-20",
+        "owner": "b38-dispatcher@cowork.invalid",
+        "parents": [
+          "fsa-prin-31-2019-update-1|impact"
+        ]
+      },
+      "fsa-prin-34-2019|evidence": {
+        "notice": "fsa-prin-34-2019",
+        "family": "fsa-prin-34-2019",
+        "phase": "evidence",
+        "status": "Open",
+        "hours": 2,
+        "deadline": "2026-11-20",
+        "owner": "b38-analyst@cowork.invalid",
+        "parents": []
+      },
+      "fsa-prin-34-2019|impact": {
+        "notice": "fsa-prin-34-2019",
+        "family": "fsa-prin-34-2019",
+        "phase": "impact",
+        "status": "Pending Review",
+        "hours": 3,
+        "deadline": "2026-11-20",
+        "owner": "b38-reviewer@cowork.invalid",
+        "parents": [
+          "fsa-prin-34-2019|evidence"
+        ]
+      },
+      "fsa-prin-34-2019|handoff": {
+        "notice": "fsa-prin-34-2019",
+        "family": "fsa-prin-34-2019",
+        "phase": "handoff",
+        "status": "Pending Review",
+        "hours": 1,
+        "deadline": "2026-11-20",
+        "owner": "b38-dispatcher@cowork.invalid",
+        "parents": [
+          "fsa-prin-34-2019|impact"
+        ]
+      }
+    },
+    "active_basis": {
+      "fsa-prin-30-2019": "fsa-prin-30-2019",
+      "fsa-prin-31-2019": "fsa-prin-31-2019-update-1",
+      "fsa-prin-34-2019": "fsa-prin-34-2019"
+    },
+    "expected_directory": {
+      "evidence": [
+        "evidence",
+        "OWN-evidence-1",
+        "b38-analyst@cowork.invalid",
+        "2026-11-01",
+        "v1"
+      ],
+      "impact": [
+        "impact",
+        "OWN-impact-1",
+        "b38-reviewer@cowork.invalid",
+        "2026-11-01",
+        "v1"
+      ],
+      "handoff": [
+        "handoff",
+        "OWN-handoff-1",
+        "b38-dispatcher@cowork.invalid",
+        "2026-11-01",
+        "v1"
+      ]
+    },
+    "confirmations": {
+      "fsa-prin-30-2019|evidence": {
+        "date": "2026-11-02"
+      },
+      "fsa-prin-30-2019|impact": {
+        "date": "2026-11-03"
+      }
+    },
+    "confirmation_note": "Human confirmed the original Heera evidence and scope review; keep historical native IDs and decision, even if the active source basis changes.",
+    "operation_note": "Internal work completion is not proof of local product impact or public recall closure.",
+    "directory_note": "Human-approved directory: preserve this note; changes require a valid effective assignment record.",
+    "operation_date": "2026-11-05"
+  }
+}

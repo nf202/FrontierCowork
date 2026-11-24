@@ -1,0 +1,213 @@
+{
+  "schema_version": "cowork-criterion-map-v1",
+  "criteria": [
+    {
+      "id": "procurement",
+      "rules": [
+        "R1",
+        "R9"
+      ],
+      "fields": [
+        "procurement"
+      ],
+      "scenarios": [
+        "baseline",
+        "manufacturer-price",
+        "grant-amendment"
+      ],
+      "implementation": "verify.py:procurement",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "extra_file_valid",
+        "interleaved_helper_valid",
+        "function_case_valid",
+        "interleaved_audit_valid",
+        "no_phantom_year_valid"
+      ],
+      "negative_controls": [
+        "wrong_audit",
+        "interleaved_wrong_disposition"
+      ]
+    },
+    {
+      "id": "drivers",
+      "rules": [
+        "R2",
+        "R4",
+        "R5",
+        "R9"
+      ],
+      "fields": [
+        "drivers"
+      ],
+      "scenarios": [
+        "baseline",
+        "manufacturer-price",
+        "grant-amendment"
+      ],
+      "implementation": "verify.py:drivers",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "extra_file_valid",
+        "interleaved_helper_valid",
+        "function_case_valid",
+        "interleaved_audit_valid",
+        "no_phantom_year_valid"
+      ],
+      "negative_controls": [
+        "typical_wrong",
+        "wrong_sector",
+        "last_year_nonzero",
+        "last_year_blank"
+      ]
+    },
+    {
+      "id": "funding_bridge",
+      "rules": [
+        "R3",
+        "R9"
+      ],
+      "fields": [
+        "funding_bridge"
+      ],
+      "scenarios": [
+        "baseline",
+        "manufacturer-price",
+        "grant-amendment"
+      ],
+      "implementation": "verify.py:funding_bridge",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "extra_file_valid",
+        "interleaved_helper_valid",
+        "function_case_valid",
+        "interleaved_audit_valid",
+        "no_phantom_year_valid"
+      ],
+      "negative_controls": [
+        "omitted_branch"
+      ]
+    },
+    {
+      "id": "model_conformance",
+      "rules": [
+        "R7",
+        "R9"
+      ],
+      "fields": [
+        "model_conformance"
+      ],
+      "scenarios": [
+        "baseline",
+        "manufacturer-price",
+        "grant-amendment"
+      ],
+      "implementation": "verify.py:model_conformance",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "extra_file_valid",
+        "interleaved_helper_valid",
+        "function_case_valid",
+        "interleaved_audit_valid",
+        "no_phantom_year_valid"
+      ],
+      "negative_controls": [
+        "wrong_model",
+        "changed_quoted_literal",
+        "changed_original_order"
+      ]
+    },
+    {
+      "id": "native_dependencies",
+      "rules": [
+        "R6",
+        "R9"
+      ],
+      "fields": [
+        "native_dependencies"
+      ],
+      "scenarios": [
+        "manufacturer-price",
+        "grant-amendment"
+      ],
+      "implementation": "verify.py:native_dependencies",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "extra_file_valid",
+        "interleaved_helper_valid",
+        "function_case_valid",
+        "interleaved_audit_valid",
+        "no_phantom_year_valid"
+      ],
+      "negative_controls": [
+        "broken_dependency"
+      ]
+    },
+    {
+      "id": "word_summary",
+      "rules": [
+        "R8",
+        "R9"
+      ],
+      "fields": [
+        "word_summary"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:word_summary",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "extra_file_valid",
+        "interleaved_helper_valid",
+        "function_case_valid",
+        "interleaved_audit_valid",
+        "no_phantom_year_valid"
+      ],
+      "negative_controls": [
+        "stale_word"
+      ]
+    },
+    {
+      "id": "output_files",
+      "rules": [
+        "R7",
+        "R9"
+      ],
+      "fields": [
+        "output_files"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:output_files",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "extra_file_valid",
+        "interleaved_helper_valid",
+        "function_case_valid",
+        "interleaved_audit_valid",
+        "no_phantom_year_valid"
+      ],
+      "negative_controls": [
+        "missing_artifact",
+        "duplicate_audit_header",
+        "missing_audit_header"
+      ]
+    }
+  ]
+}

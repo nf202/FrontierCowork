@@ -1,0 +1,66 @@
+{
+  "assembly_review": "private/validation/protocol-inheritance-b/assembly-independent/review.json",
+  "candidate_version": "fixed-opening-batch19-v1",
+  "construction_inheritance": {
+    "business_content": "identical",
+    "migration_review": "private/reference/protocol-inheritance-b/independent-review/review.json",
+    "new_runtime_or_model_claim": false,
+    "protocol": "remove_total_agent_deadlines_only",
+    "source": "bench/business-real50-v2/construction/candidates/standard-v2-step-only-batch-b/CB-R2-009",
+    "source_native_scoring_reference": "retained_original_version_evidence"
+  },
+  "construction_status": "opening_candidate_pending_runtime_review",
+  "cross_resource_claim": false,
+  "current_version_model_runs": 0,
+  "deliverables": [
+    "analysis.xlsx",
+    "decision-history.json",
+    "handoff.md",
+    "handoff.xlsx"
+  ],
+  "design_targets": [
+    "clarification"
+  ],
+  "features_accepted": [],
+  "historical_design_targets": [
+    "clarification",
+    "cross_resource"
+  ],
+  "historical_features_accepted": [
+    "clarification",
+    "cross_resource"
+  ],
+  "long_horizon": "not_measured_under_h13",
+  "long_horizon_accepted": false,
+  "long_horizon_claim": false,
+  "measurement_protocol": "h13_step_only",
+  "model_measurement": "not_run_under_h13",
+  "previous_acceptance_is_historical": true,
+  "promotion": {
+    "from": "construction/candidates/group-a-clarification/CB-R2-009",
+    "promoted_at": "2026-10-29T21:59:13.693870+00:00",
+    "review": "private/construction-review.json",
+    "source": "real UCI Bank Marketing rows unchanged",
+    "superseded": "construction/superseded/CB-R2-009-before-scope-v1"
+  },
+  "schema_version": "CoworkBench-task-v0.2",
+  "software": [
+    "LibreOffice Calc"
+  ],
+  "source_group": "bank",
+  "source_resource_boundary": "One genuine published dataset; row subsets and derived artifacts are not independent original business files.",
+  "task_id": "CB-R2-009",
+  "title": "历史接触哨兵值排查",
+  "validation": {
+    "current_h13_native_runs": 0,
+    "current_version_model_runs": 0,
+    "inherited_evidence": "private/reference/pre-step-only",
+    "scope": "Original construction proof remains version-specific; no new test or feature acceptance."
+  },
+  "validation_scope": {
+    "business_content": "Identical to predecessor, including source, setup, verifier, reference and environment bytes.",
+    "new_protocol_performance": "not_measured",
+    "previous_evidence": "private/reference/pre-step-only",
+    "protocol_delta": "Agent total timeouts removed; step-only runner must be used."
+  }
+}

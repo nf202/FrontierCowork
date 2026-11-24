@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "task_id": "CB-R2-011",
+  "scenario": "bank_retrospective_sample_review",
+  "posting_date": "2026-11-01",
+  "company": "CB-R2-011 retrospective sandbox",
+  "currency": "EUR",
+  "permissions": [
+    "Project",
+    "Task"
+  ],
+  "sources": [],
+  "constructed": [
+    "internal review commission; scheduling dates do not assign a year to source observations"
+  ],
+  "initial_records": [
+    {
+      "key": "project",
+      "doctype": "Project",
+      "fields": {
+        "project_name": "CB-R2-011 retrospective evidence review",
+        "company": "$company",
+        "status": "Open",
+        "percent_complete_method": "Manual",
+        "notes": "Human owner: retrospective observations only; no customer outreach."
+      }
+    },
+    {
+      "key": "existing1",
+      "doctype": "Task",
+      "fields": {
+        "subject": "CB-R2-011 review v1/cellular|success",
+        "company": "$company",
+        "project": "$ref:project",
+        "status": "Open",
+        "expected_time": 1,
+        "description": "Inherited human note: keep the source-row lineage of this review batch."
+      }
+    },
+    {
+      "key": "existing2",
+      "doctype": "Task",
+      "fields": {
+        "subject": "CB-R2-011 review v1/telephone|success",
+        "company": "$company",
+        "project": "$ref:project",
+        "status": "Open",
+        "expected_time": 1,
+        "description": "Inherited human note: observations do not establish distinct customers."
+      }
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Preparation only: validation and all grouped SAT receipts remain mandatory.
+read_rtlil ../source.il
+rename capture_bridge gold
+read_rtlil ../normalized.il
+rename capture_bridge gate
+memory_map
+dffunmap
+opt_clean
+write_json boundary_before.json
+# -dff prevents ordinary public combinational temporaries becoming outputs.
+expose -evert-dff -dff -shared -sep .__task26_state_
+opt_clean
+write_json boundary_after.json
+write_rtlil boundary.il
+rename -hide
+miter -equiv -make_outputs -flatten gold gate preservation
+hierarchy -top preservation
+opt_merge
+opt_clean
+write_json boundary_miter.json
+

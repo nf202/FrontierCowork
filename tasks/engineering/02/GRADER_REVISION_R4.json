@@ -1,0 +1,14 @@
+{
+  "schema": "scientific-acceptance-revision/v1",
+  "revision": "20261030-r4-finite-physical-data",
+  "parent_grader_sha256": "63578920027c78a06405f336c7eeba6e6df6683e5297e842907fcd07beda474c",
+  "new_guard_sha256": "f0130bdab5565d6739bff7a50df1c1510e341d6a4cd12563e26496fb52248941",
+  "purpose": "Reject non-finite or malformed physical controller/capacity data before/after the unchanged independent native replay.",
+  "original_scientific_solver_modified": false,
+  "public_input_modified": false,
+  "thresholds_relaxed": false,
+  "finite_equivalent_solutions_preserved": true,
+  "historical_grade_inherited": false,
+  "model_blind_results": "pending",
+  "evidence": "repair_extensions/reconstruct_five/grader_revision_r4/NUMERIC_BOUNDARY_REGRESSION.json"
+}

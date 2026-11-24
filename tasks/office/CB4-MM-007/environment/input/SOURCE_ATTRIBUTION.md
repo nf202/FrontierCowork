@@ -1,0 +1,5 @@
+# Source and authored-case boundary
+
+HM Revenue and Customs, *Exploring complex businesses’ tax processes and readiness for Making Tax Digital*, Research report 492, December 2017 research, published March 2020, Crown Copyright 2020. Original: https://assets.publishing.service.gov.uk/media/5e67abf5d3bf7f2690785ced/HMRC_research_report_492_MTD_exploring_complex_businesses__tax_processes.pdf . Original page 2 expressly permits accurate, non-misleading reuse under Open Government Licence v3: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/ . This excerpt retains the original page numbers, figure, neighboring source explanation and the copyright/reuse page.
+
+The source reports research examples and authors’ views, not necessarily HMRC views. It is not current tax-law guidance. The editable case register, all four business units and progress/issue facts, draft note, readiness policy and requested deliverables are authored for this benchmark. They are not actual company records, actual HMRC instructions, or a real filing. No material is to be sent externally. Do not imply HMRC endorsement.

@@ -1,0 +1,52 @@
+{
+  "source_family": "UCI bank",
+  "original_source": {
+    "id": "bank",
+    "rows": 45211,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/bank.csv",
+    "sha256": "adefe4b8cb0fdc7ec0e3e5f6594035d60d6b2065ac37f7d4aa34a50162c27daf",
+    "fields": [
+      "source_row",
+      "contact",
+      "month",
+      "duration",
+      "campaign",
+      "pdays",
+      "previous",
+      "poutcome",
+      "y",
+      "last_contact_day_of_month"
+    ],
+    "scope": "Real contact observations, not unique customer master. Demographics and balances removed. UCI CSV day_of_week renamed last_contact_day_of_month based on the original day variable description; raw value preserved, no weekday or calendar year inferred. duration/y are outcomes, not pre-contact predictors.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/uci-bank-data.response",
+        "url": "https://archive.ics.uci.edu/static/public/222/data.csv",
+        "sha256": "94a5cb4b7d461dab12f7f6123723054911fbdd28d84a2c4ec92378af019be686"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "distributed_excerpt": "public/input/records.csv",
+  "distributed_excerpt_sha256": "c7228aa104d0b1f6ffc4ff56a948b76d499b0f16dd85b3405bb0a628adf11a98",
+  "real_fields": [
+    "contact",
+    "month",
+    "y"
+  ],
+  "derived_fields": [
+    "source_row"
+  ],
+  "rows": 45211,
+  "cleaning": "Select three source fields without altering values; source_row retains the existing immutable source locator. Full 45211 observations; no subsampling.",
+  "constructed": [
+    "commission",
+    "initial dashboard defects",
+    "threshold and display policies",
+    "human note and staged feedback"
+  ],
+  "limits": "Observations are not unique customers. Month labels have no year. No causal channel-performance inference. NaN is retained as the source unknown-channel value.",
+  "citation": "Bank Marketing. S. Moro, P. Rita, P. Cortez. UCI Machine Learning Repository. DOI: 10.24432/C5K306. https://archive.ics.uci.edu/dataset/222/bank+marketing. CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ ."
+}

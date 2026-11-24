@@ -1,0 +1,282 @@
+{
+  "schema_version": "cowork-criterion-map-v1",
+  "criteria": [
+    {
+      "id": "raw_inputs",
+      "fields": [
+        "raw_inputs"
+      ],
+      "rules": [
+        "R8",
+        "R9"
+      ],
+      "scenarios": [
+        "baseline",
+        "supplier-delay",
+        "scope-reduction"
+      ],
+      "implementation": "verify.py:raw_inputs",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "bad_raw",
+        "wrong_unit",
+        "wrong_year_index",
+        "wrong_year1_amount",
+        "changed_original_amount"
+      ]
+    },
+    {
+      "id": "posting_audit",
+      "fields": [
+        "posting_audit"
+      ],
+      "rules": [
+        "R1",
+        "R9"
+      ],
+      "scenarios": [
+        "baseline",
+        "supplier-delay",
+        "scope-reduction"
+      ],
+      "implementation": "verify.py:posting_audit",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "unsigned_accepted"
+      ]
+    },
+    {
+      "id": "change_audit",
+      "fields": [
+        "change_audit"
+      ],
+      "rules": [
+        "R2",
+        "R9"
+      ],
+      "scenarios": [
+        "baseline",
+        "supplier-delay",
+        "scope-reduction"
+      ],
+      "implementation": "verify.py:change_audit",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "wrong_audit"
+      ]
+    },
+    {
+      "id": "package_balance",
+      "fields": [
+        "package_balance"
+      ],
+      "rules": [
+        "R2",
+        "R9"
+      ],
+      "scenarios": [
+        "baseline",
+        "supplier-delay",
+        "scope-reduction"
+      ],
+      "implementation": "verify.py:package_balance",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "typical_wrong",
+        "history_erased"
+      ]
+    },
+    {
+      "id": "schedule",
+      "fields": [
+        "schedule"
+      ],
+      "rules": [
+        "R3",
+        "R9"
+      ],
+      "scenarios": [
+        "baseline",
+        "supplier-delay",
+        "scope-reduction"
+      ],
+      "implementation": "verify.py:schedule",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "broken_dependency"
+      ]
+    },
+    {
+      "id": "work_allocation",
+      "fields": [
+        "work_allocation"
+      ],
+      "rules": [
+        "R4",
+        "R9"
+      ],
+      "scenarios": [
+        "baseline",
+        "supplier-delay",
+        "scope-reduction"
+      ],
+      "implementation": "verify.py:work_allocation",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "broken_dependency"
+      ]
+    },
+    {
+      "id": "annex",
+      "fields": [
+        "annex"
+      ],
+      "rules": [
+        "R6",
+        "R5",
+        "R9"
+      ],
+      "scenarios": [
+        "baseline",
+        "supplier-delay",
+        "scope-reduction"
+      ],
+      "implementation": "verify.py:annex",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "omitted_branch"
+      ]
+    },
+    {
+      "id": "summary",
+      "fields": [
+        "summary"
+      ],
+      "rules": [
+        "R7",
+        "R5",
+        "R9"
+      ],
+      "scenarios": [
+        "baseline",
+        "supplier-delay",
+        "scope-reduction"
+      ],
+      "implementation": "verify.py:summary",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "outside_omitted",
+        "wrong_variance"
+      ]
+    },
+    {
+      "id": "native_structure",
+      "fields": [
+        "native_structure"
+      ],
+      "rules": [
+        "R6",
+        "R9"
+      ],
+      "scenarios": [
+        "baseline",
+        "supplier-delay",
+        "scope-reduction"
+      ],
+      "implementation": "verify.py:native_structure",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "lost_instructions"
+      ]
+    },
+    {
+      "id": "word_summary",
+      "fields": [
+        "word_summary"
+      ],
+      "rules": [
+        "R9"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:word_summary",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "stale_word"
+      ]
+    },
+    {
+      "id": "output_files",
+      "fields": [
+        "output_files"
+      ],
+      "rules": [
+        "R9"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:output_files",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "narrative_table_valid",
+        "representation_valid"
+      ],
+      "negative_controls": [
+        "missing_artifact"
+      ]
+    }
+  ]
+}

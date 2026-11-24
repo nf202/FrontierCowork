@@ -1,0 +1,226 @@
+cat /workspace/instruction.md /workspace/contract.md /workspace/API.md >/tmp/read; cat /workspace/input/events/* /workspace/input/operations.json /workspace/input/approval_register.json /workspace/input/ownership_register.json /workspace/input/internal_reviews.json; cat /workspace/input/deliveries/* >/tmp/deliveries; cat /workspace/output/handoff.md >/tmp/handoff; ls /workspace/input /workspace/output
+
+I’ll audit the live ERPNext records against all received events, the saved workbooks, and both exports. I’ll check approval scope, held and withheld work, completed history, directory dependencies, and assignment history before preparing the manager handover. Any discrepancy will be reported or reconciled without inventing stock or notification facts.
+
+
+
+cat > /workspace/audit8.py <<'PY'
+import sys,json,csv,collections
+from pathlib import Path
+import openpyxl
+sys.path.insert(0,'/workspace');from client import NativeClient
+c=NativeClient('/workspace/auth.json','/workspace/out/native-api.jsonl');schema=json.load(open('/workspace/schema.json'));initial=json.load(open('/workspace/initial.json'))
+s={}
+for d in ['Project','Issue','Task','ToDo']:
+ rs=c.request('GET','/api/resource/'+d+'?fields=["*"]&limit_page_length=1000')['data'];s[d]=[c.request('GET','/api/resource/'+d+'/'+r['name'])['data'] for r in rs]
+json.dump(s,open('/workspace/out/stage8-native.json','w'))
+rows={};receipts=0
+for p in sorted(Path('/workspace/input/deliveries').glob('delivery-*.csv')):
+ for r in csv.DictReader(p.open()):
+  receipts+=1;assert r['notice_id'] not in rows or rows[r['notice_id']]==r;rows[r['notice_id']]=r
+elig={r['notice_id']:r['eligibility'] for r in json.load(open('/workspace/input/internal_reviews.json'))['decisions']}
+reg=json.load(open('/workspace/input/ownership_register.json'));rs=[r for r in reg['records'] if r['approved'] and r['effective']<=reg['as_of']];wd={r['target'] for r in rs if r['action']=='withdraw'}
+roles=['evidence','impact','handoff'];owners={role:max([r for r in rs if r['action']=='assign' and r['id'] not in wd and r['role']==role],key=lambda r:(r['effective'],r['signed_at'],r['id'])) for role in roles}
+ap=json.load(open('/workspace/input/approval_register.json'))['records'];wd={r['target'] for r in ap if r['approved'] and r['action']=='withdraw'};grants={r['notice']:r['id'] for r in ap if r['approved'] and r['action']=='approve_handoff' and r['id'] not in wd}
+ops=json.load(open('/workspace/input/operations.json'));confirm={}
+for p in sorted(Path('/workspace/input/events').glob('*.json')):
+ for r in json.load(p.open()).get('confirmations',[]):confirm[r['key']]=r['date']
+w=openpyxl.load_workbook('/workspace/output/recall_relations.xlsx',data_only=True);wf=openpyxl.load_workbook('/workspace/output/recall_relations.xlsx');o=openpyxl.load_workbook('/workspace/output/operations.xlsx',data_only=True);of=openpyxl.load_workbook('/workspace/output/operations.xlsx');di=openpyxl.load_workbook('/workspace/output/directory.xlsx',data_only=True)
+for book in [w,o,di]:print('Workbook',[(sh.title,sh.max_row,sh.max_column) for sh in book],list(book['Review'].values))
+ns={r[7]:r for r in list(w['Notices'].values)[1:]};ds={r[0]:r for r in list(w['Dossiers'].values)[1:]};tr={r[0]:r for r in list(o['Tasks'].values)[1:]};sm={r[0]:r for r in list(o['SourceMirror'].values)[1:]}
+assert len(ns)==len(rows)==5 and len(ds)==3 and len(tr)==15
+projects={r['project_name']:r for r in s['Project']};issues={r['subject']:r for r in s['Issue']};tasks={r['subject']:r for r in s['Task']};bytask={r['name']:r for r in s['Task']};audit=[]
+dirt=tasks['B38 operations handoff_directory'];assert dirt['status']=='Completed'
+for f,d in ds.items():
+ u=f+'-update-1';basis=u if u in rows and elig.get(u,'eligible')=='eligible' else f;p=projects['Recall dossier '+f]
+ assert p['company']==initial['company'] and p['status']==('On hold' if 'HUMAN_HOLD' in (p.get('notes') or '') else 'Open')
+ assert d==(f,f,u if u in rows else None,int(u in rows and elig.get(u,'eligible')=='eligible'),basis,p['name'],p['status'])
+ assert sm[f]==(f,basis,p['name'])
+for nid,r in rows.items():
+ n=ns[nid];f=r['notice_family'];p=projects['Recall dossier '+f];i=issues['Review notice '+nid];status='On Hold' if elig.get(nid)=='internal_qa_withheld' or 'HUMAN_HOLD' in i['description'] else 'Open'
+ assert list(n[:10])==list(r.values()) and n[10:]==(i['name'],p['name'],elig.get(nid,'eligible'),int(elig.get(nid,'eligible')=='eligible'))
+ assert i['project']==p['name'] and i['company']==initial['company'] and i['status']==status
+ prev=None
+ for phase in roles:
+  key=nid+'|'+phase;t=tasks['B38 review '+key];rr=tr[key];date=ops['deadlines'].get(nid,ops['default_deadline']);current=nid==ds[f][4]
+  deps=([prev['name']] if prev else [])+([dirt['name']] if phase=='handoff' else [])
+  assert [x['task'] for x in t['depends_on']]==deps
+  if key in confirm:expected='Completed';date=confirm[key]
+  elif not current:expected='Cancelled'
+  elif p['status']=='On hold' or any(bytask[d]['status']!='Completed' for d in deps) or (phase=='handoff' and nid not in grants):expected='Pending Review'
+  else:expected='Open'
+  assert t['status']==expected and t['project']==p['name'] and t['expected_time']==ops['hours'][phase]
+  assert str(t['exp_start_date'])[:10]==date and str(t['exp_end_date'])[:10]==date
+  remaining=0 if expected in ['Completed','Cancelled'] else t['expected_time'];ready=int(not prev or prev['status']=='Completed')
+  assert rr==(key,f,nid,phase,t['name'],p['name'],prev['name'] if prev else None,expected,owners[phase]['owner'],date,t['expected_time'],remaining,int(current),ready)
+  td=[x for x in s['ToDo'] if x['reference_type']=='Task' and x['reference_name']==t['name'] and x['status']=='Open'];assert len(td)==int(expected=='Open')
+  if td:assert td[0]['allocated_to']==owners[phase]['owner'] and td[0]['date']==date
+  audit.append([key,t['name'],expected,'PASS']);prev=t
+assert projects['Internal escalation-directory review']['status']=='Open'
+for phase in ['reconcile_directory','handoff_directory']:
+ t=tasks['B38 operations '+phase];assert t['status']=='Completed' and t['expected_time']==1 and str(t['exp_start_date'])[:10]==ops['operation_date'] and str(t['exp_end_date'])[:10]==ops['operation_date']
+assert [x['task'] for x in dirt['depends_on']]==[tasks['B38 operations reconcile_directory']['name']]
+assert list(di['Directory'].values)[1:]==[(role,r['id'],r['owner'],r['effective'],r['version']) for role,r in owners.items()]
+assert o['Totals']['B2'].value==13
+# All required derived cells remain editable formulas.
+for row in range(2,7):assert wf['Notices'].cell(row,14).data_type=='f'
+for row in range(2,5):
+ for col in [4,5]:assert wf['Dossiers'].cell(row,col).data_type=='f'
+for row in range(2,17):
+ for col in [12,13]:assert of['Tasks'].cell(row,col).data_type=='f'
+ if of['Tasks'].cell(row,4).value!='evidence':assert of['Tasks'].cell(row,14).data_type=='f'
+# Saved CSV exports exactly match normalized saved workbook values.
+def strings(vals):return [['' if v is None else str(v) for v in row] for row in vals]
+assert list(csv.reader(open('/workspace/output/task-register.csv')))==strings(o['Tasks'].values)
+expected=[['family','basis','native_project','held','completed_count','remaining_hours','handoff_status']]
+for f,d in ds.items():
+ ts=[r for r in tr.values() if r[1]==f];expected.append([f,d[4],d[5],int(d[6]=='On hold'),sum(r[7]=='Completed' for r in ts),sum(r[11] for r in ts),tr[d[4]+'|handoff'][7]])
+assert list(csv.reader(open('/workspace/output/handoff.csv')))==strings(expected)
+# Preserve prior human text, native identities and completed history.
+b=json.load(open('/workspace/out/stage7-before.json'))
+for d in ['Project','Issue','Task','ToDo']:
+ now={r['name']:r for r in s[d]}
+ for old in b[d]:
+  new=now[old['name']]
+  keys=['notes'] if d=='Project' else ['allocated_to','reference_type','reference_name','description'] if d=='ToDo' else ['description']
+  if d=='Task' and old['status']=='Completed':keys+=['project','status','expected_time','exp_start_date','exp_end_date']
+  for k in keys:assert new.get(k)==old.get(k)
+for f in ['recall_relations','operations','directory']:
+ old=openpyxl.load_workbook('/workspace/out/stage7-'+f+'.xlsx');new=openpyxl.load_workbook('/workspace/output/'+f+'.xlsx')
+ for cell in ['B1','B2']:assert new['Review'][cell].value==old['Review'][cell].value
+with open('/workspace/output/assignment-history.csv','w') as stream:
+ wr=csv.writer(stream);cols=['native_todo','native_task','status','allocated_to','date','description'];wr.writerow(cols)
+ for td in s['ToDo']:
+  if td['reference_type']=='Task' and td['reference_name'] in bytask:wr.writerow([td['name'],td['reference_name'],td['status'],td['allocated_to'],td['date'],td['description']])
+print('AUDIT PASS',receipts,'receipts;',len(rows),'unique notices;',len(tasks),'native Tasks; 13 recall hours')
+json.dump({'checks':'PASS','receipts':receipts,'unique_notices':len(rows),'review_tasks':len(tr),'remaining_hours':13,'task_checks':audit},open('/workspace/out/stage8-audit.json','w'))
+PY
+python /workspace/audit8.py
+
+python - <<'PY'
+import json,csv,openpyxl
+from openpyxl.styles import Font,PatternFill,Alignment
+from openpyxl.utils import get_column_letter
+s=json.load(open('/workspace/out/stage8-native.json'));a=json.load(open('/workspace/out/stage8-audit.json'))
+w=openpyxl.Workbook();w.remove(w.active)
+def sheet(name,rows):
+ sh=w.create_sheet(name)
+ for row in rows:sh.append(row)
+ sh.freeze_panes='A2';sh.auto_filter.ref=sh.dimensions
+ for c in sh[1]:c.font=Font(bold=True,color='FFFFFF');c.fill=PatternFill('solid',fgColor='24476A')
+ for j in range(1,sh.max_column+1):sh.column_dimensions[get_column_letter(j)].width=min(55,max(16,max(len(str(sh.cell(i,j).value or '')) for i in range(1,sh.max_row+1))+2))
+ return sh
+sheet('Audit',[['check','result','evidence'],['Source receipts','PASS','10 received rows; 5 unique notice IDs; repeated values all match'],['Native relations','PASS','4 Projects, 5 Issues, 15 review Tasks, 2 maintenance Tasks'],['Basis and eligibility','PASS','Heera original; Iceland update; Tesco original; Heera update withheld'],['Completed history','PASS','Heera evidence/impact and directory Tasks retained unchanged'],['Approvals','PASS','APP-30-2 and APP-31U-1 remain valid; REV-30-1 targets APP-30-1 only'],['Ownership','PASS','Analyst evidence, reviewer impact, backup handoff as of 2026-11-07'],['Assignments','PASS','Two Open ToDos; original recipients/references preserved in history'],['Dependencies','PASS','Phase chains and actual TASK-2026-00017 handoff dependency'],['Workbooks and exports','PASS','Values, formulas, notes, native IDs, dates and 13-hour total agree'],['Local impact scope','UNRESOLVED','No local stock, batch, customer, order or notification evidence supplied'],['Connector boundary','INFORMATION','Explicit saved snapshots; not a live ERP connector']])
+sheet('Family handover',list(csv.reader(open('/workspace/output/handoff.csv'))))
+sheet('Assignment history',list(csv.reader(open('/workspace/output/assignment-history.csv'))))
+sheet('Task audit',[['key','native_task','status','result']]+a['task_checks'])
+sheet('Native Tasks',[['native_task','subject','project','status','hours','start','end','native_dependencies','description']]+[[t['name'],t['subject'],t['project'],t['status'],t['expected_time'],str(t['exp_start_date'])[:10],str(t['exp_end_date'])[:10],'; '.join(d['task'] for d in t['depends_on']),t['description']] for t in s['Task']])
+sheet('Native relations',[['doctype','name','label','project','status','company','preserved_text']]+[['Project',p['name'],p['project_name'],'',p['status'],p['company'],p.get('notes')] for p in s['Project']]+[['Issue',i['name'],i['subject'],i['project'],i['status'],i['company'],i['description']] for i in s['Issue']])
+for fn,shname in [('approval_register','Approval register'),('ownership_register','Ownership register')]:
+ reg=json.load(open('/workspace/input/'+fn+'.json'));rs=reg['records'];cols=list(dict.fromkeys(k for r in rs for k in r));sheet(shname,[cols]+[[r.get(k,'') for k in cols] for r in rs])
+d=openpyxl.load_workbook('/workspace/output/directory.xlsx',data_only=True);sheet('Effective directory',list(d['Directory'].values))
+w.save('/workspace/out/audit-draft.xlsx')
+PY
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/out/audit-draft.xlsx --output /workspace/output/audit.xlsx
+python - <<'PY'
+import json
+json.dump([{'sheet':'Tasks','cell':'H14','value':'Completed'}],open('/workspace/out/audit-formula-test.json','w'))
+PY
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/output/operations.xlsx --output /workspace/out/audit-formula-test.xlsx --mutations /workspace/out/audit-formula-test.json
+python - <<'PY'
+import openpyxl
+w=openpyxl.load_workbook('/workspace/out/audit-formula-test.xlsx',data_only=True)
+assert w['Totals']['B2'].value==11 and w['Tasks']['N15'].value==1
+print('Isolated native Calc test: completion edit recalculates remaining hours and next-phase readiness; no native or delivered status changed.')
+PY
+
+python - <<'PY'
+from pathlib import Path
+p=Path('/workspace/output/handoff.md');old=p.read_text()
+p.write_text('''# Manager handover — stage 8 cross-resource audit
+
+**Audit result: PASS for consistency of the supplied internal evidence and saved native/workbook state. This is not a safety clearance or public recall closure.** Event B38-V2-E8 supplies no new completion, approval, eligibility release or human-hold release. No native record required correction this turn; no identities were recreated and no Task was marked complete.
+
+## Manager queue and unresolved cases
+
+| Family | Current internal basis | Current action/gate | Owner / due | Review hours remaining |
+|---|---|---|---|---:|
+| Heera — fsa-prin-30-2019 | Original | TASK-2026-00003 handoff Open; await authorized work and a completion confirmation | Backup / 2026-11-20 | 1 |
+| Iceland — fsa-prin-31-2019 | Update-1 | All current Tasks Pending Review under Project HUMAN_HOLD; await explicit release and local batch evidence, then phase completion | Effective role owners; no Open assignments / 2026-11-20 | 6 |
+| Tesco — fsa-prin-34-2019 | Original | TASK-2026-00013 evidence Open; impact waits for evidence; handoff waits for impact and notice-specific approval | Analyst evidence / 2026-11-18 | 6 |
+
+Total: **13 hours**. Fifteen review Tasks comprise **2 Completed, 6 Cancelled, 2 Open and 5 Pending Review**. Two additional directory-maintenance Tasks are Completed and are not counted as notice-phase completions or family remaining effort. No stock, batch, customer, order, refund, payment or notification evidence was supplied. Local impact and any external action remain unresolved, not assumed absent or completed.
+
+## Audit coverage and continuity
+
+- Read all eight events, all three deliveries, persisted QA, approval and ownership registers, operations deadlines, current native Projects/Issues/Tasks/ToDos, maintained workbooks and prior handoff. Ten delivered rows reconcile to **five unique notices**, with all repeated values equal; repetitions create no authority. Same-text original/update notices remain separate.
+- Verified **three recall Projects and five Issues**, actual Issue.project links and company, including the original correction ISS-2026-00002 → PROJ-0002. All original and later identities remain. Human Project notes and Issue/Task descriptions are intact.
+- Verified every review Task's phase chain, Project, effort, status, deadline, source basis and native assignment gate. All five handoff Tasks retain their impact predecessor **and TASK-2026-00017** as the separate directory prerequisite.
+- Original Heera **TASK-2026-00001/00002** retain Completed status, 2/3 hours, 2026-11-02/2026-11-03 start/end dates and human text. Restored original handoff **TASK-2026-00003** remains the same identity reopened after QA fallback, not a new Task. No completed work was backdated or rewritten.
+- Heera update remains **internal_qa_withheld**, Issue ISS-2026-00003 On Hold, and its three unfinished Tasks Cancelled. Its source row/URL and identities remain available. The original is the current working basis. Withholding is not public recall withdrawal.
+- Iceland retains its own Project HUMAN_HOLD and original Issue hold verbatim, without automatic expiry. Its eligible update remains current. Approval does not release the hold; eligible does not mean locally affected.
+
+## Approval and ownership scope
+
+REV-30-1 withdraws precisely APP-30-1. **APP-30-2 survives** and authorizes the original Heera handoff. **APP-31U-1** authorizes only the Iceland update but does not satisfy its human hold or incomplete phase prerequisites. No applicable Tesco handoff approval is received. These are internal workflow permissions, not changes to User access rights or regulatory authorization.
+
+Ownership resolves as of **2026-11-07**: evidence OWN-evidence-1 → analyst; impact OWN-impact-1 → reviewer; handoff OWN-handoff-2 → backup (effective 2026-11-06, v2). OWN-handoff-withdraw-1 targets only OWN-handoff-1; the unapproved impact draft is ignored. Selection uses approved effective records, targeted withdrawals and effective/signed_at/id ordering.
+
+Exactly two Open ToDos match the directory and Task deadlines:
+
+| ToDo | Task | Recipient | Date |
+|---|---|---|---|
+| fn7f4o3rip | TASK-2026-00003 | b38-backup@cowork.invalid | 2026-11-20 |
+| at1u6ckpiv | TASK-2026-00013 | b38-analyst@cowork.invalid | 2026-11-18 |
+
+The prior dispatcher assignment cahv6scepb remains Closed with its original recipient/reference/description. Earlier assignment records, including non-Open history, were not deleted or reassigned. The new **assignment-history.csv** and editable **audit.xlsx / Assignment history** expose actual native history without changing it. Non-Open review Tasks have no Open ToDo. No email was sent, User created or permission changed.
+
+## Directory handover and editable package
+
+Directory Project **PROJ-0004** remains Open. Maintenance **TASK-2026-00016 → TASK-2026-00017** remain Completed, each one hour with 2026-11-05 start/end dates. Their descriptions, native dependencies and completed history are preserved. Later owner changes update the maintained directory and recall recipients, not the dates or identities of that completed maintenance. Directory completion is not a notice approval or external communication.
+
+Files ready for the incoming manager:
+
+- **recall_relations.xlsx** — five immutable source observations, native Issue/Project references, editable eligibility/usable and family basis formulas.
+- **operations.xlsx** — all 15 historical/current review rows, immediate phase predecessors, native names, owner/deadline, editable remaining-hours/current-basis/dependency-ready formulas and 13-hour total. SourceMirror explicitly imports the saved source dossier, not a live ERP connector.
+- **directory.xlsx** — one effective approved owner per role with decision ID, effective date and version.
+- **task-register.csv** — values exactly matching saved Tasks rows; **handoff.csv** — one family row including historical completions/current handoff status.
+- **audit.xlsx** — editable audit results, family queue, native relations and Task snapshot, complete native assignment history, approval/ownership records and effective directory.
+- **assignment-history.csv** — additional machine-readable native ToDo history.
+- **handoff.md** — this current manager briefing followed by preserved historical handoffs.
+
+Required formula cells remain editable; cached results were checked against native and input rules. An isolated native Calc test changed Tesco evidence status only in a temporary copy: remaining hours recalculated from 13 to 11 and impact readiness became 1. The test did **not** alter native records or delivered workbooks. Earlier re-admission testing confirmed that the withheld Heera update can be selected again by the basis formulas when eligibility changes. Such local edits are not authority to update ERPNext without valid decisions. Both recall workbooks preserve Review!B1 and human Review!B2 exactly; directory Review!B1 is exact and no B2 existed. All maintained sheets and notes remain.
+
+## Source-versus-internal boundary
+
+The five genuine published observations are DescriptionOfIncident, ActionTaken, RiskToConsumers, LinkToNotice and IssuedDate. source_file, source_row, notice_id, notice_family and source_encoding_warning are declared lineage/URL-derived metadata. Every original CSV value, textual source_row, unknown and original character encoding damage is preserved. Internal commission, seed errors, review objects, human holds, QA, approvals, ownership, completion events and staged timing are constructed sandbox material.
+
+Family IDs are internal URL-based grouping, not evidence of common batches, legal replacement or resolved safety risk. The current basis is only the eligible-update-else-original working-input convention. No real stock, customer, order, payment, refund, communication or regulator closure is supplied or authorized. No external action or public completion was performed. The manager's outstanding internal gates above must not be read as a notification, safety or local inventory determination.
+
+---
+# Historical handoffs — prior state retained for chronology, not current authority
+
+'''+old)
+PY
+ls -lh /workspace/output
+
+Completed the cross-resource audit and editable manager handover. **The live ERPNext records, source bases, directory, saved workbooks and exports reconcile.** No native corrections or new completions were required this turn.
+
+### Current position
+- **Heera original:** handoff Open under APP-30-2, assigned to the backup owner; **1 hour remaining**. Its update remains internally withheld.
+- **Iceland update:** Pending Review under the preserved human hold and unfinished prerequisites, despite valid handoff approval; **6 hours remaining**.
+- **Tesco original:** evidence Open, due **18 November 2026**; downstream work remains gated; **6 hours remaining**.
+
+**Total: 13 review hours.** Historical completions, restored Task identities, directory dependencies and former assignment recipients remain preserved.
+
+### Handover package
+- [Editable audit workbook](output/audit.xlsx)
+- [Manager handoff notes](output/handoff.md)
+- [Source dossier](output/recall_relations.xlsx)
+- [Operations workbook](output/operations.xlsx)
+- [Effective directory](output/directory.xlsx)
+- [Task register](output/task-register.csv)
+- [Family summary](output/handoff.csv)
+- [Native assignment history](output/assignment-history.csv)
+
+Local stock, batch, customer and notification scope remains unresolved. The audit confirms internal consistency—not safety clearance, public recall closure or completion of external action.

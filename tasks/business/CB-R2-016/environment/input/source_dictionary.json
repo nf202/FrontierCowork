@@ -1,0 +1,57 @@
+{
+  "source_family": "wholesale",
+  "original_source": {
+    "id": "wholesale",
+    "rows": 440,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/wholesale.csv",
+    "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+    "fields": [
+      "source_row",
+      "Channel",
+      "Region",
+      "Fresh",
+      "Milk",
+      "Grocery",
+      "Frozen",
+      "Detergents_Paper",
+      "Delicassen"
+    ],
+    "scope": "Real annual category expenditure observations; source row IDs are surrogate record keys, not known company identities. No invoices, dates, profit or demand inferred.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/uci-wholesale-data.response",
+        "url": "https://archive.ics.uci.edu/static/public/292/data.csv",
+        "sha256": "c3d018c643565b85cee733c4a2ac76dd76e080e857cb23f0ccfcc2e15a6c17ef"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "selected_source_scope": "年度六品类及区域渠道",
+  "real_fields": [
+    "source_row",
+    "Channel",
+    "Region",
+    "Fresh",
+    "Milk",
+    "Grocery",
+    "Frozen",
+    "Detergents_Paper",
+    "Delicassen"
+  ],
+  "rows": 440,
+  "derived": [
+    "source projection grouping/aggregation and stable group locators"
+  ],
+  "constructed": [
+    "commission",
+    "inherited errors",
+    "policies",
+    "native ERP review issues if present",
+    "review notes and delivery timing"
+  ],
+  "limits": "Annual category expenditure observations in published monetary units, not quantities, demand, profit or named companies. source_row is a locator, not a known company ID. Large observations are not automatically errors.",
+  "licence": "CC BY 4.0",
+  "no_real_internal_commission": true
+}

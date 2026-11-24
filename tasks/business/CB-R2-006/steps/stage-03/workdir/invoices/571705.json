@@ -1,0 +1,560 @@
+{
+  "origin": "reconstructed_complete_published_invoice_unit_not_original_document",
+  "source_dataset": "UCI Online Retail",
+  "source_family": "retail",
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "citation": "Daqing Chen, Online Retail, DOI10.24432/C5BW33, CC BY4.0",
+  "invoice_id": "571705",
+  "complete_in_published_table": true,
+  "line_count": 54,
+  "row_locator": "source_row is the 1-based logical CSV record ordinal including the header; embedded line breaks are not separate records.",
+  "limits": [
+    "No original invoice PDF or company ledger obtained.",
+    "No invented payment, refund, shipment, tax, stock or invoice-to-cancellation link.",
+    "Published missing values and duplicate-looking lines retained; product descriptions excluded under existing reviewed projection scope."
+  ],
+  "lines": [
+    {
+      "source_row": "404954",
+      "InvoiceNo": "571705",
+      "StockCode": "21559",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.55",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404955",
+      "InvoiceNo": "571705",
+      "StockCode": "84997A",
+      "Quantity": "8",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "4.15",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404956",
+      "InvoiceNo": "571705",
+      "StockCode": "84997B",
+      "Quantity": "4",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "4.15",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404957",
+      "InvoiceNo": "571705",
+      "StockCode": "72817",
+      "Quantity": "24",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.79",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404958",
+      "InvoiceNo": "571705",
+      "StockCode": "23382",
+      "Quantity": "4",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "3.75",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404959",
+      "InvoiceNo": "571705",
+      "StockCode": "23318",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.49",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404960",
+      "InvoiceNo": "571705",
+      "StockCode": "23320",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.89",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404961",
+      "InvoiceNo": "571705",
+      "StockCode": "22816",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.42",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404962",
+      "InvoiceNo": "571705",
+      "StockCode": "22818",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.42",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404963",
+      "InvoiceNo": "571705",
+      "StockCode": "22752",
+      "Quantity": "2",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "8.5",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404964",
+      "InvoiceNo": "571705",
+      "StockCode": "22812",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404965",
+      "InvoiceNo": "571705",
+      "StockCode": "22813",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404966",
+      "InvoiceNo": "571705",
+      "StockCode": "22909",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.85",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404967",
+      "InvoiceNo": "571705",
+      "StockCode": "23267",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.25",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404968",
+      "InvoiceNo": "571705",
+      "StockCode": "22141",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.1",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404969",
+      "InvoiceNo": "571705",
+      "StockCode": "22144",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.1",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404970",
+      "InvoiceNo": "571705",
+      "StockCode": "22940",
+      "Quantity": "4",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "4.25",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404971",
+      "InvoiceNo": "571705",
+      "StockCode": "22142",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.45",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404972",
+      "InvoiceNo": "571705",
+      "StockCode": "22581",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.85",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404973",
+      "InvoiceNo": "571705",
+      "StockCode": "22601",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.85",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404974",
+      "InvoiceNo": "571705",
+      "StockCode": "22571",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.85",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404975",
+      "InvoiceNo": "571705",
+      "StockCode": "22572",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.85",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404976",
+      "InvoiceNo": "571705",
+      "StockCode": "22274",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404977",
+      "InvoiceNo": "571705",
+      "StockCode": "22273",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404978",
+      "InvoiceNo": "571705",
+      "StockCode": "21156",
+      "Quantity": "8",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404979",
+      "InvoiceNo": "571705",
+      "StockCode": "22367",
+      "Quantity": "8",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404980",
+      "InvoiceNo": "571705",
+      "StockCode": "22898",
+      "Quantity": "8",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404981",
+      "InvoiceNo": "571705",
+      "StockCode": "84375",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.1",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404982",
+      "InvoiceNo": "571705",
+      "StockCode": "21558",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.55",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404983",
+      "InvoiceNo": "571705",
+      "StockCode": "22326",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404984",
+      "InvoiceNo": "571705",
+      "StockCode": "22328",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404985",
+      "InvoiceNo": "571705",
+      "StockCode": "22630",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404986",
+      "InvoiceNo": "571705",
+      "StockCode": "22352",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "2.55",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404987",
+      "InvoiceNo": "571705",
+      "StockCode": "23008",
+      "Quantity": "2",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "16.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404988",
+      "InvoiceNo": "571705",
+      "StockCode": "22138",
+      "Quantity": "3",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "4.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404989",
+      "InvoiceNo": "571705",
+      "StockCode": "22617",
+      "Quantity": "3",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "4.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404990",
+      "InvoiceNo": "571705",
+      "StockCode": "22139",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "4.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404991",
+      "InvoiceNo": "571705",
+      "StockCode": "20750",
+      "Quantity": "2",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "7.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404992",
+      "InvoiceNo": "571705",
+      "StockCode": "20749",
+      "Quantity": "4",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "7.95",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404993",
+      "InvoiceNo": "571705",
+      "StockCode": "20682",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "3.25",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404994",
+      "InvoiceNo": "571705",
+      "StockCode": "20686",
+      "Quantity": "6",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "3.25",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404995",
+      "InvoiceNo": "571705",
+      "StockCode": "20978",
+      "Quantity": "16",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.25",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404996",
+      "InvoiceNo": "571705",
+      "StockCode": "23371",
+      "Quantity": "16",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.25",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404997",
+      "InvoiceNo": "571705",
+      "StockCode": "23372",
+      "Quantity": "16",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.25",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404998",
+      "InvoiceNo": "571705",
+      "StockCode": "21245",
+      "Quantity": "8",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.69",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "404999",
+      "InvoiceNo": "571705",
+      "StockCode": "21239",
+      "Quantity": "8",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.85",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "405000",
+      "InvoiceNo": "571705",
+      "StockCode": "21238",
+      "Quantity": "8",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.85",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "405001",
+      "InvoiceNo": "571705",
+      "StockCode": "21240",
+      "Quantity": "8",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.85",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "405002",
+      "InvoiceNo": "571705",
+      "StockCode": "20676",
+      "Quantity": "8",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.25",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "405003",
+      "InvoiceNo": "571705",
+      "StockCode": "84997C",
+      "Quantity": "4",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "4.15",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "405004",
+      "InvoiceNo": "571705",
+      "StockCode": "22554",
+      "Quantity": "12",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "1.65",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "405005",
+      "InvoiceNo": "571705",
+      "StockCode": "21789",
+      "Quantity": "24",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.85",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "405006",
+      "InvoiceNo": "571705",
+      "StockCode": "21788",
+      "Quantity": "24",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "0.85",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    },
+    {
+      "source_row": "405007",
+      "InvoiceNo": "571705",
+      "StockCode": "POST",
+      "Quantity": "3",
+      "InvoiceDate": "10/18/2011 15:22",
+      "UnitPrice": "40",
+      "CustomerID": "12360",
+      "Country": "Austria"
+    }
+  ]
+}

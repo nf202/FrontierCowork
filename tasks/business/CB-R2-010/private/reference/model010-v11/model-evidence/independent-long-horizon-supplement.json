@@ -1,0 +1,49 @@
+{
+  "task_id": "CB-R2-010",
+  "trial": "astra010-standardization-v4-h11-serial1",
+  "status": "accepted",
+  "reviewer": "real50_v2_source_review independent reviewer",
+  "independent_of_author": true,
+  "supplements_sha256": "81c4bc09006e4568829c8a0b2eea30a7d0df8fbbd70f8b377b05522933b1c6cc",
+  "supersedes_fields": [
+    "long_horizon_accepted"
+  ],
+  "long_horizon_accepted": true,
+  "business_stage_pass": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "complete_delivery_pass": false,
+  "reason": "The original false flag incorrectly coupled whole-episode business success to the duration feature. A valid failed model episode can qualify for duration and deep-memory evidence. The actual PDF error remains a stage1 failure. No model/output/scoring evidence is changed.",
+  "measured_execution_window_seconds": 1237.720038,
+  "explicit_startup_wait_seconds": 6,
+  "oversized_pdf_full_action_exclusions": [
+    {
+      "call_id": "call_b2e62c7b1bbc4cbaa86cb2f56945ede4",
+      "start": "2026-10-31T03:16:49.384593+00:00",
+      "end": "2026-10-31T03:16:51.725296+00:00",
+      "full_tool_seconds": 2.340703,
+      "command": "sed -i \"s/chart.HasYAxisTitle=True;chart.YAxisTitle.String=/chart.Diagram.HasYAxisTitle=True;chart.Diagram.YAxisTitle.String=/\" /tmp/edit.py; /usr/bin/python3 /tmp/edit.py; pdfinfo /workspace/output/dashboard.pdf | head -20; pdftoppm -scale-to 1600 -png -singlefile /workspace/output/dashboard.pdf /workspace/output/dashboard",
+      "scope": "Conservative exclusion of complete source/check/export action, including all useful non-export work, because it emits the oversized stage1 PDF."
+    },
+    {
+      "call_id": "call_fc10e27107444895abdb7fdf8c59c12a",
+      "start": "2026-10-31T03:17:09.296510+00:00",
+      "end": "2026-10-31T03:17:33.113278+00:00",
+      "full_tool_seconds": 23.816768,
+      "command": "cat > /tmp/verify.py <<'PY'\nimport openpyxl,collections,zipfile\nsrc=openpyxl.load_workbook('/workspace/input/channels.xlsx',data_only=True)\nw=openpyxl.load_workbook('/workspace/output/channels.xlsx',data_only=True)\nassert list(src['Records'].values)==list(w['Records'].values)\nfor sheet,cells in [('Dashboard',['A1','A2','A3','A4','A5']),('Review',['B2','B3','B4'])]:\n for c in cells:assert src[sheet][c].value==w[sheet][c].value\ncounts=collections.Counter();yes=collections.Counter()\nfor _,c,m,y in list(w['Records'].values)[1:]:\n counts[m,c]+=1;yes[m,c]+=y=='yes'\nfor m,c,n,y,r,f in list(w['Summary'].values)[1:]:\n assert (n,y)==(counts[m,c],yes[m,c]);assert abs(r-y/n)<1e-12\nprint('Records, notes, 36 groups and rates verified')\nz=zipfile.ZipFile('/workspace/output/channels.xlsx');s=z.read('xl/charts/chart1.xml').decode();print(s[:300]);open('/tmp/chart.xml','w').write(s)\nPY\npython /tmp/verify.py\ncat > /tmp/reexport.py <<'PY'\nexec(open('/tmp/edit.py').read().split(\"doc=desk.loadComponentFromURL\")[0])\ndoc=desk.loadComponentFromURL('file:///workspace/output/channels.xlsx','_blank',0,(p('Hidden',True),))\ndoc.storeToURL('file:///workspace/output/dashboard.pdf',(p('FilterName','calc_pdf_Export'),p('Overwrite',True)))\nPY\n/usr/bin/python3 /tmp/reexport.py\npdftoppm -scale-to 1600 -png -singlefile /workspace/output/dashboard.pdf /workspace/output/dashboard",
+      "scope": "Conservative exclusion of complete source/check/export action, including all useful non-export work, because it emits the oversized stage1 PDF."
+    }
+  ],
+  "conservative_window_seconds": 1205.562567,
+  "deep_memory_evidence": "Full keyed source and human notes retained across distinct display and analytical scopes; May manual exclusion survives new weights and full-year display restoration; editable native formulas/charts and two rendered views.",
+  "interpretation": "One observed operational window including normal model/transport latency, not isolated compute, guaranteed runtime or difficulty floor. No deliberate delay in trace. Even excluding both entire stage1 export actions plus both startup waits remains over20min.",
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-result-review.json": "81c4bc09006e4568829c8a0b2eea30a7d0df8fbbd70f8b377b05522933b1c6cc",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-01/agent/trace.jsonl": "a8465e1f2436793549d04a809cdc9812e7b1ab05f9306ca22ba39cdc884b90cc"
+  }
+}

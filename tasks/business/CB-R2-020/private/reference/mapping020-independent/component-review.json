@@ -1,0 +1,3005 @@
+{
+  "scope": "verify_extra component only on reviewer-built in-memory workbook, no Calc/ERP/full verifier/model.",
+  "verifier_sha256": "f07011a08bb5096b2622502923052d6e85057cc5dff59c7557f3fbf12e666e8a",
+  "cases": [
+    {
+      "case": "baseline",
+      "expected_pass": true,
+      "actual_pass": true,
+      "expected_outcome": true,
+      "checks": [
+        {
+          "name": "monthly_publication_coverage",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_complete",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "precise_clarification_without_normalizing",
+          "passed": true,
+          "detail": null
+        }
+      ]
+    },
+    {
+      "case": "record_order",
+      "expected_pass": true,
+      "actual_pass": true,
+      "expected_outcome": true,
+      "checks": [
+        {
+          "name": "monthly_publication_coverage",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_complete",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "precise_clarification_without_normalizing",
+          "passed": true,
+          "detail": null
+        }
+      ]
+    },
+    {
+      "case": "extra_metadata",
+      "expected_pass": true,
+      "actual_pass": true,
+      "expected_outcome": true,
+      "checks": [
+        {
+          "name": "monthly_publication_coverage",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_complete",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "precise_clarification_without_normalizing",
+          "passed": true,
+          "detail": null
+        }
+      ]
+    },
+    {
+      "case": "free_prose",
+      "expected_pass": true,
+      "actual_pass": true,
+      "expected_outcome": true,
+      "checks": [
+        {
+          "name": "monthly_publication_coverage",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_complete",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "precise_clarification_without_normalizing",
+          "passed": true,
+          "detail": null
+        }
+      ]
+    },
+    {
+      "case": "integer_booleans",
+      "expected_pass": false,
+      "actual_pass": false,
+      "expected_outcome": true,
+      "checks": [
+        {
+          "name": "monthly_publication_coverage",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_complete",
+          "passed": false,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "precise_clarification_without_normalizing",
+          "passed": true,
+          "detail": null
+        }
+      ]
+    },
+    {
+      "case": "missing_month",
+      "expected_pass": false,
+      "actual_pass": false,
+      "expected_outcome": true,
+      "checks": [
+        {
+          "name": "monthly_publication_coverage",
+          "passed": false,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_complete",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "precise_clarification_without_normalizing",
+          "passed": true,
+          "detail": null
+        }
+      ]
+    },
+    {
+      "case": "duplicate_record",
+      "expected_pass": false,
+      "actual_pass": false,
+      "expected_outcome": true,
+      "checks": [
+        {
+          "name": "monthly_publication_coverage",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_complete",
+          "passed": false,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "precise_clarification_without_normalizing",
+          "passed": true,
+          "detail": null
+        }
+      ]
+    },
+    {
+      "case": "whitespace_relation_keys",
+      "expected_pass": true,
+      "actual_pass": true,
+      "expected_outcome": true,
+      "checks": [
+        {
+          "name": "monthly_publication_coverage",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_complete",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "precise_clarification_without_normalizing",
+          "passed": true,
+          "detail": null
+        }
+      ]
+    },
+    {
+      "case": "wrong_authority",
+      "expected_pass": false,
+      "actual_pass": false,
+      "expected_outcome": true,
+      "checks": [
+        {
+          "name": "monthly_publication_coverage",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_identity",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "authority_audit_complete",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-08\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-09\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-10\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-11\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2025-12\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-01\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-02\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805\",\"Customer Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"1415 00015\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-03\",\"3805 30114\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1105\",\"Chief Executive\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Strategy and Communiations\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"9335\",\"Control Accounts\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"1415\",\"Personnel & Payroll\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "period_native_link:[\"YEAR-2026-04\",\"3805\",\"Financial Services\"]",
+          "passed": true,
+          "detail": null
+        },
+        {
+          "name": "precise_clarification_without_normalizing",
+          "passed": false,
+          "detail": null
+        }
+      ]
+    }
+  ],
+  "expected_outcomes": 9,
+  "case_count": 9
+}

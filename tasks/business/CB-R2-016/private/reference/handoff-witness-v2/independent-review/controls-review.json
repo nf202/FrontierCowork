@@ -1,0 +1,71 @@
+{
+  "status": "pass",
+  "checks": 1323,
+  "episodes": [
+    {
+      "directory": "016-v1-original-evidence",
+      "variant": "output",
+      "stage_rewards": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "directory": "016-v1-original-evidence",
+      "variant": "root",
+      "stage_rewards": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "directory": "016-v2-evidence-static",
+      "variant": "root-reset",
+      "stage_rewards": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "directory": "016-v2-completion-evidence",
+      "variant": "nop",
+      "stage_rewards": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "scope": "Actual original/output/root/reset/noop phase scores, exact witness-original-archive bindings; frozen regrades and submitted negative mutations verified. Original v1 failure retained."
+}

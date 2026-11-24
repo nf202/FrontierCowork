@@ -1,0 +1,31 @@
+{
+  "task_id": "CB-R2-009",
+  "mode": "sentinel",
+  "table": "Evidence",
+  "headers": [
+    "source_row",
+    "contact",
+    "poutcome",
+    "pdays",
+    "previous",
+    "y",
+    "history_kind",
+    "contradiction",
+    "elapsed_days",
+    "review_note"
+  ],
+  "source_columns": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "cross": true,
+  "visual": false,
+  "erp": false,
+  "limitations": "Rows are contact observations, not unique customers. month has no usable year; pdays=-1 is a no-previous-contact sentinel, not minus one day. y and duration are observed outcomes, not predictors or causal effects. NaN remains literal unknown.",
+  "decision_chain": true,
+  "material_scope": true
+}

@@ -1,0 +1,485 @@
+{
+  "status": "pass",
+  "checks": 4130,
+  "failures": [],
+  "controls": [
+    {
+      "case": "author1",
+      "stage": 1,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "author2",
+      "stage": 2,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "author3",
+      "stage": 3,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "author4",
+      "stage": 4,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "author5",
+      "stage": 5,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "author6",
+      "stage": 6,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "author7",
+      "stage": 7,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "author8",
+      "stage": 8,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "author9",
+      "stage": 9,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "author10",
+      "stage": 10,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "nop1",
+      "stage": 1,
+      "actual": 0,
+      "failed_checks": 2,
+      "examples": [
+        "evaluation_completed",
+        "submitted_pdf_inspection:dashboard.pdf"
+      ]
+    },
+    {
+      "case": "nop2",
+      "stage": 2,
+      "actual": 0,
+      "failed_checks": 2,
+      "examples": [
+        "evaluation_completed",
+        "submitted_pdf_inspection:dashboard.pdf"
+      ]
+    },
+    {
+      "case": "nop3",
+      "stage": 3,
+      "actual": 0,
+      "failed_checks": 2,
+      "examples": [
+        "evaluation_completed",
+        "submitted_pdf_inspection:dashboard.pdf"
+      ]
+    },
+    {
+      "case": "nop4",
+      "stage": 4,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "execution"
+      ]
+    },
+    {
+      "case": "nop5",
+      "stage": 5,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "execution"
+      ]
+    },
+    {
+      "case": "nop6",
+      "stage": 6,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "execution"
+      ]
+    },
+    {
+      "case": "nop7",
+      "stage": 7,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "execution"
+      ]
+    },
+    {
+      "case": "nop8",
+      "stage": 8,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "execution"
+      ]
+    },
+    {
+      "case": "nop9",
+      "stage": 9,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "execution"
+      ]
+    },
+    {
+      "case": "nop10",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "execution"
+      ]
+    },
+    {
+      "case": "reset1",
+      "stage": 1,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "reset2",
+      "stage": 2,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "reset3",
+      "stage": 3,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "reset4",
+      "stage": 4,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "reset5",
+      "stage": 5,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "reset6",
+      "stage": 6,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "reset7",
+      "stage": 7,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "reset8",
+      "stage": 8,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "reset9",
+      "stage": 9,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "reset10",
+      "stage": 10,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "freeze-records",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 9356,
+      "examples": [
+        "dependency:amounts:Records:(2,):raw_total",
+        "dependency:amounts:Records:(2,):capped_Milk",
+        "dependency:amounts:Records:(2,):capped_Grocery",
+        "dependency:amounts:Records:(2,):capped_Frozen"
+      ]
+    },
+    {
+      "case": "freeze-caps",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 8228,
+      "examples": [
+        "dependency:amounts:Records:(2,):capped_Milk",
+        "dependency:amounts:Records:(2,):capped_Grocery",
+        "dependency:amounts:Records:(2,):capped_Frozen",
+        "dependency:amounts:Records:(2,):capped_Detergents_Paper"
+      ]
+    },
+    {
+      "case": "freeze-distribution",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 5247,
+      "examples": [
+        "dependency:amounts:Distribution:('Fresh',):minimum",
+        "dependency:amounts:Distribution:('Fresh',):q1",
+        "dependency:amounts:Distribution:('Fresh',):median",
+        "dependency:amounts:Distribution:('Fresh',):q3"
+      ]
+    },
+    {
+      "case": "freeze-group-counts",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 5907,
+      "examples": [
+        "dependency:amounts:Groups:('raw', 1, 1, 'Fresh'):total",
+        "dependency:amounts:Groups:('raw', 1, 1, 'Fresh'):mean",
+        "dependency:amounts:Groups:('raw', 1, 1, 'Milk'):total",
+        "dependency:amounts:Groups:('raw', 1, 1, 'Milk'):mean"
+      ]
+    },
+    {
+      "case": "freeze-decomposition",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 4031,
+      "examples": [
+        "dependency:amounts:Decomposition:('raw', 0, 'Fresh', 1):channel1_mean",
+        "dependency:amounts:Decomposition:('raw', 0, 'Fresh', 1):channel2_mean",
+        "dependency:amounts:Decomposition:('raw', 0, 'Fresh', 1):within_component",
+        "dependency:amounts:Decomposition:('raw', 0, 'Fresh', 1):composition_component"
+      ]
+    },
+    {
+      "case": "freeze-comparison",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 3373,
+      "examples": [
+        "dependency:amounts:Comparison:('raw', 0, 'Fresh', 'observed'):channel1_mean",
+        "dependency:amounts:Comparison:('raw', 0, 'Fresh', 'observed'):channel2_mean",
+        "dependency:amounts:Comparison:('raw', 0, 'Fresh', 'observed'):raw_gap",
+        "dependency:amounts:Comparison:('raw', 0, 'Fresh', 'observed'):within_component"
+      ]
+    },
+    {
+      "case": "freeze-decisions",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 167,
+      "examples": [
+        "dependency:amounts:Decision:('observed', 'Fresh'):minimum_gap",
+        "dependency:amounts:Decision:('observed', 'Fresh'):maximum_gap",
+        "dependency:amounts:Decision:('observed', 'Fresh'):minimum_absolute_gap",
+        "dependency:amounts:Decision:('observed', 'Milk'):minimum_gap"
+      ]
+    },
+    {
+      "case": "freeze-direction",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 14,
+      "examples": [
+        "dependency:crossed:Decision:('observed', 'Fresh'):direction_stable",
+        "dependency:crossed:Decision:('observed', 'Fresh'):status",
+        "dependency:crossed:Decision:('observed', 'Milk'):direction_stable",
+        "dependency:crossed:Decision:('observed', 'Milk'):status"
+      ]
+    },
+    {
+      "case": "replace-source-with-cap",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 7638,
+      "examples": [
+        "stored:Distribution:('Fresh',):maximum",
+        "stored:Distribution:('Fresh',):above_fence",
+        "stored:Distribution:('Milk',):maximum",
+        "stored:Distribution:('Milk',):above_fence"
+      ]
+    },
+    {
+      "case": "drop-source-row",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 17584,
+      "examples": [
+        "stored:Distribution:('Fresh',):n",
+        "stored:Distribution:('Fresh',):q1",
+        "stored:Distribution:('Fresh',):median",
+        "stored:Distribution:('Fresh',):q3"
+      ]
+    },
+    {
+      "case": "wrong-channel",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 10624,
+      "examples": [
+        "stored:Records:(2,):Channel",
+        "stored:Groups:('raw', 1, 3, 'Fresh'):n",
+        "stored:Groups:('raw', 1, 3, 'Fresh'):total",
+        "stored:Groups:('raw', 1, 3, 'Fresh'):mean"
+      ]
+    },
+    {
+      "case": "erase-human",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 2,
+      "examples": [
+        "human_review",
+        "review_retained:('human_method_scope', 'Human: approve this method and source scope for descriptive comparison only; retain raw observations, prior views and every historical delivery. No action or causal claim is approved.')"
+      ]
+    },
+    {
+      "case": "wrong-method-source",
+      "stage": 5,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "method:source_sha256"
+      ]
+    },
+    {
+      "case": "missing-method-field",
+      "stage": 5,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "method:quantile_rule"
+      ]
+    },
+    {
+      "case": "change-approved-method",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "approved_method"
+      ]
+    },
+    {
+      "case": "change-received",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 2,
+      "examples": [
+        "received:handoff.md",
+        "history:portfolio-history/received-stage03/handoff.md"
+      ]
+    },
+    {
+      "case": "change-prior-archive",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "history:portfolio-history/stage-05/portfolio_handoff.md"
+      ]
+    },
+    {
+      "case": "csv-missing",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 2,
+      "examples": [
+        "export_population",
+        "export:('Decision', ('uniform', 'Total'), 'status')"
+      ]
+    },
+    {
+      "case": "csv-duplicate",
+      "stage": 10,
+      "actual": 0,
+      "failed_checks": 1,
+      "examples": [
+        "export_population"
+      ]
+    },
+    {
+      "case": "equivalent-total",
+      "stage": 10,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "extra-helper",
+      "stage": 10,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "extra-method-metadata",
+      "stage": 5,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "equivalent-handoff",
+      "stage": 10,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    },
+    {
+      "case": "csv-reordered",
+      "stage": 10,
+      "actual": 1,
+      "failed_checks": 0,
+      "examples": []
+    }
+  ],
+  "control_count": 54,
+  "scope": "Independent inspection of downloaded exact artifacts and actual evaluations; server scorer replays recorded separately",
+  "model_calls": 0
+}

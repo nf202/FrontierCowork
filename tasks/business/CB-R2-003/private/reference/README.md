@@ -1,0 +1,1 @@
+Original independent source, visual, semantic and native reference records are retained without alteration in ../validation/delivered-pdf-v2/prior-task.tar.gz. The current scorer delta requires independent limited review.

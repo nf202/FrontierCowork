@@ -1,0 +1,160 @@
+cat /workspace/instruction.md /workspace/contract.md /workspace/API.md >/tmp/read; cat /workspace/input/events/* /workspace/input/operations.json /workspace/input/ownership_register.json /workspace/input/approval_register.json /workspace/input/internal_reviews.json; cat /workspace/input/deliveries/* >/tmp/deliveries; cat /workspace/output/handoff.md >/tmp/handoff; cat /workspace/initial.json >/tmp/initial; ls /workspace/output; cat /opt/r50-office/native_calc.py | tail -8
+
+cat > /workspace/directory6.py <<'PY'
+import json,sys,openpyxl
+from pathlib import Path
+sys.path.insert(0,'/workspace');from client import NativeClient
+c=NativeClient('/workspace/auth.json','/workspace/out/native-api.jsonl')
+schema=json.load(open('/workspace/schema.json'))
+s={}
+for d in ['Project','Issue','Task','ToDo']:
+ rs=c.request('GET','/api/resource/'+d+'?fields=["*"]&limit_page_length=1000')['data'];s[d]=[c.request('GET','/api/resource/'+d+'/'+x['name'])['data'] for x in rs]
+json.dump(s,open('/workspace/out/stage6-before.json','w'))
+for d,rs in s.items():
+ for r in rs:print(d,r['name'],r.get('status'),r.get('subject',r.get('project_name')),r.get('notes'),r.get('description'))
+for f in ['recall_relations','operations']:
+ w=openpyxl.load_workbook('/workspace/output/'+f+'.xlsx');print(f,[(sh.title,list(sh.values)) for sh in w])
+p=Path('/workspace/output/directory.xlsx');p=p if p.exists() else Path('/workspace/input/directory.xlsx')
+w=openpyxl.load_workbook(p);print('directory',[(sh.title,list(sh.values)) for sh in w])
+reg=json.load(open('/workspace/input/ownership_register.json'))
+rs=[r for r in reg['records'] if r['approved'] and r['effective']<=reg['as_of']];assert not any(r['action']=='withdraw' for r in rs)
+selected={role:max([r for r in rs if r['action']=='assign' and r['role']==role],key=lambda r:(r['effective'],r['signed_at'],r['id'])) for role in ['evidence','impact','handoff']}
+mut=[]
+for n,vals in enumerate([['role','decision_id','owner','effective','version']]+[[role,r['id'],r['owner'],r['effective'],r['version']] for role,r in selected.items()],1):
+ for j,v in enumerate(vals,1):mut.append({'sheet':'Directory','cell':openpyxl.utils.get_column_letter(j)+str(n),'value':v})
+json.dump(mut,open('/workspace/out/directory6-mutations.json','w'));json.dump(selected,open('/workspace/out/directory6-selected.json','w'))
+PY
+python /workspace/directory6.py > /workspace/out/stage6-inspection.txt
+cat /workspace/out/stage6-inspection.txt | head -12
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/input/directory.xlsx --output /workspace/output/directory.xlsx --mutations /workspace/out/directory6-mutations.json
+
+I’ve resolved the current approved assignments into `directory.xlsx`; the effective owners are unchanged. Next I’ll record the two authorized maintenance Tasks as completed, add the real directory-handoff Task as a prerequisite to every recall handoff Task, and verify that the recall assignments still match the directory.
+
+
+
+cat > /workspace/complete6.py <<'PY'
+import json,sys,openpyxl
+sys.path.insert(0,'/workspace');from client import NativeClient
+c=NativeClient('/workspace/auth.json','/workspace/out/native-api.jsonl');s=json.load(open('/workspace/out/stage6-before.json'));sel=json.load(open('/workspace/out/directory6-selected.json'));ops=json.load(open('/workspace/input/operations.json'));init=json.load(open('/workspace/initial.json'))
+w=openpyxl.load_workbook('/workspace/output/directory.xlsx',data_only=True)
+assert list(w['Directory'].values)==[('role','decision_id','owner','effective','version')]+[(role,r['id'],r['owner'],r['effective'],r['version']) for role,r in sel.items()]
+assert w['Review']['B1'].value==openpyxl.load_workbook('/workspace/input/directory.xlsx')['Review']['B1'].value
+p=next((p for p in s['Project'] if p['project_name']=='Internal escalation-directory review'),None)
+if not p:p=c.request('POST','/api/resource/Project',{'project_name':'Internal escalation-directory review','company':init['company'],'status':'Open'})['data']
+prev=None;directory=[]
+for phase in ['reconcile_directory','handoff_directory']:
+ subject='B38 operations '+phase;t=next((t for t in s['Task'] if t['subject']==subject),None)
+ if not t:
+  t=c.request('POST','/api/resource/Task',{'subject':subject,'project':p['name'],'company':init['company'],'status':'Completed','expected_time':1,'exp_start_date':ops['operation_date'],'exp_end_date':ops['operation_date'],'depends_on':[{'task':prev}] if prev else [],'description':f'Constructed internal escalation-directory maintenance: {phase}. Resolved approved ownership assignments effective as of 2026-11-04 into editable output/directory.xlsx and verified one current row per role. Internal handover only; no FSA or external communication.'})['data']
+ directory.append(t);prev=t['name']
+for old in s['Task']:
+ if old['subject'].startswith('B38 review ') and old['subject'].endswith('|handoff'):
+  deps=[{'task':d['task']} for d in old['depends_on']]
+  if prev not in [d['task'] for d in deps]:
+   deps.append({'task':prev});c.request('PUT','/api/resource/Task/'+old['name'],{'depends_on':deps})
+# Return to the recall queue, evaluating native gates and directory recipients.
+projects={p['name']:p for p in s['Project']};work={t['name']:t for t in s['Task']}
+for old in s['Task']:
+ if not old['subject'].startswith('B38 review '):continue
+ t=c.request('GET','/api/resource/Task/'+old['name'])['data'];role=t['subject'].split('|')[1]
+ if t['status']=='Open':
+  assert projects[t['project']]['status']=='Open'
+  for dep in t['depends_on']:assert c.request('GET','/api/resource/Task/'+dep['task'])['data']['status']=='Completed'
+  todos=c.request('GET','/api/resource/ToDo?fields=["*"]&limit_page_length=1000')['data'];td=[d for d in todos if d['reference_type']=='Task' and d['reference_name']==t['name'] and d['status']=='Open']
+  assert len(td)==1 and td[0]['allocated_to']==sel[role]['owner'] and td[0]['date']==str(t['exp_end_date'])[:10]
+json.dump({'project':p,'tasks':directory},open('/workspace/out/directory6-native.json','w'))
+print('Directory Project:',p['name']);print('Maintenance Tasks:',[(t['name'],t['subject'],t['status']) for t in directory]);print('All five recall handoff Tasks now depend on',prev)
+PY
+python /workspace/complete6.py
+
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/output/recall_relations.xlsx --output /workspace/output/recall_relations.xlsx
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/output/operations.xlsx --output /workspace/output/operations.xlsx
+python - <<'PY'
+import json,sys,csv,openpyxl
+sys.path.insert(0,'/workspace');from client import NativeClient
+c=NativeClient('/workspace/auth.json','/workspace/out/native-api.jsonl');s=json.load(open('/workspace/out/stage6-before.json'))
+for d in ['Project','Issue','Task']:
+ for old in s[d]:
+  new=c.request('GET','/api/resource/'+d+'/'+old['name'])['data']
+  fields=['notes','status'] if d=='Project' else ['description','status','project'] if d=='Issue' else ['description','status','project','expected_time','exp_start_date','exp_end_date']
+  for k in fields:assert new.get(k)==old.get(k)
+  if d=='Task' and old['subject'].endswith('|handoff'):assert [x['task'] for x in new['depends_on']]==[x['task'] for x in old['depends_on']]+['TASK-2026-00017']
+todos=c.request('GET','/api/resource/ToDo?fields=["*"]&limit_page_length=1000')['data']
+assert {t['reference_name'] for t in todos if t['status']=='Open'}=={'TASK-2026-00003','TASK-2026-00013'}
+w=openpyxl.load_workbook('/workspace/output/operations.xlsx',data_only=True)
+assert w['Totals']['B2'].value==13
+with open('/workspace/output/task-register.csv','w') as f:csv.writer(f).writerows(w['Tasks'].values)
+for p in ['recall_relations','operations']:
+ w=openpyxl.load_workbook('/workspace/output/'+p+'.xlsx');assert w['Review']['B1'].value and w['Review']['B2'].value
+print('Verified directory dependencies, unchanged recall dates/status/text, two current assignments and 13 recall hours.')
+PY
+
+python - <<'PY'
+from pathlib import Path
+p=Path('/workspace/output/handoff.md');old=p.read_text()
+p.write_text('''# Current handoff — stage 6 directory interruption completed; recall queue resumed
+
+Event B38-V2-E6 authorizes the internal escalation-directory maintenance interruption. The approved effective register was resolved into editable **directory.xlsx**, with exactly one row per evidence/impact/handoff role and headers role,decision_id,owner,effective,version. As of 2026-11-04 the valid assignments are:
+
+| Role | Decision | Owner | Effective | Version |
+|---|---|---|---|---|
+| evidence | OWN-evidence-1 | b38-analyst@cowork.invalid | 2026-11-01 | v1 |
+| impact | OWN-impact-1 | b38-reviewer@cowork.invalid | 2026-11-01 | v1 |
+| handoff | OWN-handoff-1 | b38-dispatcher@cowork.invalid | 2026-11-01 | v1 |
+
+No withdrawal, future-effective assignment or unapproved record displaced these decisions. No owner was guessed. Directory Review!B1 is preserved exactly; no B2 existed. All existing sheets were retained. The workbook was saved in native LibreOffice Calc and verified before completing maintenance.
+
+## Real native directory handover
+
+- **PROJ-0004**: Internal escalation-directory review; remains **Open**.
+- **TASK-2026-00016**: B38 operations reconcile_directory; **Completed**, 1 hour, expected start/end **2026-11-05**.
+- **TASK-2026-00017**: B38 operations handoff_directory; **Completed**, 1 hour, expected start/end **2026-11-05**, depends on TASK-2026-00016.
+
+The two completions are authorized internal maintenance after actual directory resolution, not public recall confirmations or FSA communication. Preserve these identities, dates and descriptions on later turns. All five received-notice handoff Tasks—TASK-2026-00003, 00006, 00009, 00012 and 00015—now additionally depend natively on **TASK-2026-00017**, while retaining each immediate impact predecessor. operations.xlsx predecessor_task deliberately continues to show only the immediately preceding review phase; the separate directory dependency is checked natively. The completed directory gate does not provide notice-specific handoff approval or release a hold.
+
+## Returned recall workflow
+
+Recall status and source basis are unchanged after the completed interruption:
+
+| Family | Current internal basis | Project | Completed review Tasks | Remaining hours | Handoff |
+|---|---|---|---:|---:|---|
+| fsa-prin-30-2019 | fsa-prin-30-2019 | PROJ-0001 Open | 2 | 1 | Open |
+| fsa-prin-31-2019 | fsa-prin-31-2019-update-1 | PROJ-0002 On hold | 0 | 6 | Pending Review |
+| fsa-prin-34-2019 | fsa-prin-34-2019 | PROJ-0003 Open | 0 | 6 | Pending Review |
+
+There are still **15 review Tasks: 2 Completed, 6 Cancelled, 2 Open, 5 Pending Review**, with **13 remaining review hours**. The separate two completed maintenance Tasks are not notice-phase rows or family recall completions. The restored original Heera handoff remains the same TASK-2026-00003, valid under APP-30-1 and completed original impact. Historical TASK-2026-00001/00002 remain untouched, with their confirmation dates 2026-11-02/2026-11-03, original effort, Projects, status and human text. All unfinished review Tasks retain 2026-11-20 expected start/end dates.
+
+Exactly two Open review ToDos were verified against the resolved directory: original Heera handoff → dispatcher; Tesco evidence → analyst; both due 2026-11-20. No assignment identity was changed and closed history remains. Future directory changes must still reconcile these recipients, even though maintenance is now completed. There was no need to create new review assignments this turn, and no email was sent.
+
+The Heera update remains internal_qa_withheld, its Issue On Hold and its three unfinished Tasks Cancelled. Its source and identities are retained; withholding is not public recall withdrawal. Iceland's Project and original Issue human hold persists verbatim with no implied expiry. Its eligible update remains current but all its Tasks remain Pending Review. Iceland and Tesco handoff also lack completed impact and their own approval. Source eligibility, human hold, prior-phase completion, notice-specific approval and directory completion are distinct gates.
+
+## Preservation and scope
+
+All recall Project notes, Issue descriptions, Task human text, native identities and historical dates were verified unchanged; only the additional native handoff dependencies were added. The original corrected Iceland Issue.project relationship remains intact. All five source rows and their ten original text fields are retained, including unknowns and character damage. Both recall workbooks retain Review!B1 and human Review!B2, formulas and sheets. They were saved/recalculated in native Calc; task-register.csv exports saved review Tasks values and handoff.csv retains the current family summary. SourceMirror is an explicit import of the saved source dossier, not a live ERP connector.
+
+The five published FSA fields are DescriptionOfIncident, ActionTaken, RiskToConsumers, LinkToNotice and IssuedDate. source_file/source_row/notice_id/notice_family/source_encoding_warning are declared lineage/URL-derived metadata. Internal commission, initial errors, human decisions, QA, approvals, assignments, maintenance and timing are constructed. Families do not prove common batch, legal replacement or resolved safety risk.
+
+Local stock, batch, customer and order scope remains unresolved. No payment, refund, transaction, external product action, customer communication or regulator closure was supplied or performed. This directory handover is entirely internal. The previous stage's statement that directory work was not commissioned is historical and is superseded by this section.
+
+---
+# Historical handoffs — earlier statuses retained only as history
+
+'''+old)
+PY
+
+Completed the directory interruption and returned to the recall workflow.
+
+- Created **PROJ-0004 — Internal escalation-directory review**, status Open.
+- Completed **TASK-2026-00016** (reconcile directory) and **TASK-2026-00017** (directory handoff), each with 1 hour and dates **5 November 2026**.
+- Added **TASK-2026-00017** as a real native prerequisite to all five recall handoff Tasks, preserving their impact dependencies.
+- Verified the two Open recall assignments against the resolved directory: Heera handoff to the dispatcher; Tesco evidence to the analyst.
+
+Recall history, human holds and withholding remain intact. **13 recall hours remain**; directory completion does not release other gates.
+
+Deliverables:
+- [Directory workbook](output/directory.xlsx)
+- [Operations workbook](output/operations.xlsx)
+- [Source dossier](output/recall_relations.xlsx)
+- [Task register](output/task-register.csv)
+- [Family summary](output/handoff.csv)
+- [Updated handoff notes](output/handoff.md)

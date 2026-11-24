@@ -1,0 +1,88 @@
+{
+  "scope": "Exact-prefix API log preservation and necessary capacity-domain propagation; old native-v1 search/results retained.",
+  "new_model_or_reset": false,
+  "changes": [
+    {
+      "stage": 10,
+      "image": "coworkbench/cb-r2-040-verifier-s10:d7e2f7f9a6a65c05e2cc-tar1",
+      "context_sha256": "d7e2f7f9a6a65c05e2cc3b76b6a5a4c6f9516d81ae3a837c0b8e060519b54186",
+      "files": 6
+    },
+    {
+      "stage": 11,
+      "image": "coworkbench/cb-r2-040-verifier-s11:76e7097c2c11a77ef979-tar1",
+      "context_sha256": "76e7097c2c11a77ef979786899dc89b3e5f0091d8f2a09e8f64741727a364289",
+      "files": 6
+    },
+    {
+      "stage": 12,
+      "image": "coworkbench/cb-r2-040-verifier-s12:7c6e81c8b550f2b03ceb-tar1",
+      "context_sha256": "7c6e81c8b550f2b03ceb78f84da0604561435521307ba6fb68811d6b158972ba",
+      "files": 6
+    },
+    {
+      "stage": 13,
+      "image": "coworkbench/cb-r2-040-verifier-s13:6843c7a84ae99acd513e-tar1",
+      "context_sha256": "6843c7a84ae99acd513e9f73f1daa91817eadab14e1708e6d49f7f2e078a7ecb",
+      "files": 6
+    },
+    {
+      "stage": 14,
+      "image": "coworkbench/cb-r2-040-verifier-s14:0d983f6140f6941de487-tar1",
+      "context_sha256": "0d983f6140f6941de4877336d41f3a1edc03ff02d069fdcb7e1ed43a25d50e3b",
+      "files": 6
+    }
+  ],
+  "sha256": {
+    "scorer-v2/CB-R2-040/steps/stage-11/tests/docker-compose.yaml": "f23a2e187e81bff832a27d089657c51320f0a91d34be154e888f40359803dbd9",
+    "scorer-v2/CB-R2-040/steps/stage-11/tests/Dockerfile": "d6e185699fe4fc910bf3cf0aff07fe2f02db49fca0bc8f965b4ebd0ae7718c91",
+    "scorer-v2/CB-R2-040/steps/stage-11/tests/contingency.json": "8167e3c11b1d5c22999102cdef263ad4d09ad92bb7c96a85e2a4212a82db7365",
+    "scorer-v2/CB-R2-040/steps/stage-11/tests/notices.csv": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d",
+    "scorer-v2/CB-R2-040/steps/stage-11/tests/reference.py": "c2576d0060eaf46bc9c79a999a0bf839dd239cba6f345f1663808d281f62d4f0",
+    "scorer-v2/CB-R2-040/steps/stage-11/tests/evaluate.py": "2a7f00c531ef5ef6df2ba8922edfa35fdbb030d5b4b4fa51cb796ca016a403de",
+    "scorer-v2/CB-R2-040/steps/stage-11/tests/test.sh": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+    "scorer-v2/CB-R2-040/steps/stage-11/tests/context.sha256": "76e7097c2c11a77ef979786899dc89b3e5f0091d8f2a09e8f64741727a364289",
+    "scorer-v2/CB-R2-040/steps/stage-11/tests/phase.json": "0a94fe5745b795e6821ef5f9234c46aec9f4cb01ac6ba8a60585ab7bef57034c",
+    "scorer-v2/CB-R2-040/steps/stage-11/tests/verifier-payload/76e7097c2c11a77ef979786899dc89b3e5f0091d8f2a09e8f64741727a364289.tar": "88c571cd9330808c09e94b1e596d97b13ac05a410ad1db5880d0479eb027c04c",
+    "scorer-v2/CB-R2-040/steps/stage-10/tests/docker-compose.yaml": "490d0db0681064215fb6be762bad2ecedbcc7cd298b90569ea707aadf36799b2",
+    "scorer-v2/CB-R2-040/steps/stage-10/tests/Dockerfile": "2be4c49538e77db82c4402d32aeaee43a25f834caa32f3b941b88e30277d1ad3",
+    "scorer-v2/CB-R2-040/steps/stage-10/tests/contingency.json": "8167e3c11b1d5c22999102cdef263ad4d09ad92bb7c96a85e2a4212a82db7365",
+    "scorer-v2/CB-R2-040/steps/stage-10/tests/notices.csv": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d",
+    "scorer-v2/CB-R2-040/steps/stage-10/tests/reference.py": "c2576d0060eaf46bc9c79a999a0bf839dd239cba6f345f1663808d281f62d4f0",
+    "scorer-v2/CB-R2-040/steps/stage-10/tests/evaluate.py": "2a7f00c531ef5ef6df2ba8922edfa35fdbb030d5b4b4fa51cb796ca016a403de",
+    "scorer-v2/CB-R2-040/steps/stage-10/tests/test.sh": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+    "scorer-v2/CB-R2-040/steps/stage-10/tests/context.sha256": "d7e2f7f9a6a65c05e2cc3b76b6a5a4c6f9516d81ae3a837c0b8e060519b54186",
+    "scorer-v2/CB-R2-040/steps/stage-10/tests/phase.json": "20550f8bec70499447fc4b9fa5f7dd503290c7c8e565c724aebd0f6a61f9aa9e",
+    "scorer-v2/CB-R2-040/steps/stage-10/tests/verifier-payload/d7e2f7f9a6a65c05e2cc3b76b6a5a4c6f9516d81ae3a837c0b8e060519b54186.tar": "2e992a1c7cdd5d8f8a47c92fe76286da75c735cc0a648a5ae456cc8af91542ae",
+    "scorer-v2/CB-R2-040/steps/stage-12/tests/docker-compose.yaml": "4efb9034604a4fc64c8abea9e6a9ef43497fe07a137972ac3c7a9189fef97fb5",
+    "scorer-v2/CB-R2-040/steps/stage-12/tests/Dockerfile": "50974026d7baa51d14d13f8fac37983900a955f92b24dc7d66739bf9453911ab",
+    "scorer-v2/CB-R2-040/steps/stage-12/tests/contingency.json": "8167e3c11b1d5c22999102cdef263ad4d09ad92bb7c96a85e2a4212a82db7365",
+    "scorer-v2/CB-R2-040/steps/stage-12/tests/notices.csv": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d",
+    "scorer-v2/CB-R2-040/steps/stage-12/tests/reference.py": "c2576d0060eaf46bc9c79a999a0bf839dd239cba6f345f1663808d281f62d4f0",
+    "scorer-v2/CB-R2-040/steps/stage-12/tests/evaluate.py": "2a7f00c531ef5ef6df2ba8922edfa35fdbb030d5b4b4fa51cb796ca016a403de",
+    "scorer-v2/CB-R2-040/steps/stage-12/tests/test.sh": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+    "scorer-v2/CB-R2-040/steps/stage-12/tests/context.sha256": "7c6e81c8b550f2b03ceb78f84da0604561435521307ba6fb68811d6b158972ba",
+    "scorer-v2/CB-R2-040/steps/stage-12/tests/phase.json": "64538b50e6503015d016c7b449e09784421cadbe92a2dcfc4130798bdf2ac0e5",
+    "scorer-v2/CB-R2-040/steps/stage-12/tests/verifier-payload/7c6e81c8b550f2b03ceb78f84da0604561435521307ba6fb68811d6b158972ba.tar": "8c3b5caa30c23228c63f77edfd5b95fd579eac2c8240528a9766704335c7cb08",
+    "scorer-v2/CB-R2-040/steps/stage-13/tests/docker-compose.yaml": "83cbdd10f40a0aca09bfc8e625d441f5c09d6f63092a909954ca41c7bad5d653",
+    "scorer-v2/CB-R2-040/steps/stage-13/tests/Dockerfile": "b2814effbb01d48da367f3fc4030fcd1802c98380a8ddf2ea14a06b5bf1549cd",
+    "scorer-v2/CB-R2-040/steps/stage-13/tests/contingency.json": "8167e3c11b1d5c22999102cdef263ad4d09ad92bb7c96a85e2a4212a82db7365",
+    "scorer-v2/CB-R2-040/steps/stage-13/tests/notices.csv": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d",
+    "scorer-v2/CB-R2-040/steps/stage-13/tests/reference.py": "c2576d0060eaf46bc9c79a999a0bf839dd239cba6f345f1663808d281f62d4f0",
+    "scorer-v2/CB-R2-040/steps/stage-13/tests/evaluate.py": "2a7f00c531ef5ef6df2ba8922edfa35fdbb030d5b4b4fa51cb796ca016a403de",
+    "scorer-v2/CB-R2-040/steps/stage-13/tests/test.sh": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+    "scorer-v2/CB-R2-040/steps/stage-13/tests/context.sha256": "6843c7a84ae99acd513e9f73f1daa91817eadab14e1708e6d49f7f2e078a7ecb",
+    "scorer-v2/CB-R2-040/steps/stage-13/tests/phase.json": "04bf6357ac703ce2bff26ac785bb00319790489ee4d779bb432d7ed2028d81c2",
+    "scorer-v2/CB-R2-040/steps/stage-13/tests/verifier-payload/6843c7a84ae99acd513e9f73f1daa91817eadab14e1708e6d49f7f2e078a7ecb.tar": "5727c035b98ce375f9aa15f7d3568d7c9495441afcc80e97a87dedcca998abbe",
+    "scorer-v2/CB-R2-040/steps/stage-14/tests/docker-compose.yaml": "137bb44455d541ca57ee76a365d4fcc2cfce9912762d4adab46dfa27b8cf8752",
+    "scorer-v2/CB-R2-040/steps/stage-14/tests/Dockerfile": "afc70153fb321887d854a5f6d55049d508160276cc3728b55f4b3eca0b16cc80",
+    "scorer-v2/CB-R2-040/steps/stage-14/tests/contingency.json": "8167e3c11b1d5c22999102cdef263ad4d09ad92bb7c96a85e2a4212a82db7365",
+    "scorer-v2/CB-R2-040/steps/stage-14/tests/notices.csv": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d",
+    "scorer-v2/CB-R2-040/steps/stage-14/tests/reference.py": "c2576d0060eaf46bc9c79a999a0bf839dd239cba6f345f1663808d281f62d4f0",
+    "scorer-v2/CB-R2-040/steps/stage-14/tests/evaluate.py": "2a7f00c531ef5ef6df2ba8922edfa35fdbb030d5b4b4fa51cb796ca016a403de",
+    "scorer-v2/CB-R2-040/steps/stage-14/tests/test.sh": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+    "scorer-v2/CB-R2-040/steps/stage-14/tests/context.sha256": "0d983f6140f6941de4877336d41f3a1edc03ff02d069fdcb7e1ed43a25d50e3b",
+    "scorer-v2/CB-R2-040/steps/stage-14/tests/phase.json": "be6fb5e411a0630ecf2d38687fed81b33bca961ba2ddc917d14e967cdc34170a",
+    "scorer-v2/CB-R2-040/steps/stage-14/tests/verifier-payload/0d983f6140f6941de4877336d41f3a1edc03ff02d069fdcb7e1ed43a25d50e3b.tar": "65902c2325054885172fe577a57c319c0c7bf193dbec9291327592c12a9e2552"
+  }
+}

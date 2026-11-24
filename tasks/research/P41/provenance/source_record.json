@@ -1,0 +1,152 @@
+{
+  "task_id": "P41",
+  "source_family": "F19",
+  "related_tasks": [
+    "legacy/Q67",
+    "P17",
+    "P42"
+  ],
+  "split_boundary": "Same Crossref sample source component; not independent source families. No claims of decontamination or new raw data.",
+  "rights_review_date": "2026-11-02",
+  "assets": [
+    {
+      "asset_id": "handover",
+      "delivered_path": "tasks/P41/environment/public/input/handover.md",
+      "sha256": "e0cc5050637533ac3524828ea2c17acf137b4e9e488a7a4381496607885488e6",
+      "bytes": 659,
+      "kind": "constructed_workplace_material",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "derivative_release": "pending",
+        "personal_data": "denied"
+      },
+      "internal_scope": "Only the specified P41 input, local reference and controlled internal evaluation; no whole-package release or training authorization.",
+      "version": "P41 author v1 constructed 2026-11-02",
+      "usage": "Constructed office handover documents superseded preview and permitted edits.",
+      "generator": "authoring/batch05/P41/build_v1.py",
+      "fact_mapping": "No official factual attribution"
+    },
+    {
+      "asset_id": "metadata_rights_excerpt",
+      "delivered_path": "tasks/P41/environment/public/input/metadata_rights_excerpt.txt",
+      "sha256": "f9b486a463493c2c4c41e7facfb2adc31163ffcc2d2418e7590250486497488a",
+      "bytes": 1099,
+      "kind": "converted_official_excerpt",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "derivative_release": "pending",
+        "personal_data": "denied"
+      },
+      "internal_scope": "Only the specified P41 input, local reference and controlled internal evaluation; no whole-package release or training authorization.",
+      "version": "Crossref fixed 2026-09-24 capture",
+      "usage": "Scope of metadata reuse, explicitly separate from full-text rights.",
+      "parent_path": "sources/batch05/P41/original/license_crossref.html",
+      "parent_sha256": "173f8c2de17385cfbd0f5977f0dc07cf39fd724ddd60162272e13cd63246688a",
+      "original_source": "https://www.crossref.org/documentation/retrieve-metadata/",
+      "transport_status": "historical local official HTML; original HTTP response status unavailable",
+      "locator": "Licensing section from Almost all of the metadata to Summary of services; footer CC BY 4.0",
+      "transformation": "remove tags, HTML entity decode, whitespace normalize; bounded attributed quotation only; excludes navigation, logos, icons",
+      "license_evidence": "Actual retained licensing body and CC BY 4.0 footer read, not a failure page",
+      "conversion_script": "authoring/batch05/P41/build_v1.py"
+    },
+    {
+      "asset_id": "handoff",
+      "delivered_path": "tasks/P41/environment/public/input/handoff.xlsx",
+      "sha256": "43cc8139e18628016fc4f5213dea9f3ef270df0991b8d2e36403fbb8724b5518",
+      "bytes": 31960,
+      "kind": "constructed_workplace_material",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "derivative_release": "pending",
+        "personal_data": "denied"
+      },
+      "internal_scope": "Only the specified P41 input, local reference and controlled internal evaluation; no whole-package release or training authorization.",
+      "version": "P41 author v1 constructed 2026-11-02",
+      "usage": "Constructed substantive predecessor work; source import/audit/history/comments protected; incomplete screening is authorized revision.",
+      "generator": "authoring/batch05/P41/build_v1.py",
+      "fact_mapping": "SourceRows/FieldAudit derive without date edits from crossref_sample.json; all commission, roles, comments, preview and signatures explicitly constructed"
+    },
+    {
+      "asset_id": "signed_plan_B2",
+      "delivered_path": "tasks/P41/environment/public/input/signed_plan_B2.md",
+      "sha256": "d4e3fd8878266abaf37deb5febf064d6aabc1b24acb6318dad3cae283e6a8e8d",
+      "bytes": 2199,
+      "kind": "constructed_workplace_material",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "derivative_release": "pending",
+        "personal_data": "denied"
+      },
+      "internal_scope": "Only the specified P41 input, local reference and controlled internal evaluation; no whole-package release or training authorization.",
+      "version": "P41 author v1 constructed 2026-11-02",
+      "usage": "Constructed signed plan resolves publication field and editorial window; not an official Crossref policy or real signature.",
+      "generator": "authoring/batch05/P41/build_v1.py",
+      "fact_mapping": "No official factual attribution"
+    },
+    {
+      "asset_id": "crossref_sample",
+      "delivered_path": "tasks/P41/environment/public/input/crossref_sample.json",
+      "sha256": "2e0e9acf3fdc1483d16686cdd3cf98e5ff97e4bd6d1495263eeeadf12910b110",
+      "bytes": 142685,
+      "kind": "official_fixed_metadata",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "derivative_release": "pending",
+        "personal_data": "denied"
+      },
+      "internal_scope": "Only the specified P41 input, local reference and controlled internal evaluation; no whole-package release or training authorization.",
+      "version": "Crossref fixed 2026-09-24 capture",
+      "usage": "100 fixed bibliographic records; DOI and native date-parts support row screening; no record edits.",
+      "original_path": "sources/batch05/P41/original/crossref_sample.json",
+      "source_url": "https://api.crossref.org/works?filter=from-pub-date:2020-01-01,until-pub-date:2024-12-31,type:journal-article&query=urban%20heat&rows=100&select=DOI,title,type,published,published-print,published-online,container-title,is-referenced-by-count,license,link,relation",
+      "acquired_at": "2026-09-24T06:37:54.719438+00:00",
+      "original_sha256": "2e0e9acf3fdc1483d16686cdd3cf98e5ff97e4bd6d1495263eeeadf12910b110",
+      "transport_status": "not_retained_in_legacy_record; no new HTTP collection claimed",
+      "body_verified": true,
+      "fields_reviewed": [
+        "license",
+        "published-print",
+        "DOI",
+        "type",
+        "is-referenced-by-count",
+        "title",
+        "container-title",
+        "link",
+        "published"
+      ],
+      "excluded_content": "No abstracts, authors, or full-text payloads in fixed selected metadata."
+    }
+  ],
+  "unshipped_historical_evidence": {
+    "method_excerpt": "Legacy excerpt and its index preserved byte-for-byte; parent full REST capture could not be located. Not delivered or relied on for current method/rights.",
+    "old_scope": "Q67 2022 request and Q43 audit_policy references in old source index are historical only; not P41 policy.",
+    "http": "No new source HTTP request was necessary or made. Historical transport status was not fabricated."
+  },
+  "software_fonts": {
+    "source": "coworkbench-research:20261031",
+    "image_id": "sha256:a26107e5bb02ad06e22351ad59c81ec1774d3620919f9e8a06c17cdfaca24541",
+    "use": "LibreOffice Calc, Python openpyxl, installed Noto CJK; no font binaries copied into task",
+    "redistribution": "existing image software/font licensing remains separate; no new blanket license"
+  },
+  "release_status": "internal_scoped_candidate_only"
+}

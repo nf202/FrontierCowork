@@ -1,0 +1,48 @@
+{
+  "source_kind": "official_treasury_statistical_facts",
+  "sources": [
+    {
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/operating_cash_balance?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=1000",
+      "retrieved_at": "2026-10-29T03:44:57.060863+00:00",
+      "sha256": "08101b26e5d29bbc4c5d7d26cf28ed1aabeda4e73eb6927563cf947f20403c9a",
+      "bytes": 118744
+    },
+    {
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=10000",
+      "retrieved_at": "2026-10-29T04:33:39.077682+00:00",
+      "sha256": "5a74652ae43868280ad5519893388b443ce6b403c645e16ad1b0e25d366a54df",
+      "bytes": 5453977
+    },
+    {
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=10000&page%5Bnumber%5D=2",
+      "retrieved_at": "2026-10-29T04:35:18.276635+00:00",
+      "sha256": "4c219234d79b58e6cb3bbc78945d06b6b1b99a03a456ea5a12b6cf68cb07358c",
+      "bytes": 636773
+    }
+  ],
+  "raw_data_real": true,
+  "observed_user_request": false,
+  "source_rows_table2": 11163,
+  "constructed": [
+    "commission",
+    "initial_workbook_errors",
+    "internal_policy",
+    "reviewer_notes",
+    "staged_arrival",
+    "commission and work-product routing",
+    "signed approval register and competing policy purposes",
+    "policy receipt timing and effective intervals",
+    "settlement_obligations.json",
+    "confirmed_receivables.json",
+    "custody_restrictions.json",
+    "liquidity_facility.json",
+    "bank_calendar.json"
+  ],
+  "derived": [
+    "CSV conversion",
+    "source page/record locators",
+    "arithmetic controls"
+  ],
+  "construction_revision": "035-construction-v2",
+  "resource_count_basis": "1 Treasury package +4 original constructed responsibility groups +5 new separately owned scenario inputs; pending acceptance"
+}

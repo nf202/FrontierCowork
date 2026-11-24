@@ -1,0 +1,144 @@
+cat /workspace/instruction.md /workspace/contract.md /workspace/API.md >/tmp/read; cat /workspace/input/events/* /workspace/input/internal_reviews.json /workspace/input/operations.json /workspace/input/approval_register.json /workspace/input/ownership_register.json; cat /workspace/input/deliveries/*; cat /workspace/output/handoff.md >/tmp/handoff; ls /workspace/output
+
+python - <<'PY'
+p='/workspace/stage4.py';s=open(p).read().replace('stage4','stage5').replace('source4','source5')
+s=s.replace("assert not Path('/workspace/input/internal_reviews.json').exists()", "eligibility={r['notice_id']:r['eligibility'] for r in json.load(open('/workspace/input/internal_reviews.json'))['decisions']}")
+s=s.replace("if f+'-update-1' in rows else f for f in families", "if f+'-update-1' in rows and eligibility.get(f+'-update-1','eligible')=='eligible' else f for f in families")
+s=s.replace("'status':'On Hold' if old and 'HUMAN_HOLD' in (old.get('description') or '') else 'Open'", "'status':'On Hold' if eligibility.get(nid)=='internal_qa_withheld' or (old and 'HUMAN_HOLD' in (old.get('description') or '')) else 'Open'")
+s=s.replace("projects[r['notice_family']]['name'],'eligible',f'=IF", "projects[r['notice_family']]['name'],eligibility.get(nid,'eligible'),f'=IF")
+open('/workspace/stage5.py','w').write(s)
+PY
+python /workspace/stage5.py
+
+The QA decision withholds only the Heera update from internal use; it does not withdraw the public recall. I’ve restored the original Heera handoff Task under its existing identity and approval, preserved the two completed original Tasks, and cancelled the update’s unfinished Tasks. Iceland’s human hold remains unchanged.
+
+
+
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/out/stage5-recall_relations.xlsx --output /workspace/output/recall_relations.xlsx --mutations /workspace/out/source5.json
+cat > /workspace/export5.py <<'PY'
+import json,openpyxl,csv
+s=json.load(open('/workspace/out/stage5-result.json'));mut=[]
+def put(sh,n,vals):
+ for j,v in enumerate(vals,1):mut.append({'sheet':sh,'cell':openpyxl.utils.get_column_letter(j)+str(n),'value':v})
+w=openpyxl.load_workbook('/workspace/output/recall_relations.xlsx',data_only=True)
+for n,d in enumerate(list(w['Dossiers'].values)[1:],2):
+ assert d[4]==s['basis'][d[0]]
+ put('SourceMirror',n,[d[0],d[4],d[5]])
+for n,(key,t) in enumerate(s['tasks'].items(),2):
+ nid,phase=key.split('|');fam=nid.removesuffix('-update-1');prev='' if phase=='evidence' else s['tasks'][nid+'|'+('evidence' if phase=='impact' else 'impact')]['name']
+ put('Tasks',n,[key,fam,nid,phase,t['name'],t['project'],prev,t['status'],s['owners'][phase],str(t['exp_end_date'])[:10],t['expected_time'],f'=IF(OR(H{n}="Completed";H{n}="Cancelled");0;K{n})',f'=IF(C{n}=INDEX(SourceMirror.$B$2:$B$4;MATCH(B{n};SourceMirror.$A$2:$A$4;0));1;0)',1 if phase=='evidence' else f'=IF(INDEX($H$2:$H$16;MATCH(G{n};$E$2:$E$16;0))="Completed";1;0)'])
+put('Totals',2,['remaining_hours','=SUM(Tasks.L2:L16)'])
+json.dump(mut,open('/workspace/out/ops5.json','w'))
+PY
+python /workspace/export5.py
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/out/stage5-operations.xlsx --output /workspace/output/operations.xlsx --mutations /workspace/out/ops5.json
+cat > /workspace/verify5.py <<'PY'
+import sys,json,csv,openpyxl
+from pathlib import Path
+sys.path.insert(0,'/workspace');from client import NativeClient
+c=NativeClient('/workspace/auth.json','/workspace/out/native-api.jsonl');s=json.load(open('/workspace/out/stage5-result.json'));b=json.load(open('/workspace/out/stage5-before.json'))
+for d in ['Project','Issue','Task']:
+ for old in b[d]:
+  new=c.request('GET','/api/resource/'+d+'/'+old['name'])['data']
+  for k in (['notes'] if d=='Project' else ['description']):assert new[k]==old[k]
+  if d=='Task' and old['status']=='Completed':
+   for k in ['project','status','expected_time','exp_start_date','exp_end_date']:assert new[k]==old[k]
+for f in ['recall_relations','operations']:
+ old=openpyxl.load_workbook('/workspace/out/stage5-'+f+'.xlsx');w=openpyxl.load_workbook('/workspace/output/'+f+'.xlsx',data_only=True)
+ for cell in ['B1','B2']:assert old['Review'][cell].value==w['Review'][cell].value
+w=openpyxl.load_workbook('/workspace/output/operations.xlsx',data_only=True);assert w['Totals']['B2'].value==13
+values=list(w['Tasks'].values)
+with open('/workspace/output/task-register.csv','w') as f:csv.writer(f).writerows(values)
+with open('/workspace/output/handoff.csv','w') as f:
+ wr=csv.writer(f);wr.writerow('family,basis,native_project,held,completed_count,remaining_hours,handoff_status'.split(','))
+ for fam,basis in s['basis'].items():
+  vals=[r for r in values[1:] if r[1]==fam];wr.writerow([fam,basis,s['projects'][fam]['name'],int(s['projects'][fam]['status']=='On hold'),sum(r[7]=='Completed' for r in vals),sum(r[11] for r in vals),s['tasks'][basis+'|handoff']['status']])
+tds=c.request('GET','/api/resource/ToDo?fields=["*"]&limit_page_length=1000')['data']
+for key,t in s['tasks'].items():
+ actual=c.request('GET','/api/resource/Task/'+t['name'])['data'];phase=key.split('|')[1]
+ dep=[] if phase=='evidence' else [s['tasks'][key.split('|')[0]+'|'+('evidence' if phase=='impact' else 'impact')]['name']]
+ assert [x['task'] for x in actual['depends_on']]==dep
+ opens=[d for d in tds if d['reference_name']==t['name'] and d['status']=='Open'];assert len(opens)==int(t['status']=='Open')
+ if opens:assert opens[0]['allocated_to']==s['owners'][phase] and opens[0]['date']=='2026-11-20'
+source=openpyxl.load_workbook('/workspace/output/recall_relations.xlsx',data_only=True);obs={r[7]:list(r[:10]) for r in list(source['Notices'].values)[1:]}
+for path in Path('/workspace/input/deliveries').glob('delivery-*.csv'):
+ for r in csv.DictReader(path.open()):assert obs[r['notice_id']]==list(r.values())
+assert source['Notices']['M4'].value=='internal_qa_withheld' and source['Notices']['N4'].value==0
+assert source['Dossiers']['E2'].value=='fsa-prin-30-2019'
+assert s['tasks']['fsa-prin-30-2019|handoff']['name']=='TASK-2026-00003'
+print('Verified preserved historical work/notes, native dependencies, source text, restored Task identity, open assignment gates, and 13 remaining hours.')
+PY
+python /workspace/verify5.py
+
+sed -i 's/assert new\[k\]==old\[k\]/assert new.get(k)==old.get(k)/g' /workspace/verify5.py; python /workspace/verify5.py
+python - <<'PY'
+import json
+json.dump([{'sheet':'Notices','cell':'M4','value':'eligible'}],open('/workspace/out/readmit-test.json','w'))
+PY
+/usr/bin/python3 /opt/r50-office/native_calc.py --input /workspace/output/recall_relations.xlsx --output /workspace/out/readmit-test.xlsx --mutations /workspace/out/readmit-test.json
+python - <<'PY'
+import openpyxl
+w=openpyxl.load_workbook('/workspace/out/readmit-test.xlsx',data_only=True)
+assert w['Dossiers']['E2'].value=='fsa-prin-30-2019-update-1'
+print('Isolated Calc edit test passed: re-admission selects update; delivered file stays withheld.')
+PY
+
+python - <<'PY'
+from pathlib import Path
+p=Path('/workspace/output/handoff.md');old=p.read_text()
+p.write_text('''# Current handoff — stage 5 scoped QA fallback
+
+Event B38-V2-E5 and the persisted internal_reviews.json decision mark **only fsa-prin-30-2019-update-1 as internal_qa_withheld**. This is constructed internal input eligibility, not withdrawal of the FSA recall. The original source row, URL, encoding and native Issue ISS-2026-00003 remain; that Issue is now On Hold. No source or native object was deleted. The Heera Project PROJ-0001 remains Open because withholding is not a Project human hold.
+
+## Current basis and queue
+
+| Family | Current internal basis | Project | Held | Historical Completed | Remaining hours | Current handoff |
+|---|---|---|---|---:|---:|---|
+| fsa-prin-30-2019 | fsa-prin-30-2019 | PROJ-0001 | No | 2 | 1 | Open |
+| fsa-prin-31-2019 | fsa-prin-31-2019-update-1 | PROJ-0002 | Yes | 0 | 6 | Pending Review |
+| fsa-prin-34-2019 | fsa-prin-34-2019 | PROJ-0003 | No | 0 | 6 | Pending Review |
+
+Heera falls back to its eligible original under the standing internal basis convention. **TASK-2026-00003 was restored from Cancelled to Open using the same native identity**, Project, description and dependency on TASK-2026-00002. Its prerequisite remains Completed and APP-30-1 still validly approves that original notice. No replacement Task was created. Heera original evidence TASK-2026-00001 and impact TASK-2026-00002 were not updated: their Completed status, Project, 2/3-hour effort, 2026-11-02/2026-11-03 start/end dates and human notes remain authoritative.
+
+The withheld update's unfinished TASK-2026-00007/00008/00009 are now Cancelled, not deleted. They retain their descriptions and phase dependencies for possible future re-admission. Its evidence analyst ToDo was closed. The restored original handoff has exactly one Open ToDo allocated to b38-dispatcher@cowork.invalid; prior closed ToDos remain historical with their original recipients/references. Tesco evidence TASK-2026-00013 retains its one Open analyst ToDo. Those are the only two Open assignments, both due 2026-11-20. All unfinished Task expected start/end dates remain 2026-11-20. No task completion was inferred or added this turn.
+
+There remain **15 native review Tasks: 2 Completed, 6 Cancelled, 2 Open and 5 Pending Review**, with **13 hours** remaining. Existing Tasks and Issues retain all descriptions and Projects retain all notes. Ownership remains the approved effective v1 assignments OWN-evidence-1 (analyst), OWN-impact-1 (reviewer) and OWN-handoff-1 (dispatcher), evaluated as of 2026-11-04. No approved withdrawal affects APP-30-1 and no approvals exist for the current Iceland or Tesco bases.
+
+## Separate outstanding gates
+
+Iceland's human Project/Issue hold remains unchanged, with no automatic expiry or received release. All Iceland-update Tasks remain Pending Review; original Iceland Tasks remain Cancelled because its eligible update is current. Tesco impact awaits evidence completion and handoff awaits impact plus its own approval. Iceland handoff also lacks prerequisites and notice-specific approval. Source withholding, human hold, phase completion and approval are distinct gates; approval for one notice never authorizes another. Internal basis choice is not legal replacement or proof of batch impact.
+
+## Deliverables and preserved evidence
+
+recall_relations.xlsx preserves every original value of all five received observations, including the same-text Iceland notices, textual source_row and any original encoding damage. Only internal eligibility and associated usable/basis results changed. Dossiers now selects the original Heera; the received withheld update remains explicitly listed. Editable formulas were tested in a separate native Calc copy: changing its eligibility to eligible selects the update again. That test did not alter the delivered withholding decision.
+
+operations.xlsx was continued, saved and recalculated in native LibreOffice Calc. Its SourceMirror imports the actually saved source dossier (not a live ERP connector); current-basis, remaining-hours and predecessor-readiness formulas reflect the restored original. Review!B1 and human Review!B2 in both workbooks remain exact, and all sheets/notes are retained. task-register.csv exports saved Tasks values; handoff.csv includes all historical completed Tasks and current family handoff statuses. Source text, original identities, completed history, dependencies, assignments, formulas and totals were verified.
+
+The earlier corrected native relationship remains ISS-2026-00002 → PROJ-0002; all original/new Project and Issue identities continue. The five genuine published fields are DescriptionOfIncident, ActionTaken, RiskToConsumers, LinkToNotice and IssuedDate. source_file, source_row, notice_id, notice_family and source_encoding_warning are lineage/URL-derived metadata. Internal commission, initial errors, QA, approvals, workflow and event timing are constructed. URL-based family grouping does not prove common batches, legal supersession or resolved safety risk.
+
+Local stock, batch, customer and order scope is unresolved. No refund, payment, external product action, email, communication or regulator closure was supplied or performed. Directory interruption and handover are not yet commissioned; its native maintenance project/tasks have not been created and the directory template remains untouched. Effective ownership of the recall queue has nevertheless been reconciled.
+
+---
+# Historical handoffs — earlier statuses retained only as history
+
+'''+old)
+PY
+
+Reconciled the scoped QA decision in ERPNext and LibreOffice Calc.
+
+- Marked the **Heera update internally withheld**, retaining its source row and native Issue.
+- Restored **TASK-2026-00003**, the original Heera handoff, from Cancelled to **Open**—without duplicating its identity.
+- Preserved the two Completed historical Tasks and all dates, effort and human notes.
+- Cancelled the withheld update’s three unfinished Tasks and closed its obsolete assignment.
+- Preserved Iceland’s human hold.
+
+**Current queue:** 2 Completed, 6 Cancelled, 2 Open and 5 Pending Review; **13 hours remaining**.
+
+Updated files:
+- [Source dossier](output/recall_relations.xlsx)
+- [Operations workbook](output/operations.xlsx)
+- [Task register](output/task-register.csv)
+- [Family handoff summary](output/handoff.csv)
+- [Handoff notes](output/handoff.md)
+
+Workbook notes were preserved exactly. The withholding is strictly internal—not a public recall withdrawal or closure.

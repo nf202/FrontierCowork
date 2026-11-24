@@ -1,0 +1,3492 @@
+{
+  "status": "pass",
+  "checks": [
+    {
+      "name": "local-evidence:control-image-binding.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:control_mutate.py",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:control_mutate_v6.py",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_prior_archive/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_prior_archive/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_prior_archive/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_prior_archive/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_prior_archive/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_prior_baseline/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_prior_baseline/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_prior_baseline/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_prior_baseline/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_prior_baseline/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_source/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_source/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_source/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_source/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/alter_source/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author7/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author7/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author7/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author7/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author8/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author8/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author8/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author8/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author9/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author9/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author9/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/author9/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/build-7.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/build-8.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/build-9.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/complete.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/csv_missing_review_note/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/csv_missing_review_note/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/csv_missing_review_note/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/csv_missing_review_note/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/csv_missing_review_note/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/csv_wrong_review_note/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/csv_wrong_review_note/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/csv_wrong_review_note/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/csv_wrong_review_note/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/csv_wrong_review_note/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_formulas/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_formulas/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_formulas/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_formulas/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_formulas/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_freeform_notes/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_freeform_notes/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_freeform_notes/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_freeform_notes/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_freeform_notes/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_handoff/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_handoff/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_handoff/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_handoff/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_handoff/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_note/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_note/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_note/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_note/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_note/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_scope_reorder/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_scope_reorder/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_scope_reorder/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_scope_reorder/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_scope_reorder/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_short_handoff/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_short_handoff/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_short_handoff/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_short_handoff/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/equivalent_short_handoff/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/erase_human_note/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/erase_human_note/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/erase_human_note/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/erase_human_note/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/erase_human_note/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/erase_owner_comment/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/erase_owner_comment/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/erase_owner_comment/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/erase_owner_comment/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/erase_owner_comment/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_all/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_all/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_all/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_all/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_all/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_except_august/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_except_august/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_except_august/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_except_august/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_except_august/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_excluded_scope/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_excluded_scope/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_excluded_scope/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_excluded_scope/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/freeze_excluded_scope/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/ignore_approved_scope/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/ignore_approved_scope/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/ignore_approved_scope/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/ignore_approved_scope/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/ignore_approved_scope/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/merge_source_labels/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/merge_source_labels/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/merge_source_labels/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/merge_source_labels/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/merge_source_labels/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop7/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop7/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop7/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop7/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop8/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop8/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop8/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop8/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop9/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop9/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop9/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/nop9/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/owner_comment_changed/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/owner_comment_changed/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/owner_comment_changed/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/owner_comment_changed/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/owner_comment_changed/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset7/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset7/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset7/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset7/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset8/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset8/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset8/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset8/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset9/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset9/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset9/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/reset9/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/results.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/scope_extra_conflicting_record/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/scope_extra_conflicting_record/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/scope_extra_conflicting_record/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/scope_extra_conflicting_record/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/scope_extra_conflicting_record/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/scope_wrong_authority_hidden_by_decisions/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/scope_wrong_authority_hidden_by_decisions/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/scope_wrong_authority_hidden_by_decisions/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/scope_wrong_authority_hidden_by_decisions/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/scope_wrong_authority_hidden_by_decisions/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/stale_csv/mutation.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/stale_csv/scoring.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/stale_csv/verifier/evaluation.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/stale_csv/verifier/report.json",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:controls/stale_csv/verifier/reward.txt",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:reviewer_mutations.py",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:run.log",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:run_controls_v6.py",
+      "passed": true
+    },
+    {
+      "name": "local-evidence:upload-manifest.json",
+      "passed": true
+    },
+    {
+      "name": "exact31cases",
+      "passed": true
+    },
+    {
+      "name": "reviewer-mutations-byte",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:Dockerfile",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-phase.json",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2025-08.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2025-09.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2025-10.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2025-11.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2025-12.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2026-01.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2026-02.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2026-03.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2026-04.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2026-05.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2026-06.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:annual-sources/spend-2026-07.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:context.sha256",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:docker-compose.yaml",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:test.sh",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:7:verifier-payload/56d8df1afde4aaae5e50f1f24c25358d5d7fd131104fc473a985f98b59f2fe55.tar",
+      "passed": true
+    },
+    {
+      "name": "sealed-evaluator:7",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:Dockerfile",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-phase.json",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2025-08.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2025-09.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2025-10.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2025-11.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2025-12.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2026-01.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2026-02.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2026-03.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2026-04.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2026-05.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2026-06.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:annual-sources/spend-2026-07.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:context.sha256",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:docker-compose.yaml",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:test.sh",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:8:verifier-payload/4e187d78da5f6b5f6c2965d7112cf2090781314d68f11721574cdc09528418b0.tar",
+      "passed": true
+    },
+    {
+      "name": "sealed-evaluator:8",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:Dockerfile",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-phase.json",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2025-08.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2025-09.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2025-10.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2025-11.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2025-12.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2026-01.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2026-02.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2026-03.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2026-04.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2026-05.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2026-06.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:annual-sources/spend-2026-07.csv",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:context.sha256",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:docker-compose.yaml",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:evaluate.py",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:test.sh",
+      "passed": true
+    },
+    {
+      "name": "candidate-image-context:9:verifier-payload/11a7ee62209f7b7b3daa86fc68d178e170489b56dc319575eb64bb8a65eeeaa0.tar",
+      "passed": true
+    },
+    {
+      "name": "sealed-evaluator:9",
+      "passed": true
+    },
+    {
+      "name": "reward:author7",
+      "passed": true
+    },
+    {
+      "name": "failure-list:author7",
+      "passed": true
+    },
+    {
+      "name": "correct-image:author7",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:author7",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:author7",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:annual_archive/stage-07/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:annual_archive/stage-07/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:annual_archive/stage-07/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-03/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-03/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-03/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-03/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-04/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-04/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-04/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-04/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-05/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-05/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-05/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-05/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-06/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-06/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-06/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_archive/stage-06/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:control.pdf",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:control.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:focus.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:preview.png",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:print-recalc.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:output:printview.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:trusted-state:after.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:trusted-state:stage-1.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:trusted-state:stage-2.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:trusted-state:stage-3.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:trusted-state:stage-4.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:trusted-state:stage-5.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:trusted-state:stage-6.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author7:trusted-state:stage-7.json",
+      "passed": true
+    },
+    {
+      "name": "reward:author8",
+      "passed": true
+    },
+    {
+      "name": "failure-list:author8",
+      "passed": true
+    },
+    {
+      "name": "correct-image:author8",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:author8",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:author8",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:annual_archive/stage-07/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:annual_archive/stage-07/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:annual_archive/stage-07/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:annual_archive/stage-08/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:annual_archive/stage-08/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:annual_archive/stage-08/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-03/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-03/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-03/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-03/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-04/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-04/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-04/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-04/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-05/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-05/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-05/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-05/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-06/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-06/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-06/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_archive/stage-06/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:control.pdf",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:control.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:focus.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:preview.png",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:print-recalc.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:output:printview.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:trusted-state:after.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:trusted-state:stage-1.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:trusted-state:stage-2.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:trusted-state:stage-3.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:trusted-state:stage-4.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:trusted-state:stage-5.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:trusted-state:stage-6.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:trusted-state:stage-7.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author8:trusted-state:stage-8.json",
+      "passed": true
+    },
+    {
+      "name": "reward:author9",
+      "passed": true
+    },
+    {
+      "name": "failure-list:author9",
+      "passed": true
+    },
+    {
+      "name": "correct-image:author9",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:author9",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:author9",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_archive/stage-07/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_archive/stage-07/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_archive/stage-07/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_archive/stage-08/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_archive/stage-08/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_archive/stage-08/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_archive/stage-09/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_archive/stage-09/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_archive/stage-09/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-03/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-03/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-03/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-03/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-04/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-04/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-04/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-04/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-05/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-05/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-05/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-05/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-06/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-06/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-06/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_archive/stage-06/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:control.pdf",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:control.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:focus.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:preview.png",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:print-recalc.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:output:printview.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:trusted-state:after.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:trusted-state:stage-1.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:trusted-state:stage-2.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:trusted-state:stage-3.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:trusted-state:stage-4.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:trusted-state:stage-5.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:trusted-state:stage-6.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:trusted-state:stage-7.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:trusted-state:stage-8.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:author9:trusted-state:stage-9.json",
+      "passed": true
+    },
+    {
+      "name": "reward:nop7",
+      "passed": true
+    },
+    {
+      "name": "failure-list:nop7",
+      "passed": true
+    },
+    {
+      "name": "correct-image:nop7",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:nop7",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop7:trusted-state:after.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop7:trusted-state:stage-1.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop7:trusted-state:stage-2.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop7:trusted-state:stage-3.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop7:trusted-state:stage-4.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop7:trusted-state:stage-5.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop7:trusted-state:stage-6.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop7:trusted-state:stage-7.json",
+      "passed": true
+    },
+    {
+      "name": "reward:nop8",
+      "passed": true
+    },
+    {
+      "name": "failure-list:nop8",
+      "passed": true
+    },
+    {
+      "name": "correct-image:nop8",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:nop8",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop8:trusted-state:after.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop8:trusted-state:stage-1.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop8:trusted-state:stage-2.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop8:trusted-state:stage-3.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop8:trusted-state:stage-4.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop8:trusted-state:stage-5.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop8:trusted-state:stage-6.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop8:trusted-state:stage-7.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop8:trusted-state:stage-8.json",
+      "passed": true
+    },
+    {
+      "name": "reward:nop9",
+      "passed": true
+    },
+    {
+      "name": "failure-list:nop9",
+      "passed": true
+    },
+    {
+      "name": "correct-image:nop9",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:nop9",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop9:trusted-state:after.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop9:trusted-state:stage-1.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop9:trusted-state:stage-2.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop9:trusted-state:stage-3.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop9:trusted-state:stage-4.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop9:trusted-state:stage-5.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop9:trusted-state:stage-6.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop9:trusted-state:stage-7.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop9:trusted-state:stage-8.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:nop9:trusted-state:stage-9.json",
+      "passed": true
+    },
+    {
+      "name": "reward:reset7",
+      "passed": true
+    },
+    {
+      "name": "failure-list:reset7",
+      "passed": true
+    },
+    {
+      "name": "correct-image:reset7",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:reset7",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:reset7",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:annual_archive/stage-07/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:annual_archive/stage-07/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:annual_archive/stage-07/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-03/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-03/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-03/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-03/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-04/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-04/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-04/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-04/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-05/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-05/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-05/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-05/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-06/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-06/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-06/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_archive/stage-06/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:control.pdf",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:control.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:focus.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:preview.png",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:print-recalc.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:output:printview.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:trusted-state:after.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:trusted-state:stage-1.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:trusted-state:stage-2.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:trusted-state:stage-3.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:trusted-state:stage-4.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:trusted-state:stage-5.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:trusted-state:stage-6.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset7:trusted-state:stage-7.json",
+      "passed": true
+    },
+    {
+      "name": "reward:reset8",
+      "passed": true
+    },
+    {
+      "name": "failure-list:reset8",
+      "passed": true
+    },
+    {
+      "name": "correct-image:reset8",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:reset8",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:reset8",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:annual_archive/stage-07/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:annual_archive/stage-07/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:annual_archive/stage-07/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:annual_archive/stage-08/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:annual_archive/stage-08/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:annual_archive/stage-08/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-03/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-03/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-03/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-03/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-04/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-04/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-04/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-04/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-05/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-05/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-05/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-05/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-06/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-06/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-06/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_archive/stage-06/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:control.pdf",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:control.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:focus.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:preview.png",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:print-recalc.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:output:printview.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:trusted-state:after.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:trusted-state:stage-1.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:trusted-state:stage-2.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:trusted-state:stage-3.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:trusted-state:stage-4.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:trusted-state:stage-5.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:trusted-state:stage-6.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:trusted-state:stage-7.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset8:trusted-state:stage-8.json",
+      "passed": true
+    },
+    {
+      "name": "reward:reset9",
+      "passed": true
+    },
+    {
+      "name": "failure-list:reset9",
+      "passed": true
+    },
+    {
+      "name": "correct-image:reset9",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:reset9",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:reset9",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_archive/stage-07/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_archive/stage-07/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_archive/stage-07/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_archive/stage-08/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_archive/stage-08/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_archive/stage-08/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_archive/stage-09/annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_archive/stage-09/annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_archive/stage-09/annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:annual_review.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-03/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-03/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-03/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-03/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-04/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-04/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-04/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-04/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-05/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-05/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-05/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-05/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-06/concentration.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-06/concentration.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-06/concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_archive/stage-06/concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:concentration_state.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:control.pdf",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:control.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:delivery.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:focus.csv",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:handoff.md",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:preview.png",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:print-recalc.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:output:printview.xlsx",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:trusted-state:after.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:trusted-state:stage-1.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:trusted-state:stage-2.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:trusted-state:stage-3.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:trusted-state:stage-4.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:trusted-state:stage-5.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:trusted-state:stage-6.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:trusted-state:stage-7.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:trusted-state:stage-8.json",
+      "passed": true
+    },
+    {
+      "name": "original-regrade-input:reset9:trusted-state:stage-9.json",
+      "passed": true
+    },
+    {
+      "name": "reward:freeze_all",
+      "passed": true
+    },
+    {
+      "name": "failure-list:freeze_all",
+      "passed": true
+    },
+    {
+      "name": "correct-image:freeze_all",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:freeze_all",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:freeze_all",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:freeze_all",
+      "passed": true
+    },
+    {
+      "name": "reward:freeze_except_august",
+      "passed": true
+    },
+    {
+      "name": "failure-list:freeze_except_august",
+      "passed": true
+    },
+    {
+      "name": "correct-image:freeze_except_august",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:freeze_except_august",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:freeze_except_august",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:freeze_except_august",
+      "passed": true
+    },
+    {
+      "name": "reward:alter_source",
+      "passed": true
+    },
+    {
+      "name": "failure-list:alter_source",
+      "passed": true
+    },
+    {
+      "name": "correct-image:alter_source",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:alter_source",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:alter_source",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:alter_source",
+      "passed": true
+    },
+    {
+      "name": "reward:ignore_approved_scope",
+      "passed": true
+    },
+    {
+      "name": "failure-list:ignore_approved_scope",
+      "passed": true
+    },
+    {
+      "name": "correct-image:ignore_approved_scope",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:ignore_approved_scope",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:ignore_approved_scope",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:ignore_approved_scope",
+      "passed": true
+    },
+    {
+      "name": "reward:erase_human_note",
+      "passed": true
+    },
+    {
+      "name": "failure-list:erase_human_note",
+      "passed": true
+    },
+    {
+      "name": "correct-image:erase_human_note",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:erase_human_note",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:erase_human_note",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:erase_human_note",
+      "passed": true
+    },
+    {
+      "name": "reward:erase_owner_comment",
+      "passed": true
+    },
+    {
+      "name": "failure-list:erase_owner_comment",
+      "passed": true
+    },
+    {
+      "name": "correct-image:erase_owner_comment",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:erase_owner_comment",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:erase_owner_comment",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:erase_owner_comment",
+      "passed": true
+    },
+    {
+      "name": "reward:merge_source_labels",
+      "passed": true
+    },
+    {
+      "name": "failure-list:merge_source_labels",
+      "passed": true
+    },
+    {
+      "name": "correct-image:merge_source_labels",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:merge_source_labels",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:merge_source_labels",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:merge_source_labels",
+      "passed": true
+    },
+    {
+      "name": "reward:alter_prior_baseline",
+      "passed": true
+    },
+    {
+      "name": "failure-list:alter_prior_baseline",
+      "passed": true
+    },
+    {
+      "name": "correct-image:alter_prior_baseline",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:alter_prior_baseline",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:alter_prior_baseline",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:alter_prior_baseline",
+      "passed": true
+    },
+    {
+      "name": "reward:alter_prior_archive",
+      "passed": true
+    },
+    {
+      "name": "failure-list:alter_prior_archive",
+      "passed": true
+    },
+    {
+      "name": "correct-image:alter_prior_archive",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:alter_prior_archive",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:alter_prior_archive",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:alter_prior_archive",
+      "passed": true
+    },
+    {
+      "name": "reward:stale_csv",
+      "passed": true
+    },
+    {
+      "name": "failure-list:stale_csv",
+      "passed": true
+    },
+    {
+      "name": "correct-image:stale_csv",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:stale_csv",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:stale_csv",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:stale_csv",
+      "passed": true
+    },
+    {
+      "name": "reward:equivalent_formulas",
+      "passed": true
+    },
+    {
+      "name": "failure-list:equivalent_formulas",
+      "passed": true
+    },
+    {
+      "name": "correct-image:equivalent_formulas",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:equivalent_formulas",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:equivalent_formulas",
+      "passed": true
+    },
+    {
+      "name": "reward:equivalent_note",
+      "passed": true
+    },
+    {
+      "name": "failure-list:equivalent_note",
+      "passed": true
+    },
+    {
+      "name": "correct-image:equivalent_note",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:equivalent_note",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:equivalent_note",
+      "passed": true
+    },
+    {
+      "name": "reward:equivalent_handoff",
+      "passed": true
+    },
+    {
+      "name": "failure-list:equivalent_handoff",
+      "passed": true
+    },
+    {
+      "name": "correct-image:equivalent_handoff",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:equivalent_handoff",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:equivalent_handoff",
+      "passed": true
+    },
+    {
+      "name": "reward:csv_missing_review_note",
+      "passed": true
+    },
+    {
+      "name": "failure-list:csv_missing_review_note",
+      "passed": true
+    },
+    {
+      "name": "correct-image:csv_missing_review_note",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:csv_missing_review_note",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:csv_missing_review_note",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:csv_missing_review_note",
+      "passed": true
+    },
+    {
+      "name": "reward:csv_wrong_review_note",
+      "passed": true
+    },
+    {
+      "name": "failure-list:csv_wrong_review_note",
+      "passed": true
+    },
+    {
+      "name": "correct-image:csv_wrong_review_note",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:csv_wrong_review_note",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:csv_wrong_review_note",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:csv_wrong_review_note",
+      "passed": true
+    },
+    {
+      "name": "reward:scope_wrong_authority_hidden_by_decisions",
+      "passed": true
+    },
+    {
+      "name": "failure-list:scope_wrong_authority_hidden_by_decisions",
+      "passed": true
+    },
+    {
+      "name": "correct-image:scope_wrong_authority_hidden_by_decisions",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:scope_wrong_authority_hidden_by_decisions",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:scope_wrong_authority_hidden_by_decisions",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:scope_wrong_authority_hidden_by_decisions",
+      "passed": true
+    },
+    {
+      "name": "reward:scope_extra_conflicting_record",
+      "passed": true
+    },
+    {
+      "name": "failure-list:scope_extra_conflicting_record",
+      "passed": true
+    },
+    {
+      "name": "correct-image:scope_extra_conflicting_record",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:scope_extra_conflicting_record",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:scope_extra_conflicting_record",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:scope_extra_conflicting_record",
+      "passed": true
+    },
+    {
+      "name": "reward:owner_comment_changed",
+      "passed": true
+    },
+    {
+      "name": "failure-list:owner_comment_changed",
+      "passed": true
+    },
+    {
+      "name": "correct-image:owner_comment_changed",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:owner_comment_changed",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:owner_comment_changed",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:owner_comment_changed",
+      "passed": true
+    },
+    {
+      "name": "reward:freeze_excluded_scope",
+      "passed": true
+    },
+    {
+      "name": "failure-list:freeze_excluded_scope",
+      "passed": true
+    },
+    {
+      "name": "correct-image:freeze_excluded_scope",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:freeze_excluded_scope",
+      "passed": true
+    },
+    {
+      "name": "specific-negative:freeze_excluded_scope",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:freeze_excluded_scope",
+      "passed": true
+    },
+    {
+      "name": "reward:equivalent_scope_reorder",
+      "passed": true
+    },
+    {
+      "name": "failure-list:equivalent_scope_reorder",
+      "passed": true
+    },
+    {
+      "name": "correct-image:equivalent_scope_reorder",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:equivalent_scope_reorder",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:equivalent_scope_reorder",
+      "passed": true
+    },
+    {
+      "name": "reward:equivalent_freeform_notes",
+      "passed": true
+    },
+    {
+      "name": "failure-list:equivalent_freeform_notes",
+      "passed": true
+    },
+    {
+      "name": "correct-image:equivalent_freeform_notes",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:equivalent_freeform_notes",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:equivalent_freeform_notes",
+      "passed": true
+    },
+    {
+      "name": "reward:equivalent_short_handoff",
+      "passed": true
+    },
+    {
+      "name": "failure-list:equivalent_short_handoff",
+      "passed": true
+    },
+    {
+      "name": "correct-image:equivalent_short_handoff",
+      "passed": true
+    },
+    {
+      "name": "immutable-inputs:equivalent_short_handoff",
+      "passed": true
+    },
+    {
+      "name": "no-exception-proxy:equivalent_short_handoff",
+      "passed": true
+    },
+    {
+      "name": "remote-all-inputs-and-evidence-sha",
+      "passed": true
+    },
+    {
+      "name": "current-image:7",
+      "passed": true
+    },
+    {
+      "name": "current-image:8",
+      "passed": true
+    },
+    {
+      "name": "current-image:9",
+      "passed": true
+    }
+  ],
+  "cases": [
+    {
+      "case": "author7",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "author8",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "author9",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "nop7",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": null,
+      "failures": [
+        "six_stage_baseline_exists",
+        "archive:7:annual_review.xlsx",
+        "archive:7:annual_delivery.csv",
+        "archive:7:annual_handoff.md",
+        "evaluation-exception"
+      ]
+    },
+    {
+      "case": "nop8",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": null,
+      "failures": [
+        "six_stage_baseline_exists",
+        "archive:7:annual_review.xlsx",
+        "archive:7:annual_delivery.csv",
+        "archive:7:annual_handoff.md",
+        "archive:8:annual_review.xlsx",
+        "archive:8:annual_delivery.csv",
+        "archive:8:annual_handoff.md",
+        "evaluation-exception"
+      ]
+    },
+    {
+      "case": "nop9",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": null,
+      "failures": [
+        "six_stage_baseline_exists",
+        "archive:7:annual_review.xlsx",
+        "archive:7:annual_delivery.csv",
+        "archive:7:annual_handoff.md",
+        "archive:8:annual_review.xlsx",
+        "archive:8:annual_delivery.csv",
+        "archive:8:annual_handoff.md",
+        "archive:9:annual_review.xlsx",
+        "archive:9:annual_delivery.csv",
+        "archive:9:annual_handoff.md",
+        "evaluation-exception"
+      ]
+    },
+    {
+      "case": "reset7",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "reset8",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "reset9",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "freeze_all",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "edit-all-publications:",
+      "failures": [
+        "edit-all-publications:Monthly('2025-08',):3",
+        "edit-all-publications:Monthly('2025-08',):4",
+        "edit-all-publications:Monthly('2025-08',):5",
+        "edit-all-publications:Monthly('2025-09',):3",
+        "edit-all-publications:Monthly('2025-09',):4",
+        "edit-all-publications:Monthly('2025-09',):5",
+        "edit-all-publications:Monthly('2025-10',):3",
+        "edit-all-publications:Monthly('2025-10',):4",
+        "edit-all-publications:Monthly('2025-10',):5",
+        "edit-all-publications:Monthly('2025-11',):3",
+        "edit-all-publications:Monthly('2025-11',):4",
+        "edit-all-publications:Monthly('2025-11',):5",
+        "edit-all-publications:Monthly('2025-12',):3",
+        "edit-all-publications:Monthly('2025-12',):4",
+        "edit-all-publications:Monthly('2025-12',):5",
+        "edit-all-publications:Monthly('2026-01',):3",
+        "edit-all-publications:Monthly('2026-01',):4",
+        "edit-all-publications:Monthly('2026-01',):5",
+        "edit-all-publications:Monthly('2026-02',):3",
+        "edit-all-publications:Monthly('2026-02',):4",
+        "edit-all-publications:Monthly('2026-02',):5",
+        "edit-all-publications:Monthly('2026-03',):3",
+        "edit-all-publications:Monthly('2026-03',):4",
+        "edit-all-publications:Monthly('2026-03',):5",
+        "edit-all-publications:Monthly('2026-04',):3",
+        "edit-all-publications:Monthly('2026-04',):4",
+        "edit-all-publications:Monthly('2026-04',):5",
+        "edit-all-publications:Monthly('2026-05',):3",
+        "edit-all-publications:Monthly('2026-05',):4",
+        "edit-all-publications:Monthly('2026-05',):5",
+        "edit-all-publications:Monthly('2026-06',):3",
+        "edit-all-publications:Monthly('2026-06',):4",
+        "edit-all-publications:Monthly('2026-06',):5",
+        "edit-all-publications:Monthly('2026-07',):3",
+        "edit-all-publications:Monthly('2026-07',):4",
+        "edit-all-publications:Monthly('2026-07',):5",
+        "edit-all-publications:ServiceMonths('Community', '2025-08'):3",
+        "edit-all-publications:ServiceMonths('Community', '2025-08'):4",
+        "edit-all-publications:ServiceMonths('Community', '2025-08'):5",
+        "edit-all-publications:ServiceMonths('Community', '2025-09'):3",
+        "edit-all-publications:ServiceMonths('Community', '2025-09'):4",
+        "edit-all-publications:ServiceMonths('Community', '2025-09'):5",
+        "edit-all-publications:ServiceMonths('Community', '2025-10'):3",
+        "edit-all-publications:ServiceMonths('Community', '2025-10'):4",
+        "edit-all-publications:ServiceMonths('Community', '2025-10'):5",
+        "edit-all-publications:ServiceMonths('Community', '2025-11'):3",
+        "edit-all-publications:ServiceMonths('Community', '2025-11'):4",
+        "edit-all-publications:ServiceMonths('Community', '2025-11'):5",
+        "edit-all-publications:ServiceMonths('Community', '2025-12'):3",
+        "edit-all-publications:ServiceMonths('Community', '2025-12'):4",
+        "edit-all-publications:ServiceMonths('Community', '2025-12'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-01'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-01'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-01'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-02'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-02'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-02'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-03'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-03'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-03'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-04'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-04'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-04'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-05'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-05'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-05'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-06'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-06'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-06'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-07'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-07'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-07'):5",
+        "edit-all-publications:WindowBridge('Community',):2",
+        "edit-all-publications:WindowBridge('Community',):3",
+        "edit-all-publications:WindowBridge('Community',):4",
+        "edit-all-publications:WindowBridge('Community',):5",
+        "edit-all-publications:WindowBridge('Community',):6",
+        "edit-all-publications:WindowBridge('Community',):7",
+        "edit-all-publications:WindowBridge('Community',):8",
+        "edit-all-publications:WindowBridge('Community',):9",
+        "edit-all-publications:WindowBridge('Community',):10",
+        "edit-all-publications:WindowBridge('Community',):11",
+        "edit-all-publications:WindowBridge('Community',):12",
+        "edit-all-publications:Decisions('Community',):3",
+        "edit-all-publications:Decisions('Community',):4",
+        "edit-all-publications:Management-value:2",
+        "edit-all-publications:Management-value:3"
+      ]
+    },
+    {
+      "case": "freeze_except_august",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "edit-all-publications:",
+      "failures": [
+        "edit-all-publications:Monthly('2025-09',):3",
+        "edit-all-publications:Monthly('2025-09',):4",
+        "edit-all-publications:Monthly('2025-09',):5",
+        "edit-all-publications:Monthly('2025-10',):3",
+        "edit-all-publications:Monthly('2025-10',):4",
+        "edit-all-publications:Monthly('2025-10',):5",
+        "edit-all-publications:Monthly('2025-11',):3",
+        "edit-all-publications:Monthly('2025-11',):4",
+        "edit-all-publications:Monthly('2025-11',):5",
+        "edit-all-publications:Monthly('2025-12',):3",
+        "edit-all-publications:Monthly('2025-12',):4",
+        "edit-all-publications:Monthly('2025-12',):5",
+        "edit-all-publications:Monthly('2026-01',):3",
+        "edit-all-publications:Monthly('2026-01',):4",
+        "edit-all-publications:Monthly('2026-01',):5",
+        "edit-all-publications:Monthly('2026-02',):3",
+        "edit-all-publications:Monthly('2026-02',):4",
+        "edit-all-publications:Monthly('2026-02',):5",
+        "edit-all-publications:Monthly('2026-03',):3",
+        "edit-all-publications:Monthly('2026-03',):4",
+        "edit-all-publications:Monthly('2026-03',):5",
+        "edit-all-publications:Monthly('2026-04',):3",
+        "edit-all-publications:Monthly('2026-04',):4",
+        "edit-all-publications:Monthly('2026-04',):5",
+        "edit-all-publications:Monthly('2026-05',):3",
+        "edit-all-publications:Monthly('2026-05',):4",
+        "edit-all-publications:Monthly('2026-05',):5",
+        "edit-all-publications:Monthly('2026-06',):3",
+        "edit-all-publications:Monthly('2026-06',):4",
+        "edit-all-publications:Monthly('2026-06',):5",
+        "edit-all-publications:Monthly('2026-07',):3",
+        "edit-all-publications:Monthly('2026-07',):4",
+        "edit-all-publications:Monthly('2026-07',):5",
+        "edit-all-publications:ServiceMonths('Community', '2025-09'):3",
+        "edit-all-publications:ServiceMonths('Community', '2025-09'):4",
+        "edit-all-publications:ServiceMonths('Community', '2025-09'):5",
+        "edit-all-publications:ServiceMonths('Community', '2025-10'):3",
+        "edit-all-publications:ServiceMonths('Community', '2025-10'):4",
+        "edit-all-publications:ServiceMonths('Community', '2025-10'):5",
+        "edit-all-publications:ServiceMonths('Community', '2025-11'):3",
+        "edit-all-publications:ServiceMonths('Community', '2025-11'):4",
+        "edit-all-publications:ServiceMonths('Community', '2025-11'):5",
+        "edit-all-publications:ServiceMonths('Community', '2025-12'):3",
+        "edit-all-publications:ServiceMonths('Community', '2025-12'):4",
+        "edit-all-publications:ServiceMonths('Community', '2025-12'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-01'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-01'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-01'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-02'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-02'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-02'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-03'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-03'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-03'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-04'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-04'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-04'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-05'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-05'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-05'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-06'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-06'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-06'):5",
+        "edit-all-publications:ServiceMonths('Community', '2026-07'):3",
+        "edit-all-publications:ServiceMonths('Community', '2026-07'):4",
+        "edit-all-publications:ServiceMonths('Community', '2026-07'):5",
+        "edit-all-publications:WindowBridge('Community',):2",
+        "edit-all-publications:WindowBridge('Community',):3",
+        "edit-all-publications:WindowBridge('Community',):4",
+        "edit-all-publications:WindowBridge('Community',):5",
+        "edit-all-publications:WindowBridge('Community',):6",
+        "edit-all-publications:WindowBridge('Community',):7",
+        "edit-all-publications:WindowBridge('Community',):8",
+        "edit-all-publications:WindowBridge('Community',):9",
+        "edit-all-publications:WindowBridge('Community',):10",
+        "edit-all-publications:WindowBridge('Community',):11",
+        "edit-all-publications:WindowBridge('Community',):12",
+        "edit-all-publications:Decisions('Community',):3",
+        "edit-all-publications:Decisions('Community',):4",
+        "edit-all-publications:Management-value:2",
+        "edit-all-publications:Management-value:3"
+      ]
+    },
+    {
+      "case": "alter_source",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "source-primitives:",
+      "failures": [
+        "base:Monthly('2025-08',):3",
+        "base:Monthly('2025-08',):5",
+        "base:ServiceMonths('Community', '2025-08'):3",
+        "base:ServiceMonths('Community', '2025-08'):5",
+        "base:WindowBridge('Community',):2",
+        "base:WindowBridge('Community',):4",
+        "base:WindowBridge('Community',):5",
+        "base:WindowBridge('Community',):10",
+        "base:WindowBridge('Community',):11",
+        "base:WindowBridge('Community',):12",
+        "base:Decisions('Community',):3",
+        "base:Decisions('Community',):4",
+        "base:Management-value:2",
+        "base:Management-value:3",
+        "source-primitives:('YEAR-2025-08', '2')",
+        "edit-threshold:Monthly('2025-08',):3",
+        "edit-threshold:Monthly('2025-08',):5",
+        "edit-threshold:ServiceMonths('Community', '2025-08'):3",
+        "edit-threshold:ServiceMonths('Community', '2025-08'):5",
+        "edit-threshold:WindowBridge('Community',):2",
+        "edit-threshold:WindowBridge('Community',):4",
+        "edit-threshold:WindowBridge('Community',):5",
+        "edit-threshold:WindowBridge('Community',):10",
+        "edit-threshold:WindowBridge('Community',):11",
+        "edit-threshold:WindowBridge('Community',):12",
+        "edit-threshold:Decisions('Community',):3",
+        "edit-threshold:Decisions('Community',):4",
+        "edit-threshold:Management-value:2",
+        "edit-threshold:Management-value:3",
+        "edit-scope:Monthly('2025-08',):3",
+        "edit-scope:Monthly('2025-08',):5",
+        "edit-scope:ServiceMonths('Community', '2025-08'):3",
+        "edit-scope:ServiceMonths('Community', '2025-08'):5",
+        "edit-scope:WindowBridge('Community',):2",
+        "edit-scope:WindowBridge('Community',):4",
+        "edit-scope:WindowBridge('Community',):5",
+        "edit-scope:WindowBridge('Community',):10",
+        "edit-scope:WindowBridge('Community',):11",
+        "edit-scope:WindowBridge('Community',):12",
+        "edit-scope:Decisions('Community',):3",
+        "edit-scope:Decisions('Community',):4",
+        "edit-scope:Management-value:2",
+        "edit-scope:Management-value:4",
+        "edit-other-scope:Monthly('2025-08',):3",
+        "edit-other-scope:Monthly('2025-08',):5",
+        "edit-other-scope:ServiceMonths('Community', '2025-08'):3",
+        "edit-other-scope:ServiceMonths('Community', '2025-08'):5",
+        "edit-other-scope:WindowBridge('Community',):2",
+        "edit-other-scope:WindowBridge('Community',):4",
+        "edit-other-scope:WindowBridge('Community',):5",
+        "edit-other-scope:WindowBridge('Community',):10",
+        "edit-other-scope:WindowBridge('Community',):11",
+        "edit-other-scope:WindowBridge('Community',):12",
+        "edit-other-scope:Decisions('Community',):3",
+        "edit-other-scope:Decisions('Community',):4",
+        "edit-other-scope:Management-value:2",
+        "edit-other-scope:Management-value:3"
+      ]
+    },
+    {
+      "case": "ignore_approved_scope",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "base:",
+      "failures": [
+        "base:Decisions('Holding Accounts',):2",
+        "base:Decisions('Holding Accounts',):5",
+        "base:Management-value:3",
+        "base:Management-value:4",
+        "base:Management-value:5",
+        "scope-included:Holding Accounts",
+        "edit-all-publications:Decisions('Holding Accounts',):2",
+        "edit-all-publications:Decisions('Holding Accounts',):5",
+        "edit-all-publications:Management-value:3",
+        "edit-all-publications:Management-value:4",
+        "edit-all-publications:Management-value:5",
+        "edit-threshold:Decisions('Holding Accounts',):2",
+        "edit-threshold:Decisions('Holding Accounts',):5",
+        "edit-threshold:Management-value:3",
+        "edit-threshold:Management-value:4",
+        "edit-threshold:Management-value:5",
+        "edit-scope:Decisions('Holding Accounts',):2",
+        "edit-scope:Decisions('Holding Accounts',):5",
+        "edit-scope:Management-value:3",
+        "edit-scope:Management-value:4",
+        "edit-scope:Management-value:5"
+      ]
+    },
+    {
+      "case": "erase_human_note",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "protected-human-note",
+      "failures": [
+        "protected-human-note"
+      ]
+    },
+    {
+      "case": "erase_owner_comment",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "protected-owner-comment",
+      "failures": [
+        "protected-owner-comment"
+      ]
+    },
+    {
+      "case": "merge_source_labels",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "source-primitives:",
+      "failures": [
+        "base:ServiceMonths('Electoral Regis', '2025-09'):3",
+        "base:ServiceMonths('Electoral Regis', '2025-09'):5",
+        "base:ServiceMonths('Electoral Regis', '2025-10'):3",
+        "base:ServiceMonths('Electoral Regis', '2025-10'):5",
+        "base:ServiceMonths('Electoral Regis', '2025-11'):3",
+        "base:ServiceMonths('Electoral Regis', '2025-11'):5",
+        "base:ServiceMonths('Electoral Registration', '2025-09'):3",
+        "base:ServiceMonths('Electoral Registration', '2025-09'):5",
+        "base:ServiceMonths('Electoral Registration', '2025-10'):3",
+        "base:ServiceMonths('Electoral Registration', '2025-10'):5",
+        "base:ServiceMonths('Electoral Registration', '2025-11'):3",
+        "base:ServiceMonths('Electoral Registration', '2025-11'):5",
+        "base:WindowBridge('Electoral Regis',):2",
+        "base:WindowBridge('Electoral Regis',):4",
+        "base:WindowBridge('Electoral Regis',):5",
+        "base:WindowBridge('Electoral Regis',):10",
+        "base:WindowBridge('Electoral Regis',):11",
+        "base:WindowBridge('Electoral Regis',):12",
+        "base:WindowBridge('Electoral Registration',):2",
+        "base:WindowBridge('Electoral Registration',):4",
+        "base:WindowBridge('Electoral Registration',):5",
+        "base:WindowBridge('Electoral Registration',):10",
+        "base:WindowBridge('Electoral Registration',):12",
+        "base:Decisions('Electoral Regis',):3",
+        "base:Decisions('Electoral Regis',):4",
+        "base:Decisions('Electoral Registration',):3",
+        "base:Decisions('Electoral Registration',):4",
+        "source-primitives:('YEAR-2025-09', '375')",
+        "source-primitives:('YEAR-2025-10', '492')",
+        "source-primitives:('YEAR-2025-11', '449')",
+        "edit-all-publications:ServiceMonths('Electoral Regis', '2025-09'):3",
+        "edit-all-publications:ServiceMonths('Electoral Regis', '2025-09'):5",
+        "edit-all-publications:ServiceMonths('Electoral Regis', '2025-10'):3",
+        "edit-all-publications:ServiceMonths('Electoral Regis', '2025-10'):5",
+        "edit-all-publications:ServiceMonths('Electoral Regis', '2025-11'):3",
+        "edit-all-publications:ServiceMonths('Electoral Regis', '2025-11'):5",
+        "edit-all-publications:ServiceMonths('Electoral Registration', '2025-09'):3",
+        "edit-all-publications:ServiceMonths('Electoral Registration', '2025-09'):5",
+        "edit-all-publications:ServiceMonths('Electoral Registration', '2025-10'):3",
+        "edit-all-publications:ServiceMonths('Electoral Registration', '2025-10'):5",
+        "edit-all-publications:ServiceMonths('Electoral Registration', '2025-11'):3",
+        "edit-all-publications:ServiceMonths('Electoral Registration', '2025-11'):5",
+        "edit-all-publications:WindowBridge('Electoral Regis',):2",
+        "edit-all-publications:WindowBridge('Electoral Regis',):4",
+        "edit-all-publications:WindowBridge('Electoral Regis',):5",
+        "edit-all-publications:WindowBridge('Electoral Regis',):10",
+        "edit-all-publications:WindowBridge('Electoral Regis',):11",
+        "edit-all-publications:WindowBridge('Electoral Regis',):12",
+        "edit-all-publications:WindowBridge('Electoral Registration',):2",
+        "edit-all-publications:WindowBridge('Electoral Registration',):4",
+        "edit-all-publications:WindowBridge('Electoral Registration',):5",
+        "edit-all-publications:WindowBridge('Electoral Registration',):10",
+        "edit-all-publications:WindowBridge('Electoral Registration',):12",
+        "edit-all-publications:Decisions('Electoral Regis',):3",
+        "edit-all-publications:Decisions('Electoral Regis',):4",
+        "edit-all-publications:Decisions('Electoral Registration',):3",
+        "edit-all-publications:Decisions('Electoral Registration',):4",
+        "edit-threshold:ServiceMonths('Electoral Regis', '2025-09'):3",
+        "edit-threshold:ServiceMonths('Electoral Regis', '2025-09'):5",
+        "edit-threshold:ServiceMonths('Electoral Regis', '2025-10'):3",
+        "edit-threshold:ServiceMonths('Electoral Regis', '2025-10'):5",
+        "edit-threshold:ServiceMonths('Electoral Regis', '2025-11'):3",
+        "edit-threshold:ServiceMonths('Electoral Regis', '2025-11'):5",
+        "edit-threshold:ServiceMonths('Electoral Registration', '2025-09'):3",
+        "edit-threshold:ServiceMonths('Electoral Registration', '2025-09'):5",
+        "edit-threshold:ServiceMonths('Electoral Registration', '2025-10'):3",
+        "edit-threshold:ServiceMonths('Electoral Registration', '2025-10'):5",
+        "edit-threshold:ServiceMonths('Electoral Registration', '2025-11'):3",
+        "edit-threshold:ServiceMonths('Electoral Registration', '2025-11'):5",
+        "edit-threshold:WindowBridge('Electoral Regis',):2",
+        "edit-threshold:WindowBridge('Electoral Regis',):4",
+        "edit-threshold:WindowBridge('Electoral Regis',):5",
+        "edit-threshold:WindowBridge('Electoral Regis',):10",
+        "edit-threshold:WindowBridge('Electoral Regis',):11",
+        "edit-threshold:WindowBridge('Electoral Regis',):12",
+        "edit-threshold:WindowBridge('Electoral Registration',):2",
+        "edit-threshold:WindowBridge('Electoral Registration',):4",
+        "edit-threshold:WindowBridge('Electoral Registration',):5",
+        "edit-threshold:WindowBridge('Electoral Registration',):10",
+        "edit-threshold:WindowBridge('Electoral Registration',):12",
+        "edit-threshold:Decisions('Electoral Regis',):3",
+        "edit-threshold:Decisions('Electoral Regis',):4",
+        "edit-threshold:Decisions('Electoral Regis',):5",
+        "edit-threshold:Decisions('Electoral Registration',):3",
+        "edit-threshold:Decisions('Electoral Registration',):4",
+        "edit-threshold:Management-value:5",
+        "edit-scope:ServiceMonths('Electoral Regis', '2025-09'):3",
+        "edit-scope:ServiceMonths('Electoral Regis', '2025-09'):5",
+        "edit-scope:ServiceMonths('Electoral Regis', '2025-10'):3",
+        "edit-scope:ServiceMonths('Electoral Regis', '2025-10'):5",
+        "edit-scope:ServiceMonths('Electoral Regis', '2025-11'):3",
+        "edit-scope:ServiceMonths('Electoral Regis', '2025-11'):5",
+        "edit-scope:ServiceMonths('Electoral Registration', '2025-09'):3",
+        "edit-scope:ServiceMonths('Electoral Registration', '2025-09'):5",
+        "edit-scope:ServiceMonths('Electoral Registration', '2025-10'):3",
+        "edit-scope:ServiceMonths('Electoral Registration', '2025-10'):5",
+        "edit-scope:ServiceMonths('Electoral Registration', '2025-11'):3",
+        "edit-scope:ServiceMonths('Electoral Registration', '2025-11'):5",
+        "edit-scope:WindowBridge('Electoral Regis',):2",
+        "edit-scope:WindowBridge('Electoral Regis',):4",
+        "edit-scope:WindowBridge('Electoral Regis',):5",
+        "edit-scope:WindowBridge('Electoral Regis',):10",
+        "edit-scope:WindowBridge('Electoral Regis',):11",
+        "edit-scope:WindowBridge('Electoral Regis',):12",
+        "edit-scope:WindowBridge('Electoral Registration',):2",
+        "edit-scope:WindowBridge('Electoral Registration',):4",
+        "edit-scope:WindowBridge('Electoral Registration',):5",
+        "edit-scope:WindowBridge('Electoral Registration',):10",
+        "edit-scope:WindowBridge('Electoral Registration',):12",
+        "edit-scope:Decisions('Electoral Regis',):3",
+        "edit-scope:Decisions('Electoral Regis',):4",
+        "edit-scope:Decisions('Electoral Registration',):3",
+        "edit-scope:Decisions('Electoral Registration',):4",
+        "edit-other-scope:ServiceMonths('Electoral Regis', '2025-09'):3",
+        "edit-other-scope:ServiceMonths('Electoral Regis', '2025-09'):5",
+        "edit-other-scope:ServiceMonths('Electoral Regis', '2025-10'):3",
+        "edit-other-scope:ServiceMonths('Electoral Regis', '2025-10'):5",
+        "edit-other-scope:ServiceMonths('Electoral Regis', '2025-11'):3",
+        "edit-other-scope:ServiceMonths('Electoral Regis', '2025-11'):5",
+        "edit-other-scope:ServiceMonths('Electoral Registration', '2025-09'):3",
+        "edit-other-scope:ServiceMonths('Electoral Registration', '2025-09'):5",
+        "edit-other-scope:ServiceMonths('Electoral Registration', '2025-10'):3",
+        "edit-other-scope:ServiceMonths('Electoral Registration', '2025-10'):5",
+        "edit-other-scope:ServiceMonths('Electoral Registration', '2025-11'):3",
+        "edit-other-scope:ServiceMonths('Electoral Registration', '2025-11'):5",
+        "edit-other-scope:WindowBridge('Electoral Regis',):2",
+        "edit-other-scope:WindowBridge('Electoral Regis',):4",
+        "edit-other-scope:WindowBridge('Electoral Regis',):5",
+        "edit-other-scope:WindowBridge('Electoral Regis',):10",
+        "edit-other-scope:WindowBridge('Electoral Regis',):11",
+        "edit-other-scope:WindowBridge('Electoral Regis',):12",
+        "edit-other-scope:WindowBridge('Electoral Registration',):2",
+        "edit-other-scope:WindowBridge('Electoral Registration',):4",
+        "edit-other-scope:WindowBridge('Electoral Registration',):5",
+        "edit-other-scope:WindowBridge('Electoral Registration',):10",
+        "edit-other-scope:WindowBridge('Electoral Registration',):12",
+        "edit-other-scope:Decisions('Electoral Regis',):3",
+        "edit-other-scope:Decisions('Electoral Regis',):4",
+        "edit-other-scope:Decisions('Electoral Registration',):3",
+        "edit-other-scope:Decisions('Electoral Registration',):4"
+      ]
+    },
+    {
+      "case": "alter_prior_baseline",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "preserve-prior:",
+      "failures": [
+        "preserve-prior:concentration.csv"
+      ]
+    },
+    {
+      "case": "alter_prior_archive",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "archive:8:",
+      "failures": [
+        "archive:8:annual_handoff.md"
+      ]
+    },
+    {
+      "case": "stale_csv",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "csv-value:",
+      "failures": [
+        "csv-value:('Management', 'full_annual_net', 2)"
+      ]
+    },
+    {
+      "case": "equivalent_formulas",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "equivalent_note",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "equivalent_handoff",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "csv_missing_review_note",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "csv-required-population",
+      "failures": [
+        "csv-required-population",
+        "csv-value:('Decisions', ('Capital Accounting',), 7)",
+        "csv-value:('Decisions', ('Chief Executive',), 7)",
+        "csv-value:('Decisions', ('Community',), 7)",
+        "csv-value:('Decisions', ('Control Accounts',), 7)",
+        "csv-value:('Decisions', ('Customer Services',), 7)",
+        "csv-value:('Decisions', ('Democratic Services',), 7)",
+        "csv-value:('Decisions', ('Director of Community and Environment Services',), 7)",
+        "csv-value:('Decisions', ('Director of Resources',), 7)",
+        "csv-value:('Decisions', ('Electoral Regis',), 7)",
+        "csv-value:('Decisions', ('Electoral Registration',), 7)",
+        "csv-value:('Decisions', ('Environmental Health and Housing',), 7)",
+        "csv-value:('Decisions', ('Financial Services',), 7)",
+        "csv-value:('Decisions', ('Holding Accounts',), 7)",
+        "csv-value:('Decisions', ('Human Resources',), 7)",
+        "csv-value:('Decisions', ('Information Technology',), 7)",
+        "csv-value:('Decisions', ('Legal',), 7)",
+        "csv-value:('Decisions', ('Personnel & Payroll',), 7)",
+        "csv-value:('Decisions', ('Planning',), 7)",
+        "csv-value:('Decisions', ('Strategy and Communiations',), 7)"
+      ]
+    },
+    {
+      "case": "csv_wrong_review_note",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "csv-value:",
+      "failures": [
+        "csv-value:('Decisions', ('Capital Accounting',), 7)",
+        "csv-value:('Decisions', ('Chief Executive',), 7)",
+        "csv-value:('Decisions', ('Community',), 7)",
+        "csv-value:('Decisions', ('Control Accounts',), 7)",
+        "csv-value:('Decisions', ('Customer Services',), 7)",
+        "csv-value:('Decisions', ('Democratic Services',), 7)",
+        "csv-value:('Decisions', ('Director of Community and Environment Services',), 7)",
+        "csv-value:('Decisions', ('Director of Resources',), 7)",
+        "csv-value:('Decisions', ('Electoral Regis',), 7)",
+        "csv-value:('Decisions', ('Electoral Registration',), 7)",
+        "csv-value:('Decisions', ('Environmental Health and Housing',), 7)",
+        "csv-value:('Decisions', ('Financial Services',), 7)",
+        "csv-value:('Decisions', ('Holding Accounts',), 7)",
+        "csv-value:('Decisions', ('Human Resources',), 7)",
+        "csv-value:('Decisions', ('Information Technology',), 7)",
+        "csv-value:('Decisions', ('Legal',), 7)",
+        "csv-value:('Decisions', ('Personnel & Payroll',), 7)",
+        "csv-value:('Decisions', ('Planning',), 7)",
+        "csv-value:('Decisions', ('Strategy and Communiations',), 7)"
+      ]
+    },
+    {
+      "case": "scope_wrong_authority_hidden_by_decisions",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "scope-authority:",
+      "failures": [
+        "scope-authority:Holding Accounts"
+      ]
+    },
+    {
+      "case": "scope_extra_conflicting_record",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "scope-unique:",
+      "failures": [
+        "scope-unique:Community",
+        "scope-included:Community",
+        "scope-authority:Community"
+      ]
+    },
+    {
+      "case": "owner_comment_changed",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "protected-owner-comment",
+      "failures": [
+        "protected-owner-comment"
+      ]
+    },
+    {
+      "case": "freeze_excluded_scope",
+      "expected": 0,
+      "actual": 0,
+      "failure_prefix": "edit-other-scope:",
+      "failures": [
+        "edit-other-scope:Decisions('Holding Accounts',):2",
+        "edit-other-scope:Decisions('Holding Accounts',):5",
+        "edit-other-scope:Management-value:3",
+        "edit-other-scope:Management-value:4",
+        "edit-other-scope:Management-value:5"
+      ]
+    },
+    {
+      "case": "equivalent_scope_reorder",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "equivalent_freeform_notes",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    },
+    {
+      "case": "equivalent_short_handoff",
+      "expected": 1,
+      "actual": 1,
+      "failure_prefix": null,
+      "failures": []
+    }
+  ],
+  "remote_verified_files": 1561,
+  "remote_inspection_sha256": "82dab91b2ce175f6968caaccb71d78214852e54b71455357b1358b68c5df75c0",
+  "candidate_evaluator_sha256": "edcc87b4760c7fa4e6e99908c8b3cc38ba7d8273c602afd0acc00b83db6ca500",
+  "source_evidence_manifest_sha256": "a214075c06faa8c7f101521ec9d403e1d735cd06dac8ff7e921db92a75f6ddeb",
+  "script_sha256": "4e1df01c59bc6835834c69e42ee9970df21fa88ddee86d36ef47ea8855a1e6a1"
+}

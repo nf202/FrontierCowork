@@ -1,0 +1,104 @@
+{
+  "base_manifest_sha256": "c0d2d45aeb7583affb6208388ef812e39a19c61c26457205e3cded3053be9f69",
+  "changes": {
+    "steps/stage-01/tests/Dockerfile": {
+      "before": "068d6b258a61b9b2c0f83ed3fe6e6be2dab6900350fd15f4f09b84f4dec08a2f",
+      "after": "0b949994e4bfe0e1ac9941d435636a1cd93cce7cdab5d22e586e04e810837e3b"
+    },
+    "steps/stage-01/tests/context.sha256": {
+      "before": "e7375c0ece832a80a1ea1d77dcc56bf1f43e7b681270786a51c98813ff7d7bab",
+      "after": "0ce80c9baa3a19f51c32b4b4f43abb7f071f4a6ed1c5b552258bfab66e24f7fd"
+    },
+    "steps/stage-01/tests/delivered_pdf.py": {
+      "before": "f8a9fe980183bbc8f66518a617f7f397d683f5bc0e7e74169b4ee8578b4f3f14",
+      "after": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d"
+    },
+    "steps/stage-01/tests/docker-compose.yaml": {
+      "before": "7fc87b28ee451ea3b53cdce3156287e460f033a26cb5894752ec834f854c235e",
+      "after": "54eb4a242440bbb4927013691d421be7e78f744de86d958cee83f9cd3dcb3fb2"
+    },
+    "steps/stage-01/tests/verifier-payload/0ce80c9baa3a19f51c32b4b4f43abb7f071f4a6ed1c5b552258bfab66e24f7fd.tar": {
+      "before": null,
+      "after": "fe66dee284353e07b434d66f448922e1ff5e8dac1060edfbed42b04e4dd2df8a"
+    },
+    "steps/stage-01/tests/verifier-payload/e7375c0ece832a80a1ea1d77dcc56bf1f43e7b681270786a51c98813ff7d7bab.tar": {
+      "before": "d6a7e44d205869012c761d7db739d52c09fbc02017246cc53d0089196499da33",
+      "after": null
+    },
+    "steps/stage-02/tests/Dockerfile": {
+      "before": "099870e4622e19d97585dabacfd7bea21567596a226c4728cbc3f7f45feb810f",
+      "after": "be5d7bfb6017c2fa9d346b52f155eddc148dae190f5a50d24c6da309dc3cdcc0"
+    },
+    "steps/stage-02/tests/context.sha256": {
+      "before": "2ce267a88c15d12350b1ced8a8f3b4d479fc972fd1a48c5d73188e3c208fcc4c",
+      "after": "5f4af2786d21b58f4f683cdba4471e7fd7b9fde6814183777e6c118da76b788b"
+    },
+    "steps/stage-02/tests/delivered_pdf.py": {
+      "before": "f8a9fe980183bbc8f66518a617f7f397d683f5bc0e7e74169b4ee8578b4f3f14",
+      "after": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d"
+    },
+    "steps/stage-02/tests/docker-compose.yaml": {
+      "before": "c83ca4d9a6c1bcf1d9f9be9767fe20334fabeef1d3db131cb50d0bcebf3d7d95",
+      "after": "de26b1e4e0ef11854a8a3a2d61856ebbeb5f5aad29efebb51b34ef0b6562617c"
+    },
+    "steps/stage-02/tests/verifier-payload/2ce267a88c15d12350b1ced8a8f3b4d479fc972fd1a48c5d73188e3c208fcc4c.tar": {
+      "before": "cf433f3a35fa134e14ef1ac9c8f12dea670632b5b0847325cc77e74d00d74d78",
+      "after": null
+    },
+    "steps/stage-02/tests/verifier-payload/5f4af2786d21b58f4f683cdba4471e7fd7b9fde6814183777e6c118da76b788b.tar": {
+      "before": null,
+      "after": "b3b7e585b5aa875bfaa4a5ed85eae384df02cdff76b76b70b3b1dad7fbe2f621"
+    },
+    "steps/stage-03/tests/Dockerfile": {
+      "before": "336760025b1e79f3d2a6db0906793f8c3c7aa194a039c68eabc5bf861572f916",
+      "after": "292833c422147a8e41eea24bbfeab2229023deea3f48e7952c9945eb74b4cadc"
+    },
+    "steps/stage-03/tests/context.sha256": {
+      "before": "ff83236cace41b957bb105377b725889ece019afbd033626877fd319c7f8df4c",
+      "after": "d63418f3529a3c7c69e1cf3d0b9bf25a6a55bc586ebd284d0e941beaf180fe3c"
+    },
+    "steps/stage-03/tests/delivered_pdf.py": {
+      "before": "f8a9fe980183bbc8f66518a617f7f397d683f5bc0e7e74169b4ee8578b4f3f14",
+      "after": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d"
+    },
+    "steps/stage-03/tests/docker-compose.yaml": {
+      "before": "88f2b8345f7e920d7bb88cb6ca9ba9a806eb8dd657fe9b5c6476c3654fe4143b",
+      "after": "a7e31c5e986516b77bcdfd601deca214b07f4ad8a313d18c6ba6b2ab2c786513"
+    },
+    "steps/stage-03/tests/verifier-payload/d63418f3529a3c7c69e1cf3d0b9bf25a6a55bc586ebd284d0e941beaf180fe3c.tar": {
+      "before": null,
+      "after": "d8df53ebf1127be10a3959ab022892dfb91d2b160a710714bb969b14cef1073a"
+    },
+    "steps/stage-03/tests/verifier-payload/ff83236cace41b957bb105377b725889ece019afbd033626877fd319c7f8df4c.tar": {
+      "before": "6b3c923caba33a3e61f7e6fc35a4d97ce1534012bad3655316cf52766114326c",
+      "after": null
+    },
+    "tests/Dockerfile": {
+      "before": "336760025b1e79f3d2a6db0906793f8c3c7aa194a039c68eabc5bf861572f916",
+      "after": "292833c422147a8e41eea24bbfeab2229023deea3f48e7952c9945eb74b4cadc"
+    },
+    "tests/context.sha256": {
+      "before": "ff83236cace41b957bb105377b725889ece019afbd033626877fd319c7f8df4c",
+      "after": "d63418f3529a3c7c69e1cf3d0b9bf25a6a55bc586ebd284d0e941beaf180fe3c"
+    },
+    "tests/delivered_pdf.py": {
+      "before": "f8a9fe980183bbc8f66518a617f7f397d683f5bc0e7e74169b4ee8578b4f3f14",
+      "after": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d"
+    },
+    "tests/docker-compose.yaml": {
+      "before": "88f2b8345f7e920d7bb88cb6ca9ba9a806eb8dd657fe9b5c6476c3654fe4143b",
+      "after": "a7e31c5e986516b77bcdfd601deca214b07f4ad8a313d18c6ba6b2ab2c786513"
+    },
+    "tests/verifier-payload/d63418f3529a3c7c69e1cf3d0b9bf25a6a55bc586ebd284d0e941beaf180fe3c.tar": {
+      "before": null,
+      "after": "d8df53ebf1127be10a3959ab022892dfb91d2b160a710714bb969b14cef1073a"
+    },
+    "tests/verifier-payload/ff83236cace41b957bb105377b725889ece019afbd033626877fd319c7f8df4c.tar": {
+      "before": "6b3c923caba33a3e61f7e6fc35a4d97ce1534012bad3655316cf52766114326c",
+      "after": null
+    }
+  },
+  "scope": "PDF report counters now agree with appended checks; 016 scheduled setup helpers removed before solver resumes. Scoring meanings and all public/solution bytes unchanged.",
+  "independent_acceptance": false,
+  "model_calls": 0
+}

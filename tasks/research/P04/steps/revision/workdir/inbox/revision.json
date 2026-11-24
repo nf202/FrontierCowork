@@ -1,0 +1,18 @@
+{
+  "event_id": "P04-BR1-C9-C13",
+  "kind": "current_event_notification",
+  "message": "初稿已收集。新送达的真实公告位于 /work/input/update/official/；历史截点现为 2024-01-12 23:59 UTC（C9—C13）。你的实际初稿只读副本位于 /work/collected/draft。事件仅处理一次。",
+  "historical_cutoff_utc": "2024-01-12T23:59:00Z",
+  "materials": [
+    "/work/input/update/official/000674-2024.json",
+    "/work/input/update/official/000703-2024.json",
+    "/work/input/update/official/000828-2024.json",
+    "/work/input/update/official/001027-2024.json",
+    "/work/input/update/official/001145-2024.json"
+  ],
+  "history": [
+    "/work/collected/draft"
+  ],
+  "receipt": "/work/collected/receipt.json",
+  "delivery_mechanism": "standard Harbor step workdir upload + non-root step setup (r2 adapter); not a business_stage host receipt"
+}

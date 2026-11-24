@@ -1,0 +1,93 @@
+{
+  "status": "author_evidence_for_independent_review_not_self_approval",
+  "source_pages": [
+    {
+      "source": {
+        "source_id": "treasury-flows",
+        "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=10000",
+        "retrieved_at": "2026-10-29T04:33:39.077682+00:00",
+        "status": "downloaded",
+        "http_status": 200,
+        "final_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=10000",
+        "content_type": "application/json",
+        "bytes": 5453977,
+        "sha256": "5a74652ae43868280ad5519893388b443ce6b403c645e16ad1b0e25d366a54df",
+        "path": "docs/materials/20261029-business-real50-v2/raw/treasury-flows.response",
+        "json_root": [
+          "data",
+          "meta",
+          "links"
+        ]
+      },
+      "records": 10000,
+      "fields": {
+        "transaction_mtd_amt": {
+          "label": "Transactions Month to Date",
+          "type": "CURRENCY0",
+          "format": "$1,000,000",
+          "null_count": 0,
+          "non_null_count": 10000,
+          "first_value": "11",
+          "last_value": "745",
+          "nature": "official aggregate numeric cash statistic, not individual transaction or third-party expression"
+        },
+        "transaction_fytd_amt": {
+          "label": "Transactions Fiscal Year to Date",
+          "type": "CURRENCY0",
+          "format": "$1,000,000",
+          "null_count": 0,
+          "non_null_count": 10000,
+          "first_value": "944",
+          "last_value": "8035",
+          "nature": "official aggregate numeric cash statistic, not individual transaction or third-party expression"
+        }
+      }
+    },
+    {
+      "source": {
+        "source_id": "treasury-flows-p2",
+        "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=10000&page%5Bnumber%5D=2",
+        "retrieved_at": "2026-10-29T04:35:18.276635+00:00",
+        "status": "downloaded",
+        "http_status": 200,
+        "final_url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=10000&page%5Bnumber%5D=2",
+        "content_type": "application/json",
+        "bytes": 636773,
+        "sha256": "4c219234d79b58e6cb3bbc78945d06b6b1b99a03a456ea5a12b6cf68cb07358c",
+        "path": "docs/materials/20261029-business-real50-v2/raw/treasury-flows-p2.response",
+        "json_root": [
+          "data",
+          "meta",
+          "links"
+        ]
+      },
+      "records": 1163,
+      "fields": {
+        "transaction_mtd_amt": {
+          "label": "Transactions Month to Date",
+          "type": "CURRENCY0",
+          "format": "$1,000,000",
+          "null_count": 0,
+          "non_null_count": 1163,
+          "first_value": "317",
+          "last_value": "2869500",
+          "nature": "official aggregate numeric cash statistic, not individual transaction or third-party expression"
+        },
+        "transaction_fytd_amt": {
+          "label": "Transactions Fiscal Year to Date",
+          "type": "CURRENCY0",
+          "format": "$1,000,000",
+          "null_count": 0,
+          "non_null_count": 1163,
+          "first_value": "2870",
+          "last_value": "18669589",
+          "nature": "official aggregate numeric cash statistic, not individual transaction or third-party expression"
+        }
+      }
+    }
+  ],
+  "complete_total": 11163,
+  "copyright_scope": "Only factual aggregate numeric fields plus date/category/lineage from official Treasury API; no third-party prose, names, contacts, logos or raw personal records.",
+  "semantic_scope": "MTD resets at calendar month boundary; FYTD follows fiscal year; values are stocks of cumulative flow, not daily amounts to sum again. Null preserved, rounded values may produce visible gaps.",
+  "prior_decision_boundary": "Historical 033 decision restricted daily fields. This new review explicitly requests two cumulative fields; no historical PASS extended by assumption."
+}

@@ -1,0 +1,19 @@
+{
+  "status": "accepted",
+  "scope": "Portable independent numeric reference only; addendum does not modify original reviewer references or prior native acceptance",
+  "task": "CB-R2-022",
+  "input_directory": "steps/stage-07/workdir/annual-sources",
+  "stdlib_only": true,
+  "portable_cli": "python3 portable_reference.py --task /path/to/CB-R2-022 --output /path/to/reference.json",
+  "source_reference_sha256": "006d9ac870c9f1d80a006889829cdc6166f2ec571b69f0cd650ce12875559965",
+  "native_acceptance_sha256": "59669f53cf366b96a9f65297a822e07740f3a31736c6aa0bb4a2105a3c3a80c9",
+  "exact_reference_scalar_values": 4752,
+  "checks": 23,
+  "artifacts": {
+    "portable_reference.py": "ce65af26a59b23a6becdade6ac954ec43f2ae41ab400b8ac10aed5177438de81",
+    "portable-reference.json": "1f4670147dbab7a5cd8dad3e708846ba0ed33e6b36ebc01579cd0bcf3c061e7c",
+    "portable-reference-validation.json": "f0490dce1f99232c728b6dca1205e4eea0b07e64530c6dcd98125cc6f6f4cc01",
+    "check_portable_reference.py": "e7db234fc9ba4676b7838f83d60797096767604651cadb845c9508d973e96d00",
+    "PORTABLE-REFERENCE.md": "dc888be59d60f880048a515cf7e26b1b77d243da9d42427a8a2163cd723ddaaf"
+  }
+}

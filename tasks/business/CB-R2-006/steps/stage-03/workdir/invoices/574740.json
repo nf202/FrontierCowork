@@ -1,0 +1,1330 @@
+{
+  "origin": "reconstructed_complete_published_invoice_unit_not_original_document",
+  "source_dataset": "UCI Online Retail",
+  "source_family": "retail",
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "citation": "Daqing Chen, Online Retail, DOI10.24432/C5BW33, CC BY4.0",
+  "invoice_id": "574740",
+  "complete_in_published_table": true,
+  "line_count": 131,
+  "row_locator": "source_row is the 1-based logical CSV record ordinal including the header; embedded line breaks are not separate records.",
+  "limits": [
+    "No original invoice PDF or company ledger obtained.",
+    "No invented payment, refund, shipment, tax, stock or invoice-to-cancellation link.",
+    "Published missing values and duplicate-looking lines retained; product descriptions excluded under existing reviewed projection scope."
+  ],
+  "lines": [
+    {
+      "source_row": "444687",
+      "InvoiceNo": "574740",
+      "StockCode": "22064",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.65",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444688",
+      "InvoiceNo": "574740",
+      "StockCode": "21232",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444689",
+      "InvoiceNo": "574740",
+      "StockCode": "22066",
+      "Quantity": "48",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.39",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444690",
+      "InvoiceNo": "574740",
+      "StockCode": "22067",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.65",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444691",
+      "InvoiceNo": "574740",
+      "StockCode": "21555",
+      "Quantity": "6",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.55",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444692",
+      "InvoiceNo": "574740",
+      "StockCode": "22316",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444693",
+      "InvoiceNo": "574740",
+      "StockCode": "22315",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444694",
+      "InvoiceNo": "574740",
+      "StockCode": "21843",
+      "Quantity": "6",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "10.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444695",
+      "InvoiceNo": "574740",
+      "StockCode": "22061",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "8.5",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444696",
+      "InvoiceNo": "574740",
+      "StockCode": "22890",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "8.5",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444697",
+      "InvoiceNo": "574740",
+      "StockCode": "37449",
+      "Quantity": "8",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "8.5",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444698",
+      "InvoiceNo": "574740",
+      "StockCode": "22423",
+      "Quantity": "8",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "12.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444699",
+      "InvoiceNo": "574740",
+      "StockCode": "37446",
+      "Quantity": "16",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.45",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444700",
+      "InvoiceNo": "574740",
+      "StockCode": "22055",
+      "Quantity": "16",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.65",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444701",
+      "InvoiceNo": "574740",
+      "StockCode": "20676",
+      "Quantity": "72",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.06",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444702",
+      "InvoiceNo": "574740",
+      "StockCode": "20677",
+      "Quantity": "16",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444703",
+      "InvoiceNo": "574740",
+      "StockCode": "22072",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.39",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444704",
+      "InvoiceNo": "574740",
+      "StockCode": "22070",
+      "Quantity": "36",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.39",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444705",
+      "InvoiceNo": "574740",
+      "StockCode": "22071",
+      "Quantity": "36",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.39",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444706",
+      "InvoiceNo": "574740",
+      "StockCode": "22190",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.1",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444707",
+      "InvoiceNo": "574740",
+      "StockCode": "21844",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444708",
+      "InvoiceNo": "574740",
+      "StockCode": "21874",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.65",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444709",
+      "InvoiceNo": "574740",
+      "StockCode": "22059",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.49",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444710",
+      "InvoiceNo": "574740",
+      "StockCode": "37448",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.49",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444711",
+      "InvoiceNo": "574740",
+      "StockCode": "22632",
+      "Quantity": "96",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.85",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444712",
+      "InvoiceNo": "574740",
+      "StockCode": "22312",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444713",
+      "InvoiceNo": "574740",
+      "StockCode": "22903",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444714",
+      "InvoiceNo": "574740",
+      "StockCode": "22904",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444715",
+      "InvoiceNo": "574740",
+      "StockCode": "22905",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444716",
+      "InvoiceNo": "574740",
+      "StockCode": "22333",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.65",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444717",
+      "InvoiceNo": "574740",
+      "StockCode": "21039",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.55",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444718",
+      "InvoiceNo": "574740",
+      "StockCode": "20750",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "6.35",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444719",
+      "InvoiceNo": "574740",
+      "StockCode": "85014A",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "5.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444720",
+      "InvoiceNo": "574740",
+      "StockCode": "85014B",
+      "Quantity": "48",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "4.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444721",
+      "InvoiceNo": "574740",
+      "StockCode": "15056BL",
+      "Quantity": "9",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "5.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444722",
+      "InvoiceNo": "574740",
+      "StockCode": "15056P",
+      "Quantity": "3",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "5.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444723",
+      "InvoiceNo": "574740",
+      "StockCode": "20679",
+      "Quantity": "9",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "5.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444724",
+      "InvoiceNo": "574740",
+      "StockCode": "84665",
+      "Quantity": "4",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "5.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444725",
+      "InvoiceNo": "574740",
+      "StockCode": "21485",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "4.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444726",
+      "InvoiceNo": "574740",
+      "StockCode": "23357",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "4.15",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444727",
+      "InvoiceNo": "574740",
+      "StockCode": "84029G",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444728",
+      "InvoiceNo": "574740",
+      "StockCode": "23355",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "4.15",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444729",
+      "InvoiceNo": "574740",
+      "StockCode": "23358",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444730",
+      "InvoiceNo": "574740",
+      "StockCode": "84030E",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444731",
+      "InvoiceNo": "574740",
+      "StockCode": "23356",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "4.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444732",
+      "InvoiceNo": "574740",
+      "StockCode": "84029E",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444733",
+      "InvoiceNo": "574740",
+      "StockCode": "72780",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.85",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444734",
+      "InvoiceNo": "574740",
+      "StockCode": "72783",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.1",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444735",
+      "InvoiceNo": "574740",
+      "StockCode": "37495",
+      "Quantity": "36",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444736",
+      "InvoiceNo": "574740",
+      "StockCode": "85038",
+      "Quantity": "72",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.85",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444737",
+      "InvoiceNo": "574740",
+      "StockCode": "85040A",
+      "Quantity": "48",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.45",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444738",
+      "InvoiceNo": "574740",
+      "StockCode": "20931",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444739",
+      "InvoiceNo": "574740",
+      "StockCode": "20932",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444740",
+      "InvoiceNo": "574740",
+      "StockCode": "22969",
+      "Quantity": "96",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444741",
+      "InvoiceNo": "574740",
+      "StockCode": "72741",
+      "Quantity": "72",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444742",
+      "InvoiceNo": "574740",
+      "StockCode": "85174",
+      "Quantity": "16",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "4.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444743",
+      "InvoiceNo": "574740",
+      "StockCode": "21506",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444744",
+      "InvoiceNo": "574740",
+      "StockCode": "22025",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444745",
+      "InvoiceNo": "574740",
+      "StockCode": "21507",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444746",
+      "InvoiceNo": "574740",
+      "StockCode": "22023",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444747",
+      "InvoiceNo": "574740",
+      "StockCode": "22026",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444748",
+      "InvoiceNo": "574740",
+      "StockCode": "21508",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444749",
+      "InvoiceNo": "574740",
+      "StockCode": "22024",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444750",
+      "InvoiceNo": "574740",
+      "StockCode": "22027",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444751",
+      "InvoiceNo": "574740",
+      "StockCode": "22028",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444752",
+      "InvoiceNo": "574740",
+      "StockCode": "22716",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444753",
+      "InvoiceNo": "574740",
+      "StockCode": "22029",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444754",
+      "InvoiceNo": "574740",
+      "StockCode": "22712",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444755",
+      "InvoiceNo": "574740",
+      "StockCode": "22717",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444756",
+      "InvoiceNo": "574740",
+      "StockCode": "22714",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444757",
+      "InvoiceNo": "574740",
+      "StockCode": "22718",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444758",
+      "InvoiceNo": "574740",
+      "StockCode": "22814",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444759",
+      "InvoiceNo": "574740",
+      "StockCode": "22819",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444760",
+      "InvoiceNo": "574740",
+      "StockCode": "22983",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444761",
+      "InvoiceNo": "574740",
+      "StockCode": "22817",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444762",
+      "InvoiceNo": "574740",
+      "StockCode": "22984",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444763",
+      "InvoiceNo": "574740",
+      "StockCode": "22815",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.42",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444764",
+      "InvoiceNo": "574740",
+      "StockCode": "22947",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "7.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444765",
+      "InvoiceNo": "574740",
+      "StockCode": "72817",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.79",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444766",
+      "InvoiceNo": "574740",
+      "StockCode": "35598B",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.65",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444767",
+      "InvoiceNo": "574740",
+      "StockCode": "35599B",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444768",
+      "InvoiceNo": "574740",
+      "StockCode": "35598D",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.65",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444769",
+      "InvoiceNo": "574740",
+      "StockCode": "35599D",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444770",
+      "InvoiceNo": "574740",
+      "StockCode": "22306",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.06",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444771",
+      "InvoiceNo": "574740",
+      "StockCode": "23267",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444772",
+      "InvoiceNo": "574740",
+      "StockCode": "23382",
+      "Quantity": "36",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.29",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444773",
+      "InvoiceNo": "574740",
+      "StockCode": "71403",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444774",
+      "InvoiceNo": "574740",
+      "StockCode": "23494",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "5.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444775",
+      "InvoiceNo": "574740",
+      "StockCode": "23493",
+      "Quantity": "20",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444776",
+      "InvoiceNo": "574740",
+      "StockCode": "84819",
+      "Quantity": "8",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.39",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444777",
+      "InvoiceNo": "574740",
+      "StockCode": "22511",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444778",
+      "InvoiceNo": "574740",
+      "StockCode": "21116",
+      "Quantity": "16",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "4.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444779",
+      "InvoiceNo": "574740",
+      "StockCode": "22510",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444780",
+      "InvoiceNo": "574740",
+      "StockCode": "21411",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "4.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444781",
+      "InvoiceNo": "574740",
+      "StockCode": "22508",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444782",
+      "InvoiceNo": "574740",
+      "StockCode": "22728",
+      "Quantity": "8",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444783",
+      "InvoiceNo": "574740",
+      "StockCode": "22726",
+      "Quantity": "8",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444784",
+      "InvoiceNo": "574740",
+      "StockCode": "22727",
+      "Quantity": "8",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444785",
+      "InvoiceNo": "574740",
+      "StockCode": "22191",
+      "Quantity": "6",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "8.5",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444786",
+      "InvoiceNo": "574740",
+      "StockCode": "23178",
+      "Quantity": "6",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.89",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444787",
+      "InvoiceNo": "574740",
+      "StockCode": "23181",
+      "Quantity": "16",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "7.5",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444788",
+      "InvoiceNo": "574740",
+      "StockCode": "23179",
+      "Quantity": "6",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.89",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444789",
+      "InvoiceNo": "574740",
+      "StockCode": "22193",
+      "Quantity": "6",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "8.5",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444790",
+      "InvoiceNo": "574740",
+      "StockCode": "23315",
+      "Quantity": "6",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "9.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444791",
+      "InvoiceNo": "574740",
+      "StockCode": "23316",
+      "Quantity": "6",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "9.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444792",
+      "InvoiceNo": "574740",
+      "StockCode": "23317",
+      "Quantity": "6",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "9.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444793",
+      "InvoiceNo": "574740",
+      "StockCode": "23485",
+      "Quantity": "1",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444794",
+      "InvoiceNo": "574740",
+      "StockCode": "23341",
+      "Quantity": "6",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "8.5",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444795",
+      "InvoiceNo": "574740",
+      "StockCode": "22966",
+      "Quantity": "24",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444796",
+      "InvoiceNo": "574740",
+      "StockCode": "84378",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.45",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444797",
+      "InvoiceNo": "574740",
+      "StockCode": "22964",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.1",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444798",
+      "InvoiceNo": "574740",
+      "StockCode": "21154",
+      "Quantity": "30",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444799",
+      "InvoiceNo": "574740",
+      "StockCode": "47559B",
+      "Quantity": "30",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444800",
+      "InvoiceNo": "574740",
+      "StockCode": "22897",
+      "Quantity": "30",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.45",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444801",
+      "InvoiceNo": "574740",
+      "StockCode": "21218",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444802",
+      "InvoiceNo": "574740",
+      "StockCode": "22357",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "3.75",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444803",
+      "InvoiceNo": "574740",
+      "StockCode": "23247",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.89",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444804",
+      "InvoiceNo": "574740",
+      "StockCode": "22358",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "2.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444805",
+      "InvoiceNo": "574740",
+      "StockCode": "85159A",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444806",
+      "InvoiceNo": "574740",
+      "StockCode": "85159B",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444807",
+      "InvoiceNo": "574740",
+      "StockCode": "21216",
+      "Quantity": "8",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "4.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444808",
+      "InvoiceNo": "574740",
+      "StockCode": "23168",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444809",
+      "InvoiceNo": "574740",
+      "StockCode": "22846",
+      "Quantity": "4",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "14.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444810",
+      "InvoiceNo": "574740",
+      "StockCode": "22847",
+      "Quantity": "4",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "14.95",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444811",
+      "InvoiceNo": "574740",
+      "StockCode": "23197",
+      "Quantity": "48",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444812",
+      "InvoiceNo": "574740",
+      "StockCode": "23198",
+      "Quantity": "48",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444813",
+      "InvoiceNo": "574740",
+      "StockCode": "23196",
+      "Quantity": "48",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444814",
+      "InvoiceNo": "574740",
+      "StockCode": "22348",
+      "Quantity": "48",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "0.85",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444815",
+      "InvoiceNo": "574740",
+      "StockCode": "23184",
+      "Quantity": "36",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "4.15",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444816",
+      "InvoiceNo": "574740",
+      "StockCode": "23302",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.65",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    },
+    {
+      "source_row": "444817",
+      "InvoiceNo": "574740",
+      "StockCode": "21231",
+      "Quantity": "12",
+      "InvoiceDate": "11/6/2011 16:07",
+      "UnitPrice": "1.25",
+      "CustomerID": "12357",
+      "Country": "Switzerland"
+    }
+  ]
+}

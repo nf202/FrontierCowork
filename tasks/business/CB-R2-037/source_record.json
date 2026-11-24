@@ -1,0 +1,78 @@
+{
+  "task_id": "CB-R2-037",
+  "source_family": "fsa-recalls",
+  "source": {
+    "id": "fsa-recalls",
+    "rows": 47,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/fsa-recalls.csv",
+    "sha256": "656b0f4e0ac391e89941e0b0a7561a1f74e39cb68dcc130a08df9de29c6f1fa9",
+    "fields": [
+      "source_file",
+      "source_row",
+      "DescriptionOfIncident",
+      "ActionTaken",
+      "RiskToConsumers",
+      "LinkToNotice",
+      "IssuedDate",
+      "notice_id",
+      "notice_family",
+      "source_encoding_warning"
+    ],
+    "scope": "Real FSA 2019 April–December recall summaries. Original five fields unchanged. Notice/family IDs derived from URL; row/file locators and encoding flags are derived. No batch codes, orders, inventory, refunds or closure facts. Quarter labels are fiscal source labels, not calendar Q1–Q3.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q1.response",
+        "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv",
+        "sha256": "1cd77eb6f3d73950a53bf857fbfd7f7e146707dafd61ff4628515b1ade3f0522"
+      },
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q2.response",
+        "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv",
+        "sha256": "3f904ff696a80c1ed8d88dc3d5fb1dd91ac9f8d82aca0f96e50da9e79baa3b4c"
+      },
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q3.response",
+        "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-october-2019-to-december-2019-quarter-3.csv",
+        "sha256": "61b0c4545c6445f039198b13700eeb2cc17a35abfca46706be74b52dcc7e0b8b"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "review_evidence": "docs/research/20261029-real50-v2/source-review/replacements/fsa-recalls-reviewed-sample.json",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "selected_keys": [
+    "fsa-prin-48-2019",
+    "fsa-prin-48-2019-update-1",
+    "fsa-prin-48-2019-update-2"
+  ],
+  "real_fields": [
+    "source_file",
+    "source_row",
+    "DescriptionOfIncident",
+    "ActionTaken",
+    "RiskToConsumers",
+    "LinkToNotice",
+    "IssuedDate",
+    "notice_id",
+    "notice_family",
+    "source_encoding_warning"
+  ],
+  "constructed": [
+    "commission",
+    "sandbox identities",
+    "policies",
+    "signatures",
+    "internal feedback",
+    "draft workbook",
+    "commission correspondence with proposals, retired notes and current authority; material-derived scope decision",
+    "Current-purpose/time and effective-role/policy register; three local receiving records with missing batch/manufacturer evidence, not publisher facts",
+    "Ten operational input families for internal trace reconstruction and seven-round delivery timing"
+  ],
+  "limits": "Three genuine FSA notices are an original and two updates of one URL-derived notice family. The summary CSV lacks batch codes and local inventory linkage. No affected order, refund, public withdrawal or resolved risk is inferred. Internal case and human hold are constructed.",
+  "real_incident_source_families": 1,
+  "real_notice_records": 3,
+  "official_text_references": 4,
+  "constructed_operational_input_families": 10,
+  "trace_source_boundary": "All local invoices, batches, transactions and contacts are constructed gap filling; authentic notices do not prove local effect."
+}

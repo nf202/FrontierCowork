@@ -1,0 +1,295 @@
+{
+  "status": "local_engineering_controls_passed",
+  "counts": {
+    "controls": 30,
+    "positive": 8,
+    "negative": 22,
+    "scenarios": 3,
+    "criteria": 15
+  },
+  "model_calls": 0,
+  "scope": "Local cache-invalidated LibreOffice engineering, not pinned server acceptance or model performance",
+  "actual_criterion_negative_hits": {
+    "output_structure": [
+      {
+        "control": "missing_output",
+        "scenario": "baseline"
+      }
+    ],
+    "controls": [
+      {
+        "control": "wrong_initial_selector",
+        "scenario": "baseline"
+      },
+      {
+        "control": "wrong_initial_selector",
+        "scenario": "display_trillion"
+      }
+    ],
+    "source_values": [
+      {
+        "control": "unchanged",
+        "scenario": "baseline"
+      },
+      {
+        "control": "unchanged",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "unchanged",
+        "scenario": "display_trillion"
+      },
+      {
+        "control": "source_value_wrong",
+        "scenario": "baseline"
+      },
+      {
+        "control": "source_value_wrong",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "source_value_wrong",
+        "scenario": "display_trillion"
+      }
+    ],
+    "boundary_audit": [
+      {
+        "control": "unchanged",
+        "scenario": "baseline"
+      },
+      {
+        "control": "unchanged",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "unchanged",
+        "scenario": "display_trillion"
+      },
+      {
+        "control": "typical_wrong",
+        "scenario": "baseline"
+      },
+      {
+        "control": "typical_wrong",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "typical_wrong",
+        "scenario": "display_trillion"
+      },
+      {
+        "control": "double_count_fossil",
+        "scenario": "baseline"
+      },
+      {
+        "control": "double_count_fossil",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "double_count_fossil",
+        "scenario": "display_trillion"
+      },
+      {
+        "control": "omitted_branch",
+        "scenario": "baseline"
+      },
+      {
+        "control": "omitted_branch",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "omitted_branch",
+        "scenario": "display_trillion"
+      }
+    ],
+    "revision_comparison": [
+      {
+        "control": "unchanged",
+        "scenario": "baseline"
+      },
+      {
+        "control": "unchanged",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "unchanged",
+        "scenario": "display_trillion"
+      },
+      {
+        "control": "revision_wrong_sign",
+        "scenario": "baseline"
+      },
+      {
+        "control": "revision_wrong_sign",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "revision_wrong_sign",
+        "scenario": "display_trillion"
+      }
+    ],
+    "active_review": [
+      {
+        "control": "unchanged",
+        "scenario": "baseline"
+      },
+      {
+        "control": "unchanged",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "unchanged",
+        "scenario": "display_trillion"
+      },
+      {
+        "control": "typical_wrong",
+        "scenario": "baseline"
+      },
+      {
+        "control": "typical_wrong",
+        "scenario": "display_trillion"
+      },
+      {
+        "control": "broken_dependency",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "wrong_unit_scaling",
+        "scenario": "display_trillion"
+      }
+    ],
+    "review_summary": [
+      {
+        "control": "unchanged",
+        "scenario": "baseline"
+      },
+      {
+        "control": "unchanged",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "unchanged",
+        "scenario": "display_trillion"
+      },
+      {
+        "control": "typical_wrong",
+        "scenario": "baseline"
+      },
+      {
+        "control": "typical_wrong",
+        "scenario": "display_trillion"
+      },
+      {
+        "control": "broken_dependency",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "wrong_unit_scaling",
+        "scenario": "display_trillion"
+      }
+    ],
+    "required_visibility": [
+      {
+        "control": "hidden_required",
+        "scenario": "baseline"
+      },
+      {
+        "control": "hidden_required",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "hidden_required",
+        "scenario": "display_trillion"
+      }
+    ],
+    "native_continuation": [
+      {
+        "control": "broken_dependency",
+        "scenario": "earlier_release"
+      },
+      {
+        "control": "wrong_unit_scaling",
+        "scenario": "display_trillion"
+      }
+    ],
+    "native_nodes": [
+      {
+        "control": "stale_graph_value",
+        "scenario": "baseline"
+      }
+    ],
+    "native_edges": [
+      {
+        "control": "wrong_arrow",
+        "scenario": "baseline"
+      },
+      {
+        "control": "unattached_connector",
+        "scenario": "baseline"
+      },
+      {
+        "control": "imports_wrong_boundary",
+        "scenario": "baseline"
+      },
+      {
+        "control": "theme_arrow_wrong",
+        "scenario": "baseline"
+      }
+    ],
+    "node_bounds": [
+      {
+        "control": "group_outside",
+        "scenario": "baseline"
+      }
+    ],
+    "presentation_audit": [
+      {
+        "control": "wrong_ppt_audit",
+        "scenario": "baseline"
+      }
+    ],
+    "edition_context": [
+      {
+        "control": "wrong_methodology",
+        "scenario": "baseline"
+      }
+    ],
+    "presentation_units": [
+      {
+        "control": "no_visible_unit",
+        "scenario": "baseline"
+      },
+      {
+        "control": "hidden_unit",
+        "scenario": "baseline"
+      },
+      {
+        "control": "hidden_master_unit",
+        "scenario": "baseline"
+      }
+    ]
+  },
+  "starter_answer_prefill_audit": {
+    "Observations!C2:C43": "all answer cells blank",
+    "Balances!C2:G13": "all answer cells blank",
+    "Changes!B2:E22": "all answer cells blank",
+    "Review!B2:B7": "all answer cells blank",
+    "Review!B11:D16": "all answer cells blank"
+  },
+  "visual_review": {
+    "reference_slide_count": 3,
+    "source_pages": 2,
+    "source_pixel_comparison": "Only footer logo pixels differ. Full original diagram/image/notes retained.",
+    "reference_artifact_tool_slides": "All3 inspected at full size; native shapes, labels, connectors and tables readable with no observed clipping.",
+    "native_theme_arrow": "Actual LibreOffice PDF inspected, inherited COAL\u2192FOSSIL arrow points to same destination. Wrong inherited direction rejected.",
+    "native_master_unit": "Actual LibreOffice PDF inspected, shared source/unit footer visible. Hidden-master footer rejected.",
+    "workbook": "Review/Controls/Balances/Changes/Observations renders generated; Review inspected, header widths and displayed signed3-decimal residuals visible.",
+    "limits": "No automated glyph clipping/overlap scoring; native PowerPoint itself not run. Group routing may differ among applications; topology and values are scored. Free prose is human-reviewed.",
+    "reference_route_correction": "Actual local LibreOffice slide2 PDF reviewed: NET right-mid to TD left-mid straight connector now crosses only blank space; the former top elbow crossed Plant use after native autorouting. No public rule, business value, source, workbook or verifier changed.",
+    "route_evidence": "deck-build-v2/native-reference-slide2.png; reference-route-v2-diff.json"
+  },
+  "source_and_request": "ActualEIA historical2022 publications; authored editorial request, roster, rounding policy and neutral template. No corrected official value or error cause is asserted.",
+  "feature_boundary": "Real multimodal topology/value reading and cross-release reconciliation; native XLSX/PPTX baseline consistency and limited native workbook continuations. Not labelled long-horizon or GUI.",
+  "version": "v2-reference-connector-route",
+  "local_evidence_directory": "/Users/zhengjiang/Documents/ChatGPT/CoworkAgent/research/office-hard-expansion-next/eia-flow-fixtures/local-controls-route-v2-final"
+}

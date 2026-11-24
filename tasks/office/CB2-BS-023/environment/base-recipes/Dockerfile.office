@@ -1,0 +1,11 @@
+# Build inside Slurm; record resulting digest + dpkg lock before release.
+FROM python:3.12.12-slim-bookworm
+RUN sed -i s@http://deb.debian.org@https://deb.debian.org@g /etc/apt/sources.list.d/debian.sources && apt-get update && apt-get install -y --no-install-recommends \
+    libreoffice-calc libreoffice-writer libreoffice-impress fonts-dejavu-core \
+    fonts-liberation fonts-noto-cjk poppler-utils ca-certificates curl nodejs npm \
+    && rm -rf /var/lib/apt/lists/*
+RUN pip install --no-cache-dir openpyxl==3.1.5 python-docx==1.2.0 python-pptx==1.0.2 Pillow==11.3.0 lxml==6.0.2 \
+    && npm install -g @openai/codex@0.154.0
+RUN dpkg-query -W > /opt/office-dpkg.lock && pip freeze > /opt/office-pip.lock
+WORKDIR /workspace
+# Artifact/API track; no claim of a GUI endpoint or Windows application support.

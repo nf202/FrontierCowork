@@ -1,0 +1,31 @@
+{
+  "revision": 2,
+  "label": "Battery/cathode/lithium-title evidence / review word restored",
+  "years": [
+    2018,
+    2024
+  ],
+  "types": [
+    "article",
+    "review",
+    "conference-paper",
+    "preprint"
+  ],
+  "recycling_tokens": [
+    "recycling",
+    "recycle",
+    "recycled",
+    "recycles"
+  ],
+  "topic_tokens": [
+    "lithium",
+    "battery",
+    "batteries",
+    "cathode",
+    "cathodes"
+  ],
+  "exclude_tokens": [],
+  "exclude_retracted": true,
+  "normalization": "Unicode NFKC then casefold; tokens are consecutive Unicode letters/digits; punctuation, underscores and hyphens separate tokens. No stemming, translation or semantic expansion.",
+  "dedup": "collapse identical OpenAlex id, then same normalized nonempty DOI; DOI normalization removes https://doi.org/, http://doi.org/, http://dx.doi.org/ and doi: prefix, trim/casefold. Representative is smallest numeric W-id; missing DOI uses id. Count representative once; keep all hit lineage. Equal titles alone never merge."
+}

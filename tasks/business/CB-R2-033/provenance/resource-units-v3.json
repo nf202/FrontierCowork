@@ -1,0 +1,151 @@
+{
+  "role": "engineering proposal, not independent acceptance",
+  "independent_units": 10,
+  "real": 2,
+  "constructed": 8,
+  "real_source_families": [
+    "US Treasury / Daily Treasury Statement Q1 2025"
+  ],
+  "original_types": [
+    "JSON"
+  ],
+  "delivered_real_types": [
+    "CSV"
+  ],
+  "constructed_types": [
+    "XLSX",
+    "JSON",
+    "CSV"
+  ],
+  "units": [
+    {
+      "unit_id": "033-R1",
+      "label": "Treasury Table I 余额数据集",
+      "origin": "real",
+      "responsibility": "US Treasury DTS Table I 发布方",
+      "input_file_types": [
+        "JSON原件→CSV投影"
+      ],
+      "removal_or_change_consequence": "缺Table I则不能计算余额桥、carry和预测真实目标；月份分区不额外计数。",
+      "current_version_status": "inherited dependency unchanged; current full trial pending"
+    },
+    {
+      "unit_id": "033-R2",
+      "label": "Treasury Table II 收支数据集（两API页合并）",
+      "origin": "real",
+      "responsibility": "US Treasury DTS Table II 发布方",
+      "input_file_types": [
+        "JSON原件→CSV投影"
+      ],
+      "removal_or_change_consequence": "缺Table II则无法对账日收支和月末累计；两页、日值/累计字段、月份和迟到副本不另计。",
+      "current_version_status": "inherited dependency unchanged; current full trial pending"
+    },
+    {
+      "unit_id": "033-C1",
+      "label": "继承分析工作簿与既有内部审阅任务上下文",
+      "origin": "constructed",
+      "responsibility": "既有分析工作维护功能",
+      "input_file_types": [
+        "XLSX"
+      ],
+      "removal_or_change_consequence": "缺继承上下文会丢失保护内容与原任务依赖；观察者状态JSON和initial身份索引不是另一个业务输入。",
+      "current_version_status": "inherited dependency unchanged; current full trial pending"
+    },
+    {
+      "unit_id": "033-C2",
+      "label": "内部分析发布及场景下限政策",
+      "origin": "constructed",
+      "responsibility": "内部发布委托/规则维护功能",
+      "input_file_types": [
+        "JSON"
+      ],
+      "removal_or_change_consequence": "没有政策无法决定当前版本和场景下限；同一政策六阶段版本只计1。",
+      "current_version_status": "inherited dependency unchanged; current full trial pending"
+    },
+    {
+      "unit_id": "033-C3",
+      "label": "实例级发布审核决定流",
+      "origin": "constructed",
+      "responsibility": "内部发布reviewer（作用于具体版本及原生Task）",
+      "input_file_types": [
+        "JSON"
+      ],
+      "removal_or_change_consequence": "委托政策不等同独立人工批准；human_event/current_reviewer_event及原生人改是同一决定的载体，整个发布审核流计1。",
+      "current_version_status": "inherited dependency unchanged; current full trial pending"
+    },
+    {
+      "unit_id": "033-C4",
+      "label": "回顾预测方法与评估范围委托",
+      "origin": "constructed",
+      "responsibility": "回顾预测分析委托功能",
+      "input_file_types": [
+        "JSON"
+      ],
+      "removal_or_change_consequence": "没有该独立委托就没有方法/评估范围依据；不把四个版本当四资源。",
+      "current_version_status": "inherited dependency unchanged; current full trial pending"
+    },
+    {
+      "unit_id": "033-C5",
+      "label": "点预测开发、选择、留出评估审核流",
+      "origin": "constructed",
+      "responsibility": "human forecast reviewer（非模型自己的计算结果）",
+      "input_file_types": [
+        "JSON"
+      ],
+      "removal_or_change_consequence": "方法委托不能自行完成审核或批准selection；该预测审核生命周期按1单位，不逐job/阶段计数。",
+      "current_version_status": "inherited dependency unchanged; current full trial pending"
+    },
+    {
+      "unit_id": "033-C6",
+      "label": "经验风险区间与筛选分析委托",
+      "origin": "constructed",
+      "responsibility": "风险区间/监控分析委托功能，与点预测方法选择不同问题",
+      "input_file_types": [
+        "JSON"
+      ],
+      "removal_or_change_consequence": "没有此委托不能推定风险分析范围；不把新增模式、nominal或阶段计成输入。",
+      "current_version_status": "inherited dependency unchanged; current full trial pending"
+    },
+    {
+      "unit_id": "033-C7",
+      "label": "经验校准、监控、诊断审核流",
+      "origin": "constructed",
+      "responsibility": "human risk reviewer（校准版本及具体Task审核功能）",
+      "input_file_types": [
+        "JSON"
+      ],
+      "removal_or_change_consequence": "风险委托不等同校准证据批准；三个job/三个回复只算一个风险审核流，与点预测selection审核对象和门槛不同。",
+      "current_version_status": "inherited dependency unchanged; current full trial pending"
+    },
+    {
+      "unit_id": "033-C8",
+      "label": "独立内部资金承诺与释放账（含同责任口径反馈）",
+      "origin": "constructed",
+      "responsibility": "Internal Commitments Office controls reservation authorization/effective/release boundaries, independently of analytical risk policy and Treasury publication",
+      "input_file_types": [
+        "CSV ledger",
+        "JSON interactive scope answer"
+      ],
+      "files": [
+        "steps/stage-13/workdir/commitments.csv",
+        "environment/commitment-bridge/config.json"
+      ],
+      "removal_or_change_consequence": "Missing ledger blocks stage13/14 delivery; inclusion/date/amount changes availability and final screen; zero commitments removes rolling19/0.9 liquidity block",
+      "current_version_status": "local arithmetic and causal controls passed; real runtime participation and feature independent acceptance pending"
+    }
+  ],
+  "counting_exclusions": [
+    "Table II API page2",
+    "date slices",
+    "daily/cumulative projections",
+    "copies",
+    "dictionary",
+    "instructions",
+    "source code",
+    "derived workbook/output records",
+    "per-approval or per-commitment IDs",
+    "bridge events and receipts separately"
+  ],
+  "old_acceptance": "Original9-unit conclusion retained; no retroactive tenth unit assigned to accepted trial",
+  "new_responsibility_origin": "Original synthetic internal business context, not extracted or split from an existing Treasury dataset or risk policy"
+}

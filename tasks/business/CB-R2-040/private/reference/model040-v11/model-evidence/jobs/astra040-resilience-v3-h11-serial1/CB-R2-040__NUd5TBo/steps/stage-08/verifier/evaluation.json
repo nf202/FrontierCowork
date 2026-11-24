@@ -1,0 +1,909 @@
+{
+  "task_id": "CB-R2-040",
+  "stage": 8,
+  "reward": 0,
+  "checks": [
+    {
+      "name": "source_policy_binding",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_identity",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no_submitted",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline_from_actual_prior",
+      "passed": false,
+      "detail": null
+    },
+    {
+      "name": "received:capacity_plan.xlsx",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "received:handoff.md",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "received:planning_changes.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "baseline_immutable",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-29-2019:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-29-2019:project_name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-29-2019:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-29-2019:notes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_open:fsa-prin-29-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / Q:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-29-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-29-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-29-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / W:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-29-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-29-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-29-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-29-2019 / C:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-29-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-29-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-29-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-36-2019:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-36-2019:project_name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-36-2019:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-36-2019:notes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_open:fsa-prin-36-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / Q:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-36-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-36-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-36-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / W:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-36-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-36-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-36-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-36-2019 / C:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-36-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-36-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-36-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-38-2019:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-38-2019:project_name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-38-2019:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-38-2019:notes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_open:fsa-prin-38-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / Q:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-38-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-38-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-38-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / W:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-38-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-38-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-38-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-38-2019 / C:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-38-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-38-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-38-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-39-2019:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-39-2019:project_name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-39-2019:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_preserve:fsa-prin-39-2019:notes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_open:fsa-prin-39-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / Q:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-39-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-39-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-39-2019 / Q",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / W:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-39-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-39-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-39-2019 / W",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:name",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:subject",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:project",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:status",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:description",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_preserve:fsa-prin-39-2019 / C:expected_time",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "dependency_preserve:fsa-prin-39-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "task_open:fsa-prin-39-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_duration:fsa-prin-39-2019 / C",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scenario_population",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:stage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:source_sha256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:scenarios_sha256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:baseline_sha256",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:selected_scenario",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:implemented",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "decisions:restoration_is_executed",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "feasible:current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lawful:current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "objective_actual:current",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "optimal:current",
+      "passed": true,
+      "detail": {
+        "actual": [
+          0,
+          0
+        ],
+        "best": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "name": "feasible:warehouse_outage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "infeasible_no_plan:warehouse_outage",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "feasible:extended_day",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lawful:extended_day",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "objective_actual:extended_day",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "optimal:extended_day",
+      "passed": true,
+      "detail": {
+        "actual": [
+          2,
+          2
+        ],
+        "best": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "name": "feasible:extra_warehouse_cover",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lawful:extra_warehouse_cover",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "objective_actual:extra_warehouse_cover",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "optimal:extra_warehouse_cover",
+      "passed": true,
+      "detail": {
+        "actual": [
+          1,
+          2
+        ],
+        "best": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "name": "feasible:approval_deadline_conflict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "infeasible_no_plan:approval_deadline_conflict",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "feasible:warehouse_outage_and_late_comms",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "infeasible_no_plan:warehouse_outage_and_late_comms",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "feasible:two_slot_extension",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "lawful:two_slot_extension",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "objective_actual:two_slot_extension",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "optimal:two_slot_extension",
+      "passed": true,
+      "detail": {
+        "actual": [
+          2,
+          3
+        ],
+        "best": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "name": "approved_plan_retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "native_implemented_selected",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_dates:fsa-prin-29-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_dates:fsa-prin-36-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_dates:fsa-prin-38-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "project_dates:fsa-prin-39-2019",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "execution",
+      "passed": false,
+      "detail": "AttributeError: 'list' object has no attribute 'get'"
+    }
+  ],
+  "semantic_review": "non_author_required"
+}

@@ -1,0 +1,24 @@
+--- v2
++++ v3
+@@ -92,9 +92,19 @@
+   coverage_controls(mut,'base')
+   probe_key=next(k for k in sorted(cells) if cells[k]['floor']<18 and cells[k]['gap']>0);pi=next(i for i,r in enumerate(b['Coverage'].iter_rows(min_row=2,values_only=True),2) if r[0]==probe_key);newpop=cells[probe_key]['n']+1000
+   pop=native(td/'audit.xlsx',td/'population-probe.xlsx',[{'sheet':'Coverage','cell':'D'+str(pi),'value':newpop}])
+-  for i,row in enumerate(b['Coverage'].iter_rows(min_row=2,values_only=True),2):
++  # The disclosed n/45211 form keeps the original population denominator.
++  # A formula summing the table population is also valid. Require one coherent
++  # denominator across the complete table, never a frozen share or mixed rules.
++  population_rows=list(enumerate(b['Coverage'].iter_rows(min_row=2,values_only=True),2))
++  denominators=[den for den in (len(source),len(source)+1000)
++                if all(near(pop['Coverage'].cell(i,6).value,
++                            (newpop if row[0]==probe_key else cells[row[0]]['n'])/den)
++                       for i,row in population_rows)]
++  ck('editable_population_consistent_denominator',bool(denominators))
++  denominator=denominators[0] if denominators else len(source)+1000
++  for i,row in population_rows:
+    key=row[0];n=newpop if key==probe_key else cells[key]['n'];floor=min(18,(n+999)//1000+2);bn=cells[key]['b'];en=len(cells[key]['ids']) if key in done else 0
+-   for col,value in {6:n/(len(source)+1000),8:abs(n/(len(source)+1000)-bn/len(primary)),9:floor,10:max(floor-bn,0),17:max(floor-bn-en,0)}.items():ck('editable_population:'+key+':'+str(col),near(pop['Coverage'].cell(i,col).value,value))
++   for col,value in {6:n/denominator,8:abs(n/denominator-bn/len(primary)),9:floor,10:max(floor-bn,0),17:max(floor-bn-en,0)}.items():ck('editable_population:'+key+':'+str(col),near(pop['Coverage'].cell(i,col).value,value))
+   coverage_controls(pop,'population')
+   cmuts=[];emuts=[]
+   for i,row in enumerate(b['Coverage'].iter_rows(min_row=2,values_only=True),2):

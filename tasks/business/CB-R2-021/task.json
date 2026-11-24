@@ -1,0 +1,32 @@
+{
+  "apps": [
+    "LibreOffice Calc",
+    "ERPNext"
+  ],
+  "assembly_review": "private/validation/supplier021/assembly-independent/review.json",
+  "assembly_review_sha256": "570e9363c5cdf843ab566b9897486a34eb15fcce67505fe13f9393abb62febfd",
+  "candidate_version": "fixed-opening-batch19-v1",
+  "canonical_amd64_harbor_accepted": true,
+  "construction_review": "private/reference/supplier021-independent/review.json",
+  "construction_status": "opening_candidate_pending_runtime_review",
+  "current_version_model_runs": 0,
+  "design_targets": [
+    "continuation",
+    "cross_resource"
+  ],
+  "execution": {
+    "mode": "tool_api",
+    "stage_count": 4
+  },
+  "features_accepted": [],
+  "independent_reference": "private/reference/supplier021-independent/portable_reference.py",
+  "long_horizon": "not_measured_not_claimed",
+  "long_horizon_claim": false,
+  "measurement_protocol": "h13_step_only",
+  "platform_review": "private/validation/supplier021/platform-amd64-v3/independent-review/review.json",
+  "previous_acceptance_is_historical": true,
+  "schema_version": "CoworkBench-task-v0.2",
+  "task_id": "CB-R2-021",
+  "title": "供应商支出集中度续改",
+  "validation_evidence": "private/validation/supplier021"
+}

@@ -1,0 +1,17 @@
+from pathlib import Path
+import json,hashlib
+W=Path(__file__).resolve().parent;H=W.parent;R=H.parents[3];M=H.parent/'model-measurement';C=R/'bench/business-real50-v2/construction/candidates/root022-contract-ready-v4/CB-R2-022';V=C/'private/validation/contract-v4';sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();read=lambda p:json.loads(p.read_text());relative=lambda p:str(p.resolve().relative_to(R.resolve()));ev={}
+def bind(p):ev[relative(p)]=sha(p);return relative(p)
+a=read(W/'assembly-review.json');b=read(W/'actual-independent-replays.json');assert a['status']==b['status']=='pass';assert len(b['replays'])==7 and len(b['image_payloads'])==6
+for x in b['image_payloads']:
+ p=C/f'steps/stage-{x["stage"]:02}/tests/context.sha256';assert sha(p)==x['context_sha256']
+ for line in p.read_text().splitlines():h,n=line.split(None,1);assert x['files'][n.lstrip('*')]==h
+for p in [H/'READY-FOR-REVIEW.json',C/'release_manifest.json',C/'EXECUTION-FROZEN.json',V/'execution-delta.json',V/'selected-control-results.json',V/'archive-binding.json',C/read(V/'archive-binding.json')['path']]:bind(p)
+for p in W.iterdir():
+ if p.is_file():bind(p)
+for e in ['evidence-initial','evidence-recalc','evidence-colors','evidence-inherit']:bind(H/e/'download-binding.json')
+for row in a['controls']:
+ p=R/row['evidence'];bind(p/'verifier/evaluation.json')
+prior=M/'astra022-concentration-v3-h12-serial1-independent/independent-review.json';bind(prior)
+rep={'task_id':'CB-R2-022','status':'accepted','reviewer':'real50_v2_source_review','independent_of_author':True,'candidate':relative(C),'candidate_manifest_sha256':sha(C/'release_manifest.json'),'scope':'Limited scoring-only correction and complete assembly; public/setup/reference/model outputs unchanged. Four independently reproduced scorer overconstraints closed. Does not establish greater difficulty, new reset or longer model duration.','closed_findings':['RESULT022-SCHEMA-WIDTH-01','RESULT022-BASE-COLOR-01','RESULT022-STATE-REPRESENTATION-01','RESULT022-BRIDGE-CONTRACT-01'],'blocking_findings':[],'checks':{'assembly':5473,'independent_actual_docker':44,'actual_author_controls':30,'independent_actual_replays':7,'actual_sealed_image_payloads':6},'root_tests_matches_stage':6,'model_visible_bytes_unchanged':True,'execution_files':131,'changed_scoring_paths':46,'original_model_scores':[0]*6,'same_artifact_regrade':[1]*6,'new_model_calls':0,'new_resets':0,'review_notes':['Core column widths prevent styled blank cells from shifting note/CSV interpretation; legitimate helper columns accepted and incorrect required headers/notes/export rejected.','Effective inherited/explicit base color accepted; unrelated red point and extra gold point rejected.','Strict integer count or complete same-size identity set accepted; boolean/wrong count rejected. Entire workbook populations still verified.','Only ShareBridge skipped for two source-cohort-membership synthetic probes whose expected eligibility exceeds explicit fixed50 included=1-manual rule. Original base, amount/membership monthly rotations, manual group probes and other tables retain checks; frozen human inclusion and cohort formulas independently rejected.','Actual sealed payloads bound to all six complete candidate contexts; root tests exact stage6. Earlier failure attempts retained.'],'evidence_sha256':ev}
+p=H/'limited-revision-acceptance.json';assert not p.exists();p.write_text(json.dumps(rep,ensure_ascii=False,indent=2)+'\n');print('acceptance',sha(p))

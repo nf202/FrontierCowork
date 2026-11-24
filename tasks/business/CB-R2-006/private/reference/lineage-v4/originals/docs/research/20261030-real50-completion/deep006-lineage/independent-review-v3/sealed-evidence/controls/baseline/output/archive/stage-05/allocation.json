@@ -1,0 +1,82 @@
+{
+  "stage": 5,
+  "source_rows": 1180,
+  "source_fingerprints": {
+    "12346": "ac3c9e52f633c023f015020bd4934eb3243981425acf46354f8ec96faf229bb0",
+    "12347": "b4f0cdc74b0b31969ce33d6ed49efdf16d4d264c4dfc26052c82c3882f70193d",
+    "12348": "e892dce94bebac95c25f5d87e2c9bb54af725d5fdf0d27dc46093ac1d9a7915d",
+    "12350": "1744cd7f9a5b4adfd48a63fa54e936697b194d29493dbd89f8bce7662e154964",
+    "12352": "6c1de16aa9b79220f1176cfb75f121d29d862eaed8906452409a41ccfa576d5b",
+    "12356": "386e9fe883d7ebecd84c7a0a8da190398a1c9f08486a09a36e5ad8e61cd17901",
+    "12357": "34e756ecd5e8003e6fe05bbefb8bd26bb1f2f43d37611ba8ecb431955278bc23",
+    "12359": "321f303e790984ab8d0d73e9034a4495912eddc9f9faf0df10ad2bb9d09fbf53",
+    "12360": "3a0ae34791a03454bdc0ba4303cda095a76601e78c8f59faac1a97e1ffe6ca9f",
+    "12362": "9167fad67c4cd132839ff5e8ebef38c726e1d7e6fb9d66add2f5673ca484f25c",
+    "12365": "e9a400485036e05ffb406b16ec8948dc4fafdecbc66439ee763c18da5b4f8fb4",
+    "12370": "6af63dbded14cb0e366b6dfe925de0f0a9388589403e71c7f0444b417df1a8f1"
+  },
+  "revisions": {
+    "12346": "r1",
+    "12347": "r2",
+    "12348": "r1",
+    "12350": "r1",
+    "12352": "r2",
+    "12356": "r2",
+    "12357": "r2",
+    "12359": "r2",
+    "12360": "r2",
+    "12362": "r2",
+    "12365": "r1",
+    "12370": "r2"
+  },
+  "capacity": {
+    "analyst_hours": 18,
+    "qa_hours": 14,
+    "budget_gbp": 1700
+  },
+  "holds": [
+    "12362"
+  ],
+  "selected": [
+    "12346",
+    "12348",
+    "12352",
+    "12357",
+    "12365"
+  ],
+  "total_analyst_hours": 18,
+  "total_qa_hours": 8,
+  "total_cost_gbp": 1330,
+  "priority_score": 7936272,
+  "spent_analyst_hours": 5,
+  "spent_qa_hours": 2,
+  "approved_option": "qa_extension",
+  "options": {
+    "analyst_extension": {
+      "selected": [
+        "12346",
+        "12352",
+        "12357",
+        "12359",
+        "12365"
+      ],
+      "analyst_hours": 24,
+      "qa_hours": 9,
+      "cost_gbp": 1665,
+      "value": 7994175
+    },
+    "qa_extension": {
+      "selected": [
+        "12346",
+        "12348",
+        "12352",
+        "12357",
+        "12365"
+      ],
+      "analyst_hours": 18,
+      "qa_hours": 8,
+      "cost_gbp": 1330,
+      "value": 7936272
+    }
+  }
+}

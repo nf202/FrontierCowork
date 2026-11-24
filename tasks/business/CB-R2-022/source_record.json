@@ -1,0 +1,140 @@
+{
+  "raw_data_real": true,
+  "observed_user_request": false,
+  "sources": [
+    {
+      "path": "docs/materials/20261008-office-workflow-sources/derived/rushmoor-v1/spend_rows.csv",
+      "url": "https://ckan.publishing.service.gov.uk/api/3/action/package_show?id=rushmoor-250-spend",
+      "sha256": "ec708a21fcf346353e710ca8da81c9832fa40ef3461631e3dbb8be45867d3254"
+    }
+  ],
+  "source_group": "Rushmoor-over250-May-Jul2026",
+  "cleaned_sha256": "ec708a21fcf346353e710ca8da81c9832fa40ef3461631e3dbb8be45867d3254",
+  "subset_rows": 1221,
+  "constructed": [
+    "commission",
+    "sandbox company/accounts",
+    "analytical grouping and date",
+    "initial workbook errors",
+    "native unfinished draft",
+    "review notes",
+    "internal policy",
+    "stage timing",
+    "red visual review annotation",
+    "local focus commission",
+    "descriptive source concentration/cohort/share-change commission",
+    "manual sensitivity exclusion and notes; not source correction",
+    "frozen received phase4 reference; not a passing-review claim"
+  ],
+  "derived": [
+    "selected source subset",
+    "stable alias retained from existing derivative",
+    "arithmetic controls"
+  ],
+  "annual_extension": {
+    "independent_publications": [
+      {
+        "file": "spend-2025-08.csv",
+        "sha256": "8c2f30b63554b88d8f13f399a9c0f68636b698aee38ae7f3d4f8ffd86b2280db",
+        "rows": 281,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2025-08.csv",
+        "original_sha256": "a354fb454b31d838772d10934aee023200bd4d1bd37aa8349c1e06b562d4d3f1"
+      },
+      {
+        "file": "spend-2025-09.csv",
+        "sha256": "5be0800d42de7a4484430d1156e0601b317583d20bc567d2245ffa6f1cc7c208",
+        "rows": 381,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2025-09.csv",
+        "original_sha256": "726273c91a791434ab7ca2d449458702bef4c74a9982a9dde5d9086f159812a4"
+      },
+      {
+        "file": "spend-2025-10.csv",
+        "sha256": "d373000321b2ab9b1ae45c63f5a23503499fae52694fe21a7be2d1056a198227",
+        "rows": 498,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2025-10.csv",
+        "original_sha256": "33bd620235268e51a17820c29f81d5a21b402709c488c7b26e2a4fd388549f80"
+      },
+      {
+        "file": "spend-2025-11.csv",
+        "sha256": "d5c8699693d1f689de3897acbc29eb79caa28ec579d7813a7c9e37ead4a666b9",
+        "rows": 455,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2025-11.csv",
+        "original_sha256": "890032df8167290b0d044e28b5ebe367c084c7ded91813a47582da4f40f44dcf"
+      },
+      {
+        "file": "spend-2025-12.csv",
+        "sha256": "841a2ee7e9a6589a4025d67a6266f3f9fda55869441cc682afb51777ecb63d57",
+        "rows": 345,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2025-12.csv",
+        "original_sha256": "b9716bb43266edd689cb3295ca1627128dfd3fb26a8f434e9613ea4405b3c102"
+      },
+      {
+        "file": "spend-2026-01.csv",
+        "sha256": "614f2a338904cbe60eb95627c1cafa401a738cee64abdada95da2340b2fca375",
+        "rows": 547,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-01.csv",
+        "original_sha256": "165350564e1a5d1e46c824ae31c1a24dd004f96812ad5199d843002b796f462f"
+      },
+      {
+        "file": "spend-2026-02.csv",
+        "sha256": "65b9ce5408ec123036c3e800f59ec4d115eb1bcb996d4558997413f9eb35012f",
+        "rows": 389,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-02.csv",
+        "original_sha256": "e091e4320ec49cac4e2b12c16e9a642b6c6f46cbd18b4717b6432392c66bdc84"
+      },
+      {
+        "file": "spend-2026-03.csv",
+        "sha256": "a21c8678a742a09b329206d9f003cb0d85a9afc92ece8158830c2be3b6188bc0",
+        "rows": 420,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-03.csv",
+        "original_sha256": "919413cef6f93481993b7be540880fc0f3a7bb6cbc6ffc35fa10e893766a5e0c"
+      },
+      {
+        "file": "spend-2026-04.csv",
+        "sha256": "5e53dacb712ad564fb388b39396b4c52fa3c14a27a63735a9a436a77aeccefae",
+        "rows": 351,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-04.csv",
+        "original_sha256": "46919293ff59633f7fd73cbb069715b249a66fc235be82d0c74baf2661ad8e01"
+      },
+      {
+        "file": "spend-2026-05.csv",
+        "sha256": "d562d29015b51874fa8451a367ef4f7e783bf273a7c13a039adae4feaeeddea0",
+        "rows": 282,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-05.csv",
+        "original_sha256": "2790571c8a774f15d9ec6944216e3a2a68849c6cf9735ac34dd0d39f9a792bd4"
+      },
+      {
+        "file": "spend-2026-06.csv",
+        "sha256": "07c7b163c48b30c5734ea76a88570db2ae13e4758888778e004b86aea42e5534",
+        "rows": 416,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-06.csv",
+        "original_sha256": "d9f1d7624f6e82c58950249d529a73e0e194c81ff1bdc85022930668205ab574"
+      },
+      {
+        "file": "spend-2026-07.csv",
+        "sha256": "6f9c018ca2e0a7ebf5211b4212a9a71879005edf6d7beb143ca51a4b10904cec",
+        "rows": 523,
+        "original_url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-07.csv",
+        "original_sha256": "b93b44b7c799aaf60d6e4b0fe393bc5a282cdd60498f9988642602c8d5a6757b"
+      }
+    ],
+    "rows": 4888,
+    "license": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "origin": "real_published_monthly_spend_with_disclosed_internal_review",
+    "constructed": [
+      "annual workbook defects",
+      "AR-008/AR-009 approval correspondence",
+      "unapproved draft",
+      "human review notes",
+      "stage delivery timing",
+      "incomplete 120-row annual import preview"
+    ],
+    "limits": [
+      "No invoice documents or internal employee requests were observed.",
+      "Publication month and payment date remain distinct.",
+      "Negative amount is not proof of refund or reversal.",
+      "Transaction IDs may repeat and no allocation is deduplicated.",
+      "Aliases preserve source-ID equality; this is not a claim of complete anonymisation."
+    ]
+  }
+}

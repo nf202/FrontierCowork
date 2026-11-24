@@ -1,0 +1,89 @@
+{
+  "checks": 1620,
+  "issues": [],
+  "stages": [
+    {
+      "stage": 1,
+      "logical_requests": 5,
+      "actions": 4,
+      "raw_window": 69.159251,
+      "excluded": 0,
+      "adjusted": 69.159251
+    },
+    {
+      "stage": 2,
+      "logical_requests": 3,
+      "actions": 2,
+      "raw_window": 60.998954,
+      "excluded": 0,
+      "adjusted": 60.998954
+    },
+    {
+      "stage": 3,
+      "logical_requests": 3,
+      "actions": 2,
+      "raw_window": 58.129913,
+      "excluded": 0,
+      "adjusted": 58.129913
+    },
+    {
+      "stage": 4,
+      "logical_requests": 5,
+      "actions": 4,
+      "raw_window": 84.759478,
+      "excluded": 0,
+      "adjusted": 84.759478
+    },
+    {
+      "stage": 5,
+      "logical_requests": 4,
+      "actions": 3,
+      "raw_window": 102.662038,
+      "excluded": 0,
+      "adjusted": 102.662038
+    },
+    {
+      "stage": 6,
+      "logical_requests": 5,
+      "actions": 4,
+      "raw_window": 112.399549,
+      "excluded": 0,
+      "adjusted": 112.399549
+    },
+    {
+      "stage": 7,
+      "logical_requests": 4,
+      "actions": 3,
+      "raw_window": 94.854021,
+      "excluded": 0,
+      "adjusted": 94.854021
+    },
+    {
+      "stage": 8,
+      "logical_requests": 5,
+      "actions": 4,
+      "raw_window": 112.752152,
+      "excluded": 0,
+      "adjusted": 112.752152
+    },
+    {
+      "stage": 9,
+      "logical_requests": 3,
+      "actions": 2,
+      "raw_window": 98.956078,
+      "excluded": 0,
+      "adjusted": 98.956078
+    }
+  ],
+  "corpus_snapshot_timing_note": "Task preregistration and corpus snapshot precede this trial; every execution file matches except independently reconstructed IPAM-only allocation.",
+  "status": "pass",
+  "responses": 37,
+  "actions": 28,
+  "http_attempts": 37,
+  "recoveries": 0,
+  "raw_seconds": 794.6714340000001,
+  "excluded_seconds": 0,
+  "adjusted_seconds": 794.6714340000001,
+  "tool_seconds": 15.943283,
+  "interpretation": "Execution-window upper bound includes successful response/tool latency; not isolated active generation or intrinsic difficulty. No added agent sleeps. Single observation only."
+}

@@ -1,0 +1,37 @@
+{
+  "task_id": "CB-R2-038",
+  "stages": 12,
+  "apps": [
+    "ERPNext Project/Issue/Task/ToDo",
+    "LibreOffice Calc"
+  ],
+  "source_rows": 5,
+  "source_facts": "real_FSA_original_fields",
+  "internal_requirements": "constructed_and_disclosed",
+  "construction_status": "scoped_source_reference_native_assembly_accepted",
+  "long_horizon_claim": false,
+  "features_accepted": [],
+  "original_native_version": "native-a1",
+  "current_scorer_revision": "scorer4",
+  "scoring_only_revision_not_new_reset": true,
+  "candidate_version": "standard-v2-quarter038-v2-assembled",
+  "long_horizon_accepted": false,
+  "current_version_model_runs": 0,
+  "measurement_protocol": "h13_step_only",
+  "title": "召回既有工作延续与十六季度档案质量依赖",
+  "scoring_delta": "New archive stages explicitly retain Project/Issue/ToDo population from phase8; source,author,setup and runtime unchanged. Asymmetric quarter partition probes distinguish equal-count source dependencies.",
+  "current_local_native_stages": 36,
+  "current_full_scoring_controls": 32,
+  "independent_reference": "private/reference/current-portable/portable_reference.py",
+  "construction_review": "private/reference/current-portable/review.json",
+  "assembly_review": "private/validation/standard-v2-assembly-independent/review.json",
+  "model_measurement": "not_run_under_h13",
+  "observed_amd64_author": {
+    "status": "accepted_with_conditions",
+    "stages": 12,
+    "review": "private/validation/quarter038/observed-amd64-v2/independent-review/review.json",
+    "evidence": "private/validation/quarter038/observed-amd64-v2/observed-native",
+    "new_nop_reset_in_this_addendum": false,
+    "actual_source_read_acceptance": false
+  }
+}

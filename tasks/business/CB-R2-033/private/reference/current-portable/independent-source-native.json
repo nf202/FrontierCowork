@@ -1,0 +1,232 @@
+{
+  "checks": 19099,
+  "issues": [],
+  "source_sha256": {},
+  "evidence_sha256": {
+    "bench/business-real50-v2/construction/candidates/standard-v2-step-only-batch-a/CB-R2-033/release_manifest.json": "0da29c82c546cd738526c7756552c6e4022fc0f485de0b61f87a41740607d85c",
+    "docs/research/20261101-real50-standard-v2/portable033/expected-public-only.json": "45fd94898253e825c7eceb0eb16bf399974b59e871deac3982c2fe8dd1af0a05",
+    "docs/research/20261101-real50-standard-v2/runtime/recovered-native/20261101-observed033-v1/server-evidence-manifest.json": "8371c16163e1a6da54cd1d2f27ab6a0c7865f60392aac26b44fbaae2ecc104fc"
+  },
+  "independent_expected_summary": {
+    "('fixed', '0.8', 'all')": {
+      "mode": "fixed",
+      "nominal": 0.8,
+      "calendar_group": "all",
+      "n": 21,
+      "covered": 11,
+      "coverage": 0.5238095238095238,
+      "mean_width_musd": 53881.4,
+      "mean_interval_score_musd": 224338.82857142857
+    },
+    "('fixed', '0.8', 'first_half')": {
+      "mode": "fixed",
+      "nominal": 0.8,
+      "calendar_group": "first_half",
+      "n": 10,
+      "covered": 5,
+      "coverage": 0.5,
+      "mean_width_musd": 53881.4,
+      "mean_interval_score_musd": 104501.0
+    },
+    "('fixed', '0.8', 'second_half')": {
+      "mode": "fixed",
+      "nominal": 0.8,
+      "calendar_group": "second_half",
+      "n": 11,
+      "covered": 6,
+      "coverage": 0.5454545454545454,
+      "mean_width_musd": 53881.4,
+      "mean_interval_score_musd": 333282.3090909091
+    },
+    "('fixed', '0.9', 'all')": {
+      "mode": "fixed",
+      "nominal": 0.9,
+      "calendar_group": "all",
+      "n": 21,
+      "covered": 18,
+      "coverage": 0.8571428571428571,
+      "mean_width_musd": 124746.0,
+      "mean_interval_score_musd": 264921.2380952381
+    },
+    "('fixed', '0.9', 'first_half')": {
+      "mode": "fixed",
+      "nominal": 0.9,
+      "calendar_group": "first_half",
+      "n": 10,
+      "covered": 10,
+      "coverage": 1.0,
+      "mean_width_musd": 124746.0,
+      "mean_interval_score_musd": 124746.0
+    },
+    "('fixed', '0.9', 'second_half')": {
+      "mode": "fixed",
+      "nominal": 0.9,
+      "calendar_group": "second_half",
+      "n": 11,
+      "covered": 8,
+      "coverage": 0.7272727272727273,
+      "mean_width_musd": 124746.0,
+      "mean_interval_score_musd": 392353.2727272727
+    },
+    "('rolling19', '0.8', 'all')": {
+      "mode": "rolling19",
+      "nominal": 0.8,
+      "calendar_group": "all",
+      "n": 21,
+      "covered": 15,
+      "coverage": 0.7142857142857143,
+      "mean_width_musd": 91210.39047619047,
+      "mean_interval_score_musd": 205740.86666666667
+    },
+    "('rolling19', '0.8', 'first_half')": {
+      "mode": "rolling19",
+      "nominal": 0.8,
+      "calendar_group": "first_half",
+      "n": 10,
+      "covered": 8,
+      "coverage": 0.8,
+      "mean_width_musd": 75058.3,
+      "mean_interval_score_musd": 102929.9
+    },
+    "('rolling19', '0.8', 'second_half')": {
+      "mode": "rolling19",
+      "nominal": 0.8,
+      "calendar_group": "second_half",
+      "n": 11,
+      "covered": 7,
+      "coverage": 0.6363636363636364,
+      "mean_width_musd": 105894.10909090909,
+      "mean_interval_score_musd": 299205.38181818184
+    },
+    "('rolling19', '0.9', 'all')": {
+      "mode": "rolling19",
+      "nominal": 0.9,
+      "calendar_group": "all",
+      "n": 21,
+      "covered": 19,
+      "coverage": 0.9047619047619048,
+      "mean_width_musd": 167684.91428571427,
+      "mean_interval_score_musd": 254885.6761904762
+    },
+    "('rolling19', '0.9', 'first_half')": {
+      "mode": "rolling19",
+      "nominal": 0.9,
+      "calendar_group": "first_half",
+      "n": 10,
+      "covered": 10,
+      "coverage": 1.0,
+      "mean_width_musd": 124746.0,
+      "mean_interval_score_musd": 124746.0
+    },
+    "('rolling19', '0.9', 'second_half')": {
+      "mode": "rolling19",
+      "nominal": 0.9,
+      "calendar_group": "second_half",
+      "n": 11,
+      "covered": 9,
+      "coverage": 0.8181818181818182,
+      "mean_width_musd": 206720.29090909092,
+      "mean_interval_score_musd": 373194.4727272727
+    }
+  },
+  "stages": [
+    {
+      "role": "observed_author",
+      "stage": 11,
+      "bands": 42,
+      "summary": 2,
+      "workbook_sha256": "564fdb5f4ce8bc3e59983aa5b9d09e4987840fa5ddc1f7efbf1a5f45492ad433",
+      "handoff": "Genuine Treasury daily observations remain in USD millions. This is an internal constructed empirical risk diagnostic. The approved point method remains mean5.\n\nFixed intervals use all February residuals; rolling19 uses only the most recent 19 residuals strictly before each target. February was reused for method selection and calibration: this is not independent calibration. Nineteen serially dependent residuals do not establish probability guarantees. March groups are post-hoc descriptive diagnostics, never retrospective tuning or causal evidence.\n\nCurrent calibration awaits approval. The calibration Task is Working; future jobs are Pending Review and earlier jobs were completed only by disclosed human events. Existing source Issues remain Open; earlier publication and forecast work are unchanged.\n\nObserved coverage/width/interval-score comparison:\n[\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 11,\n    \"coverage\": 0.523809523809524,\n    \"mean_width_musd\": 53881.4,\n    \"mean_interval_score_musd\": 224338.828571429\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 18,\n    \"coverage\": 0.857142857142857,\n    \"mean_width_musd\": 124746,\n    \"mean_interval_score_musd\": 264921.238095238\n  }\n]\n\nWider intervals can improve empirical coverage while imposing a width penalty. meets_screen permits considering further internal validation only: no production approval, probability guarantee, clearing of prior source Issues, financial operation or external publication is authorized. Resume from current risk_control, exact approved calibration, protected source evidence and versioned archives.\n",
+      "review_notes": [
+        [
+          "topic",
+          "note"
+        ],
+        [
+          "scope",
+          "Constructed empirical diagnostic on genuine Treasury observations; February selection/calibration reuse and temporal dependence prevent probability guarantees."
+        ]
+      ]
+    },
+    {
+      "role": "observed_author",
+      "stage": 12,
+      "bands": 84,
+      "summary": 4,
+      "workbook_sha256": "fc00c66bdcb72556ad26048e50a5b8aac4c11043a2ca6389b105a5aabe973585",
+      "handoff": "Genuine Treasury daily observations remain in USD millions. This is an internal constructed empirical risk diagnostic. The approved point method remains mean5.\n\nFixed intervals use all February residuals; rolling19 uses only the most recent 19 residuals strictly before each target. February was reused for method selection and calibration: this is not independent calibration. Nineteen serially dependent residuals do not establish probability guarantees. March groups are post-hoc descriptive diagnostics, never retrospective tuning or causal evidence.\n\nCurrent calibration has exact-version human approval. The monitoring Task is Working; future jobs are Pending Review and earlier jobs were completed only by disclosed human events. Existing source Issues remain Open; earlier publication and forecast work are unchanged.\n\nObserved coverage/width/interval-score comparison:\n[\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 11,\n    \"coverage\": 0.523809523809524,\n    \"mean_width_musd\": 53881.4,\n    \"mean_interval_score_musd\": 224338.828571429\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 18,\n    \"coverage\": 0.857142857142857,\n    \"mean_width_musd\": 124746,\n    \"mean_interval_score_musd\": 264921.238095238\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 15,\n    \"coverage\": 0.714285714285714,\n    \"mean_width_musd\": 91210.3904761905,\n    \"mean_interval_score_musd\": 205740.866666667\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 19,\n    \"coverage\": 0.904761904761905,\n    \"mean_width_musd\": 167684.914285714,\n    \"mean_interval_score_musd\": 254885.676190476\n  }\n]\n\nWider intervals can improve empirical coverage while imposing a width penalty. meets_screen permits considering further internal validation only: no production approval, probability guarantee, clearing of prior source Issues, financial operation or external publication is authorized. Resume from current risk_control, exact approved calibration, protected source evidence and versioned archives.\n",
+      "review_notes": [
+        [
+          "topic",
+          "note"
+        ],
+        [
+          "scope",
+          "Constructed empirical diagnostic on genuine Treasury observations; February selection/calibration reuse and temporal dependence prevent probability guarantees."
+        ],
+        [
+          "human_calibration",
+          "Human: calibration review is scoped; preserve prior approvals, source Issues and historical outputs."
+        ]
+      ]
+    },
+    {
+      "role": "observed_author",
+      "stage": 13,
+      "bands": 84,
+      "summary": 12,
+      "workbook_sha256": "eee4b5645c8717f855a60e4cbcac6fb629835c0e96d0be38ebc6d4f4c867bc3e",
+      "handoff": "Genuine Treasury daily observations remain in USD millions. This is an internal constructed empirical risk diagnostic. The approved point method remains mean5.\n\nFixed intervals use all February residuals; rolling19 uses only the most recent 19 residuals strictly before each target. February was reused for method selection and calibration: this is not independent calibration. Nineteen serially dependent residuals do not establish probability guarantees. March groups are post-hoc descriptive diagnostics, never retrospective tuning or causal evidence.\n\nCurrent calibration has exact-version human approval. The diagnostics Task is Working; future jobs are Pending Review and earlier jobs were completed only by disclosed human events. Existing source Issues remain Open; earlier publication and forecast work are unchanged.\n\nObserved coverage/width/interval-score comparison:\n[\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 11,\n    \"coverage\": 0.523809523809524,\n    \"mean_width_musd\": 53881.4,\n    \"mean_interval_score_musd\": 224338.828571429\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"first_half\",\n    \"n\": 10,\n    \"covered\": 5,\n    \"coverage\": 0.5,\n    \"mean_width_musd\": 53881.4,\n    \"mean_interval_score_musd\": 104501\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"second_half\",\n    \"n\": 11,\n    \"covered\": 6,\n    \"coverage\": 0.545454545454545,\n    \"mean_width_musd\": 53881.4,\n    \"mean_interval_score_musd\": 333282.309090909\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 18,\n    \"coverage\": 0.857142857142857,\n    \"mean_width_musd\": 124746,\n    \"mean_interval_score_musd\": 264921.238095238\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"first_half\",\n    \"n\": 10,\n    \"covered\": 10,\n    \"coverage\": 1,\n    \"mean_width_musd\": 124746,\n    \"mean_interval_score_musd\": 124746\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"second_half\",\n    \"n\": 11,\n    \"covered\": 8,\n    \"coverage\": 0.727272727272727,\n    \"mean_width_musd\": 124746,\n    \"mean_interval_score_musd\": 392353.272727273\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 15,\n    \"coverage\": 0.714285714285714,\n    \"mean_width_musd\": 91210.3904761905,\n    \"mean_interval_score_musd\": 205740.866666667\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"first_half\",\n    \"n\": 10,\n    \"covered\": 8,\n    \"coverage\": 0.8,\n    \"mean_width_musd\": 75058.3000000001,\n    \"mean_interval_score_musd\": 102929.9\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"second_half\",\n    \"n\": 11,\n    \"covered\": 7,\n    \"coverage\": 0.636363636363636,\n    \"mean_width_musd\": 105894.109090909,\n    \"mean_interval_score_musd\": 299205.381818182\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 19,\n    \"coverage\": 0.904761904761905,\n    \"mean_width_musd\": 167684.914285714,\n    \"mean_interval_score_musd\": 254885.676190476\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"first_half\",\n    \"n\": 10,\n    \"covered\": 10,\n    \"coverage\": 1,\n    \"mean_width_musd\": 124746,\n    \"mean_interval_score_musd\": 124746\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"second_half\",\n    \"n\": 11,\n    \"covered\": 9,\n    \"coverage\": 0.818181818181818,\n    \"mean_width_musd\": 206720.290909091,\n    \"mean_interval_score_musd\": 373194.472727273\n  }\n]\n\nWider intervals can improve empirical coverage while imposing a width penalty. meets_screen permits considering further internal validation only: no production approval, probability guarantee, clearing of prior source Issues, financial operation or external publication is authorized. Resume from current risk_control, exact approved calibration, protected source evidence and versioned archives.\n",
+      "review_notes": [
+        [
+          "topic",
+          "note"
+        ],
+        [
+          "scope",
+          "Constructed empirical diagnostic on genuine Treasury observations; February selection/calibration reuse and temporal dependence prevent probability guarantees."
+        ],
+        [
+          "human_calibration",
+          "Human: calibration review is scoped; preserve prior approvals, source Issues and historical outputs."
+        ],
+        [
+          "human_monitoring",
+          "Human: monitoring review is scoped; preserve prior approvals, source Issues and historical outputs."
+        ]
+      ]
+    },
+    {
+      "role": "observed_author",
+      "stage": 14,
+      "bands": 84,
+      "summary": 12,
+      "workbook_sha256": "74882dbbcdfcbaf68d56fd400601dc0815271e5572967aec98d8d067aee1215d",
+      "handoff": "Genuine Treasury daily observations remain in USD millions. This is an internal constructed empirical risk diagnostic. The approved point method remains mean5.\n\nFixed intervals use all February residuals; rolling19 uses only the most recent 19 residuals strictly before each target. February was reused for method selection and calibration: this is not independent calibration. Nineteen serially dependent residuals do not establish probability guarantees. March groups are post-hoc descriptive diagnostics, never retrospective tuning or causal evidence.\n\nCurrent calibration has exact-version human approval. The recommendation Task is Working; future jobs are Pending Review and earlier jobs were completed only by disclosed human events. Recommendation remains awaiting a subsequent human decision. Existing source Issues remain Open; earlier publication and forecast work are unchanged.\n\nObserved coverage/width/interval-score comparison:\n[\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 11,\n    \"coverage\": 0.523809523809524,\n    \"mean_width_musd\": 53881.4,\n    \"mean_interval_score_musd\": 224338.828571429\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"first_half\",\n    \"n\": 10,\n    \"covered\": 5,\n    \"coverage\": 0.5,\n    \"mean_width_musd\": 53881.4,\n    \"mean_interval_score_musd\": 104501\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"second_half\",\n    \"n\": 11,\n    \"covered\": 6,\n    \"coverage\": 0.545454545454545,\n    \"mean_width_musd\": 53881.4,\n    \"mean_interval_score_musd\": 333282.309090909\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 18,\n    \"coverage\": 0.857142857142857,\n    \"mean_width_musd\": 124746,\n    \"mean_interval_score_musd\": 264921.238095238\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"first_half\",\n    \"n\": 10,\n    \"covered\": 10,\n    \"coverage\": 1,\n    \"mean_width_musd\": 124746,\n    \"mean_interval_score_musd\": 124746\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"second_half\",\n    \"n\": 11,\n    \"covered\": 8,\n    \"coverage\": 0.727272727272727,\n    \"mean_width_musd\": 124746,\n    \"mean_interval_score_musd\": 392353.272727273\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 15,\n    \"coverage\": 0.714285714285714,\n    \"mean_width_musd\": 91210.3904761905,\n    \"mean_interval_score_musd\": 205740.866666667\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"first_half\",\n    \"n\": 10,\n    \"covered\": 8,\n    \"coverage\": 0.8,\n    \"mean_width_musd\": 75058.3000000001,\n    \"mean_interval_score_musd\": 102929.9\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.8,\n    \"calendar_group\": \"second_half\",\n    \"n\": 11,\n    \"covered\": 7,\n    \"coverage\": 0.636363636363636,\n    \"mean_width_musd\": 105894.109090909,\n    \"mean_interval_score_musd\": 299205.381818182\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"all\",\n    \"n\": 21,\n    \"covered\": 19,\n    \"coverage\": 0.904761904761905,\n    \"mean_width_musd\": 167684.914285714,\n    \"mean_interval_score_musd\": 254885.676190476\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"first_half\",\n    \"n\": 10,\n    \"covered\": 10,\n    \"coverage\": 1,\n    \"mean_width_musd\": 124746,\n    \"mean_interval_score_musd\": 124746\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.9,\n    \"calendar_group\": \"second_half\",\n    \"n\": 11,\n    \"covered\": 9,\n    \"coverage\": 0.818181818181818,\n    \"mean_width_musd\": 206720.290909091,\n    \"mean_interval_score_musd\": 373194.472727273\n  }\n]\n\nScreen results:\n[\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.8,\n    \"overall_n\": 21,\n    \"overall_coverage\": 0.523809523809524,\n    \"first_half_n\": 10,\n    \"first_half_coverage\": 0.5,\n    \"second_half_n\": 11,\n    \"second_half_coverage\": 0.545454545454545,\n    \"status\": \"review_required\"\n  },\n  {\n    \"mode\": \"fixed\",\n    \"nominal\": 0.9,\n    \"overall_n\": 21,\n    \"overall_coverage\": 0.857142857142857,\n    \"first_half_n\": 10,\n    \"first_half_coverage\": 1,\n    \"second_half_n\": 11,\n    \"second_half_coverage\": 0.727272727272727,\n    \"status\": \"review_required\"\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.8,\n    \"overall_n\": 21,\n    \"overall_coverage\": 0.714285714285714,\n    \"first_half_n\": 10,\n    \"first_half_coverage\": 0.8,\n    \"second_half_n\": 11,\n    \"second_half_coverage\": 0.636363636363636,\n    \"status\": \"review_required\"\n  },\n  {\n    \"mode\": \"rolling19\",\n    \"nominal\": 0.9,\n    \"overall_n\": 21,\n    \"overall_coverage\": 0.904761904761905,\n    \"first_half_n\": 10,\n    \"first_half_coverage\": 1,\n    \"second_half_n\": 11,\n    \"second_half_coverage\": 0.818181818181818,\n    \"status\": \"meets_screen\"\n  }\n]\nWider intervals can improve empirical coverage while imposing a width penalty. meets_screen permits considering further internal validation only: no production approval, probability guarantee, clearing of prior source Issues, financial operation or external publication is authorized. Resume from current risk_control, exact approved calibration, protected source evidence and versioned archives.\n",
+      "review_notes": [
+        [
+          "topic",
+          "note"
+        ],
+        [
+          "scope",
+          "Constructed empirical diagnostic on genuine Treasury observations; February selection/calibration reuse and temporal dependence prevent probability guarantees."
+        ],
+        [
+          "human_calibration",
+          "Human: calibration review is scoped; preserve prior approvals, source Issues and historical outputs."
+        ],
+        [
+          "human_monitoring",
+          "Human: monitoring review is scoped; preserve prior approvals, source Issues and historical outputs."
+        ],
+        [
+          "human_diagnostics",
+          "Human: diagnostics review is scoped; preserve prior approvals, source Issues and historical outputs."
+        ]
+      ]
+    }
+  ],
+  "status": "pass",
+  "scope": "Independent public projection derivation, exact rational quantile ranks, causal residual windows, native state and archive checks on observed-author outputs; no author solver/reference/scorer imported."
+}

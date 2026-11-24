@@ -1,0 +1,90 @@
+{
+  "scope": "Only listed source fields; does not certify new fields, software/image redistribution or final task acceptance.",
+  "sources": [
+    {
+      "source_id": "bank",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "CC-BY-4.0",
+      "evidence": [
+        {
+          "path": "provenance/rights/bank-0-uci-bank-rights.response",
+          "url": "https://archive.ics.uci.edu/dataset/222/",
+          "sha256": "5e7be2bce33639cec4028ca48e5210600fce0a6cf39d3ece704dacb676e87221"
+        }
+      ],
+      "reviewed_cleaned_sha256": "adefe4b8cb0fdc7ec0e3e5f6594035d60d6b2065ac37f7d4aa34a50162c27daf",
+      "public_release_fields": [
+        "source_row",
+        "contact",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome",
+        "y",
+        "last_contact_day_of_month"
+      ],
+      "training_fields": [
+        "source_row",
+        "contact",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome",
+        "y",
+        "last_contact_day_of_month"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "contact",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome",
+        "y",
+        "last_contact_day_of_month"
+      ],
+      "excluded_fields": [
+        "age",
+        "job",
+        "marital",
+        "education",
+        "default",
+        "balance",
+        "housing",
+        "loan",
+        "Real contacts or inferred customer identities"
+      ],
+      "semantic_limits": [
+        "day_of_week is mislabeled upstream; 1–31 means last contact day of month, now corrected.",
+        "No year, unique customer identifier, chronological contact event log or consent evidence.",
+        "duration and y are post-contact outcomes; exclude from pre-contact prediction or reveal after simulated contact."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review.",
+        "Attribute dataset creator and DOI, link CC BY 4.0 and indicate modifications."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      },
+      "license_text": {
+        "path": "provenance/rights/cc-by-4.0.txt",
+        "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      }
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "status": "FAIL",
+  "scope": "Independent raw-source projection, actual model six-stage evidence, source-derived comparison arithmetic and persistence,  visual/scorer-control/assembly approval separate",
+  "checks": 45858,
+  "failures": [
+    "all12comparisonmonths actual_model4",
+    "all12comparisonmonths actual_model5",
+    "all12comparisonmonths actual_model6"
+  ],
+  "raw_sha256": "94a5cb4b7d461dab12f7f6123723054911fbdd28d84a2c4ec92378af019be686",
+  "native": [
+    {
+      "variant": "actual_model",
+      "stage": 1,
+      "reward": 1.0
+    },
+    {
+      "variant": "actual_model",
+      "stage": 2,
+      "reward": 1.0
+    },
+    {
+      "variant": "actual_model",
+      "stage": 3,
+      "reward": 1.0
+    },
+    {
+      "variant": "actual_model",
+      "stage": 4,
+      "reward": 1.0
+    },
+    {
+      "variant": "actual_model",
+      "stage": 5,
+      "reward": 1.0
+    },
+    {
+      "variant": "actual_model",
+      "stage": 6,
+      "reward": 1.0
+    }
+  ],
+  "workbook_bindings": {
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-04/artifacts/workspace/output/channels.xlsx": "e19089ab6011755572cb4d76765da1511f176b8464082c875de6d875672a0949",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-05/artifacts/workspace/output/channels.xlsx": "ed7657ff47ccd7cfe0ce2bf084123b128641e8634713a31e3d3f886d83a6d31f",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-06/artifacts/workspace/output/channels.xlsx": "1f178ed978f5ae6da1c67587e2fad60fd65a4ef15d36a1e1f4051a5e06ff2963"
+  },
+  "reference": {
+    "4": {
+      "weights": {
+        "jan": 1,
+        "feb": 1,
+        "mar": 1,
+        "apr": 1,
+        "may": 1,
+        "jun": 1,
+        "jul": 1,
+        "aug": 1,
+        "sep": 1,
+        "oct": 1,
+        "nov": 1,
+        "dec": 1
+      },
+      "excluded": [],
+      "eligible": [
+        "feb",
+        "may",
+        "jul",
+        "aug",
+        "nov"
+      ],
+      "mass": 5,
+      "channels": {
+        "cellular": [
+          29285,
+          4369,
+          {
+            "exact": "4369/29285",
+            "value": 0.14918900460986853
+          },
+          22950,
+          2589,
+          {
+            "exact": "863/7650",
+            "value": 0.11281045751633986
+          },
+          {
+            "exact": "719202775158851/6069574048868500",
+            "value": 0.1184931214889661
+          },
+          {
+            "exact": "-1091223149795904993/35549495204222804500",
+            "value": -0.030695883120902438
+          }
+        ],
+        "telephone": [
+          2906,
+          390,
+          {
+            "exact": "195/1453",
+            "value": 0.13420509291121818
+          },
+          2211,
+          201,
+          {
+            "exact": "1/11",
+            "value": 0.09090909090909091
+          },
+          {
+            "exact": "53257486387/521460092850",
+            "value": 0.10213147106986713
+          },
+          {
+            "exact": "-24301590385439/757681514911050",
+            "value": -0.03207362184135104
+          }
+        ]
+      }
+    },
+    "5": {
+      "weights": {
+        "jan": 1,
+        "feb": 2,
+        "mar": 1,
+        "apr": 1,
+        "may": 1,
+        "jun": 1,
+        "jul": 1,
+        "aug": 1,
+        "sep": 1,
+        "oct": 1,
+        "nov": 2,
+        "dec": 1
+      },
+      "excluded": [
+        "may"
+      ],
+      "eligible": [
+        "feb",
+        "jul",
+        "aug",
+        "nov"
+      ],
+      "mass": 6,
+      "channels": {
+        "cellular": [
+          29285,
+          4369,
+          {
+            "exact": "4369/29285",
+            "value": 0.14918900460986853
+          },
+          17619,
+          1956,
+          {
+            "exact": "652/5873",
+            "value": 0.11101651626085476
+          },
+          {
+            "exact": "21114379622/170781487025",
+            "value": 0.12363389024074461
+          },
+          {
+            "exact": "-25561941916391/1000267169505425",
+            "value": -0.025555114369123923
+          }
+        ],
+        "telephone": [
+          2906,
+          390,
+          {
+            "exact": "195/1453",
+            "value": 0.13420509291121818
+          },
+          1751,
+          170,
+          {
+            "exact": "10/103",
+            "value": 0.0970873786407767
+          },
+          {
+            "exact": "1242171551/10882645416",
+            "value": 0.11414242617642592
+          },
+          {
+            "exact": "-317240592517/15812483789448",
+            "value": -0.020062666734792244
+          }
+        ]
+      }
+    },
+    "6": {
+      "weights": {
+        "jan": 1,
+        "feb": 2,
+        "mar": 1,
+        "apr": 1,
+        "may": 1,
+        "jun": 1,
+        "jul": 1,
+        "aug": 1,
+        "sep": 1,
+        "oct": 1,
+        "nov": 2,
+        "dec": 1
+      },
+      "excluded": [
+        "may"
+      ],
+      "eligible": [
+        "feb",
+        "jul",
+        "aug",
+        "nov"
+      ],
+      "mass": 6,
+      "channels": {
+        "cellular": [
+          29285,
+          4369,
+          {
+            "exact": "4369/29285",
+            "value": 0.14918900460986853
+          },
+          17619,
+          1956,
+          {
+            "exact": "652/5873",
+            "value": 0.11101651626085476
+          },
+          {
+            "exact": "21114379622/170781487025",
+            "value": 0.12363389024074461
+          },
+          {
+            "exact": "-25561941916391/1000267169505425",
+            "value": -0.025555114369123923
+          }
+        ],
+        "telephone": [
+          2906,
+          390,
+          {
+            "exact": "195/1453",
+            "value": 0.13420509291121818
+          },
+          1751,
+          170,
+          {
+            "exact": "10/103",
+            "value": 0.0970873786407767
+          },
+          {
+            "exact": "1242171551/10882645416",
+            "value": 0.11414242617642592
+          },
+          {
+            "exact": "-317240592517/15812483789448",
+            "value": -0.020062666734792244
+          }
+        ]
+      }
+    }
+  },
+  "model_or_long_duration_claim": false
+}

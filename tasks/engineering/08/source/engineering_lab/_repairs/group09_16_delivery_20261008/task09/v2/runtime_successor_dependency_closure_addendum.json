@@ -1,0 +1,79 @@
+{
+  "schema": "sf5-09-runtime-successor-reuse-policy-addendum/v1",
+  "task": {
+    "display_id": "09",
+    "canonical_id": "SF5-09",
+    "source_identity_version": "SF5-09@sha256:a9c7e5b9ca91c3139e55edca73e9bc4e15d750786d73ba76b5d139eb010b6fe1",
+    "version": "delivery-20261008-r2"
+  },
+  "status": "PRIOR_ENGINEERING_PROOF_REUSE_APPROVED_SUCCESSOR_NATIVE_REVIEW_PENDING",
+  "original_closure": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime_successor_dependency_closure.json",
+    "sha256": "b5cc6a9cb6e7120b3b1bd4b1e46d189896cc26ab54fb5e58f5a9292336735a82"
+  },
+  "independent_dependency_review": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/review/task09_r3_dependency_review.json",
+    "sha256": "ba9a2b152b190bd5e3500cdce2d9e77099b54cffd7901343798fa5bc96d491ee"
+  },
+  "successor_lifecycle_evidence": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/review/r3_lifecycle_run_r1/result.json",
+    "sha256": "95c4ed2449b148a26324aa78ea19adf468f272574e6e721f29cdabe86edd7d5f"
+  },
+  "prior_contract_snapshot": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/evidence/affected_flow_r1/pre_cleanup_delivery_contract.json",
+    "sha256": "2bea15308318c2e815b4b61dddc8c1d029a21947db311c3d75ba88dd0f3a6a7d"
+  },
+  "root_authorization": {
+    "provenance": "Trusted collaboration message from /root/manage09_16_delivery to /root/manage09_16_delivery/builder09, relaying root's decision. This is not represented as a new native result or original root tool receipt.",
+    "exact_relay": "Root approved transparent prior-version charged-engineering proof reuse with independently exact unchanged closure, plus fresh r3 lifecycle and planned five-worker independent review. No rebind/relabel authority.",
+    "prior_engineering_evidence_reuse_approved": true,
+    "final_admission_or_model_score_inferred": false,
+    "solver_dispatch": "Root/dispatcher only; fresh pristine Astra09 after every admission gate. No builder or reviewer model launch."
+  },
+  "engineering_dependency": {
+    "freeze": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime/freezes/09R2-798c29157749f85e2d2c2b7e284e5e7d55eecc76f8d377b3ef39cc8de54ebb14-runtime-1fb670ba9bdfb54c/freeze.json",
+      "sha256": "b69988dc0041bcf4a18a6aa63f620355d520662c4b276cf829ceacce34f7d0b9"
+    },
+    "runtime_code_digest": "1fb670ba9bdfb54cee5a75195121ff4250feafc0d60d9a2bfc681e321778a2fc",
+    "native_full_task": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/evidence/affected_flow_r1/native_full_task.json",
+      "sha256": "654e942bde8e4f4d7c6a65d4c9fb3543e28472a8ffe6563ab1a34db212b3369c"
+    },
+    "execution_binding": "Preserved predecessor runtime/session/public-root/authority/HMAC identity. Positive replay must retain these original fields and be labeled predecessor_authority_dependency_replay.",
+    "unchanged_predicates": "Exact public, evaluator, geometry goal, resource ledger, native worker and engineering action/grade AST semantics are verified by the closure and its independent check.",
+    "no_successor_authority_positive_claim": true
+  },
+  "successor_runtime": {
+    "freeze": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime_r3/freezes/09R2-798c29157749f85e2d2c2b7e284e5e7d55eecc76f8d377b3ef39cc8de54ebb14-runtime-68fa7dd193f823b7/freeze.json",
+      "sha256": "6f233ebcd7910d03766be7b69525941bc345cb1cacd57966d91f0771493c3085"
+    },
+    "runtime_code_digest": "68fa7dd193f823b7c4c951421670b2ef26aa446c246b59eb5ba4e243455991ed",
+    "public_digest": "798c29157749f85e2d2c2b7e284e5e7d55eecc76f8d377b3ef39cc8de54ebb14",
+    "lifecycle": {
+      "passed": true,
+      "elapsed_seconds": 25.168344166,
+      "engineering_workers": 0,
+      "full_task_goal_claim": false,
+      "public_only_persistence_and_reset": true,
+      "detached_child_terminated": true,
+      "untrusted_tmp_module_not_imported": true,
+      "invalid_timeouts_rejected": 6,
+      "output_limit_enforced": true
+    },
+    "independent_native_review": {
+      "status": "PENDING",
+      "planned_native_workers": 5,
+      "report": null,
+      "expected_report_path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/review/task09_v2_delivery_review.json"
+    },
+    "new_sessions": "Fresh r3 authority and ledger required. Old keys, ledger, charged receipts, event, checkpoint seals must not be copied, relabeled or rebound."
+  },
+  "old_runtime_lifecycle_failed": true,
+  "old_authority_receipts_rebound": false,
+  "admitted": false,
+  "model_scored": false,
+  "model_trial_launched": false,
+  "acceptance_judgment": null
+}

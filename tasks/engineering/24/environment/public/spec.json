@@ -1,0 +1,6 @@
+{
+  "task":"cooling-manifold-coating-release", "units":{"scene":"m","nc":"mm"},
+  "thermal":{"r0":{"velocity_m_s":[0.020,0.028],"cooling_s":1.2},"r1":{"velocity_m_s":[0.034,0.044],"cooling_s":1.8},"coolant_K":293,"initial_K":353,"diffusivity_m2_s":0.000012,"cells":[12,6,2],"domain_m":[0.12,0.06,0.02],"max_mean_K":338,"max_K":353.001},
+  "nc":{"start":[-110,-65,45],"end":[110,-65,45],"approaches":[[-80,45,35],[80,45,35]],"tool_radius_mm":3,"clearance_mm":2,"keepouts":[{"name":"manifold","min":[-60,-45,0],"max":[60,35,70]},{"name":"clamp_back","min":[-25,48,0],"max":[25,65,50]}]},
+  "finish":{"removal_min":0.80,"uniformity_min":0.85,"grid":[4,3],"threshold":0.65,"border":8,"invalid_disks":[[54,58,12],[199,131,14]]}
+}

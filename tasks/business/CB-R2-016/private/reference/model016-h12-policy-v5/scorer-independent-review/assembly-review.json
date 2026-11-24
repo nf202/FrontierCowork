@@ -1,0 +1,88 @@
+{
+  "checks": 1499,
+  "issues": [],
+  "controls": [
+    {
+      "case": "original-model3",
+      "expected": 0,
+      "actual": 0,
+      "failed_checks": 54,
+      "image_id": "sha256:c903535e9c94dbe5be80bce4d06db6d4dc06439b985434bd6581096d9442b7e0"
+    },
+    {
+      "case": "model3",
+      "expected": 1,
+      "actual": 1,
+      "failed_checks": 0,
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee"
+    },
+    {
+      "case": "author3",
+      "expected": 1,
+      "actual": 1,
+      "failed_checks": 0,
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee"
+    },
+    {
+      "case": "nop3",
+      "expected": 0,
+      "actual": 0,
+      "failed_checks": 2,
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee"
+    },
+    {
+      "case": "reset3",
+      "expected": 1,
+      "actual": 1,
+      "failed_checks": 0,
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee"
+    },
+    {
+      "case": "freeze_scope",
+      "expected": 0,
+      "actual": 0,
+      "failed_checks": 901,
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee"
+    },
+    {
+      "case": "freeze_threshold",
+      "expected": 0,
+      "actual": 0,
+      "failed_checks": 367,
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee"
+    },
+    {
+      "case": "freeze_selected_totals",
+      "expected": 0,
+      "actual": 0,
+      "failed_checks": 19,
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee"
+    },
+    {
+      "case": "wrong_source",
+      "expected": 0,
+      "actual": 0,
+      "failed_checks": 16,
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee"
+    },
+    {
+      "case": "wrong_note",
+      "expected": 0,
+      "actual": 0,
+      "failed_checks": 1,
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee"
+    },
+    {
+      "case": "equivalent_helper",
+      "expected": 1,
+      "actual": 1,
+      "failed_checks": 0,
+      "image_id": "sha256:4214496e44790c3072be8144635369167a4ba5f981ea27c53fb5f214a88203ee"
+    }
+  ],
+  "status": "pass",
+  "candidate_manifest_sha256": "885af1bd2e73a042958fd9387a8f467bb9a14dac25dea5eed0da7c04deba23ca",
+  "execution_files": 233,
+  "changed_paths": 6,
+  "archive_members": 170
+}

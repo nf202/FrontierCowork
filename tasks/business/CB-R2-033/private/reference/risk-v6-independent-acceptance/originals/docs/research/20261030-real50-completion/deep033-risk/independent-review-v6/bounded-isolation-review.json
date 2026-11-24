@@ -1,0 +1,30 @@
+{
+  "task_id": "CB-R2-033",
+  "status": "bounded_isolation_checks_pass_final_composite_pending",
+  "reviewer": "real50_v2_source_review independent reviewer",
+  "independent_of_author": true,
+  "candidate_manifest_sha256": "5f36f6ff1172b8f7649b346565272694be0c811a32f820da893a6898cc513fde",
+  "scope": "Setup isolation v6 only; not new model result or final assembled 14-stage acceptance",
+  "checks": {
+    "source_static_native_gate_evidence": 1346,
+    "independent_actual_remote_task_binding": 655,
+    "independent_actual_UID_cleanup_success_failure_cases": 4,
+    "native_gate_negative_proposals": 4,
+    "actual_solver_UID_absence_probes": 8
+  },
+  "findings": [],
+  "pending": [
+    "Full v6 ordinary author/nop/reset 42-stage collection and current version binding",
+    "Final composed READY task includes all reference/controls/rights/provenance and immutable prior acceptance evidence"
+  ],
+  "original_isolation_finding_retained": true,
+  "model_calls": 0,
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/deep033-risk/independent-review-v6/audit_isolation.py": "43854462cb82eeb36cb8c9bc2107ae3a72730ca88ed01140cbe31863e13b702e",
+    "docs/research/20261030-real50-completion/deep033-risk/independent-review-v6/isolation-evidence-audit.json": "1cad6d3b8af0d2637d69246d6a29e170eed8e6a778c57af06bdae47c37d9404c",
+    "docs/research/20261030-real50-completion/deep033-risk/independent-review-v6/gate-remote-task-binding.json": "8e1b9d0f21164afb558d39efc5a69e063757f5c1a36cf2766a93246f58e5a366",
+    "docs/research/20261030-real50-completion/deep033-risk/independent-review-v6/gate-remote-binding-review.json": "7b8794940de38b9f284f6428795f03b5500e26adf1918438f1d6b0e0227edf33",
+    "docs/research/20261030-real50-completion/deep033-risk/independent-review-v6/cleanup_probe.py": "f507f30d90e47ee3ebd4b11373649843507fedf3a97d047a335721ab5939331c",
+    "docs/research/20261030-real50-completion/deep033-risk/independent-review-v6/cleanup-probe-results.json": "4ae4f2568154125b6798a109897df6023b286e8b01dd31b14168a96369893a0d"
+  }
+}

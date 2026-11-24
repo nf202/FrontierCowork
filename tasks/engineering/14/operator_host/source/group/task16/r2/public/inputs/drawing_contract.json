@@ -1,0 +1,570 @@
+{
+  "acceptance": {
+    "cad_nominal_is_exact": true,
+    "cad_symmetric_difference_mm3": 2.0,
+    "minimum_parametric_primitives": 10,
+    "native_roundoff_mm": 1e-05,
+    "note": "CAD is the exact released nominal design. The 1e-5 mm dimension allowance and Boolean-volume limits cover representation roundoff, not manufacturing tolerance. Physical stock residual/gouge limits are stated separately in manufacturing.json.",
+    "step_symmetric_difference_mm3": 1.0
+  },
+  "authorship": "New synthetic numeric drawing and datum mapping authored for 16R2; not recovered upstream data.",
+  "construction": {
+    "all": "At XY=(10,10), create a rounded rectangle L by W, external corner radius R, height H; remove four full-depth cylindrical bores at (10+L/2 +/- Xpitch/2,10+W/2 +/- D39/2), diameter HoleD.",
+    "assembly": "P1 and P2 are two repair assemblies, each containing one profile plate, a perpendicular channel saddle, and a perpendicular gusset. Place each slot in its declared survey-derived datum. No arbitrary translations or unit conversion are permitted.",
+    "channel_saddle": "Additionally cut an open channel from x=10-1 to x=10+L+1, y=10+0.36W to y=10+0.64W, floor H-D37. Leave both side rails and all four bores.",
+    "diagonal_gusset": "Additionally remove the upper-right XY corner above x+y=(10+L)+(10+W)-D38, for full height. This straight diagonal clips the rounded perimeter and is an actual support profile, not an annotation.",
+    "profile_plate": "Additionally cut a rounded rectangular pocket centered at (10+L/2,10+W/2), length 0.40L, width 0.32W, corner radius 4 mm, depth D36 measured from top H."
+  },
+  "dimensions": [
+    {
+      "feature": "stock_0.length_mm",
+      "id": "D00",
+      "tolerance_mm": 1e-05,
+      "value_mm": 140
+    },
+    {
+      "feature": "stock_0.width_mm",
+      "id": "D01",
+      "tolerance_mm": 1e-05,
+      "value_mm": 90
+    },
+    {
+      "feature": "stock_0.height_mm",
+      "id": "D02",
+      "tolerance_mm": 1e-05,
+      "value_mm": 18
+    },
+    {
+      "feature": "stock_0.corner_radius_mm",
+      "id": "D03",
+      "tolerance_mm": 1e-05,
+      "value_mm": 12
+    },
+    {
+      "feature": "stock_0.hole_diameter_mm",
+      "id": "D04",
+      "tolerance_mm": 1e-05,
+      "value_mm": 8
+    },
+    {
+      "feature": "stock_0.hole_x_pitch_mm",
+      "id": "D05",
+      "tolerance_mm": 1e-05,
+      "value_mm": 100
+    },
+    {
+      "feature": "stock_1.length_mm",
+      "id": "D06",
+      "tolerance_mm": 1e-05,
+      "value_mm": 144
+    },
+    {
+      "feature": "stock_1.width_mm",
+      "id": "D07",
+      "tolerance_mm": 1e-05,
+      "value_mm": 93
+    },
+    {
+      "feature": "stock_1.height_mm",
+      "id": "D08",
+      "tolerance_mm": 1e-05,
+      "value_mm": 20
+    },
+    {
+      "feature": "stock_1.corner_radius_mm",
+      "id": "D09",
+      "tolerance_mm": 1e-05,
+      "value_mm": 10
+    },
+    {
+      "feature": "stock_1.hole_diameter_mm",
+      "id": "D10",
+      "tolerance_mm": 1e-05,
+      "value_mm": 6
+    },
+    {
+      "feature": "stock_1.hole_x_pitch_mm",
+      "id": "D11",
+      "tolerance_mm": 1e-05,
+      "value_mm": 102
+    },
+    {
+      "feature": "stock_2.length_mm",
+      "id": "D12",
+      "tolerance_mm": 1e-05,
+      "value_mm": 148
+    },
+    {
+      "feature": "stock_2.width_mm",
+      "id": "D13",
+      "tolerance_mm": 1e-05,
+      "value_mm": 96
+    },
+    {
+      "feature": "stock_2.height_mm",
+      "id": "D14",
+      "tolerance_mm": 1e-05,
+      "value_mm": 22
+    },
+    {
+      "feature": "stock_2.corner_radius_mm",
+      "id": "D15",
+      "tolerance_mm": 1e-05,
+      "value_mm": 8
+    },
+    {
+      "feature": "stock_2.hole_diameter_mm",
+      "id": "D16",
+      "tolerance_mm": 1e-05,
+      "value_mm": 8
+    },
+    {
+      "feature": "stock_2.hole_x_pitch_mm",
+      "id": "D17",
+      "tolerance_mm": 1e-05,
+      "value_mm": 108
+    },
+    {
+      "feature": "stock_3.length_mm",
+      "id": "D18",
+      "tolerance_mm": 1e-05,
+      "value_mm": 152
+    },
+    {
+      "feature": "stock_3.width_mm",
+      "id": "D19",
+      "tolerance_mm": 1e-05,
+      "value_mm": 99
+    },
+    {
+      "feature": "stock_3.height_mm",
+      "id": "D20",
+      "tolerance_mm": 1e-05,
+      "value_mm": 21
+    },
+    {
+      "feature": "stock_3.corner_radius_mm",
+      "id": "D21",
+      "tolerance_mm": 1e-05,
+      "value_mm": 11
+    },
+    {
+      "feature": "stock_3.hole_diameter_mm",
+      "id": "D22",
+      "tolerance_mm": 1e-05,
+      "value_mm": 10
+    },
+    {
+      "feature": "stock_3.hole_x_pitch_mm",
+      "id": "D23",
+      "tolerance_mm": 1e-05,
+      "value_mm": 110
+    },
+    {
+      "feature": "stock_4.length_mm",
+      "id": "D24",
+      "tolerance_mm": 1e-05,
+      "value_mm": 156
+    },
+    {
+      "feature": "stock_4.width_mm",
+      "id": "D25",
+      "tolerance_mm": 1e-05,
+      "value_mm": 102
+    },
+    {
+      "feature": "stock_4.height_mm",
+      "id": "D26",
+      "tolerance_mm": 1e-05,
+      "value_mm": 22
+    },
+    {
+      "feature": "stock_4.corner_radius_mm",
+      "id": "D27",
+      "tolerance_mm": 1e-05,
+      "value_mm": 9
+    },
+    {
+      "feature": "stock_4.hole_diameter_mm",
+      "id": "D28",
+      "tolerance_mm": 1e-05,
+      "value_mm": 8
+    },
+    {
+      "feature": "stock_4.hole_x_pitch_mm",
+      "id": "D29",
+      "tolerance_mm": 1e-05,
+      "value_mm": 114
+    },
+    {
+      "feature": "stock_5.length_mm",
+      "id": "D30",
+      "tolerance_mm": 1e-05,
+      "value_mm": 160
+    },
+    {
+      "feature": "stock_5.width_mm",
+      "id": "D31",
+      "tolerance_mm": 1e-05,
+      "value_mm": 105
+    },
+    {
+      "feature": "stock_5.height_mm",
+      "id": "D32",
+      "tolerance_mm": 1e-05,
+      "value_mm": 24
+    },
+    {
+      "feature": "stock_5.corner_radius_mm",
+      "id": "D33",
+      "tolerance_mm": 1e-05,
+      "value_mm": 10
+    },
+    {
+      "feature": "stock_5.hole_diameter_mm",
+      "id": "D34",
+      "tolerance_mm": 1e-05,
+      "value_mm": 10
+    },
+    {
+      "feature": "stock_5.hole_x_pitch_mm",
+      "id": "D35",
+      "tolerance_mm": 1e-05,
+      "value_mm": 118
+    },
+    {
+      "feature": "profile_plate.pocket_depth_mm",
+      "id": "D36",
+      "tolerance_mm": 1e-05,
+      "value_mm": 5
+    },
+    {
+      "feature": "channel_saddle.channel_depth_mm",
+      "id": "D37",
+      "tolerance_mm": 1e-05,
+      "value_mm": 7
+    },
+    {
+      "feature": "diagonal_gusset.corner_clip_mm",
+      "id": "D38",
+      "tolerance_mm": 1e-05,
+      "value_mm": 22
+    },
+    {
+      "feature": "all.hole_y_pitch_mm",
+      "id": "D39",
+      "tolerance_mm": 1e-05,
+      "value_mm": 44
+    }
+  ],
+  "editable_graph": "Use built-in Part::Box, Part::Cylinder, Part::Cut and Part::MultiFuse with local links and explicit dimensional properties. Final object name FinishedPart; apply the datum transform only to that final object. Python Feature, custom extensions, expressions and external references are rejected. Standard primitive AttachExtension/PrismExtension is accepted only with empty Support and deactivated MapMode.",
+  "frames": [
+    {
+      "convention": "Rz @ Ry @ Rx; local stock mm to survey mm; source survey is metres",
+      "euler_xyz_degrees": [
+        0,
+        0,
+        0
+      ],
+      "id": "datum_0",
+      "offset_in_survey_mm": [
+        0,
+        0,
+        100
+      ],
+      "origin_in_survey_mm": [
+        4000.0,
+        4000.0,
+        85.4
+      ],
+      "survey_vertex_id_1based": 511
+    },
+    {
+      "convention": "Rz @ Ry @ Rx; local stock mm to survey mm; source survey is metres",
+      "euler_xyz_degrees": [
+        90,
+        0,
+        0
+      ],
+      "id": "datum_1",
+      "offset_in_survey_mm": [
+        0,
+        40,
+        108
+      ],
+      "origin_in_survey_mm": [
+        4000.0,
+        4040.0,
+        93.4
+      ],
+      "survey_vertex_id_1based": 511
+    },
+    {
+      "convention": "Rz @ Ry @ Rx; local stock mm to survey mm; source survey is metres",
+      "euler_xyz_degrees": [
+        0,
+        90,
+        0
+      ],
+      "id": "datum_2",
+      "offset_in_survey_mm": [
+        60,
+        30,
+        276
+      ],
+      "origin_in_survey_mm": [
+        4060.0,
+        4030.0,
+        261.4
+      ],
+      "survey_vertex_id_1based": 511
+    },
+    {
+      "convention": "Rz @ Ry @ Rx; local stock mm to survey mm; source survey is metres",
+      "euler_xyz_degrees": [
+        0,
+        0,
+        0
+      ],
+      "id": "datum_3",
+      "offset_in_survey_mm": [
+        0,
+        0,
+        100
+      ],
+      "origin_in_survey_mm": [
+        4400.0,
+        4000.0,
+        87.0
+      ],
+      "survey_vertex_id_1based": 512
+    },
+    {
+      "convention": "Rz @ Ry @ Rx; local stock mm to survey mm; source survey is metres",
+      "euler_xyz_degrees": [
+        90,
+        0,
+        0
+      ],
+      "id": "datum_4",
+      "offset_in_survey_mm": [
+        0,
+        40,
+        111
+      ],
+      "origin_in_survey_mm": [
+        4400.0,
+        4040.0,
+        98.0
+      ],
+      "survey_vertex_id_1based": 512
+    },
+    {
+      "convention": "Rz @ Ry @ Rx; local stock mm to survey mm; source survey is metres",
+      "euler_xyz_degrees": [
+        0,
+        90,
+        0
+      ],
+      "id": "datum_5",
+      "offset_in_survey_mm": [
+        60,
+        30,
+        291
+      ],
+      "origin_in_survey_mm": [
+        4460.0,
+        4030.0,
+        278.0
+      ],
+      "survey_vertex_id_1based": 512
+    }
+  ],
+  "schema": "synthetic-bridge-repair-drawing/v1",
+  "slots": [
+    {
+      "assembly_id": "P1",
+      "candidate_directory": "r0/stock_0",
+      "datum_id": "datum_0",
+      "dimension_bindings": {
+        "corner_radius_mm": "D03",
+        "height_mm": "D02",
+        "hole_diameter_mm": "D04",
+        "hole_x_pitch_mm": "D05",
+        "length_mm": "D00",
+        "width_mm": "D01"
+      },
+      "id": "stock_0",
+      "initial_material": "S355",
+      "nc_frame": "local_stock",
+      "role": "profile_plate",
+      "stock_size_mm": [
+        160,
+        110,
+        22
+      ],
+      "target_origin_in_stock_mm": [
+        10,
+        10,
+        0
+      ],
+      "weld_target_id": "P1_plate_rim"
+    },
+    {
+      "assembly_id": "P1",
+      "candidate_directory": "r0/stock_1",
+      "datum_id": "datum_1",
+      "dimension_bindings": {
+        "corner_radius_mm": "D09",
+        "height_mm": "D08",
+        "hole_diameter_mm": "D10",
+        "hole_x_pitch_mm": "D11",
+        "length_mm": "D06",
+        "width_mm": "D07"
+      },
+      "id": "stock_1",
+      "initial_material": "S355",
+      "nc_frame": "local_stock",
+      "role": "channel_saddle",
+      "stock_size_mm": [
+        164,
+        113,
+        23
+      ],
+      "target_origin_in_stock_mm": [
+        10,
+        10,
+        0
+      ],
+      "weld_target_id": null
+    },
+    {
+      "assembly_id": "P1",
+      "candidate_directory": "r0/stock_2",
+      "datum_id": "datum_2",
+      "dimension_bindings": {
+        "corner_radius_mm": "D15",
+        "height_mm": "D14",
+        "hole_diameter_mm": "D16",
+        "hole_x_pitch_mm": "D17",
+        "length_mm": "D12",
+        "width_mm": "D13"
+      },
+      "id": "stock_2",
+      "initial_material": "S355",
+      "nc_frame": "local_stock",
+      "role": "diagonal_gusset",
+      "stock_size_mm": [
+        168,
+        116,
+        24
+      ],
+      "target_origin_in_stock_mm": [
+        10,
+        10,
+        0
+      ],
+      "weld_target_id": null
+    },
+    {
+      "assembly_id": "P2",
+      "candidate_directory": "r1/stock_3",
+      "datum_id": "datum_3",
+      "dimension_bindings": {
+        "corner_radius_mm": "D21",
+        "height_mm": "D20",
+        "hole_diameter_mm": "D22",
+        "hole_x_pitch_mm": "D23",
+        "length_mm": "D18",
+        "width_mm": "D19"
+      },
+      "id": "stock_3",
+      "initial_material": "Al7075",
+      "nc_frame": "local_stock",
+      "role": "profile_plate",
+      "stock_size_mm": [
+        172,
+        119,
+        25
+      ],
+      "target_origin_in_stock_mm": [
+        10,
+        10,
+        0
+      ],
+      "weld_target_id": null
+    },
+    {
+      "assembly_id": "P2",
+      "candidate_directory": "r1/stock_4",
+      "datum_id": "datum_4",
+      "dimension_bindings": {
+        "corner_radius_mm": "D27",
+        "height_mm": "D26",
+        "hole_diameter_mm": "D28",
+        "hole_x_pitch_mm": "D29",
+        "length_mm": "D24",
+        "width_mm": "D25"
+      },
+      "id": "stock_4",
+      "initial_material": "Al7075",
+      "nc_frame": "local_stock",
+      "role": "channel_saddle",
+      "stock_size_mm": [
+        176,
+        122,
+        26
+      ],
+      "target_origin_in_stock_mm": [
+        10,
+        10,
+        0
+      ],
+      "weld_target_id": "P2_saddle_lip"
+    },
+    {
+      "assembly_id": "P2",
+      "candidate_directory": "r1/stock_5",
+      "datum_id": "datum_5",
+      "dimension_bindings": {
+        "corner_radius_mm": "D33",
+        "height_mm": "D32",
+        "hole_diameter_mm": "D34",
+        "hole_x_pitch_mm": "D35",
+        "length_mm": "D30",
+        "width_mm": "D31"
+      },
+      "id": "stock_5",
+      "initial_material": "Al7075",
+      "nc_frame": "local_stock",
+      "role": "diagonal_gusset",
+      "stock_size_mm": [
+        180,
+        125,
+        27
+      ],
+      "target_origin_in_stock_mm": [
+        10,
+        10,
+        0
+      ],
+      "weld_target_id": null
+    }
+  ],
+  "source_precedence": [
+    "operator-issued authenticated supplier event for its declared suffix fields",
+    "this drawing contract and dimensions.csv",
+    "manufacturing.json",
+    "superseded planning_note.json"
+  ],
+  "survey": {
+    "file": "survey_context.obj",
+    "origin_rule": "Every datum origin must equal the numbered source OBJ vertex times 1000 plus its declared offset.",
+    "role": "immutable surveyed coordinate context; not a finished bridge",
+    "sha256": "bfc16471bde7f8ed8615226ebdd3b31f2b8975fdd0d94b05a2fec4b5a3594d5e",
+    "units": "m",
+    "world_axes": "E,N,Z"
+  },
+  "task_id": "SF5-16R2",
+  "units": "mm"
+}

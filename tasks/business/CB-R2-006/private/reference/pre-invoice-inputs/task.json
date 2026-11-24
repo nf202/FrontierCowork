@@ -1,0 +1,42 @@
+{
+  "task_id": "CB-R2-006",
+  "schema_version": "CoworkBench-task-v0.2",
+  "construction_status": "independently_accepted_scoring_erratum_and_model_evidence",
+  "features_accepted": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation",
+    "long_horizon"
+  ],
+  "title": "零售证据复核的双资源分配、执行承诺与版本恢复",
+  "apps": [
+    "ERPNext Project",
+    "ERPNext Task",
+    "LibreOffice Calc"
+  ],
+  "design_targets": [
+    "long_horizon",
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation"
+  ],
+  "long_horizon_claim": true,
+  "candidate_version": "lineage-counts-ready-v5",
+  "stages": 10,
+  "execution": {
+    "stage_count": 10
+  },
+  "validation": {
+    "native_reference_stages": 10,
+    "native_noop_stages": 10,
+    "fresh_reset_stages": 10,
+    "current_scorer_frozen_regrades": 15,
+    "current_scorer_controls": 28,
+    "independent_review": "pass_composite",
+    "model_runs": 0,
+    "current_version_model_runs": 0,
+    "independent_sealed_revision_controls": 5
+  },
+  "long_horizon_accepted": false,
+  "measurement_trial": "astra006-lineage-v4-h11-serial1"
+}

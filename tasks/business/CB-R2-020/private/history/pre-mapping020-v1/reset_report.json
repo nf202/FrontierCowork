@@ -1,0 +1,111 @@
+{
+  "task_id": "CB-R2-020",
+  "status": "author_nop_fresh_reset_pass",
+  "runs": {
+    "author": {
+      "stage_rewards": [
+        1,
+        1
+      ],
+      "task_checksum": "55a7d18960093cefe7e92aeec84b08aa9be96308e75fa774cf4e4eefbd6d92de",
+      "execution_binding": {
+        "task_checksum": "55a7d18960093cefe7e92aeec84b08aa9be96308e75fa774cf4e4eefbd6d92de",
+        "algorithm": "Harbor Task.checksum: dirhash(task_dir, sha256)",
+        "upload_manifest_sha256": "79d8bd9fd01cdf69ddda135aa17fb878e70d45b38c013fb16294b37d2eead405",
+        "upload_files_checked": 117
+      },
+      "runtime_only_differences": [
+        "environment/compose.json",
+        "environment/docker-compose.yaml"
+      ],
+      "network_allocation": {
+        "task": "/shared/CoworkBench/03_Business_Operations/_work/20261030-group-c-scope020-v1/episodes/CB-R2-020-author/CB-R2-020",
+        "networks": {
+          "agent": "10.254.9.160/28",
+          "business": "10.254.9.176/28"
+        },
+        "checked_docker_networks": 43,
+        "checked_routes": 191,
+        "created_at": "2026-10-29T19:03:25.038103+00:00",
+        "scope": "execution-copy network allocation; public task untouched"
+      },
+      "collected_files": 29
+    },
+    "nop": {
+      "stage_rewards": [
+        0,
+        0
+      ],
+      "task_checksum": "8dc15759e97af8532e1af817e1d826cf628661ce59826f3145366a7de2d6cadf",
+      "execution_binding": {
+        "task_checksum": "8dc15759e97af8532e1af817e1d826cf628661ce59826f3145366a7de2d6cadf",
+        "algorithm": "Harbor Task.checksum: dirhash(task_dir, sha256)",
+        "upload_manifest_sha256": "532fec66e2ddd968f5c4bbaa817581b37c52100d8c6bcfc43cf7e778b12eb1fd",
+        "upload_files_checked": 117
+      },
+      "runtime_only_differences": [
+        "environment/compose.json",
+        "environment/docker-compose.yaml"
+      ],
+      "network_allocation": {
+        "task": "/shared/CoworkBench/03_Business_Operations/_work/20261030-group-c-scope020-v1/episodes/CB-R2-020-nop/CB-R2-020",
+        "networks": {
+          "agent": "10.254.10.0/28",
+          "business": "10.254.10.16/28"
+        },
+        "checked_docker_networks": 43,
+        "checked_routes": 191,
+        "created_at": "2026-10-29T19:09:33.682013+00:00",
+        "scope": "execution-copy network allocation; public task untouched"
+      },
+      "collected_files": 19
+    },
+    "reset": {
+      "stage_rewards": [
+        1,
+        1
+      ],
+      "task_checksum": "76b2b970c997f870e7d716af40e411ce582f8aff9b81949c7a2aa6aacde9e780",
+      "execution_binding": {
+        "task_checksum": "76b2b970c997f870e7d716af40e411ce582f8aff9b81949c7a2aa6aacde9e780",
+        "algorithm": "Harbor Task.checksum: dirhash(task_dir, sha256)",
+        "upload_manifest_sha256": "f402a8b105678e3e0297b46cb0def0322677cd2111081f554993935af7885946",
+        "upload_files_checked": 117
+      },
+      "runtime_only_differences": [
+        "environment/compose.json",
+        "environment/docker-compose.yaml"
+      ],
+      "network_allocation": {
+        "task": "/shared/CoworkBench/03_Business_Operations/_work/20261030-group-c-scope020-v1/episodes/CB-R2-020-reset/CB-R2-020",
+        "networks": {
+          "agent": "10.254.10.160/28",
+          "business": "10.254.10.176/28"
+        },
+        "checked_docker_networks": 47,
+        "checked_routes": 203,
+        "created_at": "2026-10-29T19:12:59.760455+00:00",
+        "scope": "execution-copy network allocation; public task untouched"
+      },
+      "collected_files": 29
+    }
+  },
+  "evidence": "private/validation/native-scope020-v1",
+  "scope": "Native control validity only. Candidate executable files match immutable execution copies except recorded task-local network allocation; no model difficulty or independent-reference claim.",
+  "current_verifier_regrade": {
+    "kind": "verifier_only_not_new_reset",
+    "evidence": "private/validation/scope-combined-equivalence-v2/receipts.json",
+    "native_stages": 6,
+    "negative_equivalent_cases": 20,
+    "all_matched": true,
+    "independent_review": "pass",
+    "independent_review_evidence": "private/construction-review-evidence/scope-combined-equivalence-independent-review.json"
+  },
+  "independent_review": "pass",
+  "independent_review_path": "private/construction-review.json",
+  "combined_scorer_revision": {
+    "kind": "verifier_only_regrade_not_new_reset",
+    "cases_all_tasks": 53,
+    "evidence": "private/construction-review-evidence/scope-combined-equivalence-independent-review.json"
+  }
+}

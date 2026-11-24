@@ -1,0 +1,90 @@
+{
+  "case": "metering_ppa",
+  "source_family": "EDRM_Enron_v2",
+  "scope_family": "metering_ppa",
+  "source_docids": [
+    "3.883447.GJ1WKLHXLZ2LWPAWLK5P3CWUB0P0Z0XLA",
+    "3.883479.ICXAXRDUWCW0POBYHARWUEUSEI01V0URA",
+    "3.880895.LCA51NKYFXKVGW5EY5PVKWD0AXNRRLOFA",
+    "3.881040.K1RQVXEQ5VMZH3YWELCI3M2SF1EQGJPQB",
+    "3.881015.IGMMN1YAAXYJZG1T2ALJYSBCOVLWKH4FA",
+    "3.881011.JBFQX5TTVZDRUDLWIYLP2E3DUYNDTSOMA",
+    "3.876490.JZ2ASHIH3YWGKLIU2EFJCON1DWAMAURWA",
+    "3.876484.O3NXB0FZSCUT1WSGYVTUG3QKTZBIXKI4A",
+    "3.876477.PH2N0HPFFD2UCTCLGG5UBYILUDCXSYGGB",
+    "3.876476.CCYWOZBQCEKTKMOG32SMY4LHFKCOC52RB",
+    "3.876467.FVGVHQE2YIK11CHY2WCDMRF10Y1DZVBJA",
+    "3.562689.J0A3YKJRGNRFN1RO0AFAHX3OT4OJ1U2TB",
+    "3.562688.CBP5HJHQ4YISVVNBAZQKQPBEY5JY34ZRB",
+    "3.881082.GYPTUEWUOVGBN14ODHP145WC1NZ45XNEB",
+    "3.883566.JTDWMCWGDCBT514LGCA1ZTCVT0LJKNYVA",
+    "3.881078.A2VHGXSPHJ2IZNRAM5YECREUFBQ0DAN2B",
+    "3.880961.HV3L0TF441CQCO5VWWOBKDTTD1FS52ASA",
+    "3.881051.C1YKUGWXMZP1E1CF4NU0SEIHSGMA5DIEA",
+    "3.881050.LDBBON1R3DA13EBB5AW5GCDTBHHJ0XQKB",
+    "3.883620.PBKWO5ETCG3RN43WBUYNWT4D1CSHQWBPA",
+    "3.880933.EXYR0JZ3E04AN32ZVEOEPCLCH3QPC1AAA",
+    "3.883661.FQX0IQHUYPXHF4UV5C1SFOUJ0WAQP2BQB",
+    "3.883659.FFMJTQ5K4L5G4D4IFPPQZBXNRPKNEFMIB",
+    "3.870872.OEAZHCZ4CNFXPF50FI515L1EMN2JDIRDB"
+  ],
+  "source_pool_sha256": "5c9bb7f4737c98e2827a9f17e30b223f12c354d7884f044e81f610921652b073",
+  "author_spec_sha256": "cd74bd67be253a89bb403cae8e4194d1fbafd581ba1b66460bef85d7290c1828",
+  "limitations": [
+    "输入attachment_texts均为空；已核读的原邮件可显示附件文件名，但文件名不支持附件条款结论。本题判据仅使用邮件正文、原始引用链和邮件头，不要求恢复或审定ISDA、确认书、保证、意见、信用工作表及Officer's Certificates的附件内容。",
+    "m063引用的Soma结构邮件未提供，只能使用Greg在正文中复述的安排；不得补造完整交易图、遗漏合同关系或最终商业批准。",
+    "电话、语音留言及口头讨论仅以邮件中的转述存在。个人判断、口头税务意见和附条件共识均不能升级为独立验证或正式批准。",
+    "m034邮件头发件人为Sharon Crawford，正文署名Peter；相关业务内容可使用，但无法仅凭本材料唯一认定实际作者。报告人字段应保持未知并说明冲突。",
+    "Bow River Trust与Bow Valley Trust名称存在原文不一致；本包的身份归一仅服务于明确对应的旧Swap #1协调，不构成法定主体名称核验。RBC DS不自动等同Royal Bank of Canada。",
+    "正文部分金额仅用$或million，未明确币种；这些金额保留邮件原有币种不确定性。明确的C$和US$另行记录，不能混合计算后声称统一币种。",
+    "邮件头提供-0700发送时间，但多数业务截止未注明时区；可解析相对日期，不能自行给所有期限附上Calgary、Houston或发送时区。",
+    "m053和m054中的价格、抵押与结算金额属于示例或解释，不证明实际敞口、实际抵押调用或付款；无需外部市场数据即可完成指定的历史协调范围。",
+    "未提供最终签署件、银行最终评论、信用批准或放款凭证。最终交付应为保留条件和待办的可接续工作包，而非融资完成或法律可执行性的认证。",
+    "m061原件完整转发m062正文及同名附件清单，邮件头和引用链时间呈现不一致。保留输入送达顺序，依据明确回复关系识别同一修订包，不推导两次修订、业务倒退或二者之间的替换链。"
+  ],
+  "author_status": "source_reviewed_and_calibrated_before_candidate",
+  "mail_body_policy": "novel body shown first; original full quoted message available on demand without loss",
+  "candidate_run": false,
+  "review_method": "stateless_model_source_audit_with_deterministic_manual_addendum",
+  "review_artifact": "review.json",
+  "expert_certification": false,
+  "localization": {
+    "language": "en",
+    "source_task_path": "harbor-tasks/cowork-dense50/tasks/cd045",
+    "source_task_sha256": "85cb173abead85090ff8bc424d32b846cbf28513c6587a8ba1b334c90d7ec2fd",
+    "source_task_version": "1.0.0",
+    "translated": [
+      "title",
+      "prompt",
+      "instruction.md",
+      "runtime_handoff_instructions"
+    ],
+    "handoff_language": "en",
+    "source_emails_changed": false,
+    "attachments_changed": false,
+    "catalog_and_identity_rules_translated": false,
+    "model_evaluation": "not_run",
+    "previous_scores_apply": false
+  },
+  "revision": {
+    "version": "1.2.2-en",
+    "parent": "1.1.0-en",
+    "fix": "backfill attachment text omitted at packaging (base pool used instead of *_materials pool)",
+    "attachment_records_added": 25,
+    "messages_with_attachments": 7,
+    "source_pools": [
+      "metering_ppa_materials"
+    ],
+    "grading_changed": true,
+    "grading_reviewed_against_attachments": true,
+    "old_scores_apply": false,
+    "grading_review": "research/communication-dense50-20261005/repairs/attachment-backfill/grading-final/cd045.json",
+    "grading_audit": "research/communication-dense50-20261005/repairs/attachment-backfill/grading-audit/cd045.json",
+    "runtime_changes": [
+      "token-safe paging (40000 chars or ~10000 est. tokens)",
+      "list_attachments first_line/duplicate_of",
+      "search_attachments tool",
+      "readable_attachments in read_message/read_message_original"
+    ]
+  }
+}

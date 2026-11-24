@@ -1,0 +1,160 @@
+{
+  "schema_version": "CoworkBench-task-v0.2",
+  "task_id": "P23",
+  "task_version": 5,
+  "family_id": "research_retention_definition_propagation",
+  "instance_id": "P23_20240101",
+  "variant_id": "v5",
+  "batch": 3,
+  "author_revision": "v5",
+  "primary_scene": "research",
+  "features": [],
+  "candidate_features": [
+    "L",
+    "R",
+    "E",
+    "X"
+  ],
+  "source": {
+    "type": "synthetic_anchored",
+    "source_group_id": "S01",
+    "facts": "official historical statutes",
+    "request": "constructed governance commission",
+    "legacy_reuse": "Q63 research workflow/continuation/protection principles; P01 separate verifier and native calibration architecture, independently implemented for DOCX/CSV; no old business answers or results reused"
+  },
+  "rights": {
+    "internal_eval": "restricted",
+    "training": "pending",
+    "redistribution": "pending",
+    "evidence_path": "sources/batch03/P23/v5/asset_rights_manifest_v5.json",
+    "review_status": "needs_human_review"
+  },
+  "apps": [
+    {
+      "id": "LibreOffice",
+      "version_ref": "coworkbench-research:20261031",
+      "image_id": "sha256:a26107e5bb02ad06e22351ad59c81ec1774d3620919f9e8a06c17cdfaca24541"
+    }
+  ],
+  "prompt_path": "instruction.md",
+  "execution": {
+    "mode": "hybrid",
+    "max_actions": 600,
+    "max_agent_seconds": 5400,
+    "network_policy": "no-network",
+    "formal_entry": [
+      "scripts/harbor_job.py",
+      "scripts/harbor_entry.py"
+    ],
+    "public_rules_source": "configs/execution.json",
+    "public_rules_sha256": "7debfe614d372e9a74611c6bd4389cdae4916f09a1fb23b7fb805bbde3ae5116",
+    "public_root_rules": "environment/public/AGENTS.md"
+  },
+  "deliverables": [
+    {
+      "path": "/work/out/policy.docx",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "/work/out/processing_register.csv",
+      "required": true,
+      "editable": true
+    },
+    {
+      "path": "/work/out/affected_entries.csv",
+      "required": true,
+      "editable": true
+    }
+  ],
+  "split_group": "S01_uk_legislation_research_retention",
+  "evaluator_ref": "tests",
+  "status": "candidate_pending_independent_review_formal_reference_and_freeze",
+  "assets": [
+    {
+      "path": "environment/public/input/approval_minutes.md",
+      "sha256": "fc44ea1b853d052e8e79061f50b33487c564dee44a5cb71a7a7a01af19b2d3a5",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/NOTICE.txt",
+      "sha256": "4cc4cc7035b00df1bc006d7242c656eebe71094f9bd526a8f07066b3462eb41f",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/dpa10_2024.txt",
+      "sha256": "6f310de4d11335a9cabc6b5556750a3ec8d28d3a0849019c720e4dd9f2118041",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/dpa10_2024.xml",
+      "sha256": "15e629df44b4203a4726f1a56ee1a6fc0fad8f13f190fd4616c771423be48670",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/dpa19_2024.txt",
+      "sha256": "3cc8a7884d8fc49ba35be97ff7489f984a0abaff0d0cf461d82733bf866bfe4c",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/dpa19_2024.xml",
+      "sha256": "1466dab2ec1fa054aec904273f3ebe568a11c4f8013c778a03d2f3aecada1e70",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/dpa_schedule1_2024.txt",
+      "sha256": "f35ea8319f977a88affb5c647878cb38c60457ec981c52cab93954b6823a50e4",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/dpa_schedule1_2024.xml",
+      "sha256": "0038def7ae6460041f4e6cfba884ae561aa5d043c6f23e6a8e5de848ee35c2b5",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/dpa_schedule2_2024.txt",
+      "sha256": "c86a456c83bc0a175c725ade5c67598b07b2fc2b4226f943bef9662a36662cfd",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/dpa_schedule2_2024.xml",
+      "sha256": "1091bd51a0820ff90792d2d35572684e861fb616003f9e10af40d664197aadc6",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/ukgdpr_2024.txt",
+      "sha256": "d8f72f007ab8c66bcd5ed0bb24b5ef3e629752b5b6dfd7a295c7f304d2374db8",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/legal/ukgdpr_2024.xml",
+      "sha256": "20d8c9ab15ba1ee60c548468d40ac872a5298fc3e4ff49c479ae7d4cfe899dbe",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/policy_draft.docx",
+      "sha256": "6ce1a88b0842aba2630aed84e07917dbfc028313e24b7e006e0b79af1ae2bb1a",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/processing_register.csv",
+      "sha256": "becc13d7fa8adebef1bf3ecbf08cf1c9adbc9fe24db2cb88e65ff2c8858877ae",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/projects.md",
+      "sha256": "55bba8062c85a6f2ca3648eef9473da61d2c365774af8d29b785e7c10a0cffd4",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/input/request.md",
+      "sha256": "d4ea08802f2e7dded5a8135d02279bb86ed4b33c41f82f3f3b1ffb7c943c4430",
+      "visibility": "agent"
+    },
+    {
+      "path": "environment/public/AGENTS.md",
+      "sha256": "5973dc470d6c7e06362cd21c771c04fd38213c48a7c21aebe5547f97c78f9c5c",
+      "visibility": "agent"
+    }
+  ]
+}

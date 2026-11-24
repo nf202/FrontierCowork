@@ -1,0 +1,248 @@
+{
+  "schema_version": "cowork-public-contract-v1",
+  "task_id": "CB5-HMT-004",
+  "language": "en",
+  "rules": [
+    {
+      "id": "R1",
+      "text": "Project month12 is closed; months1\u201360 form5 twelve-month years. All records/request are authored. Posting disposition precedence: DRAFT\u2192draft; REJECTED\u2192rejected; Signed flag not1\u2192unsigned; Posted month>12\u2192after-close; otherwise accepted. Codes are case-insensitive. Accepted quantities and posted GBP sum independently by package. Signed returns reduce quantity, price credits have zero quantity. Never recompute or cap closed posted cost."
+    },
+    {
+      "id": "R2",
+      "text": "For each package use highest APPROVED change revision approved by month12. Change disposition: DRAFT\u2192draft; approval after12\u2192after-close; highest eligible revision\u2192accepted; other eligible\u2192superseded. Every package has one eligible change. Whole-scope quantity replaces baseline scope prospectively; rate applies only to remaining work. Remaining=max(0,authorized\u2212accepted quantity); excess=max(0,accepted\u2212authorized). A later draft/future change does not cancel an eligible approval."
+    },
+    {
+      "id": "R3",
+      "text": "Future dependencies apply to the remaining implementation stage, not to already accepted pilot work. If remaining>0: start=max(13,supplier available month, each predecessor dependency-completion+1); duration=ceil(remaining/monthly capacity); end=start+duration\u22121; dependency completion=end. If remaining=0, start=end=duration=0 and dependency completion=the supplied Last accepted completion month. The graph is acyclic and IDs explicit."
+    },
+    {
+      "id": "R4",
+      "text": "Allocate min(capacity,remaining units) in consecutive months starting at future start, depleting remaining until complete. Monthly cost=units\u00d7prospective unit GBP. Category is Packages Annex category row. Costs beyond month60 stay outside the annex but remain committed; do not pull them into year5. No rounding, VAT, discounting, cash timing or depreciation in this bounded exercise."
+    },
+    {
+      "id": "R5",
+      "text": "Service launch is1+max(dependency completion of enabling P04/P05/P06). Monthly support2500GBP starts at launch in row14; monthly earned revenue6200GBP starts at launch+3 in row24. Only months13\u201360 enter these prospective recurring flows; supplied closed_recurring belongs to year1. No future support or revenue beyond60 is included in committed-cost summary, which expressly covers work commitments plus support within60, not an unbounded whole-life estimate."
+    },
+    {
+      "id": "R6",
+      "text": "Retain all official source sheets/static labels/notes/benefits/risks. O1/O3 use supplied baseline_other_options unchanged under probes. O2 year1 uses eligible posted package costs plus closed_recurring; later years use remaining work and recurring flows. Correct OPEX to include rows12:17. Category C=sum D:H; CAPEX row8=sum5:7; OPEX18=sum12:17; Cost21=8+18; Revenue26=24+25; Net29=21\u221226. All computed Schedule/annex/Summary outputs must be native formulas."
+    },
+    {
+      "id": "R7",
+      "text": "Schedule rows follow P01..P06 and exact schedule_headers; columnsO:S are future work cost by year, excluding closed actuals and recurring support. Summary rows follow summary_keys. Actual closed cost is O2year1 TotalCost; Future cost within horizon is O2years2\u20135 TotalCost; Beyond-horizon work commitment sums remaining work after60; Total committed cost is these three added; Cost envelope variance=total committed cost\u2212500000 (signed); Five-year earned revenue=O2total Revenue. Required numbers are nonblank; absent amounts numeric0. Launch/quantity/month/count fields are integers exact."
+    },
+    {
+      "id": "R8",
+      "text": "Preserve raw Packages A2:I7, Postings A2:G14, Changes A2:G9 with supplied headers/order. Predecessor IDs are comma-separated in supplied order or empty. Postings H and Changes H headers Disposition. Inputs A:B key/value rows: Close month, Horizon months, Support monthly GBP, Revenue monthly GBP, Revenue ramp months, Cost envelope GBP. ClosedRecurring A:C rows category/amount/year1. AlternativeBudget A:G lists O1 then O3 rows in supplied order: Option ID,Category row,Year1..Year5. Inputs/raw money tolerance1e-8; integer fields exact; raw text after trimming. No hidden source field inference."
+    },
+    {
+      "id": "R9",
+      "text": "Deliver financial-annex.xlsx and close-note.docx only. Word has one native Metric|Value table with all summary_keys (roworderfree); signed GBP tolerance0.005, launch integer exact, comma/currency and parentheses negative allowed. At least70words explain closed history versus prospective commitments; prose may be paragraphs or native tables and is not literal matched. Word baseline-only. All public probes independently recalculate workbook from baseline; do not update Word. Preserve original formulas as needed only in published annex cost regions; no macros/external links/network required."
+    }
+  ],
+  "fields": [
+    {
+      "id": "raw_inputs",
+      "locator": "Packages A:I; Postings A:G; Changes A:G; Inputs A:B; ClosedRecurring A:C; AlternativeBudget A:G",
+      "identity": "Published keyed rows or cells",
+      "meaning": "raw inputs",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R8",
+        "R9"
+      ]
+    },
+    {
+      "id": "posting_audit",
+      "locator": "Postings H2:H14",
+      "identity": "Published keyed rows or cells",
+      "meaning": "posting audit",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R1",
+        "R9"
+      ]
+    },
+    {
+      "id": "change_audit",
+      "locator": "Changes H2:H9",
+      "identity": "Published keyed rows or cells",
+      "meaning": "change audit",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "package_balance",
+      "locator": "Schedule A2:G7",
+      "identity": "Published keyed rows or cells",
+      "meaning": "package balance",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R2",
+        "R9"
+      ]
+    },
+    {
+      "id": "schedule",
+      "locator": "Schedule H2:K7",
+      "identity": "Published keyed rows or cells",
+      "meaning": "schedule",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R3",
+        "R9"
+      ]
+    },
+    {
+      "id": "work_allocation",
+      "locator": "Schedule L2:S7",
+      "identity": "Published keyed rows or cells",
+      "meaning": "work allocation",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R4",
+        "R9"
+      ]
+    },
+    {
+      "id": "annex",
+      "locator": "Option_1..3 C:H rows5,6,7,8,12,13,14,15,16,17,18,21,24,25,26,29",
+      "identity": "Published keyed rows or cells",
+      "meaning": "annex",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R6",
+        "R5",
+        "R9"
+      ]
+    },
+    {
+      "id": "summary",
+      "locator": "Summary A2:B8",
+      "identity": "Published keyed rows or cells",
+      "meaning": "summary",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R7",
+        "R5",
+        "R9"
+      ]
+    },
+    {
+      "id": "native_structure",
+      "locator": "Original Instructions/Option_1..3 static labels and note regions",
+      "identity": "Published keyed rows or cells",
+      "meaning": "native structure",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R6",
+        "R9"
+      ]
+    },
+    {
+      "id": "word_summary",
+      "locator": "close-note.docx native Metric|Value table and prose",
+      "identity": "Published keyed rows or cells",
+      "meaning": "word summary",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R9"
+      ]
+    },
+    {
+      "id": "output_files",
+      "locator": "/workspace/output/financial-annex.xlsx and close-note.docx",
+      "identity": "Published keyed rows or cells",
+      "meaning": "output files",
+      "unit": "GBP or integer quantities/months or disclosed status",
+      "direction": "Costs positive; credits/returns signed; variance forecast minus envelope",
+      "null_policy": "Required numeric0 rather than blank; empty predecessor list allowed",
+      "representations": "Native numeric/formula; published case-insensitive disposition codes; Word commas/currency/parentheses allowed",
+      "precision": "GBP0.005; raw money1e-8; all quantities/months/counts exact",
+      "rules": [
+        "R9"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "baseline",
+      "inputs": "Original supplied case",
+      "expected_behavior": "Both native deliverables complete"
+    },
+    {
+      "id": "supplier-delay",
+      "table": "packages",
+      "row_id": "P02",
+      "column_name": "Supplier available month",
+      "value": 55,
+      "sheet": "Packages",
+      "cell": "G3",
+      "inputs": "Packages!G3=55",
+      "expected_behavior": "Workbook recalculates; history and O1/O3 preserved; Word baseline"
+    },
+    {
+      "id": "scope-reduction",
+      "table": "changes",
+      "row_id": "C01",
+      "column_name": "Whole-scope quantity",
+      "value": 30,
+      "sheet": "Changes",
+      "cell": "F2",
+      "inputs": "Changes!F2=30",
+      "expected_behavior": "Workbook recalculates; history and O1/O3 preserved; Word baseline"
+    }
+  ],
+  "output_files": [
+    "financial-annex.xlsx",
+    "close-note.docx"
+  ],
+  "runtime": {
+    "track": "native-file-api",
+    "refresh_mode": "native_workbook_only",
+    "baseline_word_only": true
+  }
+}

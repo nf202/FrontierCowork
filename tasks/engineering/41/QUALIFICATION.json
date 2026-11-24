@@ -1,0 +1,57 @@
+{
+  "status": "qualified",
+  "timestamp_utc": "2026-10-11T17:49:27.368231+00:00",
+  "reference": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/41/runs/reference-r4c/grade-retry-1/detail.json",
+    "sha256": "26e26ff20300aa4a9acb9dd885c27cd6ee9aab32b76f7ee0840e5b6d25ae9669"
+  },
+  "independent_alternative": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/alternate-grade/detail.json",
+    "sha256": "c96fc7f5bbefacc13d559fec4ab3148d5e809aece42ca259594370783dad5ce7"
+  },
+  "challenge_matrix": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/challenge_results.json",
+    "sha256": "6dd194f88f0f03c3a8fe9ed58727bef03c865314928d31b6235160823fbf021f"
+  },
+  "independent_final_review": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/INDEPENDENT_REVIEW.json",
+    "sha256": "b126fe627611a4f6b0dd56c2c9a8be67ed3d86dbf68f4c3a97dca2fdf384e36b"
+  },
+  "harbor_oracle": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/harbor_jobs/oracle-r4-networknone/result.json",
+    "sha256": "80cf479ad0783d27fc074d88de91d7b3c409debfd8f9f2d2b963a1abe91f7def"
+  },
+  "harbor_untouched": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/41/harbor_jobs/untouched-r4-networknone/result.json",
+    "sha256": "5c4c3219b8ed0e0513cbcae07b0d4e9463697bb3cf3524f6fbc3d8cf54e9fd3c"
+  },
+  "input_seed": 41012026,
+  "weather": {
+    "rows": 8760,
+    "columns": 35,
+    "dewpoint_le_drybulb": true,
+    "humidity_range_percent": [
+      31.09,
+      90.0
+    ],
+    "drybulb_range_C": [
+      -9.731,
+      30.422
+    ],
+    "sha256": "4ebe8f1b2cb70c46381b8607988df7206d5cd0cf87e7546cd3075e40e43a2e9e"
+  },
+  "image_clean_scan": {
+    "forbidden_old_assets": [],
+    "old_task_path_exists": false,
+    "old_shared_path_exists": false,
+    "candidate_initially_empty": true,
+    "baseline_seal_initially_absent": true,
+    "energyplus_license_preserved": true
+  },
+  "important_limits": [
+    "Automatic horizon verification checks the declared horizon and physical behavior; submitted source/report allow inspection of the actual controller method.",
+    "This seed exercises cap calculations and rejects cap violations; it does not require the optimum dispatch to saturate the cap.",
+    "The shared-model thermal control test is not a field validation or a claim of real-weather performance."
+  ],
+  "astra_started": false
+}

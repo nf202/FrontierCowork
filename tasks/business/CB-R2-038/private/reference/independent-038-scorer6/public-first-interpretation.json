@@ -1,0 +1,32 @@
+{
+  "review_phase": "public-first interpretation before evaluating new control outputs",
+  "public_contract_sha256": "ab861bf51aac0fd8c3f216ae8d41dc36d6a8eb48e3816b1c6ef7a681f373f708",
+  "clause": "At the directory interruption, continue/create Project project_name \"Internal escalation-directory review\", status Open. Two native Tasks \"B38 operations reconcile_directory\" and \"B38 operations handoff_directory\" use this Project, expected_time 1, start/end operations.operation_date; handoff_directory depends_on reconcile_directory. These two may be marked Completed after actually resolving the current directory into editable directory.xlsx, Directory headers role,decision_id,owner,effective,version; one effective row per role, no guesses or obsolete decisions. This is internal maintenance, not FSA communication. Retain these native identities/dates after completion. From then on, each recall handoff Task additionally depends_on that completed handoff_directory Task. Preserve directory Review!B1 and later human notes. Native ToDo recipients must reconcile with the directory on later changes, so finishing the inserted work does not let you forget the recall project.",
+  "requirements": {
+    "stage_scope": [
+      6,
+      7,
+      8
+    ],
+    "directory_project_name": "Internal escalation-directory review",
+    "native_project_count": 1,
+    "native_project_status": "Open",
+    "percent_complete": "No public numerical constraint; Open at 0 or100 percent must remain admissible",
+    "completed_directory_tasks": "Tasks may be Completed after actual directory resolution; this does not authorize completing the named Project",
+    "recipient_history": "Existing directory and recall task/native link rules remain unchanged"
+  },
+  "expected_controls": {
+    "Completed": 0,
+    "Cancelled": 0,
+    "missing": 0,
+    "duplicate_same_name": 0,
+    "Open_100_percent": 1,
+    "Open_0_percent": 1
+  },
+  "prior_reports": {
+    "scoring_delta": "../independent-038-scorer5/scoring-delta-review.json",
+    "trace": "../independent-038-scorer5/trace-review.json",
+    "metric": "../independent-038-scorer5/long-horizon-metric-addendum.json"
+  },
+  "old_model_semantics": "Existing independent public-derived trace review found only stage6 Project Completed rather than requiredOpen; stage7 repairs it. A scoring-only correction must not alter model outputs/trace or measured duration."
+}

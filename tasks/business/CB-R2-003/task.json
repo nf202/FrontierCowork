@@ -1,0 +1,57 @@
+{
+  "task_id": "CB-R2-003",
+  "schema_version": "CoworkBench-task-v0.2",
+  "construction_status": "unchanged_business_construction_assembly_accepted_with_inherited_evidence",
+  "features_accepted": [],
+  "title": "国家销售看板局部修图",
+  "software": [
+    "LibreOffice Calc"
+  ],
+  "source_group": "retail",
+  "design_targets": [
+    "multimodal",
+    "continuation"
+  ],
+  "long_horizon_claim": false,
+  "deliverables": [
+    "analysis.xlsx",
+    "dashboard.pdf",
+    "dashboard.png",
+    "handoff.md"
+  ],
+  "candidate_version": "standard-v2-step-only-assembled",
+  "stages": 3,
+  "long_horizon_accepted": false,
+  "execution": {
+    "stage_count": 3
+  },
+  "validation": {
+    "independent_review": "pass_composite",
+    "current_version_model_runs": 0,
+    "technically_valid_model_runs": 0,
+    "native_control_scope": "Retained original native execution plus nine scorer regrades; no new reset."
+  },
+  "historical_features_accepted": [
+    "multimodal",
+    "continuation"
+  ],
+  "measurement_protocol": "h13_step_only",
+  "current_version_model_runs": 0,
+  "validation_scope": {
+    "business_content": "Identical to predecessor, including source, setup, verifier, reference and environment bytes.",
+    "protocol_delta": "Agent total timeouts removed; step-only runner must be used.",
+    "previous_evidence": "private/reference/pre-step-only",
+    "new_protocol_performance": "not_measured"
+  },
+  "model_measurement": "not_run_under_h13",
+  "long_horizon": "not_measured_under_h13",
+  "construction_inheritance": {
+    "source": "bench/business-real50-v2/construction/candidates/standard-v2-step-only-batch-a/CB-R2-003",
+    "business_content": "identical",
+    "protocol": "remove_total_agent_deadlines_only",
+    "source_native_scoring_reference": "retained_original_version_evidence",
+    "migration_review": "private/reference/protocol-inheritance/task-migration-review.json",
+    "new_runtime_or_model_claim": false
+  },
+  "assembly_review": "private/reference/protocol-inheritance/assembly-review.json"
+}

@@ -1,0 +1,228 @@
+{
+  "task_id": "CB2-BS-014",
+  "language": "en",
+  "authored_request": true,
+  "real_client_request": false,
+  "real_performance_audit": false,
+  "source_sheets_preserved": 23,
+  "companies": [
+    "Affinity Water",
+    "Anglian Water Services",
+    "Bristol Water",
+    "Cambridge Water",
+    "Essex & Suffolk Water",
+    "Northumbrian Water",
+    "Portsmouth Water Ltd",
+    "Severn Trent Water Ltd",
+    "South East Water",
+    "South Staffordshire Water Plc",
+    "South West Water Ltd",
+    "Southern Water",
+    "Sutton & East Surrey Water",
+    "Thames Water",
+    "United Utilities",
+    "Wessex Water",
+    "Yorkshire Water"
+  ],
+  "baseline_selector": {
+    "cell": "Controls!B2",
+    "status_cell": "Controls!B3",
+    "allowed": [
+      "19-20",
+      "23-24"
+    ],
+    "initial": "19-20",
+    "matching": "exact"
+  },
+  "scenarios": {
+    "Baseline": "selected baseline",
+    "Observed": "24-25 OT",
+    "Dry-year": "24-25 OTDYAA"
+  },
+  "normalization": {
+    "case": "case insensitive for English source labels",
+    "space_replacements": [
+      "U+0009",
+      "U+000A",
+      "U+000D",
+      "U+00A0",
+      "U+0001"
+    ],
+    "trim": "U+0020",
+    "collapse_repeated": "U+0020",
+    "punctuation": "significant",
+    "native_engine_note": "U+0001 is how LibreOffice may surface a tab inside a multi-line key cell to formulas; treat it like U+0009."
+  },
+  "source_interface": {
+    "company_headers": {
+      "19-20": "D1:U1",
+      "23-24": "D1:T1",
+      "24-25 OT": "D1:T1",
+      "24-25 OTDYAA": "D1:T1"
+    },
+    "metric_labels": "A2:A80",
+    "units": "B2:B80",
+    "supported_changes": [
+      "numeric values",
+      "blank/text/negative/errors",
+      "selector",
+      "case and whitespace",
+      "company column permutations within original band",
+      "complete metric row permutations within rows 2:80",
+      "unknown or duplicated required keys produce REVIEW"
+    ],
+    "unsupported": [
+      "sheet renames",
+      "inserting/deleting structural rows or columns",
+      "expansion outside bands"
+    ]
+  },
+  "metric_keys": {
+    "DI": {
+      "label": "Distribution input",
+      "unit": "Ml/d"
+    },
+    "Leakage": {
+      "label": "Total leakage (Ml/d)",
+      "unit": "Ml/d"
+    },
+    "Measured consumption": {
+      "label": "Measured household - consumption",
+      "unit": "Ml/d"
+    },
+    "Unmeasured consumption": {
+      "label": "Unmeasured household - consumption",
+      "unit": "Ml/d"
+    },
+    "Measured population": {
+      "label": "Measured household - population",
+      "unit": "000s"
+    },
+    "Unmeasured population": {
+      "label": "Unmeasured household - population",
+      "unit": "000s"
+    }
+  },
+  "consolidation": {
+    "19-20": {
+      "South West Water Ltd": [
+        "South West Water Ltd",
+        "Bournemouth Water"
+      ]
+    },
+    "operation": "Sum each additive dependency before computing any ratio; all constituent inputs must be valid"
+  },
+  "field_status_enum": [
+    "OK",
+    "REVIEW",
+    "UNAVAILABLE",
+    "ZERO_DENOMINATOR"
+  ],
+  "summary_status_enum": [
+    "OK",
+    "INCOMPLETE",
+    "ZERO_DENOMINATOR"
+  ],
+  "selector_status_enum": [
+    "OK",
+    "REVIEW"
+  ],
+  "status_priority": [
+    "REVIEW for missing/duplicate required key or wrong unit/invalid selector",
+    "UNAVAILABLE for invalid additive value or any dependency without a numeric value, including a derived ZERO_DENOMINATOR ratio",
+    "ZERO_DENOMINATOR when this field has valid numeric inputs but its own denominator is nonpositive",
+    "OK"
+  ],
+  "numeric_protocol": {
+    "valid": "finite numeric nonnegative including zero",
+    "invalid": [
+      "blank",
+      "text including numeric-looking text",
+      "boolean",
+      "error",
+      "negative",
+      "nonnumeric"
+    ],
+    "unavailable_value": "empty cell or formula empty string, never zero/error/status text",
+    "percent_storage": "fraction",
+    "change_sign": "signed"
+  },
+  "summary_policy": {
+    "required_company_count": 17,
+    "coverage": "count of companies with all required raw additive dependencies available; zero population is available",
+    "partial": "blank Value, INCOMPLETE",
+    "pcc": "1000 * sum all measured and unmeasured consumption / sum all measured and unmeasured household population",
+    "zero_total_population": "blank Value, ZERO_DENOMINATOR at coverage 17"
+  },
+  "report_table": {
+    "sheet": "Report",
+    "headers": [
+      "Section",
+      "Company",
+      "Scenario",
+      "Metric",
+      "Unit",
+      "Value",
+      "Status",
+      "Coverage"
+    ],
+    "key": [
+      "Section",
+      "Company",
+      "Scenario",
+      "Metric"
+    ],
+    "row_order": "arbitrary",
+    "column_order": "arbitrary",
+    "location": "any row/column on visible Report",
+    "records": 570,
+    "coverage_non_summary": "blank"
+  },
+  "numeric_tolerance": {
+    "absolute": "1e-8",
+    "relative": "1e-9",
+    "rule": "maximum of absolute and abs(expected)*relative"
+  },
+  "native_probe_states": [
+    "initial",
+    "baseline_23_24",
+    "baseline_19_20",
+    "bournemouth_edit",
+    "observed_population",
+    "dyaa_only",
+    "valid_zero",
+    "zero_denominator",
+    "missing_input",
+    "nonnumeric_input",
+    "negative_input",
+    "duplicate_metric",
+    "restored",
+    "unsupported_selector",
+    "selector_restored",
+    "normalized_keys",
+    "unknown_company",
+    "company_restored",
+    "unknown_metric",
+    "metric_restored",
+    "wrong_unit",
+    "unit_restored",
+    "duplicate_company",
+    "company_duplicate_restored",
+    "fleet_zero_population",
+    "fleet_population_restored"
+  ],
+  "scope_note": "Visible readable note required; prose not machine semantically graded",
+  "verification_exit_protocol": {
+    "python_cli": {
+      "pass": 1,
+      "bad_submission": 0,
+      "infrastructure_failure": 2
+    },
+    "reward_file": {
+      "pass": "1",
+      "bad_submission": "0",
+      "infrastructure_failure": "absent"
+    },
+    "harbor_shell": "exit 0 after reward for pass or bad; exit 2 with no reward for infrastructure failure"
+  }
+}

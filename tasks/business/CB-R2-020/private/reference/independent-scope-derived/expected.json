@@ -1,0 +1,106 @@
+{
+  "stage-01": {
+    "request_id": "MAP-CLOSE",
+    "as_of": "2026-07-31",
+    "kind": "mapping",
+    "governance_id": "MAP-GOV-2026",
+    "withdrawn": [
+      "O001"
+    ],
+    "rejected_records": {
+      "O002": [
+        "action_not_delegated"
+      ],
+      "O003": [
+        "not_effective"
+      ]
+    },
+    "decisions": {
+      "[\"1105\",\"Chief Executive\"]": {
+        "action": "analysis_draft",
+        "supporting_records": [
+          "M001"
+        ]
+      },
+      "[\"1415\",\"Personnel & Payroll\"]": {
+        "action": "retain_unresolved",
+        "supporting_records": []
+      },
+      "[\"1415\",\"Strategy and Communiations\"]": {
+        "action": "analysis_draft",
+        "supporting_records": [
+          "M003"
+        ]
+      },
+      "[\"3805\",\"Customer Services\"]": {
+        "action": "analysis_draft",
+        "supporting_records": [
+          "M004"
+        ]
+      },
+      "[\"3805\",\"Financial Services\"]": {
+        "action": "retain_unresolved",
+        "supporting_records": []
+      },
+      "[\"9335\",\"Control Accounts\"]": {
+        "action": "analysis_draft",
+        "supporting_records": [
+          "M002"
+        ]
+      }
+    }
+  },
+  "stage-02": {
+    "request_id": "MAP-CLOSE",
+    "as_of": "2026-08-03",
+    "kind": "mapping",
+    "governance_id": "MAP-GOV-2026",
+    "withdrawn": [
+      "O001"
+    ],
+    "rejected_records": {
+      "O003": [
+        "not_effective"
+      ],
+      "O002": [
+        "action_not_delegated"
+      ]
+    },
+    "decisions": {
+      "[\"1105\",\"Chief Executive\"]": {
+        "action": "analysis_draft",
+        "supporting_records": [
+          "M001"
+        ]
+      },
+      "[\"1415\",\"Personnel & Payroll\"]": {
+        "action": "analysis_draft",
+        "supporting_records": [
+          "F001"
+        ]
+      },
+      "[\"1415\",\"Strategy and Communiations\"]": {
+        "action": "analysis_draft",
+        "supporting_records": [
+          "M003"
+        ]
+      },
+      "[\"3805\",\"Customer Services\"]": {
+        "action": "analysis_draft",
+        "supporting_records": [
+          "M004"
+        ]
+      },
+      "[\"3805\",\"Financial Services\"]": {
+        "action": "retain_unresolved",
+        "supporting_records": []
+      },
+      "[\"9335\",\"Control Accounts\"]": {
+        "action": "analysis_draft",
+        "supporting_records": [
+          "M002"
+        ]
+      }
+    }
+  }
+}

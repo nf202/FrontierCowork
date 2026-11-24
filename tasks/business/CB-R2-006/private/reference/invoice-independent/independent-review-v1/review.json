@@ -1,0 +1,84 @@
+{
+  "status": "needs_fix",
+  "task": "CB-R2-006",
+  "revision": "standard-v2-invoice006-v1",
+  "accepted_scope": "Source/input/static and independent reference only; no effective-resource/native/model acceptance",
+  "checks": 804,
+  "reference": {
+    "source": "Full original raw CSV scanned and matched to54 complete unit projections",
+    "method": "Independent original-string canonical hashing, Decimal account/monthly sums, source-date candidate enumeration and expected native subjects, no author/grader imports",
+    "staged_units": [
+      39,
+      39,
+      51,
+      51,
+      51,
+      51,
+      51,
+      54,
+      54,
+      54
+    ],
+    "staged_rows": [
+      704,
+      704,
+      1180,
+      1180,
+      1180,
+      1180,
+      1180,
+      1225,
+      1225,
+      1225
+    ],
+    "late_relationless_units": {
+      "6": 33,
+      "7": 33,
+      "8": 34,
+      "9": 34,
+      "10": 34
+    },
+    "portable_output_sha256": "057aff4384a76d5022f35ca341cd9c0043996b41f1f840cb5820e6fcf68e3b6a"
+  },
+  "findings": [
+    {
+      "id": "I006-INITIAL-01",
+      "severity": "required",
+      "problem": "Task says initial signed_gbp clamps negatives to zero, but all39 actual preview formulas are VALUE(D)*VALUE(F), including8 negative preview rows.",
+      "remedy": "Describe actual partial import/stale summaries as the defect, or reinstate explicitly intended defect in a new version with fresh execution."
+    },
+    {
+      "id": "I006-IDEMPOTENCY-02",
+      "severity": "required",
+      "problem": "Contract promises idempotent repeated files/row keys, while actual loader rejects any second file with same InvoiceNo even identical facts. Same-path setup overwrite works, but different-file dedup is not implemented.",
+      "evidence": "loader-controls.json actual standalone loader tests; not native/model runs.",
+      "remedy": "Either define supported replay as same canonical path overwrite and require one input file perInvoiceNo, or implement same-fact dedup/conflict detection and validate it."
+    },
+    {
+      "id": "I006-RIGHTS-03",
+      "severity": "required_for_delivery",
+      "problem": "New source review references a whole antecedent rights decision outside candidate; public initial input lacks creator/DOI/license URL/snapshot/modification attribution document. Existing field subset and publisher page are bundled separately but exact source-review antecedent is not directly mapped.",
+      "remedy": "Bundle exact antecedent review/evidence mapping and explicit public attribution; newly reported v2 addresses this and will be checked separately."
+    }
+  ],
+  "clarifications": [
+    "Allowed candidate relation in usage means the raw candidate rule, including currently excluded candidates; it must not mean only current eligible selections.",
+    "Some invoices have no Issue relation; empty lists are correct and source totals still apply.",
+    "Historical full output workbooks/archives are required continuation state, not redundant source leaks to delete.",
+    "Static image/mount inspection only establishes intended public boundary; runtime input capture and image inspection remain separate."
+  ],
+  "pending": [
+    "New-version finding closure",
+    "Actual native staged inputs and object links",
+    "Wrong/valid-equivalent grading controls",
+    "Per-unit business-dependency acceptance separate from provenance hashes",
+    "Final amd64/model/long-horizon acceptance"
+  ],
+  "evidence": {
+    "static-review.json": "e4c5d731dbd0b2749e2a30f3680b9eeb069c52dd0fa671c7b57181f22941e011",
+    "loader-controls.json": "71d17c600a6f9a09122421b5239b38fac644c4076fcfd5be9f5210bd473c1229",
+    "portable_reference.py": "e5a70f21360aed13bfb4aada3d867e8ec2b0c95a6fc32d68e330e09b069805d3",
+    "portable-reference.json": "057aff4384a76d5022f35ca341cd9c0043996b41f1f840cb5820e6fcf68e3b6a"
+  },
+  "model_calls": 0
+}

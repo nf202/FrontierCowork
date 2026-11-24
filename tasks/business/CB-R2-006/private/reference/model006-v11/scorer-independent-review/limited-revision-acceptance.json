@@ -1,0 +1,28 @@
+{
+  "task_id": "CB-R2-006",
+  "status": "accepted",
+  "independent_of_author": true,
+  "scope": "v5 scoring-only correction, complete candidate assembly and fixed-output controls; prior construction/reference acceptance retained",
+  "candidate": "bench/business-real50-v2/construction/candidates/root006-lineage-ready-v5/CB-R2-006",
+  "candidate_manifest_sha256": "d42a7207349cbb73100c35deee18ee5d3e9140f856807d02be869af40ca8d9a1",
+  "blocking_findings": [],
+  "resolved_findings": [
+    "RESULT006-COUNT-01"
+  ],
+  "public_contract_changed": false,
+  "model_visible_bytes_changed": false,
+  "fresh_resets": 0,
+  "new_model_executions": 0,
+  "control_cases": 15,
+  "independently_executed_control_cases": 5,
+  "prior_native_probe_cases": 6,
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/revision-first-check.json": "c3668b2c7e462833a65ad353e5f12f0768e316208c9c7cc04403ec0c1b362c39",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/image-payload-review.json": "b70ec8890d86379699d5b7ee7d539cb46701b694a16fd00cd77d2c87afbe95de",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/revision-review.json": "c254e3991831ff79435d6764b22318868db7c576ad17ee520990e7764e158ad3",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/replay.py": "586a7725f4bf922901eea15c84128d65e90b828f18fcae4512441592b028f88d",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/replay-report.json": "297b67aacab134c45b9cf9f5ea8ab1f9b176c91960cbbe39a68bc73f4a5b0a42",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/replay.log": "7f0a4987cebdc27d829bef9c7f12e7db001a199a0a12a18ff76e84f8ddd67af5",
+    "docs/research/20261030-real50-completion/model006-counts-v5/independent-review/audit_revision.py": "bab259b9edfbc19379158698561405d0644e4df282a4fcefe4d382922f517d9d"
+  }
+}

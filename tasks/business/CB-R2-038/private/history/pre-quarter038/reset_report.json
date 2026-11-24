@@ -1,0 +1,85 @@
+{
+  "status": "native_controls_and_current_scorer_independently_reviewed",
+  "native_author_stages": 8,
+  "native_nop_stages": 8,
+  "native_fresh_reset_stages": 8,
+  "native_evidence": "private/validation/native-a1/export-binding.json",
+  "verifier_revision": "scorer4",
+  "verifier_only_regrade": true,
+  "matrix_cases": 54,
+  "matrix_all_expected": true,
+  "matrix_evidence": "private/validation/scorer4/regrade/summary.json",
+  "independent_reference": "public_first_frozen_reference_and6215comparison_reused_verified",
+  "independent_review": "pass_scoped_scorer4",
+  "model_measurement": "not_run",
+  "long_horizon_accepted": false,
+  "independent_review_evidence": "private/reference/independent-long038-v2-scorer4/scorer4-recheck.json",
+  "scoring_only_revision_not_new_reset": true,
+  "current_scoring_validation": {
+    "revision": "scorer6",
+    "controls": 84,
+    "all_expected": true,
+    "new_native_reset": false,
+    "scope": "Original author/nop/reset state retained; scoring-only native snapshot replays"
+  },
+  "model_feature_acceptance": {
+    "model": "gpt-6-astra",
+    "trial": "astra038-scorer4-serial2",
+    "original_rewards": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "scorer5_same_output_rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "current_same_output_rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "stage_pass_fraction": 0.875,
+    "all_stage_pass": false,
+    "final_stage_pass": true,
+    "new_model_execution": false,
+    "agent_window_seconds": 1206.546435,
+    "long_horizon": {
+      "verdict": "PASS_SINGLE_OBSERVED_BOUNDARY_CASE",
+      "accepted_for_observed_episode": true,
+      "agent_window_seconds": 1206.546435,
+      "margin_above20min_seconds": 6.546435,
+      "stages": 8,
+      "completed_responses": 45,
+      "tool_actions": 37,
+      "known_idle_timeout_retry_sleep_seconds": 0,
+      "source_metric": "暂以GPT-6-Sol及以上模型实测超过20分钟为准，依赖深度和跨步骤记忆作参考。",
+      "measurement_interpretation": "Measured model task-execution time excludes initialization, grading, interstage gaps, deliberate sleep, known idle timeout/retry and padding. Normal complete model-response intervals include generation and transport and belong to measured execution unless evidence identifies an idle incident. The source does not require isolating pure GPU generation or a counterfactual error-free solver runtime. Model self-debugging is genuine task work, not idle waiting.",
+      "cross_step_memory": "Supported by preserved stage3 human completed Tasks, stage5 basis fallback/original identity restoration, stage6 directory interruption+return, stage7 scoped withdrawals and recipient change preserving history, stage8 cross-resource audit.",
+      "limits": [
+        "One execution only,6.55s above threshold; no stable average/median or repeated duration claim.",
+        "Service-reported model label gpt-6-astra is the configured qualifying model for this project; no independent weights/version identity inference.",
+        "No pure compute/latency-free runtime estimate.",
+        "Scorer revisions must not replace the frozen original scores or trace."
+      ],
+      "construction_blocker_resolution": "The previously missing directory Project unique/Open scoring checks are now implemented and independently verified. Stage6 model failure affects success metrics, separately from observed execution duration."
+    },
+    "original_trace_archive": "private/validation/scorer6/original-model.tar.gz"
+  }
+}

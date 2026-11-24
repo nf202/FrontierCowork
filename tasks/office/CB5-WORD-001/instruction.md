@@ -1,0 +1,3 @@
+# Maintain a cross-engine Word review edition
+
+Read /workspace/input/delivery.md, /workspace/input/approval-proposal.eml and /workspace/input/approval-final.eml. Use the real /workspace/input/official-contract.docx and its official buyer guidance. Produce /workspace/output/review-edition.docx and /workspace/output/handoff.docx. Apply only the approved editorial scope, retain six annex anchors, and repair the disclosed native annex-numbering/reference compatibility problem. The task includes the public in-memory field/index refresh and two temporary continuation edits described in delivery.md. No signatures or unknown procurement facts should be invented.

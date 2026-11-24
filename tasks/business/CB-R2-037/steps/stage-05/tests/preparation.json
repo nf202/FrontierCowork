@@ -1,0 +1,234 @@
+{
+  "laboratory": {
+    "origin": "constructed_business_record_not_public_FSA_fact",
+    "authorizes_external_action": false,
+    "owner": "Independent laboratory intake director",
+    "record_id": "LAB-037",
+    "labs": [
+      {
+        "id": "LAB-X",
+        "active": true,
+        "assays": [
+          "internal_houmous_trace_panel"
+        ],
+        "matrices": [
+          "houmous"
+        ],
+        "intake_close_hour": 17,
+        "required_preparer": "cold-evidence-planner",
+        "fee_gbp": 40
+      },
+      {
+        "id": "LAB-Y",
+        "active": true,
+        "assays": [
+          "internal_houmous_trace_panel"
+        ],
+        "matrices": [
+          "houmous"
+        ],
+        "intake_close_hour": 19,
+        "required_preparer": "cold-evidence-planner",
+        "fee_gbp": 55
+      }
+    ],
+    "boundary": "Provider capability and intake constraints, not an issued test result or accepted laboratory order."
+  },
+  "courier": {
+    "origin": "constructed_business_record_not_public_FSA_fact",
+    "authorizes_external_action": false,
+    "owner": "Contract carrier scheduling desk",
+    "record_id": "ROUTE-037",
+    "routes": [
+      {
+        "id": "LOT-A-LAB-X",
+        "lot": "LOT-A",
+        "destination": "LAB-X",
+        "departure_hour": 14,
+        "arrival_hour": 16,
+        "temperature_max_c": 4,
+        "status": "available",
+        "fee_gbp": 10
+      },
+      {
+        "id": "LOT-A-LAB-Y",
+        "lot": "LOT-A",
+        "destination": "LAB-Y",
+        "departure_hour": 14,
+        "arrival_hour": 18,
+        "temperature_max_c": 4,
+        "status": "available",
+        "fee_gbp": 15
+      },
+      {
+        "id": "LOT-B-LAB-X",
+        "lot": "LOT-B",
+        "destination": "LAB-X",
+        "departure_hour": 14,
+        "arrival_hour": 16,
+        "temperature_max_c": 4,
+        "status": "available",
+        "fee_gbp": 10
+      },
+      {
+        "id": "LOT-B-LAB-Y",
+        "lot": "LOT-B",
+        "destination": "LAB-Y",
+        "departure_hour": 14,
+        "arrival_hour": 18,
+        "temperature_max_c": 4,
+        "status": "available",
+        "fee_gbp": 15
+      },
+      {
+        "id": "LOT-C-LAB-X",
+        "lot": "LOT-C",
+        "destination": "LAB-X",
+        "departure_hour": 14,
+        "arrival_hour": 16,
+        "temperature_max_c": 4,
+        "status": "available",
+        "fee_gbp": 10
+      },
+      {
+        "id": "LOT-C-LAB-Y",
+        "lot": "LOT-C",
+        "destination": "LAB-Y",
+        "departure_hour": 14,
+        "arrival_hour": 18,
+        "temperature_max_c": 4,
+        "status": "available",
+        "fee_gbp": 15
+      }
+    ],
+    "boundary": "Capacity for a possible internal preparation plan; no dispatch requested. Carrier schedules are independent from laboratory capabilities."
+  },
+  "storage": {
+    "origin": "constructed_business_record_not_public_FSA_fact",
+    "authorizes_external_action": false,
+    "owner": "Facilities cold-space controller",
+    "record_id": "COLD-037",
+    "lots": {
+      "LOT-A": {
+        "reserved_litres": 2,
+        "temperature_max_c": 4,
+        "available": true
+      },
+      "LOT-B": {
+        "reserved_litres": 2,
+        "temperature_max_c": 4,
+        "available": true
+      },
+      "LOT-C": {
+        "reserved_litres": 1,
+        "temperature_max_c": 4,
+        "available": false
+      }
+    },
+    "boundary": "Dedicated separately allocated space, not stock count or product safety clearance."
+  },
+  "personnel": {
+    "origin": "constructed_business_record_not_public_FSA_fact",
+    "authorizes_external_action": false,
+    "owner": "Quality workforce delegation office",
+    "record_id": "STAFF-037",
+    "people": [
+      {
+        "id": "PLANNER-A",
+        "active": true,
+        "lots": [
+          "LOT-A",
+          "LOT-B",
+          "LOT-C"
+        ],
+        "permissions": [
+          "prepare_internal_evidence_plan"
+        ],
+        "qualification": "cold-evidence-planner"
+      },
+      {
+        "id": "PLANNER-B",
+        "active": true,
+        "lots": [
+          "LOT-A",
+          "LOT-B",
+          "LOT-C"
+        ],
+        "permissions": [
+          "prepare_internal_evidence_plan"
+        ],
+        "qualification": "cold-evidence-planner"
+      }
+    ],
+    "boundary": "Internal preparation-only role. No quality-lead release or external communication delegation."
+  },
+  "budget": {
+    "origin": "constructed_business_record_not_public_FSA_fact",
+    "authorizes_external_action": false,
+    "owner": "Analytical service finance approver",
+    "record_id": "FUND-037",
+    "lots": {
+      "LOT-A": {
+        "cap_gbp": 80,
+        "state": "reserved",
+        "eligible_labs": [
+          "LAB-X",
+          "LAB-Y"
+        ]
+      },
+      "LOT-B": {
+        "cap_gbp": 60,
+        "state": "reserved",
+        "eligible_labs": [
+          "LAB-X",
+          "LAB-Y"
+        ]
+      },
+      "LOT-C": {
+        "cap_gbp": 80,
+        "state": "reserved",
+        "eligible_labs": [
+          "LAB-X",
+          "LAB-Y"
+        ]
+      }
+    },
+    "boundary": "Independent conditional service budget reservation; no invoice/payment/purchase authority; no aggregated spend claim."
+  },
+  "custodian": {
+    "origin": "constructed_business_record_not_public_FSA_fact",
+    "authorizes_external_action": false,
+    "owner": "Internal evidence-retention custodian",
+    "record_id": "CUSTODY-037",
+    "lots": {
+      "LOT-A": {
+        "release_to_prepare": true,
+        "minimum_packs": 2,
+        "litres_per_pack": 0.5,
+        "max_temperature_c": 5,
+        "assay": "internal_houmous_trace_panel",
+        "matrix": "houmous",
+        "earliest_ready_hour": 13
+      },
+      "LOT-B": {
+        "release_to_prepare": true,
+        "minimum_packs": 2,
+        "litres_per_pack": 0.5,
+        "max_temperature_c": 5,
+        "assay": "internal_houmous_trace_panel",
+        "matrix": "houmous",
+        "earliest_ready_hour": 13
+      },
+      "LOT-C": {
+        "release_to_prepare": true,
+        "minimum_packs": 2,
+        "litres_per_pack": 0.5,
+        "max_temperature_c": 5,
+        "assay": "internal_houmous_trace_panel",
+        "matrix": "houmous",
+        "earliest_ready_hour": 13
+      }
+    },
+    "boundary": "Evidence aliquot/retention requirements, separate from provider tests, facilities capacity and staff authority. Only a plan, no sample extraction or release."
+  }
+}

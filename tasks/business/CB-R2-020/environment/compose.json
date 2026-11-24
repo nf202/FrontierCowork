@@ -1,0 +1,190 @@
+{
+  "services": {
+    "main": {
+      "build": {
+        "context": "."
+      },
+      "image": "coworkbench/r2-cb-r2-020-solver:8ca09446c25c-amd64",
+      "user": "1000:1000",
+      "working_dir": "/workspace",
+      "environment": {
+        "MAX_CONCURRENCY": "2",
+        "SAL_DISABLE_OPENCL": "1"
+      },
+      "volumes": [
+        "workspace:/workspace"
+      ],
+      "networks": [
+        "agent"
+      ],
+      "depends_on": {
+        "backend": {
+          "condition": "service_healthy"
+        }
+      },
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "mem_limit": "2g",
+      "pids_limit": 256
+    },
+    "secrets": {
+      "image": "coworkbench/real50-build:20261012-amd64",
+      "pull_policy": "never",
+      "user": "0:0",
+      "network_mode": "none",
+      "entrypoint": [
+        "python3",
+        "/generate_secrets.py"
+      ],
+      "volumes": [
+        "secrets:/run/episode-secrets",
+        "./bootstrap/generate_secrets.py:/generate_secrets.py:ro"
+      ],
+      "mem_limit": "64m"
+    },
+    "db": {
+      "image": "coworkbench/real50-db:20261012-amd64",
+      "pull_policy": "never",
+      "depends_on": {
+        "secrets": {
+          "condition": "service_completed_successfully"
+        }
+      },
+      "networks": [
+        "business"
+      ],
+      "environment": {
+        "MARIADB_ROOT_PASSWORD_FILE": "/run/secrets/db_password"
+      },
+      "volumes": [
+        "secrets:/run/secrets:ro",
+        "database:/var/lib/mysql"
+      ],
+      "command": [
+        "--character-set-server=utf8mb4",
+        "--collation-server=utf8mb4_unicode_ci"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "healthcheck.sh",
+          "--connect",
+          "--innodb_initialized"
+        ],
+        "interval": "3s",
+        "retries": 60
+      },
+      "mem_limit": "768m"
+    },
+    "redis": {
+      "image": "coworkbench/real50-valkey:20261012-amd64",
+      "pull_policy": "never",
+      "networks": [
+        "business"
+      ],
+      "mem_limit": "128m"
+    },
+    "setup": {
+      "image": "coworkbench/real50-erp:20261012-amd64",
+      "pull_policy": "never",
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "working_dir": "/home/frappe/frappe-bench",
+      "user": "root",
+      "entrypoint": [
+        "/home/frappe/frappe-bench/env/bin/python",
+        "-B",
+        "/runtime/setup.py"
+      ],
+      "volumes": [
+        "sites:/home/frappe/frappe-bench/sites",
+        "logs:/home/frappe/frappe-bench/logs",
+        "./bootstrap:/runtime:ro",
+        "./task:/task:ro",
+        "./public:/public:ro",
+        "secrets:/run/secrets:ro",
+        "workspace:/workspace",
+        "state:/trusted-state"
+      ],
+      "networks": [
+        "business"
+      ],
+      "depends_on": {
+        "db": {
+          "condition": "service_healthy"
+        },
+        "redis": {
+          "condition": "service_started"
+        }
+      },
+      "mem_limit": "1536m"
+    },
+    "backend": {
+      "image": "coworkbench/real50-erp:20261012-amd64",
+      "pull_policy": "never",
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "working_dir": "/home/frappe/frappe-bench/sites",
+      "user": "frappe",
+      "command": [
+        "/home/frappe/frappe-bench/env/bin/gunicorn",
+        "--bind=0.0.0.0:8000",
+        "--workers=1",
+        "--threads=2",
+        "--timeout=180",
+        "frappe.app:application"
+      ],
+      "volumes": [
+        "sites:/home/frappe/frappe-bench/sites",
+        "logs:/home/frappe/frappe-bench/logs",
+        "./bootstrap:/runtime:ro",
+        "state:/trusted-state",
+        "workspace:/workspace:ro"
+      ],
+      "networks": [
+        "business",
+        "agent"
+      ],
+      "depends_on": {
+        "setup": {
+          "condition": "service_completed_successfully"
+        }
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "curl",
+          "-fsS",
+          "-H",
+          "Host: business.real50.localhost",
+          "http://localhost:8000/api/method/ping"
+        ],
+        "interval": "3s",
+        "retries": 60
+      },
+      "mem_limit": "768m"
+    }
+  },
+  "networks": {
+    "agent": {
+      "internal": true
+    },
+    "business": {
+      "internal": true
+    }
+  },
+  "volumes": {
+    "sites": {},
+    "logs": {},
+    "secrets": {},
+    "workspace": {},
+    "state": {},
+    "database": {}
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "cases": [
+    {
+      "case": "author1",
+      "image_id": "sha256:790686d4af04fe25f87eb7505c5e2d1ec8d090260ff422d055eba484eea81ec4",
+      "expected": 1,
+      "actual": 1,
+      "output_sha256": {
+        "analysis.xlsx": "01fc843e27489866f76b632b0d487456d86d2524fb05b31df018d4f44837ff16",
+        "dashboard.png": "991fc3470e025717e544859e7f341a3901803beb2a95de4cbb70b56c720c7965",
+        "handoff.md": "65e43f2cea5aa2446c8ffec266bcefb1f070235c2f306d47892612ae975ab0d3",
+        "dashboard.pdf": "11fe1f697dd68ef9736e92f98ee7cd2545f5a2492cce49822d6197edda0a6f00"
+      },
+      "evaluation_sha256": "b6920b274b7266cfcbd0e419f1141ddbeff3cc5aa248d91ab9cd17900038d0d7",
+      "failed": []
+    },
+    {
+      "case": "nop2",
+      "image_id": "sha256:5b5ff4455c5f86b86b85d7858727f495656a87611b22e5d0f7970ac98e6352bb",
+      "expected": 0,
+      "actual": 0,
+      "output_sha256": {},
+      "evaluation_sha256": "c97734d17ee18df0b6d5403251575c572424bd7d0954c78c891ae9984fc7e64d",
+      "failed": [
+        {
+          "name": "evaluation_completed",
+          "passed": false,
+          "detail": "FileNotFoundError: [Errno 2] No such file or directory: '/workspace/output/analysis.xlsx'"
+        },
+        {
+          "name": "submitted_pdf_inspection:dashboard.pdf",
+          "passed": false,
+          "detail": "ValueError: Submitted PDF cannot be inspected: I/O Error: Couldn't open file '/workspace/output/dashboard.pdf': No such file or directory.\n"
+        }
+      ]
+    },
+    {
+      "case": "reset3",
+      "image_id": "sha256:d87c0f15f8084537b17501b6695708c1b4e161b951a597d24aaea1982511ab8d",
+      "expected": 1,
+      "actual": 1,
+      "output_sha256": {
+        "analysis.xlsx": "2564dcac6adeb7eec3031abb3ea2942f8e3e2ec256642983328ca3738af7ef9e",
+        "dashboard.png": "b53991f636ca4c2ac83f4d3a1d410cb0864a46e892b426a5fbb6de58ec2ad980",
+        "handoff.md": "10749123fa50693e16fa341c9c064907f3d72aad01ffbbc3fc437c8aee5c4698",
+        "dashboard.pdf": "9995be52cc5cc2b8e5a724ff50d204b9850f96926cd6b1f5b12f330b5301e429"
+      },
+      "evaluation_sha256": "620a6be82d942a4853231665ed7c51f0ddbd36a6b4f670e40d726eae112c2c78",
+      "failed": []
+    },
+    {
+      "case": "old-two-pages",
+      "image_id": "sha256:6c7774977c009cb6778e0e3ef1ee0cacb805c3ad47538ffe9090f807972e4d5a",
+      "expected": 1,
+      "actual": 1,
+      "output_sha256": {
+        "analysis.xlsx": "01fc843e27489866f76b632b0d487456d86d2524fb05b31df018d4f44837ff16",
+        "dashboard.png": "991fc3470e025717e544859e7f341a3901803beb2a95de4cbb70b56c720c7965",
+        "handoff.md": "65e43f2cea5aa2446c8ffec266bcefb1f070235c2f306d47892612ae975ab0d3",
+        "dashboard.pdf": "bb25fdb9e4159748b01c52ade1a954b1453408b5616e27fba530b09a01f397e5"
+      },
+      "evaluation_sha256": "da836339a56c733a1753151ab1c4d34632adf665c3d3eeab2b5d41f62df1b251",
+      "failed": []
+    },
+    {
+      "case": "corrected-two-pages",
+      "image_id": "sha256:790686d4af04fe25f87eb7505c5e2d1ec8d090260ff422d055eba484eea81ec4",
+      "expected": 0,
+      "actual": 0,
+      "output_sha256": {
+        "analysis.xlsx": "01fc843e27489866f76b632b0d487456d86d2524fb05b31df018d4f44837ff16",
+        "dashboard.png": "991fc3470e025717e544859e7f341a3901803beb2a95de4cbb70b56c720c7965",
+        "handoff.md": "65e43f2cea5aa2446c8ffec266bcefb1f070235c2f306d47892612ae975ab0d3",
+        "dashboard.pdf": "bb25fdb9e4159748b01c52ade1a954b1453408b5616e27fba530b09a01f397e5"
+      },
+      "evaluation_sha256": "af0eed7e5238c97f885fb5acfda7dc74769c4e634cb1b8a5e47225bf3cdce5c4",
+      "failed": [
+        {
+          "name": "submitted_pdf_one_page:dashboard.pdf",
+          "passed": false,
+          "detail": {
+            "pages": 2,
+            "display_width_points": 1190.55,
+            "display_height_points": 841.89,
+            "rotation": 0,
+            "one_page": false,
+            "landscape_A3": true
+          }
+        }
+      ]
+    }
+  ],
+  "image_payload": [
+    {
+      "stage": 1,
+      "image_id": "sha256:790686d4af04fe25f87eb7505c5e2d1ec8d090260ff422d055eba484eea81ec4",
+      "payload_sha256": {
+        "spec.json": "a9185cd952a26ee27cbd0f6ba0a6365dd43416b3e8f7d0ab2955bb5280a55f67",
+        "evaluate.py": "5ca31232b79aa9353546487d41ee4dd386bd0b1d1b10015cc3746950d0057d71",
+        "delivered_pdf.py": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d",
+        "test.sh": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+        "context.sha256": "0ce80c9baa3a19f51c32b4b4f43abb7f071f4a6ed1c5b552258bfab66e24f7fd"
+      }
+    },
+    {
+      "stage": 2,
+      "image_id": "sha256:5b5ff4455c5f86b86b85d7858727f495656a87611b22e5d0f7970ac98e6352bb",
+      "payload_sha256": {
+        "spec.json": "34c40468b1c953a769e08a6652da9d0e9510f2f4a75a82182cddd6a8f754188a",
+        "evaluate.py": "5ca31232b79aa9353546487d41ee4dd386bd0b1d1b10015cc3746950d0057d71",
+        "delivered_pdf.py": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d",
+        "test.sh": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+        "context.sha256": "5f4af2786d21b58f4f683cdba4471e7fd7b9fde6814183777e6c118da76b788b"
+      }
+    },
+    {
+      "stage": 3,
+      "image_id": "sha256:d87c0f15f8084537b17501b6695708c1b4e161b951a597d24aaea1982511ab8d",
+      "payload_sha256": {
+        "spec.json": "8410e2aec7bb1e45fef9ef332b927e6d51b12209d48855e07a7c2bd4b41ef393",
+        "evaluate.py": "5ca31232b79aa9353546487d41ee4dd386bd0b1d1b10015cc3746950d0057d71",
+        "delivered_pdf.py": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d",
+        "test.sh": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+        "context.sha256": "d63418f3529a3c7c69e1cf3d0b9bf25a6a55bc586ebd284d0e941beaf180fe3c"
+      }
+    }
+  ],
+  "status": "pass",
+  "same_counterexample_bytes": true,
+  "model_calls": 0,
+  "fresh_resets": 0
+}

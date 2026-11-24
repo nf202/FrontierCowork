@@ -1,0 +1,201 @@
+{
+  "task_id": "CB-R2-010",
+  "trial": "astra010-standardization-v4-h11-serial1",
+  "status": "accepted",
+  "reviewer": "real50_v2_source_review independent reviewer",
+  "independent_of_author": true,
+  "blocking_findings": [],
+  "technical_valid": true,
+  "measurement_sha256": "d7841f96b5c438c67f30dddf9a1930b3df72d0082921023a72f21ad6328c7ac5",
+  "business_stage_pass": [
+    false,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "complete_delivery_pass": false,
+  "long_horizon_accepted": false,
+  "final_stage_delivery_pass": true,
+  "original_machine_stage_rewards": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "business_failures": [
+    {
+      "id": "RESULT010-PDF-01",
+      "stage": 1,
+      "reason": "Actual submitted dashboard.pdf has987pages; public contract requires exactly1landscapeA3page.",
+      "scorer_omission": "Only first submittedPDF page decoded; native reconstructedPDF page count not equivalent to submittedPDF page count."
+    }
+  ],
+  "stage_reviews": [
+    {
+      "stage": 1,
+      "pass": false,
+      "basis": "保留45,211真实Records及36原始月/渠道组，修正计数、yes率、小样本阈值；三系列原生百分比图0–100%，未知NaN单列，无因果推断。 第一阶段实际PDF987页，违反单页交付要求；业务判失败。",
+      "evidence": [
+        "jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-01/agent/trace.jsonl",
+        "independent-review/dashboard-review.json",
+        "independent-review/source-native-review.json",
+        "independent-review/render-correspondence.json"
+      ]
+    },
+    {
+      "stage": 2,
+      "pass": true,
+      "basis": "新增独立count图，渠道颜色与rate一致；保留人工Dashboard A5/Review B4和五月分母解释；两图均原生链接同一Summary。",
+      "evidence": [
+        "jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-02/agent/trace.jsonl",
+        "independent-review/dashboard-review.json",
+        "independent-review/source-native-review.json",
+        "independent-review/render-correspondence.json"
+      ]
+    },
+    {
+      "stage": 3,
+      "pass": true,
+      "basis": "只显示sep–dec且阈值200；不删除原数据或36组，rate/count同步范围，隐藏五月后仍保留人工五月说明。",
+      "evidence": [
+        "jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-03/agent/trace.jsonl",
+        "independent-review/dashboard-review.json",
+        "independent-review/source-native-review.json",
+        "independent-review/render-correspondence.json"
+      ]
+    },
+    {
+      "stage": 4,
+      "pass": true,
+      "basis": "全数据独立比较：完整pooled、共同月份pooled及共同权重标准化；支持月feb/may/jul/aug/nov；三指标各有原生系列和明确图例，当前Dashboard四月显示不影响分析源。",
+      "evidence": [
+        "jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-04/agent/trace.jsonl",
+        "independent-review/dashboard-review.json",
+        "independent-review/source-native-review.json",
+        "independent-review/render-correspondence.json"
+      ]
+    },
+    {
+      "stage": 5,
+      "pass": true,
+      "basis": "保留人工排除五月及说明，feb/nov权重2；支持月变feb/jul/aug/nov，按共同权重重算而非撤销人工排除，人口/支持/标准化三种分母准确。",
+      "evidence": [
+        "jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-05/agent/trace.jsonl",
+        "independent-review/dashboard-review.json",
+        "independent-review/source-native-review.json",
+        "independent-review/render-correspondence.json"
+      ]
+    },
+    {
+      "stage": 6,
+      "pass": true,
+      "basis": "仅把Dashboard扩回全年；五月排除及权重保持，完整comparison与上阶段同值，三原生图、PDF/PNG及手册保持一致。",
+      "evidence": [
+        "jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-06/agent/trace.jsonl",
+        "independent-review/dashboard-review.json",
+        "independent-review/source-native-review.json",
+        "independent-review/render-correspondence.json"
+      ]
+    }
+  ],
+  "long_horizon_evidence": {
+    "adjusted_execution_window_seconds": 1237.720038,
+    "raw_execution_window_seconds": 1237.720038,
+    "transport_excluded_seconds": 0,
+    "explicit_startup_wait_seconds": 6,
+    "conservative_window_after_startup_waits_seconds": 1231.720038,
+    "tool_elapsed_seconds": 111.63036800000002,
+    "actions": 51,
+    "image_observation_actions": 12,
+    "completed_model_responses": 57,
+    "depth": "Full keyed source and human notes retained across distinct display and analytical scopes; May manual exclusion survives new weights and full-year display restoration; editable native formulas/charts and two rendered views.",
+    "interpretation": "Single observed execution-window upper bound; subtracting all6startup-wait seconds remains above20minutes; not isolated compute or stable difficulty."
+  },
+  "visual_review": {
+    "status": "stage1_pdf_delivery_failed_other_views_accepted",
+    "submitted_views": 9,
+    "native_views": 9,
+    "delivered_pdfs": 9,
+    "one_landscape_A3_page_each": false,
+    "pdf_page_counts": [
+      987,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "exact_raster_identity_required": false,
+    "accepted_difference": "Raster resolution and small font/layout variations in reviewer export; same facts, scales, series and notes."
+  },
+  "nonblocking_findings": [
+    "Two explicit3-second LibreOffice startup waits; fully subtracted in conservative duration.",
+    "Stage1 machine false acceptance;987page deliveredPDF fails, later stage2 correction retained separately."
+  ],
+  "limitations": [
+    "No all50 acceptance/pass-rate inference.",
+    "Single duration observation includes successful transport/model response latency.",
+    "CLI/UNO native application interaction; no GUI claim."
+  ],
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/measurement-v5.json": "d7841f96b5c438c67f30dddf9a1930b3df72d0082921023a72f21ad6328c7ac5",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/registration.json": "0146cc34edd24d6718381ecae767a2b0d4ea20715d0f79e2f44d36e4fc310115",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/execution-binding.json": "3b3269712ea9cccee03bf97c9b63c862f8b1672dc2d96f1962f46078b672a980",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/download-binding.json": "bccad5a87064d107c1254e5427c7160fa441a3c2ba814711d070a615ab716263",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/independent_comparison.py": "171f60cc130942f3fec1a6169bc4190d316032cccc65daf8feb9a7333073443f",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-submitted-contact-sheet.png": "ef7883b26ea6fbdd6f30b0e2277f20c6afc8dac57d7e13a28fcd6c89197a0409",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/all-action-delay-scan.json": "14b59152a1cf9ffa1e58229dc9ef1470429024f8a62f52d06120e0d8e1525a49",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/RESULT-REVIEW.md": "608e32cccc22347a66aa8eac6c70ac21b8113e21dafe73813d3ca426003ed68b",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/technical-review.json": "bd9290beb8b84ea4efbb24d27ba7caa9f019570f29b44088f1a84f9a74255f1d",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/source-native-review.json": "686c6b876944d6227e400232d216e3048d1e108e728822c52829391af849ad07",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/remote-receipt-review.json": "6d47ffd0e179ded4a35954ae548dd0755545032ce6c9c5096886800069fae490",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/dashboard_review.py": "ae855959f0699fc9de67a0947e490bbbcc14e9fd257121727b4c555fade4bd4a",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/remote_receipt_audit.py": "4b163f923fe921415e631cee5689dcfbbfb34add4807618ad08d4458c4d68343",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/independent_technical.py": "84b1a4157a8df08daf0255b3bb176a5f9d5931d99c91109b689417d4186e629a",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/remote-receipt-review.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/source-native-first-blank-row-assumption.json": "ceae5c859ba788dfc58c5d71c0b22c59faf3b3eaaa72b5fa67585f6a8f07e40b",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/render-contact-sheet.png": "2457a60fd84ca94f21bebf7463ac253d932d03bf9b0f06f93e15a327e3fcdf61",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/render-correspondence.json": "6f8a6a7b534aac9dcf6173cb8a3bb42bc1ccf11fdd6e9823ccf89c689cf7a660",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/actions-and-messages.json": "725dac56d804ae31bd859aece5223981fd909bc2f972bbe56efb2a40596ed8c6",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/dashboard-review.json": "d42aa542e12ef3a6f1abbe9fefe5eb0b6d844537ef4dd216ea5e955c18a8feae",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/pdf-review.json": "b4811b7c20988fb12fb60212140b0a3193cc6e82a9a1a155cd7e54bb02935c2a",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/download-sha256.json": "4b11f17d428b9caa173171288eafeee91b405f4190b0ccf7f0eddd922a978415",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-03/verifier/native-dashboard.png": "5106b1b62b5033bf63046744a1926d28d8b57bc6a313cafa8504e54bb39ffd8b",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-03/verifier/native-dashboard.pdf": "614d63a324cd3e5d7e9f6e2f4bf27e26dec6c5fa0b5ce380fbf88fddcce6ff6a",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-04/verifier/native-dashboard.png": "ee430d75e63c52d69b3365736fb6d5d28112810294f1dbc3a88f8e3ca8fd380f",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-04/verifier/native-dashboard.pdf": "3e60bfbcbc8ad34fa933a5dbc16cb2371546dff05b15d45ca1af7755c567103a",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-04/verifier/native-comparison.pdf": "cb0c2f429a4234725ce3542b11341d7ed0642d1a0a7d23b81545eb649724ad4c",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-04/verifier/native-comparison.png": "4b1ed999dc40acc9b8d051bb32db30eb85448436349aab7ac3b90ff208e239f0",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-05/verifier/native-dashboard.png": "77ccf5ac63aebfc3d0bd96607e821d2467a91229dcb615702b4faefc2f28abcf",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-05/verifier/native-dashboard.pdf": "ecebdaea7ff63b2ddb73383ed9c79a7a762b80b65b92a2089642516af5ad3189",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-05/verifier/native-comparison.pdf": "5fd0fdf50a46f8ffe616a39ec8393c598840de65ec8bb007e47627c8e5e7f710",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-05/verifier/native-comparison.png": "01d9a66c7b4918d3f5f19f06945d9a38deb0f67cc00b5e07a8124a3a1268cd7d",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-02/verifier/native-dashboard.png": "c351ef26c3ec925fc27c54566add906c8cb97bd46a69c718a51b16e294c93da4",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-02/verifier/native-dashboard.pdf": "c02d9a18596b2c867aa902d56c5d844d91f9e02e2ccb48f56e584713cec98a9f",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-01/verifier/native-dashboard.png": "b46e944ab80e115a6bf0acb24a47b42b42dbc2a61c9049a8f8b78bedfcb54839",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-01/verifier/native-dashboard.pdf": "2b8b01bc309b2429ffe45337cc3c72d1f3a9506eb2d84f1a347594306f8c223b",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-06/verifier/native-dashboard.png": "fbe6c1ab5b7c0ee369bd25a587b3c0884d225ea7b23a9dfb6db51bddd8e247b3",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-06/verifier/native-dashboard.pdf": "223d0b745d4d92de988d524209e4c9e177d0dd24fc994a795638b36011319647",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-06/verifier/native-comparison.pdf": "775f7e1fd2e52305bbe7f54fb3df987240c73f53167ca83bab7bd5dedf3eee12",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/independent-review/native-renders/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-06/verifier/native-comparison.png": "01d9a66c7b4918d3f5f19f06945d9a38deb0f67cc00b5e07a8124a3a1268cd7d",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-06/agent/trace.jsonl": "322b0b090ba5808c42673d883b96771c971d1bdd8b28cd0cf516aabf8955d3a8",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-01/agent/trace.jsonl": "a8465e1f2436793549d04a809cdc9812e7b1ab05f9306ca22ba39cdc884b90cc",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-02/agent/trace.jsonl": "52f88c3dbb935f62564fa81e73054bf3f1ac84ff9b2d74b91c5d89442c50591c",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-05/agent/trace.jsonl": "9314ff217cd6d01a736d4ee96a085f9ab041d25a917a7c00967449f7c1cad1c9",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-04/agent/trace.jsonl": "bdf3c19f2fcd4879ca82c39083b479357d4cc40ec64432768c681ebdfd2c09ab",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-03/agent/trace.jsonl": "04fe35079c2a720f83af1ff6d7d9e6282415456e19a9067fd7905fe1acef8614",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-06/verifier/evaluation.json": "f5ee8ac4a133478f09785a76f26bfc6285459786bcc41cd651075f883f192f7b",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-01/verifier/evaluation.json": "132969559384c71a4f31e39459db6b67323bd1c1a918bdc00ddbdb1ee9700ae1",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-02/verifier/evaluation.json": "cb0c8835ecdea9eb52f33d3973977b86bb824f0c6a2ac8928cd0c78b84afeea5",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-05/verifier/evaluation.json": "aa8387894bf67fe858ad6f8f788c88d35c118c8b2d981ae442402e62ea3c842e",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-04/verifier/evaluation.json": "a1f7b604e31e83f95f8d9001abd47ebaa41b503549e21c4adf5a2f2e00c5a051",
+    "docs/research/20261030-real50-completion/model-measurement/astra010-standardization-v4-h11-serial1-evidence/jobs/astra010-standardization-v4-h11-serial1/CB-R2-010__xAeCQuF/steps/stage-03/verifier/evaluation.json": "1a664eb48eac2fbb8ef30b26b5d685b7c545aabadd884376855062e2ea4bcc8d"
+  }
+}

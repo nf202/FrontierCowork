@@ -1,0 +1,12 @@
+{
+  "schema": "task16r2-native-worker-contract/v1",
+  "entrypoint": "native/geometry_check.py",
+  "code_files": [
+    "native/geometry_check.py",
+    "native/target_geometry.py",
+    "native/machining.py",
+    "native/inspection_check.py"
+  ],
+  "reference_file": "reference/inspection_truth.npz",
+  "no_authority_or_witness_mounts": true
+}

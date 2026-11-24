@@ -1,0 +1,54 @@
+{
+  "schema": "replacement24-qualification/v1",
+  "status": "PASS",
+  "model_trial": false,
+  "standard_harbor_native_reference": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/harbor/reference_native_final_r3/24__MywLBZx/verifier/result.json",
+    "sha256": "99718ab32f0667ac0f732afebd6bc247c9402133f331c0163fe01598bc037734"
+  },
+  "harbor_job_result": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/harbor/reference_native_final_r3/result.json",
+    "sha256": "8dde3e06cacaabf4327386c78d8395df8f4eb789ddf4492ee7df1ebb1f11572c"
+  },
+  "independent_review": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/INDEPENDENT_REVIEW.json",
+    "sha256": "81bc14a45de574d5e065897c890dc3aaa820c494b55e47a8502fa991e4fcadf9"
+  },
+  "legitimate_alternative": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/full_alternative_grade_final/result.json",
+    "sha256": "b35d8c310304dc04b4ace9ed558522424debd9cd0fb30cc49c3fc734595a6c3a"
+  },
+  "untouched_final_image": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/runtime/sessions/native_smoke_20261012/grade/result.json",
+    "sha256": "e6f2cc25e45656b3e0b87ea97b4b8ea1f17ed0aa655369c3826423fcb2042c13"
+  },
+  "empty_episode_lifecycle": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/runtime/sessions/native_smoke_20261012/session.json",
+    "sha256": "fce0387df885090e3c0ecbe2b1709989db9a601fe6012b3be589158dbc3459ef"
+  },
+  "image_audit": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/IMAGE_AUDIT.json",
+    "sha256": "89d8858d91c4625d1474d69eef8c722101fd642240dde53ed5d621ce4da65260"
+  },
+  "asset_replacement_audit": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/ASSET_REPLACEMENT_AUDIT.json",
+    "sha256": "4f862e6d09194def1e5d5a7489c1185e56a0c021ce37f3b6a9dff968a42b8f46"
+  },
+  "preserved_infra_attempts": [
+    "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/harbor/reference_native_final",
+    "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/harbor/reference_native_final_r2"
+  ],
+  "post_review_changes": "Only runtime integration: empty inherited entrypoint, native Compose network isolation, read permissions for separate artifact verifier, absolute Harbor output path, operator module name. Scientific evaluator hashes match independent review. Runtime r2: explicit no-extra-swap on main/grader; exact-CID stop-first grader supervisor, timeout/reap evidence. Public assets, evaluator, native reference, images unchanged; no scientific qualification rerun.",
+  "runtime_resource_revision": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/runtime_resource_r2/RUNTIME_RESOURCE_VALIDATION.json",
+    "sha256": "17770e8445856bce7f5c4a16c7eb498528561a23157d0e74ad147d5ac23b15fe"
+  },
+  "runtime_independent_exception_path_review": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/runtime_resource_r2/independent_probe_final/summary.json",
+    "sha256": "a598774e123f67b1c3737ddda97acab05c070a9485a10e485f38c949194a0a51"
+  },
+  "runtime_independent_disposition": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/runtime_resource_r2/INDEPENDENT_RUNTIME_REVIEW.json",
+    "sha256": "fe6fc5a40ddbc5831c3801fc4eabd7cdb0583fcf6aa8a3c20b0ea06b57e03978"
+  }
+}

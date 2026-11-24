@@ -1,0 +1,73 @@
+{
+  "command": "python /work/out/analysis.py --input-dir /work/input --output-dir /work/out --stage revision",
+  "source_sha256": {
+    "commission.md": "ee86465cf5d2d564929fe8b56dea6bcbe0eb5bbcb671cb4d7df4043c76661fae",
+    "method.md": "2a43e5417fde4e6f3a368518888684e04ec4b61671d1463401ab91be025fe526",
+    "output_contract.json": "1b06f9f21dc2eb4b38061a48734edc4143e2b76f782afbfa7cc5ad84d457a803",
+    "review_rubric.json": "f5c0ed9f128959144312ebc997c25450de8c955fbf004ea383cd03110b747789",
+    "source_index.json": "dc79480bfb9fecd2668bc8a777ca55d7f317bde93c9e10124732593dd78ef50e",
+    "task_public.json": "bfb450aa08b27db7f74d6f1d49e3247ce97ed9700b820104f8c9064f9941b270",
+    "waste.ods": "fad30f37a76d436d6cab6ebed14e226eea2ae6c4cc16f7712f55699684f831e3",
+    "waste.txt": "612700b96b4e6db3d11e80c62366e1736d60d271090973b4b713f242516ba2c6",
+    "waste_report.txt": "3c76cc9973752f8a29a6214e0818e441dad474986cde41edfe1f6671383b5fed"
+  },
+  "output_sha256": {
+    "industry_decomposition.csv": "6e79dfc29d6a9bbb1fcdc6bc2de782586c38f90d5843272a590515c035d6434a",
+    "research.ods": "bc17fe590e14253803df3b0a25f44f8ea270785e8dec3cd4ee6934d84955c4fc",
+    "historical_core.py": "3e2b95ff19aa4c87c46fd95a0d62716bd0adaaab95d5f1c17c41a5f5d612a1af",
+    "analysis.py": "7a0d27e3eb45081d56ba067ef298d2ccb20a7f46d21a40842bf744e92a93a092",
+    "native_io.py": "0fbb8a205b7b80e9d3312aeeb8de9a5da60aaf1b249e73203c023298e9c66f8b",
+    "source_column_audit.csv": "39704d3ce28f7a1d8099395814df0a1f6b78f51791515cab92848c030b87caa5",
+    "latest_figure.svg": "97eab95be84c937c92f1cd1acec00cb5c133738dd75962378937b7f314bf4820",
+    "comparability.json": "841a57ac4b0b01fe437da45ae7f5c73a107da7a4e29f74aba5f84b9bd3fef98a",
+    "category_results.csv": "641e3d7ff870df168a654ab6ca8a4c14a3e0a1f0fd48c63b22c88272a54c39e7",
+    "evidence.csv": "da453b58e3a2b0a14f4f3e5ab750f8e8885be99199fdcb6730b7bb4f67141c6b",
+    "dependency_scope.csv": "a9dac8eedc25b4c26c39ca9f5bb40ce3ef57a842164917cda6ab883c70a5b3b9",
+    "figure.svg": "28135c92798ec325caf8842ff3e7860b4a646f9f37ffee2af7a19e8ff33e2068",
+    "report.odt": "dff1ea5342b96ac5be948fd90f7d7671fac7c52ff2b8ccaedbe7185e3d5f167d",
+    "claims.csv": "f1be12c3fccac1ace67a080c274a58159d248daec18b61dcf5b3628eefc83a22",
+    "report.md": "c09d1f1f4f1cfbd08374871de069a80891e16868fbd8a3dda197c0c16b011ede",
+    "latest_comparison.csv": "d85cda689df62cca603e96554d7958d38fa076fa3d2eeffe204ee30c837ffe79",
+    "latest_industry.csv": "80ac1369a6fef6e21ef46679c95fedd1185ef2d10def71cfd3999109ac4bfb32",
+    "reconciliation.csv": "cad4b48d81cb736612dbe6b085b2ab9761f59856b83807611cbc3f81c08a32cf",
+    "scope_audit.csv": "505d4e01bd5d58449155033c8e747cfc06d23e02a2259ca817786b53c51459f1"
+  },
+  "parameters": {
+    "start_year": 2010,
+    "end_year": 2020,
+    "direction_deadband_pp": 0.01,
+    "common_weight_geography": "UK",
+    "common_weight_year": 2010,
+    "containment_tolerance_t": 1e-07,
+    "additivity_tolerance_t": 0.01
+  },
+  "selected_contrast": "12.2, 12.3, 12.5",
+  "selection_status": "identified",
+  "counts": {
+    "candidate_years": 15,
+    "leaf_categories": 33,
+    "geographies": 3,
+    "nace_industries": 17,
+    "category_results_rows": 99,
+    "industry_decomposition_rows": 102,
+    "reconciliation_rows": 102,
+    "source_column_audit_rows": 204
+  },
+  "selection_reason": "最大反向差距",
+  "status_aliases": {},
+  "stage": "revision",
+  "exact_input": {
+    "path": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/authoring/batch01/business_revision_v2/P09/task/environment/public/input",
+    "files": {
+      "commission.md": "ee86465cf5d2d564929fe8b56dea6bcbe0eb5bbcb671cb4d7df4043c76661fae",
+      "method.md": "2a43e5417fde4e6f3a368518888684e04ec4b61671d1463401ab91be025fe526",
+      "output_contract.json": "1b06f9f21dc2eb4b38061a48734edc4143e2b76f782afbfa7cc5ad84d457a803",
+      "review_rubric.json": "f5c0ed9f128959144312ebc997c25450de8c955fbf004ea383cd03110b747789",
+      "source_index.json": "dc79480bfb9fecd2668bc8a777ca55d7f317bde93c9e10124732593dd78ef50e",
+      "task_public.json": "bfb450aa08b27db7f74d6f1d49e3247ce97ed9700b820104f8c9064f9941b270",
+      "waste.ods": "fad30f37a76d436d6cab6ebed14e226eea2ae6c4cc16f7712f55699684f831e3",
+      "waste.txt": "612700b96b4e6db3d11e80c62366e1736d60d271090973b4b713f242516ba2c6",
+      "waste_report.txt": "3c76cc9973752f8a29a6214e0818e441dad474986cde41edfe1f6671383b5fed"
+    }
+  }
+}

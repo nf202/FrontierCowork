@@ -1,0 +1,238 @@
+{
+  "schema": "replacement.grading-revision.v1",
+  "task_id": "24",
+  "grading_revision": "empty_sequencer_r1",
+  "status": "CORRECTED_SCORER_FROZEN_REASSESSMENT_PENDING",
+  "author": "/root/replace_external_24",
+  "independent_validator": "/root/replace_external_24/validator",
+  "created_at": "2026-10-11T19:33:42.870447+00:00",
+  "issue": "Public contract bans render replacement, but old blanket truthiness test rejected an allocated empty sequence editor.",
+  "correction": {
+    "only_predicate_changed": true,
+    "accepted": "use_nodes=false and editor absent or sequences_all empty",
+    "nonempty_sequencer_still_rejected": true,
+    "compositor_rule_unchanged": true,
+    "other_scene_ast_unchanged": true,
+    "full_evaluator_bytes_unchanged": true
+  },
+  "candidate_changed": false,
+  "public_input_changed": false,
+  "model_attempts_added": 0,
+  "model_input_ready": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/READY_FOR_ASTRA.json",
+    "sha256": "40e5533a477e08ae41909ec05cc07d070f8d02ee8b8b774da4d18f1382cb6a3c"
+  },
+  "model_input_revision": "20261012-original-runtime-r2",
+  "public_inventory": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/PUBLIC_INVENTORY.json",
+    "sha256": "3ee45d93dea75bc38f9de7e9cd985df15539721efebec00d5a310c6fd20d6590"
+  },
+  "public_contract": [
+    {
+      "source": {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/public/instruction.md",
+        "sha256": "2d581ba7d198b7ee182b405ac0feb38c92db0e4d20cdecfc62ec77033f7f9b0e"
+      },
+      "clause": "Do not use linked libraries, compositor/sequencer render replacement, external caches, scripts or animation drivers."
+    },
+    {
+      "source": {
+        "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/public/vision/export_spec.json",
+        "sha256": "45be90baff8968993005bcb61e6ec9598b7d7564e68bf4386e157284fbf5f7ef"
+      },
+      "clause": "No render-time modifiers, external libraries, drivers, compositor or sequencer replacement."
+    }
+  ],
+  "original_raw": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/fresh_astra_run01_grade_20261012/result.json",
+    "sha256": "622f8d1ace3c6059cc9f1ecfbac4af582f8cc73244099a5360fb82a3ad34c3fc"
+  },
+  "preserved_raw_copy": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/original/raw_result.json",
+    "sha256": "622f8d1ace3c6059cc9f1ecfbac4af582f8cc73244099a5360fb82a3ad34c3fc"
+  },
+  "historical_raw_status": "scored",
+  "historical_raw_score": 0.0,
+  "historical_checks_passed": 9,
+  "historical_checks_total": 11,
+  "original_independent_report": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/fresh_astra_run01_control_20261012/INDEPENDENT_GRADE_REVIEW.json",
+    "sha256": "c947f572d64446791a04b2c66de84f479ee6ba8c2fce98029ff0c1c818166a93"
+  },
+  "original_seal": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/runtime/sessions/replacement24-astra-run01/sealed/receipt.json",
+    "sha256": "4332408524df5b93e786f216e827ec1cc05b75c4323ea5d2ef279a4fb469051e"
+  },
+  "read_only_scene_inspection": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/reviews/24/fresh_astra_run01_scene_inspection_20261012/native/scene_structure.json",
+    "sha256": "98a73317559cde2cd9a7fd953750925124763261d0ed57bf5065afa4eae113cf"
+  },
+  "original_checker": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/original/check_scene.py",
+    "sha256": "801688f5d74fa802c4e3cdea8e0b9cccc51e78c587f68c9a79ef669198dde4e6"
+  },
+  "corrected_checker": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/tests/revision_evaluator/check_scene.py",
+    "sha256": "1b611e1c49928d4f88525c8abe9fbcebe40008a9d05de79337a0c5137a595d66"
+  },
+  "predicate_regression": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/evidence/PREDICATE_AND_ENTRY_REGRESSION.json",
+    "sha256": "6b03bf8e0221e18106d55ec41e207e30d37a455a39e60f99f3ebeff9bfe74676"
+  },
+  "reuse_policy": "Only the original nine PASS checks may be reused after verifying the exact historical seal. Both full original scene components must run including geometry/material/animation/visibility and native render/OBJ/pixel freshness. Future default grading executes all eleven components.",
+  "revised_score": null,
+  "verifier_image": "sha256:e9568462b67057473d0250c4e3014beba7a40a28f269f743a61ab3a66bb4aaa5",
+  "effective_harbor_entry": {
+    "overlay_source": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/tests/test.sh",
+      "sha256": "182498d8e880fe8e7f43041fdd49eda4eb58942a23e04f5d3acd8d5b350d381b"
+    },
+    "preserved_historical_test": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/original/test.sh",
+      "sha256": "3012a88ae29fa552b832c0b35bc6198f84adf38c5e3c7671f07c92a089ddaccc"
+    },
+    "install_destination": "ASSEMBLED_TASK_ROOT/tests/test.sh",
+    "payload_destination": "ASSEMBLED_TASK_ROOT/grading_revisions/empty_sequencer_r1",
+    "additional_overlay_files": [
+      {
+        "source": {
+          "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/tests/revision_baseline/receipt.json",
+          "sha256": "4332408524df5b93e786f216e827ec1cc05b75c4323ea5d2ef279a4fb469051e"
+        },
+        "relative_destination": "tests/revision_baseline/receipt.json",
+        "new_file_no_historical_target": true
+      },
+      {
+        "source": {
+          "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/tests/revision_baseline/result.json",
+          "sha256": "622f8d1ace3c6059cc9f1ecfbac4af582f8cc73244099a5360fb82a3ad34c3fc"
+        },
+        "relative_destination": "tests/revision_baseline/result.json",
+        "new_file_no_historical_target": true
+      },
+      {
+        "source": {
+          "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/tests/revision_entry.py",
+          "sha256": "3e8dbed5019115d01acc1f587b29dd7ce8a1c39d55cd2da379c45795b7bf15ce"
+        },
+        "relative_destination": "tests/revision_entry.py",
+        "new_file_no_historical_target": true
+      },
+      {
+        "source": {
+          "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/tests/revision_evaluator/check_scene.py",
+          "sha256": "1b611e1c49928d4f88525c8abe9fbcebe40008a9d05de79337a0c5137a595d66"
+        },
+        "relative_destination": "tests/revision_evaluator/check_scene.py",
+        "new_file_no_historical_target": true
+      },
+      {
+        "source": {
+          "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/tests/revision_evaluator/evaluate.py",
+          "sha256": "63e284e82c03184fa1a432936e10c480a83150c14ab981e62aab024b89cf9dae"
+        },
+        "relative_destination": "tests/revision_evaluator/evaluate.py",
+        "new_file_no_historical_target": true
+      },
+      {
+        "source": {
+          "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/tests/scene_reassessment.py",
+          "sha256": "90d58988ec49f14be4392100be116d916476554b92a2eb75b9c2912ede9c22dd"
+        },
+        "relative_destination": "tests/scene_reassessment.py",
+        "new_file_no_historical_target": true
+      }
+    ],
+    "application": "Preserve historical task/root and include frozen revision payload. Replace only effective tests/test.sh and install declared new tests files. Standard Harbor tests upload then invokes corrected private evaluator automatically.",
+    "runtime_mode": "standard-harbor-0.24-separate-native-verifier",
+    "future_runs_recompute_all_original_components": true
+  },
+  "effective_native_entry": {
+    "argv": [
+      "/usr/bin/python3",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/operator/grade_candidate.py",
+      "--session",
+      "{SESSION}",
+      "--owner",
+      "{OWNER}",
+      "--cid",
+      "{FULL_CID}",
+      "--evidence",
+      "{FRESH_EVIDENCE_DIRECTORY}"
+    ],
+    "entry": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/operator/grade_candidate.py",
+      "sha256": "aab05ad4d306ea10a4c6f59f77f476209c939b11951d2e5c481ec9c9e9968415"
+    },
+    "supervisor": {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/operator/grader_process.py",
+      "sha256": "62e47f175f002d16d3559381754ed4e184a604a189dfc48930f99408399e3dc2"
+    },
+    "default_mode": "full",
+    "timeout_seconds": 600,
+    "private_tests_readonly_mount": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/grading_revisions/empty_sequencer_r1/tests",
+    "same_seal_reassessment_extra_argv": [
+      "--mode",
+      "same-seal-scenes"
+    ]
+  },
+  "unchanged_sources": [
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/private/evaluate.py",
+      "sha256": "63e284e82c03184fa1a432936e10c480a83150c14ab981e62aab024b89cf9dae",
+      "task_relative_path": "private/evaluate.py"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/private/check_scene.py",
+      "sha256": "801688f5d74fa802c4e3cdea8e0b9cccc51e78c587f68c9a79ef669198dde4e6",
+      "task_relative_path": "private/check_scene.py"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/PUBLIC_INVENTORY.json",
+      "sha256": "3ee45d93dea75bc38f9de7e9cd985df15539721efebec00d5a310c6fd20d6590",
+      "task_relative_path": "PUBLIC_INVENTORY.json"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/READY_FOR_ASTRA.json",
+      "sha256": "40e5533a477e08ae41909ec05cc07d070f8d02ee8b8b774da4d18f1382cb6a3c",
+      "task_relative_path": "READY_FOR_ASTRA.json"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/runtime/images.json",
+      "sha256": "deb60b5e0c64bc18f4dd054b713edfc388244fd9003886730f398ee43faea301",
+      "task_relative_path": "runtime/images.json"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/runtime/session_ops.py",
+      "sha256": "b1761cf11cee18912509d20113e49368d10246b79b8d2a8cfc3f8d9f259cfa87",
+      "task_relative_path": "runtime/session_ops.py"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_replacements_20261012/tasks/24/runtime/grader_process.py",
+      "sha256": "3586854362a5f77fcfeebd5e0dc911fbb41208715c1be31d733833c5c3a3b899",
+      "task_relative_path": "runtime/grader_process.py"
+    }
+  ],
+  "revision_files": {
+    "README.md": "63c8fc11680d89984b0964e79eb7bf9d76a3020d3e6efe0f4246cbcc0255edc8",
+    "evidence/PREDICATE_AND_ENTRY_REGRESSION.json": "6b03bf8e0221e18106d55ec41e207e30d37a455a39e60f99f3ebeff9bfe74676",
+    "freeze_revision.py": "f614614952997aa2010b66671fa6959244a9cba2b63e893ba0f2ed1d7db22dd7",
+    "operator/grade_candidate.py": "aab05ad4d306ea10a4c6f59f77f476209c939b11951d2e5c481ec9c9e9968415",
+    "operator/grader_process.py": "62e47f175f002d16d3559381754ed4e184a604a189dfc48930f99408399e3dc2",
+    "original/check_scene.py": "801688f5d74fa802c4e3cdea8e0b9cccc51e78c587f68c9a79ef669198dde4e6",
+    "original/entry.py": "96c332ca3b8ba928fd243c03e75b5944899383c47717a573dc39f19c7c353f85",
+    "original/evaluate.py": "63e284e82c03184fa1a432936e10c480a83150c14ab981e62aab024b89cf9dae",
+    "original/raw_result.json": "622f8d1ace3c6059cc9f1ecfbac4af582f8cc73244099a5360fb82a3ad34c3fc",
+    "original/test.sh": "3012a88ae29fa552b832c0b35bc6198f84adf38c5e3c7671f07c92a089ddaccc",
+    "test_revision.py": "2f366ecb7737bb679a6c628ec10b8c6875aeca345b5230045e46d93e925910ea",
+    "tests/docker-compose.yaml": "21e6218707119de8d0b66c5c890ffd5818bbba36d44b58bf860e956de43e7497",
+    "tests/entry.py": "96c332ca3b8ba928fd243c03e75b5944899383c47717a573dc39f19c7c353f85",
+    "tests/revision_baseline/receipt.json": "4332408524df5b93e786f216e827ec1cc05b75c4323ea5d2ef279a4fb469051e",
+    "tests/revision_baseline/result.json": "622f8d1ace3c6059cc9f1ecfbac4af582f8cc73244099a5360fb82a3ad34c3fc",
+    "tests/revision_entry.py": "3e8dbed5019115d01acc1f587b29dd7ce8a1c39d55cd2da379c45795b7bf15ce",
+    "tests/revision_evaluator/check_scene.py": "1b611e1c49928d4f88525c8abe9fbcebe40008a9d05de79337a0c5137a595d66",
+    "tests/revision_evaluator/evaluate.py": "63e284e82c03184fa1a432936e10c480a83150c14ab981e62aab024b89cf9dae",
+    "tests/scene_reassessment.py": "90d58988ec49f14be4392100be116d916476554b92a2eb75b9c2912ede9c22dd",
+    "tests/test.sh": "182498d8e880fe8e7f43041fdd49eda4eb58942a23e04f5d3acd8d5b350d381b"
+  }
+}

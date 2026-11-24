@@ -1,0 +1,97 @@
+{
+  "checks": 2013,
+  "issues": [],
+  "stages": [
+    {
+      "stage": 1,
+      "logical_requests": 10,
+      "actions": 9,
+      "raw_window": 602.606821,
+      "excluded": 0,
+      "adjusted": 602.606821
+    },
+    {
+      "stage": 2,
+      "logical_requests": 4,
+      "actions": 3,
+      "raw_window": 141.513109,
+      "excluded": 0,
+      "adjusted": 141.513109
+    },
+    {
+      "stage": 3,
+      "logical_requests": 5,
+      "actions": 4,
+      "raw_window": 856.037967,
+      "excluded": 493.3002057558624,
+      "adjusted": 362.7377612441376
+    },
+    {
+      "stage": 4,
+      "logical_requests": 5,
+      "actions": 4,
+      "raw_window": 362.928294,
+      "excluded": 0,
+      "adjusted": 362.928294
+    },
+    {
+      "stage": 5,
+      "logical_requests": 5,
+      "actions": 4,
+      "raw_window": 155.184875,
+      "excluded": 0,
+      "adjusted": 155.184875
+    },
+    {
+      "stage": 6,
+      "logical_requests": 6,
+      "actions": 5,
+      "raw_window": 227.074628,
+      "excluded": 0,
+      "adjusted": 227.074628
+    },
+    {
+      "stage": 7,
+      "logical_requests": 4,
+      "actions": 3,
+      "raw_window": 204.218192,
+      "excluded": 0,
+      "adjusted": 204.218192
+    },
+    {
+      "stage": 8,
+      "logical_requests": 5,
+      "actions": 4,
+      "raw_window": 281.045269,
+      "excluded": 0,
+      "adjusted": 281.045269
+    },
+    {
+      "stage": 9,
+      "logical_requests": 4,
+      "actions": 3,
+      "raw_window": 120.023093,
+      "excluded": 0,
+      "adjusted": 120.023093
+    },
+    {
+      "stage": 10,
+      "logical_requests": 4,
+      "actions": 3,
+      "raw_window": 106.888199,
+      "excluded": 0,
+      "adjusted": 106.888199
+    }
+  ],
+  "corpus_snapshot_timing_note": "Task preregistration and corpus snapshot precede this trial; every execution file matches except independently reconstructed IPAM-only allocation.",
+  "status": "pass",
+  "responses": 52,
+  "actions": 42,
+  "http_attempts": 54,
+  "recoveries": 2,
+  "raw_seconds": 3057.520447,
+  "excluded_seconds": 493.3002057558624,
+  "adjusted_seconds": 2564.2202412441375,
+  "tool_seconds": 44.565075,
+  "interpretation": "Execution-window upper bound includes successful response/tool latency; not isolated active generation or intrinsic difficulty. No added agent sleeps. Single observation only."
+}

@@ -1,0 +1,129 @@
+{
+  "schema": "P05-business-candidate-execution-contract-v2",
+  "status": "unfrozen_integrator_review_required",
+  "task_id": "P05",
+  "candidate_version": "business_revision_v2",
+  "formal_execution_authorized": false,
+  "old_slot": {
+    "classification": "infrastructure_invalid",
+    "strict_pass": null,
+    "infra_r1": "consumed_no_reset",
+    "inherit_score": false
+  },
+  "initial_agent_visibility": {
+    "instruction": "task/instruction.md",
+    "build_context": "task/environment",
+    "docker_copy_allowlist": [
+      "environment/public/**"
+    ],
+    "agent_paths": [
+      "/work/input/commission.md",
+      "/work/input/editing_contract.md",
+      "/work/input/rubric.md",
+      "/work/input/claims_register.docx",
+      "/work/input/meeting_questions.docx",
+      "/work/input/project/research.xlsx",
+      "/work/input/project/differences.xlsx",
+      "/work/input/project/memo.docx",
+      "/work/input/sources/**"
+    ],
+    "output": "/work/out",
+    "forbidden_initial_paths": [
+      "/tests",
+      "/solution",
+      "/provenance",
+      "/authoring",
+      "future payloads",
+      "host archives",
+      "budget host files"
+    ],
+    "no_mount_of_repo": true
+  },
+  "stages": [
+    {
+      "id": "whole",
+      "agent_instruction": "instruction.md",
+      "initial_inputs": "environment/public/input",
+      "dynamic_delivery": null,
+      "collect_script": "stages/collect.py",
+      "host_archive": "Integrator supplies a fresh episode-specific archive path; no fixed global or other-slot path.",
+      "collect_cli": "python stages/collect.py --submission <collected-output-directory> --archive <fresh-episode-archive-directory>",
+      "archive_semantics": "Copy actual outputs and hash manifest; does not attest identity, budget or native rendering."
+    }
+  ],
+  "future_payloads": [],
+  "dynamic_event_reason": "No D claim: all filings and constructed office materials are initial inputs. Business dependencies are not timed deliveries.",
+  "budget": {
+    "wall_seconds": 5400,
+    "tool_actions": 600,
+    "exhaustion_action": 601,
+    "scope": "cumulative whole episode",
+    "controller_owned": true,
+    "host_path": "injected by approved runner per episode, never copied from P06",
+    "sleep_or_delay_steps": false
+  },
+  "network": {
+    "agent": "no-network with runner-managed inference exception only",
+    "business_network": false,
+    "verifier": "no-network",
+    "credentials": "runtime-only; absent from package and not read by author"
+  },
+  "dependencies": {
+    "base_image_tag": "coworkbench-research:20261031",
+    "resolved_image_digest": null,
+    "digest_status": "pending actual approved integration; old image digest is not new binding",
+    "python": [
+      "openpyxl",
+      "python-docx",
+      "Pillow"
+    ],
+    "source_audit_only": [
+      "lxml"
+    ],
+    "native_apps": [
+      "LibreOffice Calc and Writer or declared equivalent Office engine"
+    ],
+    "native_app_versions": "pending approved image inventory",
+    "fonts": "Chinese readable fonts plus Latin fonts; pinned inventory and actual rendering pending",
+    "locale": "integrator to pin UTF-8",
+    "timezone": "UTC runtime; scenario timestamps explicitly New York local"
+  },
+  "solution": {
+    "mount": "separate Oracle role only, after admission review",
+    "entry": "solution/solve.sh",
+    "mode": "offline native construction reference; not claimed native recalculation",
+    "requires_initial_public_inputs": true
+  },
+  "verifier": {
+    "environment": "separate no-network",
+    "mounts": [
+      "readonly collected /work/out",
+      "private tests at /tests",
+      "private solution/provenance only for independent reviewer, not Agent"
+    ],
+    "entry": "tests/test.sh",
+    "reward": "technical diagnostic only; unresolved parsing gives diagnostic reward 0 with needs_semantic_review, not strict failure",
+    "native_reopen_recalc": "Required later on copies with actual evidence; not implemented by diagnose.py",
+    "strict_pass": "null until independent professional/visual and runtime review"
+  },
+  "integration_prerequisites": [
+    "Independent new-candidate admission/version/measurement protocol; this author grants none",
+    "Resolve runner raw log separation, root setup and identity adapter review using approved entry, no old-entry fallback",
+    "Check actual build context and visible filesystem/mount list, app versions/fonts and no private leakage",
+    "Verify host evidence paths are per-episode and runner-owned; archive actual outputs and true execution logs",
+    "Run approved real native reopen/recalc/render and Oracle lifecycle only when separately authorized"
+  ],
+  "author_execution": "Layout-only author repair with actual offline LibreOffice calculateAll/save/close/independent reopen/PDF+PNG on hash-bound copies; no model, Oracle, formal episode, or runtime admission.",
+  "offline_native_calibration": {
+    "image": "coworkbench-research:20261031",
+    "image_digest": "sha256:a26107e5bb02ad06e22351ad59c81ec1774d3620919f9e8a06c17cdfaca24541",
+    "application": "LibreOffice 7.4.7.2 40(Build:2)",
+    "chinese_fonts": "installed Noto CJK families",
+    "macro_policy": "NEVER_EXECUTE",
+    "macro_policy_value": 0,
+    "helper": "runs/workflow/office_calculate_all_v3.py",
+    "network": "none",
+    "sources": "read-only",
+    "runtime_binding": "pending; offline observation only"
+  }
+}

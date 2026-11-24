@@ -1,0 +1,23 @@
+{
+  "method": "mean5",
+  "selection_sha256": "d4919f150bac3280f6cc0fd8c3ecaec799587a9cb08e320f2e5c957dc60b2e8f",
+  "period": "2025-02",
+  "n": 19,
+  "quantile_rule": "nearest_rank_no_interpolation",
+  "levels": [
+    {
+      "nominal": 0.8,
+      "lower_rank": 2,
+      "upper_rank": 18,
+      "lower_offset_musd": -38231.0,
+      "upper_offset_musd": 15650.4
+    },
+    {
+      "nominal": 0.9,
+      "lower_rank": 1,
+      "upper_rank": 19,
+      "lower_offset_musd": -64340.8,
+      "upper_offset_musd": 60405.2
+    }
+  ]
+}

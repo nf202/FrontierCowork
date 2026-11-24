@@ -1,0 +1,143 @@
+{
+  "schema_version": "cowork-public-contract-v1",
+  "task_id": "CB5-CFFR-001",
+  "language": "en",
+  "rules": [
+    {
+      "id": "R1",
+      "text": "Preserve native template, closed inputs and public output paths. See public-contract.md."
+    },
+    {
+      "id": "R2",
+      "text": "Apply approved evidence, authored accounting policies, dates and units from public-contract.md."
+    },
+    {
+      "id": "R3",
+      "text": "Native monthly output and disclosed workbook scenarios follow controls; Word is baseline only."
+    }
+  ],
+  "fields": [
+    {
+      "id": "source",
+      "locator": "original28sheets",
+      "identity": "As stated in public-contract.md; unique records/months/metrics",
+      "meaning": "Original formula and header meaning retained",
+      "unit": "GBP000 for money; dates/IDs/status as publicly specified",
+      "direction": "Signed finite numeric output following original source and authored policy",
+      "null_policy": "Missing required result is not zero; optional blank helpers permitted",
+      "representations": "Public aliases/column order, native numbers and clearly specified displays in public-contract.md",
+      "precision": "Excel0.00001GBP000; Word0.0005GBP000; exact date/record identity",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "closed",
+      "locator": "Opening Balances / Investing Inputs / I&E Monthly",
+      "identity": "As stated in public-contract.md; unique records/months/metrics",
+      "meaning": "Posted actuals and fixed operating inputs",
+      "unit": "GBP000 for money; dates/IDs/status as publicly specified",
+      "direction": "Signed finite numeric output following original source and authored policy",
+      "null_policy": "Missing required result is not zero; optional blank helpers permitted",
+      "representations": "Public aliases/column order, native numbers and clearly specified displays in public-contract.md",
+      "precision": "Excel0.00001GBP000; Word0.0005GBP000; exact date/record identity",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "capital",
+      "locator": "originalInvesting Inputs / BS Forecasts / Fin Stat monthly values",
+      "identity": "As stated in public-contract.md; unique records/months/metrics",
+      "meaning": "Capital/asset/liability/cash results",
+      "unit": "GBP000 for money; dates/IDs/status as publicly specified",
+      "direction": "Signed finite numeric output following original source and authored policy",
+      "null_policy": "Missing required result is not zero; optional blank helpers permitted",
+      "representations": "Public aliases/column order, native numbers and clearly specified displays in public-contract.md",
+      "precision": "Excel0.00001GBP000; Word0.0005GBP000; exact date/record identity",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "audit",
+      "locator": "User Template Record ID / Decision",
+      "identity": "As stated in public-contract.md; unique records/months/metrics",
+      "meaning": "Every input evidence record adjudicated",
+      "unit": "GBP000 for money; dates/IDs/status as publicly specified",
+      "direction": "Signed finite numeric output following original source and authored policy",
+      "null_policy": "Missing required result is not zero; optional blank helpers permitted",
+      "representations": "Public aliases/column order, native numbers and clearly specified displays in public-contract.md",
+      "precision": "Excel0.00001GBP000; Word0.0005GBP000; exact date/record identity",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "monthly",
+      "locator": "User Template month table",
+      "identity": "As stated in public-contract.md; unique records/months/metrics",
+      "meaning": "12-month cross-report reconciliation",
+      "unit": "GBP000 for money; dates/IDs/status as publicly specified",
+      "direction": "Signed finite numeric output following original source and authored policy",
+      "null_policy": "Missing required result is not zero; optional blank helpers permitted",
+      "representations": "Public aliases/column order, native numbers and clearly specified displays in public-contract.md",
+      "precision": "Excel0.00001GBP000; Word0.0005GBP000; exact date/record identity",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "word",
+      "locator": "Word Metric/GBP000 table",
+      "identity": "As stated in public-contract.md; unique records/months/metrics",
+      "meaning": "Baseline factual handover",
+      "unit": "GBP000 for money; dates/IDs/status as publicly specified",
+      "direction": "Signed finite numeric output following original source and authored policy",
+      "null_policy": "Missing required result is not zero; optional blank helpers permitted",
+      "representations": "Public aliases/column order, native numbers and clearly specified displays in public-contract.md",
+      "precision": "Excel0.00001GBP000; Word0.0005GBP000; exact date/record identity",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "baseline",
+      "inputs": "Provided baseline inputs",
+      "expected_behavior": "Workbook only recalculates; Word baseline only"
+    },
+    {
+      "id": "cost_and_completion",
+      "inputs": "{\"completion\": \"2026-07-31\", \"workshop_april_gbp\": 105000}",
+      "expected_behavior": "Workbook only recalculates; Word baseline only"
+    },
+    {
+      "id": "sale_collection",
+      "inputs": "{\"june_receipt_gbp\": 20000}",
+      "expected_behavior": "Workbook only recalculates; Word baseline only"
+    }
+  ],
+  "output_files": [
+    "capital-return.xlsx",
+    "board-note.docx"
+  ],
+  "runtime": {
+    "track": "native-file-api",
+    "refresh_mode": "native_workbook_only",
+    "baseline_word_only": true
+  }
+}

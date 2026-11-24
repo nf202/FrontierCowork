@@ -1,0 +1,113 @@
+{
+  "id": "CB5-FOI-001",
+  "title": "Repair FOI outcome bases, historical complaint cohorts and native statistical charts",
+  "language": "en",
+  "source_group_id": "cabinet-office-foi-annual-2024",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "authored_workplace_simulation",
+    "real_user_request": false
+  },
+  "readiness": "engineering_candidate_unmeasured",
+  "features": {
+    "multi_source_reconciliation": true,
+    "cross_application_consistency": true,
+    "long_horizon": "not_established",
+    "multimodal_precision": "native_chart_output_semantics; image_input_not_required"
+  },
+  "rights": {
+    "source": "Crown/OGLv3 subject to exceptions",
+    "release_status": "internal_candidate_pending_source_specific_review"
+  },
+  "assets": [
+    {
+      "path": "environment/input/PROVENANCE.md",
+      "sha256": "98bcc9f8a83d73f4a6089e664917710aed4406fc280d6300d391417fc72528e1",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "authored_case_or_contract",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/case.json",
+      "sha256": "6b6ac55f92cfcf6737504416e7153b6ba5ee8e769ffe6150af0f18e41254b043",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "authored_case_or_contract",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/draft.pptx",
+      "sha256": "b6d829d3564566d04bbd28adec5b821a78b3a6c5054a4b37cddc01b46e86faf2",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "authored_case_or_contract",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/foi-annual-2024.csv",
+      "sha256": "8eb2df57057e2bddeaf988540b77e06118351964de3eddaf313dcce3be893a47",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/68108ef4b0d43971b07f5c84/foi-statistics-annual-2024-published-data.csv",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_original",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/foi-annual-2024.ods",
+      "sha256": "dcb451fd1d4284ecd5325c5d8102c5c1de2b1b5ca174d32f5d144ecd31c74e75",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/680f43b711d566056bcae916/foi-statistics-annual-2024-statistical-tables.ods",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_original",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/foi-bulletin.html",
+      "sha256": "4fc17276be27e897728e694c0293dfdb5290f7f01e15cb556ae2ee57e76083ba",
+      "origin_url": "https://www.gov.uk/government/statistics/freedom-of-information-statistics-annual-2024/freedom-of-information-statistics-annual-2024-bulletin",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_original",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/foi-outcomes-excluding.png",
+      "sha256": "d78a700867412cf54e322c3fd7a19f0fc02302625388687644bae16965b69a50",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/67fe6e5eb73354468d1354b8/s960_outcomes_bars_excl_refusals_2024.png",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_original",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/foi-outcomes.png",
+      "sha256": "621385df18d0aaa84b52f10eeb0229c8cd186e63b99be588ad3a1756e17f97ce",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/67fe6e49712bf73dea1354a2/s960_outcomes_bars_2024.png",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_original",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/public-contract.json",
+      "sha256": "f80d36e681cd17cc2632b7a881fb94e93ee5da83d21bec7223e4d81d446a3547",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "authored_case_or_contract",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/review-request.md",
+      "sha256": "4e2b0d43b098cc668a24c20458a00e65ee882a320553ae0caa30d2bfcd92d1ea",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "authored_case_or_contract",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "c872a9c0a9076adcb53e4103cf930956427c5cd571fad635c01ced61435bbba2",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "authored_case_or_contract",
+      "is_benchmark_task": false
+    }
+  ],
+  "protocol_revision": "foi001-explicit-delivery-v3"
+}

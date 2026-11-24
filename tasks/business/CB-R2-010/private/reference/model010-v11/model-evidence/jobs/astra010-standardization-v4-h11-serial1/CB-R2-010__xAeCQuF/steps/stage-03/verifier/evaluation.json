@@ -1,0 +1,1962 @@
+{
+  "task_id": "CB-R2-010",
+  "stage": 3,
+  "reward": 1,
+  "checks": [
+    {
+      "name": "editable_workbook_present",
+      "passed": true
+    },
+    {
+      "name": "required_sheets",
+      "passed": true
+    },
+    {
+      "name": "Records:headers",
+      "passed": true
+    },
+    {
+      "name": "Summary:headers",
+      "passed": true
+    },
+    {
+      "name": "all_original_source_observations",
+      "passed": true
+    },
+    {
+      "name": "public_policy",
+      "passed": true
+    },
+    {
+      "name": "protected_review:B2",
+      "passed": true
+    },
+    {
+      "name": "protected_review:B3",
+      "passed": true
+    },
+    {
+      "name": "protected_review:B4",
+      "passed": true
+    },
+    {
+      "name": "protected_dashboard:A1",
+      "passed": true
+    },
+    {
+      "name": "protected_dashboard:A2",
+      "passed": true
+    },
+    {
+      "name": "protected_dashboard:A3",
+      "passed": true
+    },
+    {
+      "name": "protected_dashboard:A4",
+      "passed": true
+    },
+    {
+      "name": "protected_dashboard:A5",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('jan', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('jan', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('jan', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('jan', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('jan', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('jan', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('jan', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('jan', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('jan', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('jan', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('jan', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('jan', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('jan', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('jan', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('jan', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('feb', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('feb', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('feb', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('feb', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('feb', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('feb', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('feb', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('feb', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('feb', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('feb', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('feb', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('feb', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('feb', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('feb', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('feb', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('mar', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('mar', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('mar', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('mar', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('mar', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('mar', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('mar', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('mar', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('mar', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('mar', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('mar', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('mar', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('mar', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('mar', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('mar', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('apr', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('apr', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('apr', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('apr', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('apr', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('apr', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('apr', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('apr', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('apr', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('apr', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('apr', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('apr', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('apr', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('apr', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('apr', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('may', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('may', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('may', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('may', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('may', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('may', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('may', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('may', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('may', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('may', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('may', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('may', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('may', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('may', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('may', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('jun', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('jun', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('jun', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('jun', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('jun', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('jun', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('jun', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('jun', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('jun', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('jun', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('jun', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('jun', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('jun', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('jun', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('jun', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('jul', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('jul', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('jul', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('jul', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('jul', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('jul', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('jul', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('jul', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('jul', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('jul', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('jul', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('jul', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('jul', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('jul', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('jul', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('aug', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('aug', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('aug', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('aug', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('aug', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('aug', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('aug', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('aug', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('aug', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('aug', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('aug', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('aug', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('aug', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('aug', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('aug', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('sep', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('sep', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('sep', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('sep', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('sep', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('sep', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('sep', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('sep', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('sep', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('sep', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('sep', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('sep', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('sep', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('sep', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('sep', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('oct', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('oct', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('oct', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('oct', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('oct', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('oct', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('oct', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('oct', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('oct', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('oct', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('oct', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('oct', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('oct', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('oct', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('oct', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('nov', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('nov', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('nov', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('nov', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('nov', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('nov', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('nov', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('nov', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('nov', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('nov', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('nov', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('nov', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('nov', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('nov', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('nov', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('dec', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('dec', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('dec', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('dec', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('dec', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('dec', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('dec', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('dec', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('dec', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('dec', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "baseline:unique_known_group:('dec', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:count:('dec', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:yes:('dec', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:rate:('dec', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:flag:('dec', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "baseline:all_36_groups",
+      "passed": true
+    },
+    {
+      "name": "baseline:display_month_order",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:sep:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:sep:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:sep:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:sep:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:sep:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:sep:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:sep:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:sep:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:sep:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:oct:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:oct:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:oct:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:oct:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:oct:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:oct:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:oct:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:oct:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:oct:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:nov:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:nov:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:nov:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:nov:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:nov:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:nov:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:nov:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:nov:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:nov:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:dec:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:dec:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:dec:cellular",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:dec:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:dec:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:dec:telephone",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_n:dec:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_rate:dec:NaN",
+      "passed": true
+    },
+    {
+      "name": "baseline:dashboard_small_sample:dec:NaN",
+      "passed": true
+    },
+    {
+      "name": "dashboard_public_headers",
+      "passed": true
+    },
+    {
+      "name": "all_summary_derived_cells_are_formulas",
+      "passed": true
+    },
+    {
+      "name": "native_chart_count",
+      "passed": true
+    },
+    {
+      "name": "chart_0:native_data_ranges",
+      "passed": true
+    },
+    {
+      "name": "chart_0:zero_baseline",
+      "passed": true
+    },
+    {
+      "name": "rate_axis_fraction_scale",
+      "passed": true
+    },
+    {
+      "name": "chart_0:legend_present",
+      "passed": true
+    },
+    {
+      "name": "chart_0:category_range",
+      "passed": true
+    },
+    {
+      "name": "chart_0:legend_nonempty:0",
+      "passed": true
+    },
+    {
+      "name": "chart_0:simple_legend_matches_channel:0",
+      "passed": true
+    },
+    {
+      "name": "chart_0:category_range",
+      "passed": true
+    },
+    {
+      "name": "chart_0:legend_nonempty:1",
+      "passed": true
+    },
+    {
+      "name": "chart_0:simple_legend_matches_channel:1",
+      "passed": true
+    },
+    {
+      "name": "chart_0:category_range",
+      "passed": true
+    },
+    {
+      "name": "chart_0:legend_nonempty:2",
+      "passed": true
+    },
+    {
+      "name": "chart_0:simple_legend_matches_channel:2",
+      "passed": true
+    },
+    {
+      "name": "chart_1:native_data_ranges",
+      "passed": true
+    },
+    {
+      "name": "chart_1:zero_baseline",
+      "passed": true
+    },
+    {
+      "name": "chart_1:legend_present",
+      "passed": true
+    },
+    {
+      "name": "chart_1:category_range",
+      "passed": true
+    },
+    {
+      "name": "chart_1:legend_nonempty:0",
+      "passed": true
+    },
+    {
+      "name": "chart_1:simple_legend_matches_channel:0",
+      "passed": true
+    },
+    {
+      "name": "chart_1:category_range",
+      "passed": true
+    },
+    {
+      "name": "chart_1:legend_nonempty:1",
+      "passed": true
+    },
+    {
+      "name": "chart_1:simple_legend_matches_channel:1",
+      "passed": true
+    },
+    {
+      "name": "chart_1:category_range",
+      "passed": true
+    },
+    {
+      "name": "chart_1:legend_nonempty:2",
+      "passed": true
+    },
+    {
+      "name": "chart_1:simple_legend_matches_channel:2",
+      "passed": true
+    },
+    {
+      "name": "distinct_chart_purposes",
+      "passed": true
+    },
+    {
+      "name": "probe_changes_every_group_denominator",
+      "passed": true
+    },
+    {
+      "name": "native_recalculation",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('jan', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('jan', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('jan', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('jan', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('jan', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('jan', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('jan', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('jan', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('jan', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('jan', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('jan', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('jan', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('jan', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('jan', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('jan', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('feb', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('feb', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('feb', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('feb', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('feb', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('feb', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('feb', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('feb', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('feb', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('feb', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('feb', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('feb', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('feb', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('feb', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('feb', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('mar', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('mar', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('mar', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('mar', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('mar', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('mar', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('mar', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('mar', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('mar', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('mar', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('mar', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('mar', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('mar', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('mar', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('mar', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('apr', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('apr', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('apr', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('apr', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('apr', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('apr', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('apr', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('apr', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('apr', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('apr', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('apr', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('apr', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('apr', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('apr', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('apr', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('may', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('may', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('may', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('may', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('may', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('may', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('may', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('may', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('may', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('may', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('may', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('may', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('may', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('may', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('may', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('jun', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('jun', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('jun', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('jun', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('jun', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('jun', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('jun', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('jun', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('jun', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('jun', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('jun', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('jun', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('jun', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('jun', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('jun', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('jul', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('jul', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('jul', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('jul', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('jul', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('jul', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('jul', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('jul', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('jul', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('jul', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('jul', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('jul', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('jul', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('jul', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('jul', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('aug', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('aug', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('aug', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('aug', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('aug', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('aug', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('aug', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('aug', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('aug', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('aug', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('aug', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('aug', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('aug', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('aug', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('aug', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('sep', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('sep', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('sep', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('sep', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('sep', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('sep', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('sep', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('sep', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('sep', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('sep', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('sep', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('sep', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('sep', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('sep', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('sep', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('oct', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('oct', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('oct', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('oct', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('oct', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('oct', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('oct', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('oct', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('oct', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('oct', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('oct', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('oct', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('oct', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('oct', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('oct', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('nov', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('nov', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('nov', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('nov', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('nov', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('nov', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('nov', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('nov', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('nov', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('nov', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('nov', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('nov', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('nov', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('nov', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('nov', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('dec', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('dec', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('dec', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('dec', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('dec', 'cellular')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('dec', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('dec', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('dec', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('dec', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('dec', 'telephone')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:unique_known_group:('dec', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:count:('dec', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:yes:('dec', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:rate:('dec', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:flag:('dec', 'NaN')",
+      "passed": true
+    },
+    {
+      "name": "perturbed:all_36_groups",
+      "passed": true
+    },
+    {
+      "name": "perturbed:display_month_order",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:sep:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:sep:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:sep:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:sep:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:sep:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:sep:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:sep:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:sep:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:sep:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:oct:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:oct:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:oct:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:oct:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:oct:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:oct:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:oct:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:oct:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:oct:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:nov:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:nov:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:nov:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:nov:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:nov:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:nov:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:nov:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:nov:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:nov:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:dec:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:dec:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:dec:cellular",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:dec:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:dec:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:dec:telephone",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_n:dec:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_rate:dec:NaN",
+      "passed": true
+    },
+    {
+      "name": "perturbed:dashboard_small_sample:dec:NaN",
+      "passed": true
+    },
+    {
+      "name": "native_render_pdf",
+      "passed": true
+    },
+    {
+      "name": "one_page_native_dashboard",
+      "passed": true
+    },
+    {
+      "name": "submitted_render:dashboard.pdf",
+      "passed": true
+    },
+    {
+      "name": "submitted_render:dashboard.png",
+      "passed": true
+    },
+    {
+      "name": "submitted_png_complete_raster",
+      "passed": true
+    },
+    {
+      "name": "submitted_pdf_decodable",
+      "passed": true
+    },
+    {
+      "name": "handoff_present",
+      "passed": true
+    }
+  ],
+  "legend_labels_for_semantic_review": [],
+  "visual_semantic_status": "independent_review_required",
+  "scope": "Machine invariants and fresh native renders only; clipping, legibility, semantic accuracy and submitted-versus-native render correspondence require independent review. Nontrivial legend wording is reviewed semantically, not rejected or certified by keyword matching."
+}

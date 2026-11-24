@@ -1,0 +1,64 @@
+{
+  "id": "CB5-HMT-004",
+  "title": "Close accepted delivery and reforecast remaining commitments in the HMT annex",
+  "language": "en",
+  "source_group_id": "HMT-business-case-templates",
+  "environment_track": "file_api",
+  "readiness": "implementation_in_progress_not_measured",
+  "request": {
+    "kind": "authored_simulation",
+    "real_user_request": false
+  },
+  "features": {
+    "long_horizon": false,
+    "multi_source_reconciliation": true,
+    "cross_application_consistency": true,
+    "multimodal_precision": false
+  },
+  "assets": [
+    {
+      "path": "environment/input/PROVENANCE.md",
+      "sha256": "20907234327aaf29f68205325ec579d5a0ab9d0cdf89df64c459eb1acd81d7b7",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/case.json",
+      "sha256": "dd930cd03ede9821f83576231300160fa0f8e3f970dcdc3c6147cc4dd8d98da2",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/official-financial-annex.ods",
+      "sha256": "9f5ffcf828e14623ae275a4971593e55128eafd2544da50f764e984af25e5b4b",
+      "kind": "public_original",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/5fb25f228fa8f55defe432b8/Template_Financial_Annex1__all_Business-Justification-cases__1_.ods",
+      "original_sha256": "9f5ffcf828e14623ae275a4971593e55128eafd2544da50f764e984af25e5b4b",
+      "transform": "none"
+    },
+    {
+      "path": "environment/input/public-contract.json",
+      "sha256": "57b3e546d31611a83d356fd42c685dda7001905652d161ca7dcdfdc8a52bf75b",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/PROVENANCE.md"
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "9eeb02978c2a53f1bd4447d841e36d49cb025424ea54828666a0e98b3819db2e",
+      "kind": "public_derivative",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/5fb25f228fa8f55defe432b8/Template_Financial_Annex1__all_Business-Justification-cases__1_.ods",
+      "original_sha256": "9f5ffcf828e14623ae275a4971593e55128eafd2544da50f764e984af25e5b4b",
+      "transform": "Unfilled original ODS converted to XLSX with LibreOffice."
+    }
+  ],
+  "feature_candidates": [
+    "long_horizon_pending_independent_review"
+  ],
+  "rights": {
+    "source": "Government OGLv3 subject to source-page exclusions",
+    "case": "author-generated simulation",
+    "release_status": "internal candidate pending release inventory review"
+  }
+}

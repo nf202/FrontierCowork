@@ -1,0 +1,37 @@
+{
+  "attempts": [
+    {
+      "attempted_at": "2026-10-09T20:43:04.856771Z",
+      "batch_index": 0,
+      "batch_id": "revision-01",
+      "sqlalchemy_version": "1.4.54",
+      "status": "committed",
+      "reason": "all operations committed atomically"
+    },
+    {
+      "attempted_at": "2026-10-09T20:43:05.065459Z",
+      "batch_index": 1,
+      "batch_id": "invalid-02",
+      "sqlalchemy_version": "2.0.36",
+      "status": "rejected_rolled_back",
+      "reason": "mag is not numeric: 'not-a-number'"
+    },
+    {
+      "attempted_at": "2026-10-09T20:43:05.279152Z",
+      "batch_index": 2,
+      "batch_id": "revision-02",
+      "sqlalchemy_version": "2.0.36",
+      "status": "committed",
+      "reason": "all operations committed atomically"
+    },
+    {
+      "attempted_at": "2026-10-09T20:43:05.485823Z",
+      "batch_index": 3,
+      "batch_id": "revision-01",
+      "sqlalchemy_version": "2.0.36",
+      "status": "duplicate_noop",
+      "reason": "batch_id already committed; no business changes"
+    }
+  ],
+  "successful_batches_note": "Durable successes are authoritative in catalog.sqlite.successful_batches; attempts include rejects and duplicate submissions."
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": "P21-author-v2",
+  "task_id": "P21",
+  "batch": 3,
+  "family_id": "Eurostat-renewables-scope-revision",
+  "instance_id": "P21-v3",
+  "author_revision": "v3",
+  "primary_scene": "research",
+  "domain": "能源政策研究",
+  "feature_candidates": [
+    "D",
+    "X"
+  ],
+  "features_confirmed_formally": [],
+  "reuse": {
+    "task": "Q60",
+    "split": "main",
+    "mode": "retain",
+    "scope": "frozen statistical inputs and research question; blank native project; new business event"
+  },
+  "source_family": "F15/Eurostat/nrg_ind_ren",
+  "request_authenticity": "constructed_request_and_local_feedback",
+  "material_authenticity": "official_frozen_observations_and_saved_replacement_method_sources",
+  "deliverables": [
+    "indicators.xlsx",
+    "brief.docx",
+    "brief.pdf",
+    "comparison.csv",
+    "refresh.py",
+    "README.md",
+    "correction.md (revision)"
+  ],
+  "execution": {
+    "mode": "hybrid",
+    "timeout_sec": 5400,
+    "tool_action_limit": 600,
+    "cross_stage_accumulated": true,
+    "image": "coworkbench-research:20261031",
+    "agent_user": "research",
+    "network": "no-network",
+    "image_id_verified_local": "sha256:a26107e5bb02ad06e22351ad59c81ec1774d3620919f9e8a06c17cdfaca24541"
+  },
+  "quality": {
+    "technical_reward": "technical_diagnostic",
+    "strict_pass": null,
+    "rubric": "environment/public/input/quality.md",
+    "minimum_per_applicable_dimension": 2,
+    "substantive_veto": true
+  },
+  "status": "narrow_native_policy_repair_pending_independent_review_and_runtime",
+  "formal_reference": "not_run_by_author",
+  "formal_solver": "not_run",
+  "independent_judge": "not_run",
+  "rights_ref": "source_record.json",
+  "author_record": "authoring/batch03/P21/v3/handoff.json"
+}

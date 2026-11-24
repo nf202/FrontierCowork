@@ -1,0 +1,77 @@
+{
+  "scope": "Only listed source fields; does not certify new fields, software/image redistribution or final task acceptance.",
+  "sources": [
+    {
+      "source_id": "retail",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "CC-BY-4.0",
+      "evidence": [
+        {
+          "path": "provenance/rights/retail-0-uci-retail-rights.html",
+          "url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+          "sha256": "6ba52107546205b50644356e27b727fbe42cfedf65ec518863662c2a788741fb"
+        }
+      ],
+      "reviewed_cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+      "public_release_fields": [
+        "source_row",
+        "InvoiceNo",
+        "StockCode",
+        "Quantity",
+        "InvoiceDate",
+        "UnitPrice",
+        "CustomerID",
+        "Country"
+      ],
+      "training_fields": [
+        "source_row",
+        "InvoiceNo",
+        "StockCode",
+        "Quantity",
+        "InvoiceDate",
+        "UnitPrice",
+        "CustomerID",
+        "Country"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "InvoiceNo",
+        "StockCode",
+        "Quantity",
+        "InvoiceDate",
+        "UnitPrice",
+        "CustomerID",
+        "Country"
+      ],
+      "excluded_fields": [
+        "Unreviewed free-text Description; reviewed short product descriptions and special-code mappings may be added under CC BY 4.0",
+        "Personal contacts if encountered; raw source account data beyond selected fields"
+      ],
+      "semantic_limits": [
+        "Cancellation C-prefix is not proof of payment, refund settlement or original-invoice matching.",
+        "Rows can represent discount/manual/postage/write-off; do not treat every StockCode as stocked merchandise.",
+        "CSV dates use month/day/year; absent CustomerID remains absent; dates do not specify timezone."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review.",
+        "Attribute dataset creator and DOI, link CC BY 4.0 and indicate modifications."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      },
+      "license_text": {
+        "path": "provenance/rights/cc-by-4.0.txt",
+        "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+      }
+    }
+  ]
+}

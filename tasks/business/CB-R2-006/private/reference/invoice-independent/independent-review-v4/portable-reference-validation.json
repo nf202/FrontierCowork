@@ -1,0 +1,48 @@
+{
+  "status": "accepted_with_conditions",
+  "check_count": 7,
+  "checks": [
+    {
+      "name": "isolated-exit:raw_audited",
+      "passed": true
+    },
+    {
+      "name": "exact-independent-output:raw_audited",
+      "passed": true
+    },
+    {
+      "name": "isolated-exit:projection_only",
+      "passed": true
+    },
+    {
+      "name": "exact-independent-output:projection_only",
+      "passed": true
+    },
+    {
+      "name": "source-only56-files",
+      "passed": true
+    },
+    {
+      "name": "no-raw-in-projection-package",
+      "passed": true
+    },
+    {
+      "name": "no-author-or-grader-in-isolated-package",
+      "passed": true
+    }
+  ],
+  "reference_script_sha256": "e5a70f21360aed13bfb4aada3d867e8ec2b0c95a6fc32d68e330e09b069805d3",
+  "output_sha256": {
+    "raw_audited": "057aff4384a76d5022f35ca341cd9c0043996b41f1f840cb5820e6fcf68e3b6a",
+    "projection_only": "057aff4384a76d5022f35ca341cd9c0043996b41f1f840cb5820e6fcf68e3b6a"
+  },
+  "original_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "original_full_record_count": 541909,
+  "selected_invoice_units": 54,
+  "selected_original_lines": 1225,
+  "projection_only_files": 56,
+  "raw_verification_method": "Independent script scans all original CSV logical records with csv.DictReader, filters only original InvoiceNo identities, drops only excluded Description, adds original logical source_row, compares complete ordered field dictionaries per invoice exactly. It checks declared raw SHA and original row count.",
+  "standalone_method": "Derives expected stage values and subject links from the54 previously reviewed source projections, commission and prior source audit metadata. This mode does not claim to reverify the original table.",
+  "publication_boundary": "Original raw CSV includes excluded Description and remains external review evidence; only reviewed projections are required for portable reference. Exact script/output/raw evidence hashes retained.",
+  "model_calls": 0
+}

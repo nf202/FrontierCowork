@@ -1,0 +1,96 @@
+{
+  "schema": "task09-final-rationale-correction-source-check/v1",
+  "executed": true,
+  "candidate_inspected": false,
+  "native_executed": false,
+  "original_evaluator": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/operator/evaluate.py",
+    "sha256": "ba55168dec5462575fd42cb1acdb6087d03a9ef798ec159749e4895789dc5d59"
+  },
+  "corrected_evaluator": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/operator/evaluate_rationale_r4.py",
+    "sha256": "3326148537220a8cb2f000115353bb7ae27b72ea0e4d5407ddcb248dfc3a7152"
+  },
+  "rationale_helper": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/operator/rationale_decision.py",
+    "sha256": "f7ade1ca3506df9c52aff2eb1ba4806ea3c8083a08f45605df8a648a464b678b"
+  },
+  "verifier": {
+    "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/operator/verify_rationale_correction.py",
+    "sha256": "7e24194a7249d35f8d7c5398e7f9d337a5e9ae7efb9aa85024e924a76b197a25"
+  },
+  "original_after_exact_allowlisted_normalization_byte_identical": true,
+  "original_after_exact_allowlisted_normalization_ast_identical": true,
+  "function_ast_identical": {
+    "sha": true,
+    "dump": true,
+    "public_digest": true,
+    "native_inventory": true,
+    "main": false,
+    "main.binding": true,
+    "main.run_replay": true
+  },
+  "narrow_delta_count": 7,
+  "deltas": [
+    "Representation-neutral rationale helper import and explicit version constants",
+    "CLI accepts final phase only; checkpoint/signing branch is unreachable",
+    "Verify immutable original evaluator SHA before invoking unchanged Ledger binding_for",
+    "Verify historical signed evaluator field against that exact original SHA, never corrected SHA",
+    "Replace hidden string/min60 predicate with substantive string-or-structured rationale check",
+    "Separately record actual corrected code/helper hashes and legacy authority hash in result",
+    "Module description only"
+  ],
+  "native_and_resource_dependency_refs": [
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/operator/geometry_goal.py",
+      "sha256": "36886774c995d7c2f204344d16af96c72a70151136d480c1b27af898ea5a7122"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/operator/resource_ledger.py",
+      "sha256": "68858c42c5a0adf9d55bf0b309602feb25550a65a4870e713cd6f4d8450c2ac4"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/runtime/native_worker.py",
+      "sha256": "fe30e407ab4426ebed60a2c80d7c8f60a4148326bd4ccc79ece4ea62b6416450"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/public/starter/tools/run_native.py",
+      "sha256": "755717c11a6ae1323ae27b6e7e79e8208463028a5289184ea00520e85cd244b0"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/public/starter/tools/native_engine.py",
+      "sha256": "0f68397e01c1a14157a94e596cb95aacd62260056e5aea574d90252a4beb22a1"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/public/starter/tools/strict_nc.py",
+      "sha256": "e2c2e05e38eb39d296e780de5e41fe0b1a49da0e9bfee7006ac4f6f6982057ed"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/public/starter/tools/inspection_video.py",
+      "sha256": "a782980acfbb806b7dfacdd44f9e30b7672aabc4e4fd24340aa59c5bc6782301"
+    },
+    {
+      "path": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/public/starter/tools/cad_guard.py",
+      "sha256": "2523f8ed97b38ce8a23c7ee5e4c4ce34c27094d927b4bda997100d39f4ef8f15"
+    }
+  ],
+  "unmodified_gates": [
+    "HMAC authenticity",
+    "every trusted checkpoint/session/public/image/runtime/evaluator/ledger binding",
+    "original r0 input/native/authority-baseline immutability",
+    "charged resource ledger and release verification",
+    "both complete native geometry/NC/stock/media stages",
+    "every submitted artifact comparison",
+    "declared counts versus actual ledger",
+    "all source hashes",
+    "all revision hashes",
+    "rerun command presence",
+    "editable CAD change after bulletin"
+  ],
+  "authority_binding_for_unchanged": true,
+  "sha_monkeypatch": false,
+  "authority_writes_reachable": false,
+  "original_failure_overwritten": false,
+  "corrected_goal": null,
+  "requires_actual_full_unchanged_candidate_grade": true
+}

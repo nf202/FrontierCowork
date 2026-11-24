@@ -1,0 +1,271 @@
+{
+  "author_revision": "v5",
+  "content_sha256": "43243d5aca1738d9184a5e69604e13fe96e88521db0bc45906bdd51a28fb152f",
+  "algorithm": "SHA256 canonical compact sorted-key file entries; manifest excludes itself",
+  "files": [
+    {
+      "path": "environment/Dockerfile",
+      "bytes": 363,
+      "sha256": "e59f693be29ab2799f94baae567312ebc267e3e18b9d254be458764bce2f3581",
+      "visibility": "controller_metadata"
+    },
+    {
+      "path": "environment/public/AGENTS.md",
+      "bytes": 1341,
+      "sha256": "317ceca554204f5645f56af7a6e05385fd0b52b2412c81c433178fe73e4eccf9",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/commission.md",
+      "bytes": 1309,
+      "sha256": "5149c97aab7faf17c3c993c3d16ae3a15916c02c63dfb872fc70679ac9d69c3c",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/initial_scope.json",
+      "bytes": 325,
+      "sha256": "cad1192a1f5ca5768473624b8ee101f63491b82b5433b32c75dc0e0cf0410444",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/official/field_dictionary.json",
+      "bytes": 5266,
+      "sha256": "ad107a656988742ac9c3e80c2fb87218025e4b6a82a71f1b8c5564d55c635354",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/official/requests_2024jan.csv",
+      "bytes": 57504,
+      "sha256": "7881568f905fe7b092d4a3adbf50304313a3c6f5ed01c84e7c50341071020f55",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/official/source_notes.md",
+      "bytes": 1285,
+      "sha256": "5ca721938989daff5b0e956d7b00e565871297e8706343532cd5fce5f9a694ea",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/output_contract.md",
+      "bytes": 2139,
+      "sha256": "6e9bd50d893e9770722d9fdcc270d73e8e7e6d86b604e4f0def2923a32f20f70",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/routing_v1.csv",
+      "bytes": 139,
+      "sha256": "6904d11c4c3bc3a70dcfc554a94d202865679620777702783cb3d5193be8c87c",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/rubric.md",
+      "bytes": 1595,
+      "sha256": "ca002df26cac4c1230101906ed49ae66759f3a81eab5a18d8c375ec9e04687d2",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "environment/public/input/source_index.json",
+      "bytes": 1074,
+      "sha256": "46af9ae0b147c9e22d9f6d253c50b1f7ae19a87a359cf18c79a815b45647bcc9",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "instruction.md",
+      "bytes": 1311,
+      "sha256": "a989b93d1e0b1997e6beaa95fb4452c0c3dbe4a62f69074b8157d2e8e7c4e4a3",
+      "visibility": "initial_agent"
+    },
+    {
+      "path": "solution/office.py",
+      "bytes": 3112,
+      "sha256": "ee3308ef7cb73ba71af524762b66531311ed641a1b920d3a692db1d34c25d670",
+      "visibility": "private_reference"
+    },
+    {
+      "path": "solution/reference.py",
+      "bytes": 17730,
+      "sha256": "c3cbac6294aa31971d60e31af38fdb4d4b40c9263e3d28ea0db0708a4f9669c2",
+      "visibility": "private_reference"
+    },
+    {
+      "path": "solution/solve.sh",
+      "bytes": 70,
+      "sha256": "fd8942b2442a01e98b1a0becdf26e5a14434bd57713652e1a37e3969e19a5a65",
+      "visibility": "private_reference"
+    },
+    {
+      "path": "source_manifest.json",
+      "bytes": 2676,
+      "sha256": "00cc0f43777f04711caa6ddc4ae0595d77eaa9d9d3c5fcc12287298ad1314954",
+      "visibility": "controller_metadata"
+    },
+    {
+      "path": "stage_config.json",
+      "bytes": 931,
+      "sha256": "39d8bc688827e14555b7a9072c759bd8a207f4d3c6c7b23983c8651e887869f7",
+      "visibility": "controller_metadata"
+    },
+    {
+      "path": "steps/draft/instruction.md",
+      "bytes": 1396,
+      "sha256": "dc0e51833fb014310aba0a9184575139074e39d5a64be1595b8fc8ee58bbc723",
+      "visibility": "controller_metadata"
+    },
+    {
+      "path": "steps/draft/solution/office.py",
+      "bytes": 3112,
+      "sha256": "ee3308ef7cb73ba71af524762b66531311ed641a1b920d3a692db1d34c25d670",
+      "visibility": "private_reference"
+    },
+    {
+      "path": "steps/draft/solution/reference.py",
+      "bytes": 17730,
+      "sha256": "c3cbac6294aa31971d60e31af38fdb4d4b40c9263e3d28ea0db0708a4f9669c2",
+      "visibility": "private_reference"
+    },
+    {
+      "path": "steps/draft/solution/solve.sh",
+      "bytes": 70,
+      "sha256": "fd8942b2442a01e98b1a0becdf26e5a14434bd57713652e1a37e3969e19a5a65",
+      "visibility": "private_reference"
+    },
+    {
+      "path": "steps/draft/tests/reward_adapter.py",
+      "bytes": 6262,
+      "sha256": "fd450433f88b5f78f5d00c51b4d667140d3aec2d36f15e8b43113f5b9569f852",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "steps/draft/tests/reward_input_pins.json",
+      "bytes": 1317,
+      "sha256": "c6ed7f1754dfbc0421105c8fbc9593efee6bd561548fcf1bdf1f80c9a04b4c17",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "steps/draft/tests/test.sh",
+      "bytes": 273,
+      "sha256": "2a28d4766b766795fe70d9eeb6e43e9e3dbd314a67b1f98fe61028ef72c95dbb",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "steps/draft/tests/verify.py",
+      "bytes": 7047,
+      "sha256": "2fc942135470369a92a20a0cd47f012b2dd804ab5a9c49edb62d54eb99e8f410",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "steps/draft/workdir/setup.sh",
+      "bytes": 139,
+      "sha256": "f34396582ff824604b5fb58faebe0de916e4fb0bea1b0ef7ce549387b89efba4",
+      "visibility": "controller_metadata"
+    },
+    {
+      "path": "steps/revision/instruction.md",
+      "bytes": 1476,
+      "sha256": "5e559b953531aa50a2ca80d6d34d79d8259cef77f51bc6d30b63a331c5651d54",
+      "visibility": "controller_metadata"
+    },
+    {
+      "path": "steps/revision/solution/office.py",
+      "bytes": 3112,
+      "sha256": "ee3308ef7cb73ba71af524762b66531311ed641a1b920d3a692db1d34c25d670",
+      "visibility": "private_reference"
+    },
+    {
+      "path": "steps/revision/solution/reference.py",
+      "bytes": 17730,
+      "sha256": "c3cbac6294aa31971d60e31af38fdb4d4b40c9263e3d28ea0db0708a4f9669c2",
+      "visibility": "private_reference"
+    },
+    {
+      "path": "steps/revision/solution/solve.sh",
+      "bytes": 70,
+      "sha256": "fd8942b2442a01e98b1a0becdf26e5a14434bd57713652e1a37e3969e19a5a65",
+      "visibility": "private_reference"
+    },
+    {
+      "path": "steps/revision/tests/reward_adapter.py",
+      "bytes": 6262,
+      "sha256": "fd450433f88b5f78f5d00c51b4d667140d3aec2d36f15e8b43113f5b9569f852",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "steps/revision/tests/reward_input_pins.json",
+      "bytes": 1317,
+      "sha256": "c6ed7f1754dfbc0421105c8fbc9593efee6bd561548fcf1bdf1f80c9a04b4c17",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "steps/revision/tests/test.sh",
+      "bytes": 276,
+      "sha256": "f8494d42cb8690bb8366f7b3cddfb56cc21610d8a6c4683d70fda44da6250993",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "steps/revision/tests/verify.py",
+      "bytes": 7047,
+      "sha256": "2fc942135470369a92a20a0cd47f012b2dd804ab5a9c49edb62d54eb99e8f410",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "steps/revision/workdir/deliver.py",
+      "bytes": 3184,
+      "sha256": "522079c75cd8a3e039ed3c6e100ff2bac9b19d0842c05a3c6df2f58346fe6805",
+      "visibility": "controller_metadata"
+    },
+    {
+      "path": "steps/revision/workdir/payload/resend.csv",
+      "bytes": 4140,
+      "sha256": "c4f65e410ed0c7c7edd93eb62c5778e52df496ade9d21bc87e00b89f6fa31b8b",
+      "visibility": "controller_future"
+    },
+    {
+      "path": "steps/revision/workdir/payload/scope_change.json",
+      "bytes": 1246,
+      "sha256": "92d2284d7c0e3ca15d0fcd095ce1438b2bb6f3b78c491dbd5402bf6d1ab84930",
+      "visibility": "controller_future"
+    },
+    {
+      "path": "steps/revision/workdir/setup.sh",
+      "bytes": 84,
+      "sha256": "dff2f81ca217173030578992ad5a364b32dd1114b352df1c4db91f4b4219c67a",
+      "visibility": "controller_metadata"
+    },
+    {
+      "path": "task.json",
+      "bytes": 3432,
+      "sha256": "2b436cc857896392e78d66a61cb0ac212fc856b55e6c9e7681aee0418f1bc2be",
+      "visibility": "controller_metadata"
+    },
+    {
+      "path": "task.toml",
+      "bytes": 1072,
+      "sha256": "3b504019bcdffbaf437ec2ee8df8a159348e024c3c2a1f1317f711459cecb4c4",
+      "visibility": "controller_metadata"
+    },
+    {
+      "path": "tests/reward_adapter.py",
+      "bytes": 6262,
+      "sha256": "fd450433f88b5f78f5d00c51b4d667140d3aec2d36f15e8b43113f5b9569f852",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "tests/reward_input_pins.json",
+      "bytes": 1317,
+      "sha256": "c6ed7f1754dfbc0421105c8fbc9593efee6bd561548fcf1bdf1f80c9a04b4c17",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "tests/test.sh",
+      "bytes": 276,
+      "sha256": "f8494d42cb8690bb8366f7b3cddfb56cc21610d8a6c4683d70fda44da6250993",
+      "visibility": "private_verifier"
+    },
+    {
+      "path": "tests/verify.py",
+      "bytes": 7047,
+      "sha256": "2fc942135470369a92a20a0cd47f012b2dd804ab5a9c49edb62d54eb99e8f410",
+      "visibility": "private_verifier"
+    }
+  ]
+}

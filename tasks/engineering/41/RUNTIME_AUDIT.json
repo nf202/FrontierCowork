@@ -1,0 +1,39 @@
+{
+  "image_id": "sha256:92638ead90ba32366879aa7e5b1ad07d9651a14aec33a3936aa82a42d4785cb6",
+  "observed_actor_uid_gid": "1000:1000",
+  "actor_CapInh": "0000000000000000",
+  "actor_CapPrm": "0000000000000000",
+  "actor_CapEff": "0000000000000000",
+  "actor_CapAmb": "0000000000000000",
+  "actor_CapBnd": "00000000a80425fb",
+  "NoNewPrivs": 0,
+  "docker_CapAdd": null,
+  "docker_CapDrop": null,
+  "docker_SecurityOpt": null,
+  "docker_Privileged": false,
+  "mounts": [],
+  "network": "none",
+  "task_specific_setuid_entry": "/usr/local/bin/commit-baseline",
+  "task_specific_entry_owner_mode": "root:root 4755",
+  "upstream_OS_setuid_files": ["/usr/bin/passwd", "/usr/bin/newgrp", "/usr/bin/mount", "/usr/bin/su", "/usr/bin/chsh", "/usr/bin/gpasswd", "/usr/bin/chfn", "/usr/bin/umount"],
+  "entry_security": {
+    "no_user_arguments": true,
+    "environment_cleared": true,
+    "python_isolated_mode": true,
+    "fixed_root_owned_script": "/opt/task/commit.py",
+    "snapshot_reads": "dirfd-relative O_NOFOLLOW, rejects nonregular files, root-owned snapshot and hash seal",
+    "actor_cannot_read_unreleased_bulletin": true,
+    "actor_cannot_read_seal": true,
+    "actor_cannot_write_entry": true,
+    "public_transition_actually_exercised": "reference-r4c and independent alternate each successfully sealed r0 before accessing late bulletin"
+  },
+  "image_assets": {
+    "forbidden_old_task_assets_found": [],
+    "old_task_path_exists": false,
+    "old_shared_path_exists": false,
+    "candidate_empty_at_start": true,
+    "baseline_seal_absent_at_start": true,
+    "weather_sha256": "4ebe8f1b2cb70c46381b8607988df7206d5cd0cf87e7546cd3075e40e43a2e9e",
+    "energyplus_license_preserved": true
+  }
+}

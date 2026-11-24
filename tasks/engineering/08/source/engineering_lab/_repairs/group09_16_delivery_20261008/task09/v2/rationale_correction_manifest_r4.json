@@ -1,0 +1,84 @@
+{
+  "schema": "task09-final-rationale-contract-correction/v1",
+  "task": "SF5-09",
+  "delivery_version": "delivery-20261008-r2",
+  "correction_version": "delivery-20261008-r2-rationale-r4",
+  "status": "SOURCE_SEALED_PENDING_INDEPENDENT_FULL_UNCHANGED_CANDIDATE_GRADE",
+  "authorization": "Root authorization relayed by manager: separate narrow evaluator correction and full unchanged-candidate final regrade only; no solver resume, candidate edits, authority rebinding or overwriting original failure.",
+  "public_contract": {
+    "path": "public/task.md",
+    "sha256": "fc85e2fc549081fd4e93d3f291d8beca184c6d7f5beafb6f39777503f80fb26e",
+    "requirement": "Explain the metrology/datum decision in revision_manifest.json decision. No string-only representation or minimum character count is specified."
+  },
+  "independent_defect_finding": {
+    "path": "../../review/astra09_decision_contract_finding.json",
+    "sha256": "b0e4e5ae2e1f62ef4aa968a4265de8781f724a0269650574b9944a7cc08bf1d3"
+  },
+  "original_evaluator": {
+    "path": "operator/evaluate.py",
+    "sha256": "ba55168dec5462575fd42cb1acdb6087d03a9ef798ec159749e4895789dc5d59"
+  },
+  "corrected_evaluator": {
+    "path": "operator/evaluate_rationale_r4.py",
+    "sha256": "3326148537220a8cb2f000115353bb7ae27b72ea0e4d5407ddcb248dfc3a7152"
+  },
+  "rationale_helper": {
+    "path": "operator/rationale_decision.py",
+    "sha256": "f7ade1ca3506df9c52aff2eb1ba4806ea3c8083a08f45605df8a648a464b678b"
+  },
+  "generic_tests": {
+    "path": "operator/test_rationale_decision.py",
+    "sha256": "91ec6136f335256309abeb09a207c9e03007eb318a934179ebec5a23d93fa6a6",
+    "executed_argv": ["python3", "-B", "-m", "unittest", "discover", "-s", "engineering_lab/_repairs/group09_16_delivery_20261008/task09/v2/operator", "-p", "test_rationale_decision.py", "-v"],
+    "cwd": "/Users/mac/Documents/ChatGPT/COWORK",
+    "exit_code": 0,
+    "test_methods_passed": 10,
+    "native_executed": false,
+    "candidate_inspected": false,
+    "coverage": ["Substantive short and long string", "Nested object", "List of rationale strings", "Semantic-context keys with substantive values", "Generic optical-samples paraphrase", "Mixed metadata", "Chinese explanation", "Empty/whitespace/null/bool/numeric/deep-empty rejects", "Irrelevant long prose and misleading semantic keys reject", "Bare keyword lists reject"]
+  },
+  "exact_source_dependency_closure": {
+    "path": "rationale_correction_source_check_r4_sealed.json",
+    "sha256": "c08d112b43bdd85acc5677724bb912875f59d4fbb38ec28938063d0989e4c031"
+  },
+  "correction_semantics": {
+    "accepted_representations": ["string", "JSON object with explanatory string leaves", "JSON list with explanatory string leaves"],
+    "keys_are_context_not_explanation": true,
+    "numeric_boolean_metadata_not_serialized_into_prose": true,
+    "minimum_character_count": null,
+    "empty_or_irrelevant_content_accepted": false,
+    "scope": "Conservative relevant-content-presence heuristic. It is not a complete semantic judge; the independent reviewer must assess whether the actual explanation is substantive. Native engineering and all downstream gates still determine the result.",
+    "generic_synonym_patch": "An independent generic paraphrase using origin/top surface/optical samples was added before sealing. No candidate-specific words or content were used."
+  },
+  "historical_authority_compatibility": {
+    "phase": "final only",
+    "checkpoint_phase_rejected_by_cli": true,
+    "legacy_evaluator_file_must_exist_and_match_exact_sha": true,
+    "binding_for_and_Ledger_implementation_unchanged": true,
+    "unsigned_evaluator_field_must_match_original_authority_evaluator": "ba55168dec5462575fd42cb1acdb6087d03a9ef798ec159749e4895789dc5d59",
+    "full_HMAC_and_every_other_checkpoint_binding_still_verified": true,
+    "sha_monkeypatch": false,
+    "authority_resigned_or_rebound": false,
+    "checkpoint_or_event_creation_reachable": false,
+    "corrected_result_separately_records": ["correction_version", "legacy_authority_evaluator_sha256", "corrected_evaluator_sha256", "rationale_helper_sha256", "authority_rebound_or_resigned"]
+  },
+  "execution_requirements": {
+    "candidate": "Exact sealed terminal snapshot; unchanged bytes and original authority; builder has not inspected it",
+    "operator_controller": "New final-only evaluator; original trusted minimal-worker argv template and session/image/public/runtime environment retained",
+    "native_worker": "Unchanged pinned-image minimal native worker; no signing authority or witness mount",
+    "must_execute_all_downstream_gates": ["both complete native stage replays", "submitted stock/mask/video/frame/PTS matches", "substantive rationale", "declared resources equal original trusted ledger", "all source hashes", "all revision hashes", "rerun commands", "editable CAD changed after event"],
+    "no_inferred_goal_from_guard_fix": true,
+    "independent_reviewer_and_native_lease_required": true
+  },
+  "preservation": {
+    "original_GOAL_FALSE_and_audit_retained": true,
+    "original_delivery_manifest_unchanged": true,
+    "frozen_public_runtime_evaluator_unchanged": true,
+    "original_candidate_and_authority_unchanged": true,
+    "new_model_run_or_solver_resume": false
+  },
+  "independent_source_review": null,
+  "full_corrected_grade": null,
+  "corrected_goal": null,
+  "root_result_adjudication": null
+}

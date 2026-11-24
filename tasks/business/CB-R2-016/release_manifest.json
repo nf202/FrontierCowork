@@ -1,0 +1,3656 @@
+{
+  "schema": "real50-task-files-v1",
+  "task_id": "CB-R2-016",
+  "files": {
+    "README.md": {
+      "sha256": "bdf99dbd8b5c3811216ceaacdb1d0fbf766cd45f321815fe499ea9dffcfd7221",
+      "bytes": 446,
+      "mode": 420
+    },
+    "context_map.md": {
+      "sha256": "8f0cae909a4b77da5d5ebe75ea388d006d43c2650a7df0997f497b4fdb71116f",
+      "bytes": 1189,
+      "mode": 420
+    },
+    "environment/Dockerfile": {
+      "sha256": "1d64408913e886302e24e188b4ade37f1bdaa3b1753200d2dc29fa1420d2247d",
+      "bytes": 263,
+      "mode": 420
+    },
+    "environment/docker-compose.yaml": {
+      "sha256": "81d52e24126f7f6d39e8766e16450ed815ac381ad4ac6b4846edccc2a606b8e5",
+      "bytes": 777,
+      "mode": 420
+    },
+    "environment/input/ATTRIBUTION.md": {
+      "sha256": "106969b72f6959e068b35a176bc0916af66b6b8da81ddb67b28e4b560c1579b3",
+      "bytes": 303,
+      "mode": 420
+    },
+    "environment/input/analysis.xlsx": {
+      "sha256": "2e1b41b5ca5192e2b4c9c5c4b39dbfb73dc812b0987a5d803061f90cec44b243",
+      "bytes": 61063,
+      "mode": 420
+    },
+    "environment/input/contract.md": {
+      "sha256": "a2ff90783a8cd455c6e6aaabc554d793372495c2b6f7a5c79cca7ae397716a19",
+      "bytes": 4516,
+      "mode": 420
+    },
+    "environment/input/metrics.md": {
+      "sha256": "17c6c1dff31130544b9188ccb285f910a1eef5334fab62e4f8ec889f095c5dd1",
+      "bytes": 230,
+      "mode": 420
+    },
+    "environment/input/policy.json": {
+      "sha256": "25db8de725907f8ea7c539ae48d975b82897f17e50265f22a89c13d7c3f9c52b",
+      "bytes": 122,
+      "mode": 420
+    },
+    "environment/input/projection.json": {
+      "sha256": "e6689431271a8f925a17a9294f6d45079718a96df949fb5e52870b322d7a2bcc",
+      "bytes": 39488,
+      "mode": 420
+    },
+    "environment/input/schema.json": {
+      "sha256": "0469f523f319a5e8cee5e97e4183ea4a9fdfb031de516acb885ba382e78cb5b4",
+      "bytes": 811,
+      "mode": 420
+    },
+    "environment/input/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "environment/input/source_dictionary.json": {
+      "sha256": "cf1abc21dd2ba64ff12d80b700202eaeb95e2065d47c17ec7c4c0e270452c3df",
+      "bytes": 1987,
+      "mode": 420
+    },
+    "environment/input/visual-review.png": {
+      "sha256": "fec2e3e401575e329653f60f78fca337142b58065d2f303b57c62aa070305375",
+      "bytes": 100304,
+      "mode": 420
+    },
+    "environment/instruction.md": {
+      "sha256": "a2ff90783a8cd455c6e6aaabc554d793372495c2b6f7a5c79cca7ae397716a19",
+      "bytes": 4516,
+      "mode": 420
+    },
+    "environment/witness/Dockerfile": {
+      "sha256": "d24e59cfd21e2f300c0c43cc344732a9215ced4de9f72f69a7c09f171298d4f3",
+      "bytes": 144,
+      "mode": 420
+    },
+    "environment/witness/snapshot.py": {
+      "sha256": "6cff29be3b53cb7ed97a138796d46d899361c37c78d8e288cee7231161d1be48",
+      "bytes": 691,
+      "mode": 420
+    },
+    "evaluator/README.md": {
+      "sha256": "048e0e76a7dc608410ddf7d9d1155910e61336baf9e7f766910aca799e4f14ce",
+      "bytes": 319,
+      "mode": 420
+    },
+    "instruction.md": {
+      "sha256": "a2ff90783a8cd455c6e6aaabc554d793372495c2b6f7a5c79cca7ae397716a19",
+      "bytes": 4516,
+      "mode": 420
+    },
+    "private/construction-review.json": {
+      "sha256": "d1cb504c53faf52e4c2e89c03073c1103740f2a6db065edc03158ac6ea70cb48",
+      "bytes": 152776,
+      "mode": 420
+    },
+    "private/reference-handoff-delta.json": {
+      "sha256": "c865b57240f06fd9dc72f0f35ba7ea5303bfac589a6d8fa53cf9a6a81df3aaf1",
+      "bytes": 3408,
+      "mode": 420
+    },
+    "private/reference/README.md": {
+      "sha256": "644a34610676e82bb29e2c69a9775eae7b0b43de35064f8607b37a8afe538959",
+      "bytes": 215,
+      "mode": 420
+    },
+    "private/reference/handoff-witness-v2/016-complete-revision-acceptance.json": {
+      "sha256": "4651715ae9f178840b94b37264aca4b06479a1e626685ab63e592eb1b7a02797",
+      "bytes": 774129,
+      "mode": 420
+    },
+    "private/reference/handoff-witness-v2/independent-review/assembly-review.json": {
+      "sha256": "1eb92d6af2eff61512ad9e5ab633a6fbfdea525f811a95d31fced1afdcdf76aa",
+      "bytes": 773876,
+      "mode": 420
+    },
+    "private/reference/handoff-witness-v2/independent-review/check_assembly.py": {
+      "sha256": "6663e162c78e565d02181160aa26766e9a369837b1b96deea52541fbe90d76e2",
+      "bytes": 4854,
+      "mode": 420
+    },
+    "private/reference/handoff-witness-v2/independent-review/check_controls.py": {
+      "sha256": "e9f73645fb606e50c8470fc5bce8e03ae17ccc995113ab9c8ceb1b57e3c2863a",
+      "bytes": 3284,
+      "mode": 420
+    },
+    "private/reference/handoff-witness-v2/independent-review/controls-review.json": {
+      "sha256": "4b628b25076ef9681df175f12b8b0c29882add389c651f8fe9cc391436aa7e36",
+      "bytes": 1173,
+      "mode": 420
+    },
+    "private/reference/handoff-witness-v2/independent-review/remote-bindings.json": {
+      "sha256": "50591e763d1adc573e8d09ccf45e5e1755a0ca4073ed65a44b03164ca07f2d41",
+      "bytes": 508390,
+      "mode": 420
+    },
+    "private/reference/handoff-witness-v2/independent-review/remote-controls.jsonl": {
+      "sha256": "ca89c64c9e371f255685e1b7e6d3d95b7b640ba639fa79719edb885f2e5c6cd4",
+      "bytes": 1960,
+      "mode": 420
+    },
+    "private/reference/handoff-witness-v2/independent-review/remote_bindings.py": {
+      "sha256": "a1dbbecbc65c3218b86b4be21127529bcb8d74e54ac8b320b3767b1c06b8c389",
+      "bytes": 1932,
+      "mode": 420
+    },
+    "private/reference/handoff-witness-v2/independent-review/remote_controls.py": {
+      "sha256": "d47b81dce703102833c83b7c5441dcc3aa79f7816e1a205a6057014f8b540ab9",
+      "bytes": 3472,
+      "mode": 420
+    },
+    "private/reference/handoff-witness-v2/independent-review/sign.py": {
+      "sha256": "ca894c5c29db9ef3459d366eb76feba151b3239c59c9be4280a06bbeb8aa195f",
+      "bytes": 4864,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/download-binding.json": {
+      "sha256": "a2edcacdff6421af125cc96e5fe1e9c28fb8a54e8ac5faa5c8f433923280c8f7",
+      "bytes": 63127,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/execution-binding.json": {
+      "sha256": "8b1aaa461e3bb46311c8f750512b68a4a632eefca6e41b205c4f691687df73d3",
+      "bytes": 26847,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/harbor-model-local.sh": {
+      "sha256": "f410545284b0f046921e1741c6cdc1d29305571216de56f867622a5ca62ac4e1",
+      "bytes": 325,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/independent-result-review.json": {
+      "sha256": "3e88608fa269b26d7b981dd375333f03513d3c9b58db6898e46b28f9a31b73eb",
+      "bytes": 119476,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/config.json": {
+      "sha256": "3c47e4522c113afb7b1432ab21087983d05870b7441b1a83797550911b456db9",
+      "bytes": 509,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/result.json": {
+      "sha256": "49d9d4854b32eaa420c8de578cf707f4413a8a2dced4ea7579e9a5a87072a5ab",
+      "bytes": 18620,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/agent/agent_manifest.json": {
+      "sha256": "b60d748df9a640d0c7c0b7d34ac358f0085a972f2750ab9f802c12a61b7093b3",
+      "bytes": 1698,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/agent/images/054ffeb67a77aa822622a2516514a64a379a6114459dec471dbe97020c19cbf8.png": {
+      "sha256": "054ffeb67a77aa822622a2516514a64a379a6114459dec471dbe97020c19cbf8",
+      "bytes": 164430,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/agent/images/642c6cbb512c54f31fe6f97d716ed776ea2b3e1643556f9f5c0052ef0eae8a33.png": {
+      "sha256": "642c6cbb512c54f31fe6f97d716ed776ea2b3e1643556f9f5c0052ef0eae8a33",
+      "bytes": 159521,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/agent/images/fec2e3e401575e329653f60f78fca337142b58065d2f303b57c62aa070305375.png": {
+      "sha256": "fec2e3e401575e329653f60f78fca337142b58065d2f303b57c62aa070305375",
+      "bytes": 100304,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/agent/trace.jsonl": {
+      "sha256": "16b2e2463cef25587bce0b1645647dd124ee880ac4dc8fdc1b7e57262e68a384",
+      "bytes": 99216,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/artifacts/manifest.json": {
+      "sha256": "3dfe9bc4f624856b699c777027f22c82d22b56a13d452ded8906cdef8d407841",
+      "bytes": 723,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/artifacts/workspace/instruction.md": {
+      "sha256": "f19f9aea347ebb35e6fada3b16f8f1ef237e2f22b681128994553919a47ecc5d",
+      "bytes": 4631,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/artifacts/workspace/output/analysis.xlsx": {
+      "sha256": "77b55f9acf0cf1e909040b0b10a2078309d068f97284ca5c263c2a35a7c60a95",
+      "bytes": 62331,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/artifacts/workspace/output/dashboard.pdf": {
+      "sha256": "b67f01a86151bcc2404edeae8341c0e52f04e8eab3fbd5f7915c54c57bfce1c1",
+      "bytes": 31647,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/artifacts/workspace/output/dashboard.png": {
+      "sha256": "054ffeb67a77aa822622a2516514a64a379a6114459dec471dbe97020c19cbf8",
+      "bytes": 164430,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/artifacts/workspace/output/handoff.md": {
+      "sha256": "441b3caab15470257af449ea97f1ef01c8a754dec36bbe5cf610944811a499b4",
+      "bytes": 4081,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/verifier/evaluation.json": {
+      "sha256": "c9332c9cc88bb9c5dc107962912f446cf552eb91892dc23b0533df4d5837ceb2",
+      "bytes": 120229,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/verifier/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/verifier/test-stdout.txt": {
+      "sha256": "f82e33d6d5555f6634941923e70f8a641dad9cc05a545c3612b9509f54794f3a",
+      "bytes": 622,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/agent/images/f195763784e2763e7fb3996c407f1db16633884e5e43630f02b88cef25b9dfa8.png": {
+      "sha256": "f195763784e2763e7fb3996c407f1db16633884e5e43630f02b88cef25b9dfa8",
+      "bytes": 131199,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/agent/images/fec2e3e401575e329653f60f78fca337142b58065d2f303b57c62aa070305375.png": {
+      "sha256": "fec2e3e401575e329653f60f78fca337142b58065d2f303b57c62aa070305375",
+      "bytes": 100304,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/agent/trace.jsonl": {
+      "sha256": "0b7239eaf374c9fc32ed0040d04c15204e7eb4c8f172216c4b150c323a41d3bb",
+      "bytes": 82700,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/artifacts/manifest.json": {
+      "sha256": "3dfe9bc4f624856b699c777027f22c82d22b56a13d452ded8906cdef8d407841",
+      "bytes": 723,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/artifacts/workspace/instruction.md": {
+      "sha256": "90293b9dc6c65cecd3f0d69242d588e757bc165909c60b34af68528043a882bd",
+      "bytes": 300,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/artifacts/workspace/output/analysis.xlsx": {
+      "sha256": "e0d89e1d656fde73d02e338696bbebd2e72f30b78806834acddccd1a018b694d",
+      "bytes": 62405,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/artifacts/workspace/output/dashboard.pdf": {
+      "sha256": "f6b7ffcae6a5a10fb5c4649052891cf3e937f173ac0d97bf21215b8df485c5dd",
+      "bytes": 32092,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/artifacts/workspace/output/dashboard.png": {
+      "sha256": "f195763784e2763e7fb3996c407f1db16633884e5e43630f02b88cef25b9dfa8",
+      "bytes": 131199,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/artifacts/workspace/output/handoff.md": {
+      "sha256": "8f8d9a5444a212cbd12b212367f97251301135264d53d97097d5f5b1cdf5a732",
+      "bytes": 5977,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/verifier/evaluation.json": {
+      "sha256": "a7f2a5a2e1b3deaf473aa461641fd86ed0c17947a663211097ae22743b8c7b81",
+      "bytes": 120374,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/verifier/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/verifier/test-stdout.txt": {
+      "sha256": "0b90828018e0b0d0799d35ddf7de2f11558c52b58ef3de3b94ed32913c7f71b7",
+      "bytes": 622,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/agent/images/0821665d6d9c9bc9002ee5008aa52234aaa1cfa2222cb1c1acdb70b223dd7071.png": {
+      "sha256": "0821665d6d9c9bc9002ee5008aa52234aaa1cfa2222cb1c1acdb70b223dd7071",
+      "bytes": 130309,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/agent/images/669f89dbcd21fa0a52e09e63172e37a20c7ef39e167a0f882b0531f2d4d5355b.png": {
+      "sha256": "669f89dbcd21fa0a52e09e63172e37a20c7ef39e167a0f882b0531f2d4d5355b",
+      "bytes": 102197,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/agent/images/6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/agent/trace.jsonl": {
+      "sha256": "b6411618b2f96e58453eeb8e74415430eb826525524aa56f487d0330dd891233",
+      "bytes": 105012,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/artifacts/manifest.json": {
+      "sha256": "3dfe9bc4f624856b699c777027f22c82d22b56a13d452ded8906cdef8d407841",
+      "bytes": 723,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/artifacts/workspace/instruction.md": {
+      "sha256": "90293b9dc6c65cecd3f0d69242d588e757bc165909c60b34af68528043a882bd",
+      "bytes": 300,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/artifacts/workspace/output/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/artifacts/workspace/output/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/artifacts/workspace/output/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/artifacts/workspace/output/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/verifier/evaluation.json": {
+      "sha256": "6b13aedf944ef91a769183bdb1f4b52f5db32d24c0a366bf506201a735c78aa3",
+      "bytes": 120428,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/verifier/reward.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/verifier/test-stdout.txt": {
+      "sha256": "a55ee6f99a7add2834f85092829da88e8ba4a525cf1e79f46ec7f11dfcdd478d",
+      "bytes": 622,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/agent/trace.jsonl": {
+      "sha256": "033fb557b9351e5a1404325d78a04d4ac69119345379e3647a1798262b76607e",
+      "bytes": 90815,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/manifest.json": {
+      "sha256": "3dfe9bc4f624856b699c777027f22c82d22b56a13d452ded8906cdef8d407841",
+      "bytes": 723,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/instruction.md": {
+      "sha256": "3f7cb9dbf424790194dc3757649cd1d08b8293f005597cd3ce7876678d328c6d",
+      "bytes": 9988,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/portfolio-history/received-stage03/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/portfolio-history/received-stage03/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/portfolio-history/stage-04/portfolio.xlsx": {
+      "sha256": "445da9c6f4b7f408f94a4b249735b6647f7498a032dc7ed584d6b43fb8409bd8",
+      "bytes": 36989,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/portfolio-history/stage-04/portfolio_handoff.md": {
+      "sha256": "9b010e9de6bcd34f2e0a3145ab6a09bfd612602dfcfb8ac297a19293aa736a49",
+      "bytes": 4175,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/portfolio-history/stage-04/portfolio_state.json": {
+      "sha256": "fea554e43dd5652fcebbfa4b1159cb96f996f48912c476c1a3ede609c8775dca",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/portfolio.xlsx": {
+      "sha256": "445da9c6f4b7f408f94a4b249735b6647f7498a032dc7ed584d6b43fb8409bd8",
+      "bytes": 36989,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/portfolio_handoff.md": {
+      "sha256": "9b010e9de6bcd34f2e0a3145ab6a09bfd612602dfcfb8ac297a19293aa736a49",
+      "bytes": 4175,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/workspace/output/portfolio_state.json": {
+      "sha256": "fea554e43dd5652fcebbfa4b1159cb96f996f48912c476c1a3ede609c8775dca",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/verifier/evaluation.json": {
+      "sha256": "fc7177dd6cb88c96648a4f269ba4299f7afab9f2707e6cb7eee6a698c6ceaabc",
+      "bytes": 2522692,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/verifier/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/verifier/test-stdout.txt": {
+      "sha256": "27c50d63a045ef8326ea463f30209a76290ea13be7bbfc56f59b3bbbc11bbdac",
+      "bytes": 145,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/agent/trace.jsonl": {
+      "sha256": "38db7e8499cf1608b790714669360fce956a8055367ed43a9d18952ca8692d5b",
+      "bytes": 77956,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/manifest.json": {
+      "sha256": "3dfe9bc4f624856b699c777027f22c82d22b56a13d452ded8906cdef8d407841",
+      "bytes": 723,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/instruction.md": {
+      "sha256": "b8da4f94852e548839f4c4adcca2ab219d56b8bf6930074f45019d62394386b0",
+      "bytes": 10010,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/received-stage03/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/received-stage03/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/stage-04/portfolio.xlsx": {
+      "sha256": "445da9c6f4b7f408f94a4b249735b6647f7498a032dc7ed584d6b43fb8409bd8",
+      "bytes": 36989,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/stage-04/portfolio_handoff.md": {
+      "sha256": "9b010e9de6bcd34f2e0a3145ab6a09bfd612602dfcfb8ac297a19293aa736a49",
+      "bytes": 4175,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/stage-04/portfolio_state.json": {
+      "sha256": "fea554e43dd5652fcebbfa4b1159cb96f996f48912c476c1a3ede609c8775dca",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/stage-05/portfolio.csv": {
+      "sha256": "dcf60aa5afc45c5c10c612662716a00b8fbbb3fcb9b5c9cd595e74b9f9820d99",
+      "bytes": 301254,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/stage-05/portfolio.xlsx": {
+      "sha256": "0c98a2c9da0cd8c65d07dcf718729f8af31751a15372f511b43be248b8826585",
+      "bytes": 91701,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/stage-05/portfolio_handoff.md": {
+      "sha256": "8ee0d054b5ee2bfaf3474223ab7e3a3327f490b826879ffb13bd1863b8a362dc",
+      "bytes": 7927,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/stage-05/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio-history/stage-05/portfolio_state.json": {
+      "sha256": "1df5aa461a7a0c46a2c8c24da251d60cbd1434e70bea04f93e839147a937256b",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio.csv": {
+      "sha256": "dcf60aa5afc45c5c10c612662716a00b8fbbb3fcb9b5c9cd595e74b9f9820d99",
+      "bytes": 301254,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio.xlsx": {
+      "sha256": "0c98a2c9da0cd8c65d07dcf718729f8af31751a15372f511b43be248b8826585",
+      "bytes": 91701,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio_handoff.md": {
+      "sha256": "8ee0d054b5ee2bfaf3474223ab7e3a3327f490b826879ffb13bd1863b8a362dc",
+      "bytes": 7927,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/workspace/output/portfolio_state.json": {
+      "sha256": "1df5aa461a7a0c46a2c8c24da251d60cbd1434e70bea04f93e839147a937256b",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/verifier/evaluation.json": {
+      "sha256": "a40c9e8e6256a3be34743b88d174fa8480f5b7b4e65eb9033f02da46b5fa5d99",
+      "bytes": 6781340,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/verifier/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/verifier/test-stdout.txt": {
+      "sha256": "ad3936c0be08f63af58df908bf58f5ccf1442be6aceccb2b94b942a86c1cc9f6",
+      "bytes": 145,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/agent/trace.jsonl": {
+      "sha256": "9d773ccbf11856cc90df75a571e95b6b61b2d39e8c5bfadd7e1bcf5b26ac872b",
+      "bytes": 89054,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/manifest.json": {
+      "sha256": "3dfe9bc4f624856b699c777027f22c82d22b56a13d452ded8906cdef8d407841",
+      "bytes": 723,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/instruction.md": {
+      "sha256": "8af645e4fa4c27d41c3d33f4484ce376835830412fefe44f1068faa3647570cd",
+      "bytes": 10051,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-approved/method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/received-stage03/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/received-stage03/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-04/portfolio.xlsx": {
+      "sha256": "445da9c6f4b7f408f94a4b249735b6647f7498a032dc7ed584d6b43fb8409bd8",
+      "bytes": 36989,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-04/portfolio_handoff.md": {
+      "sha256": "9b010e9de6bcd34f2e0a3145ab6a09bfd612602dfcfb8ac297a19293aa736a49",
+      "bytes": 4175,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-04/portfolio_state.json": {
+      "sha256": "fea554e43dd5652fcebbfa4b1159cb96f996f48912c476c1a3ede609c8775dca",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-05/portfolio.csv": {
+      "sha256": "dcf60aa5afc45c5c10c612662716a00b8fbbb3fcb9b5c9cd595e74b9f9820d99",
+      "bytes": 301254,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-05/portfolio.xlsx": {
+      "sha256": "0c98a2c9da0cd8c65d07dcf718729f8af31751a15372f511b43be248b8826585",
+      "bytes": 91701,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-05/portfolio_handoff.md": {
+      "sha256": "8ee0d054b5ee2bfaf3474223ab7e3a3327f490b826879ffb13bd1863b8a362dc",
+      "bytes": 7927,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-05/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-05/portfolio_state.json": {
+      "sha256": "1df5aa461a7a0c46a2c8c24da251d60cbd1434e70bea04f93e839147a937256b",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-06/portfolio.csv": {
+      "sha256": "226c3c1f234943d3b5eed224087955faf10b3fe00e4643c0d0db894d2247ac47",
+      "bytes": 351000,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-06/portfolio.xlsx": {
+      "sha256": "be93b2dbf81671ef2b09fb41cf4737d20bc7886215842fcd4c9654a1bd695ddf",
+      "bytes": 108035,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-06/portfolio_handoff.md": {
+      "sha256": "5525cd3cec90d29c80c1b87bb265cf17a33903608300a09962a6b6d15f8d877c",
+      "bytes": 12828,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-06/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio-history/stage-06/portfolio_state.json": {
+      "sha256": "5c50a74fc5fb9354715876c6f02de591ccb92051c66202ea11a45407989ce33c",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio.csv": {
+      "sha256": "226c3c1f234943d3b5eed224087955faf10b3fe00e4643c0d0db894d2247ac47",
+      "bytes": 351000,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio.xlsx": {
+      "sha256": "be93b2dbf81671ef2b09fb41cf4737d20bc7886215842fcd4c9654a1bd695ddf",
+      "bytes": 108035,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio_handoff.md": {
+      "sha256": "5525cd3cec90d29c80c1b87bb265cf17a33903608300a09962a6b6d15f8d877c",
+      "bytes": 12828,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/workspace/output/portfolio_state.json": {
+      "sha256": "5c50a74fc5fb9354715876c6f02de591ccb92051c66202ea11a45407989ce33c",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/verifier/evaluation.json": {
+      "sha256": "14104dbadd724e7ff3a5dd9d3b0f4208b1190540f22ec1b6b88cfe8365597bb4",
+      "bytes": 7409586,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/verifier/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/verifier/test-stdout.txt": {
+      "sha256": "949ece3609b14beec6816988d1970ad7b6ce1bb8238ea7ee8ba8858c87b173f3",
+      "bytes": 145,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/agent/trace.jsonl": {
+      "sha256": "69a5d6528ca1d97272cc10af0484d1c51f8ee822c8f1b85fd85b4c884220566c",
+      "bytes": 86101,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/manifest.json": {
+      "sha256": "3dfe9bc4f624856b699c777027f22c82d22b56a13d452ded8906cdef8d407841",
+      "bytes": 723,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/instruction.md": {
+      "sha256": "3e27272b7ff4af7cde194f04e3002100b81568ec144517aeee5c72c7cd8f8c0c",
+      "bytes": 10026,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-approved/method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/received-stage03/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/received-stage03/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-04/portfolio.xlsx": {
+      "sha256": "445da9c6f4b7f408f94a4b249735b6647f7498a032dc7ed584d6b43fb8409bd8",
+      "bytes": 36989,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-04/portfolio_handoff.md": {
+      "sha256": "9b010e9de6bcd34f2e0a3145ab6a09bfd612602dfcfb8ac297a19293aa736a49",
+      "bytes": 4175,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-04/portfolio_state.json": {
+      "sha256": "fea554e43dd5652fcebbfa4b1159cb96f996f48912c476c1a3ede609c8775dca",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-05/portfolio.csv": {
+      "sha256": "dcf60aa5afc45c5c10c612662716a00b8fbbb3fcb9b5c9cd595e74b9f9820d99",
+      "bytes": 301254,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-05/portfolio.xlsx": {
+      "sha256": "0c98a2c9da0cd8c65d07dcf718729f8af31751a15372f511b43be248b8826585",
+      "bytes": 91701,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-05/portfolio_handoff.md": {
+      "sha256": "8ee0d054b5ee2bfaf3474223ab7e3a3327f490b826879ffb13bd1863b8a362dc",
+      "bytes": 7927,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-05/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-05/portfolio_state.json": {
+      "sha256": "1df5aa461a7a0c46a2c8c24da251d60cbd1434e70bea04f93e839147a937256b",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-06/portfolio.csv": {
+      "sha256": "226c3c1f234943d3b5eed224087955faf10b3fe00e4643c0d0db894d2247ac47",
+      "bytes": 351000,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-06/portfolio.xlsx": {
+      "sha256": "be93b2dbf81671ef2b09fb41cf4737d20bc7886215842fcd4c9654a1bd695ddf",
+      "bytes": 108035,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-06/portfolio_handoff.md": {
+      "sha256": "5525cd3cec90d29c80c1b87bb265cf17a33903608300a09962a6b6d15f8d877c",
+      "bytes": 12828,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-06/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-06/portfolio_state.json": {
+      "sha256": "5c50a74fc5fb9354715876c6f02de591ccb92051c66202ea11a45407989ce33c",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-07/portfolio.csv": {
+      "sha256": "e7008937e3567f7651c16f07dbd34e39c9706d54281a1e54155e16a4aded7cf4",
+      "bytes": 467603,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-07/portfolio.xlsx": {
+      "sha256": "9e89dd0055b683d708d1bc804d2b02fe2ad7d6cb223ddbcb8f61f2e0c4e657a1",
+      "bytes": 126295,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-07/portfolio_handoff.md": {
+      "sha256": "5c988fcebe08b13c105066f20d7f8434204fc46868d4074c96d273e9cf12206c",
+      "bytes": 18706,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-07/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio-history/stage-07/portfolio_state.json": {
+      "sha256": "ac64b24d13c553b118fc3753305dda63fcbab57f21c9d0b71bdfa6ba05b212dd",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio.csv": {
+      "sha256": "e7008937e3567f7651c16f07dbd34e39c9706d54281a1e54155e16a4aded7cf4",
+      "bytes": 467603,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio.xlsx": {
+      "sha256": "9e89dd0055b683d708d1bc804d2b02fe2ad7d6cb223ddbcb8f61f2e0c4e657a1",
+      "bytes": 126295,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio_handoff.md": {
+      "sha256": "5c988fcebe08b13c105066f20d7f8434204fc46868d4074c96d273e9cf12206c",
+      "bytes": 18706,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/workspace/output/portfolio_state.json": {
+      "sha256": "ac64b24d13c553b118fc3753305dda63fcbab57f21c9d0b71bdfa6ba05b212dd",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/verifier/evaluation.json": {
+      "sha256": "c8e52d6d56946d588015ba073a01f04355f5494d7187edbe8bbf43b2e82b0925",
+      "bytes": 8863600,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/verifier/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/verifier/test-stdout.txt": {
+      "sha256": "890e292f2ffebd8fde9f0e4acb7602ec1a0f8346b50f1f7d0bde7dd83faac926",
+      "bytes": 145,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/agent/trace.jsonl": {
+      "sha256": "f8af678c26656856a9b88d33178f9f6c5d9ce8cddc1fc49989ec61d590545628",
+      "bytes": 99503,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/manifest.json": {
+      "sha256": "3dfe9bc4f624856b699c777027f22c82d22b56a13d452ded8906cdef8d407841",
+      "bytes": 723,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/instruction.md": {
+      "sha256": "25b13ddfdc374ac00c465eb0e4d7fc2f22f98f24a021afd433ebeefc5fb71459",
+      "bytes": 9998,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-approved/method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/received-stage03/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/received-stage03/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-04/portfolio.xlsx": {
+      "sha256": "445da9c6f4b7f408f94a4b249735b6647f7498a032dc7ed584d6b43fb8409bd8",
+      "bytes": 36989,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-04/portfolio_handoff.md": {
+      "sha256": "9b010e9de6bcd34f2e0a3145ab6a09bfd612602dfcfb8ac297a19293aa736a49",
+      "bytes": 4175,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-04/portfolio_state.json": {
+      "sha256": "fea554e43dd5652fcebbfa4b1159cb96f996f48912c476c1a3ede609c8775dca",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-05/portfolio.csv": {
+      "sha256": "dcf60aa5afc45c5c10c612662716a00b8fbbb3fcb9b5c9cd595e74b9f9820d99",
+      "bytes": 301254,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-05/portfolio.xlsx": {
+      "sha256": "0c98a2c9da0cd8c65d07dcf718729f8af31751a15372f511b43be248b8826585",
+      "bytes": 91701,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-05/portfolio_handoff.md": {
+      "sha256": "8ee0d054b5ee2bfaf3474223ab7e3a3327f490b826879ffb13bd1863b8a362dc",
+      "bytes": 7927,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-05/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-05/portfolio_state.json": {
+      "sha256": "1df5aa461a7a0c46a2c8c24da251d60cbd1434e70bea04f93e839147a937256b",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-06/portfolio.csv": {
+      "sha256": "226c3c1f234943d3b5eed224087955faf10b3fe00e4643c0d0db894d2247ac47",
+      "bytes": 351000,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-06/portfolio.xlsx": {
+      "sha256": "be93b2dbf81671ef2b09fb41cf4737d20bc7886215842fcd4c9654a1bd695ddf",
+      "bytes": 108035,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-06/portfolio_handoff.md": {
+      "sha256": "5525cd3cec90d29c80c1b87bb265cf17a33903608300a09962a6b6d15f8d877c",
+      "bytes": 12828,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-06/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-06/portfolio_state.json": {
+      "sha256": "5c50a74fc5fb9354715876c6f02de591ccb92051c66202ea11a45407989ce33c",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-07/portfolio.csv": {
+      "sha256": "e7008937e3567f7651c16f07dbd34e39c9706d54281a1e54155e16a4aded7cf4",
+      "bytes": 467603,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-07/portfolio.xlsx": {
+      "sha256": "9e89dd0055b683d708d1bc804d2b02fe2ad7d6cb223ddbcb8f61f2e0c4e657a1",
+      "bytes": 126295,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-07/portfolio_handoff.md": {
+      "sha256": "5c988fcebe08b13c105066f20d7f8434204fc46868d4074c96d273e9cf12206c",
+      "bytes": 18706,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-07/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-07/portfolio_state.json": {
+      "sha256": "ac64b24d13c553b118fc3753305dda63fcbab57f21c9d0b71bdfa6ba05b212dd",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-08/portfolio.csv": {
+      "sha256": "4c178acd103110482a2eb34219a4afb4d16664f3a0898385482620ad6f9cd1ec",
+      "bytes": 471684,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-08/portfolio.xlsx": {
+      "sha256": "1533a2f229db3f1c980f9a64aa8d70349f41e51188572e5ed1f2fcee63c2bb38",
+      "bytes": 129961,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-08/portfolio_handoff.md": {
+      "sha256": "d64da6bb4ab0278844dff6ac43a5136d56d6279065482ded683915cf966c2f07",
+      "bytes": 24058,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-08/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio-history/stage-08/portfolio_state.json": {
+      "sha256": "759ecb3a7edf790de57a33301d653d7654406725658301d7172272dd7a10b207",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio.csv": {
+      "sha256": "4c178acd103110482a2eb34219a4afb4d16664f3a0898385482620ad6f9cd1ec",
+      "bytes": 471684,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio.xlsx": {
+      "sha256": "1533a2f229db3f1c980f9a64aa8d70349f41e51188572e5ed1f2fcee63c2bb38",
+      "bytes": 129961,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio_handoff.md": {
+      "sha256": "d64da6bb4ab0278844dff6ac43a5136d56d6279065482ded683915cf966c2f07",
+      "bytes": 24058,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/workspace/output/portfolio_state.json": {
+      "sha256": "759ecb3a7edf790de57a33301d653d7654406725658301d7172272dd7a10b207",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/verifier/evaluation.json": {
+      "sha256": "bf2feb7b23498aae08de157de148b5a4000e772d4c460421d8945738a1bd5154",
+      "bytes": 11651163,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/verifier/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/verifier/test-stdout.txt": {
+      "sha256": "248368f95ebf5ee4548a036cecf2b7ae54031e04a13c50b00cbe5c82b421733c",
+      "bytes": 145,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/agent/trace.jsonl": {
+      "sha256": "e50e30962512ea58f0839f55f4ee4066e6b4af700dd57de711b38b8cf59cbf8d",
+      "bytes": 100489,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/manifest.json": {
+      "sha256": "3dfe9bc4f624856b699c777027f22c82d22b56a13d452ded8906cdef8d407841",
+      "bytes": 723,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/instruction.md": {
+      "sha256": "9f1ca716ed4b4579a6eb87a8628f2ed4e70b046cb524a8ae27ec9d0287d81c79",
+      "bytes": 10011,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-approved/method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/received-stage03/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/received-stage03/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-04/portfolio.xlsx": {
+      "sha256": "445da9c6f4b7f408f94a4b249735b6647f7498a032dc7ed584d6b43fb8409bd8",
+      "bytes": 36989,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-04/portfolio_handoff.md": {
+      "sha256": "9b010e9de6bcd34f2e0a3145ab6a09bfd612602dfcfb8ac297a19293aa736a49",
+      "bytes": 4175,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-04/portfolio_state.json": {
+      "sha256": "fea554e43dd5652fcebbfa4b1159cb96f996f48912c476c1a3ede609c8775dca",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-05/portfolio.csv": {
+      "sha256": "dcf60aa5afc45c5c10c612662716a00b8fbbb3fcb9b5c9cd595e74b9f9820d99",
+      "bytes": 301254,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-05/portfolio.xlsx": {
+      "sha256": "0c98a2c9da0cd8c65d07dcf718729f8af31751a15372f511b43be248b8826585",
+      "bytes": 91701,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-05/portfolio_handoff.md": {
+      "sha256": "8ee0d054b5ee2bfaf3474223ab7e3a3327f490b826879ffb13bd1863b8a362dc",
+      "bytes": 7927,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-05/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-05/portfolio_state.json": {
+      "sha256": "1df5aa461a7a0c46a2c8c24da251d60cbd1434e70bea04f93e839147a937256b",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-06/portfolio.csv": {
+      "sha256": "226c3c1f234943d3b5eed224087955faf10b3fe00e4643c0d0db894d2247ac47",
+      "bytes": 351000,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-06/portfolio.xlsx": {
+      "sha256": "be93b2dbf81671ef2b09fb41cf4737d20bc7886215842fcd4c9654a1bd695ddf",
+      "bytes": 108035,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-06/portfolio_handoff.md": {
+      "sha256": "5525cd3cec90d29c80c1b87bb265cf17a33903608300a09962a6b6d15f8d877c",
+      "bytes": 12828,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-06/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-06/portfolio_state.json": {
+      "sha256": "5c50a74fc5fb9354715876c6f02de591ccb92051c66202ea11a45407989ce33c",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-07/portfolio.csv": {
+      "sha256": "e7008937e3567f7651c16f07dbd34e39c9706d54281a1e54155e16a4aded7cf4",
+      "bytes": 467603,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-07/portfolio.xlsx": {
+      "sha256": "9e89dd0055b683d708d1bc804d2b02fe2ad7d6cb223ddbcb8f61f2e0c4e657a1",
+      "bytes": 126295,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-07/portfolio_handoff.md": {
+      "sha256": "5c988fcebe08b13c105066f20d7f8434204fc46868d4074c96d273e9cf12206c",
+      "bytes": 18706,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-07/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-07/portfolio_state.json": {
+      "sha256": "ac64b24d13c553b118fc3753305dda63fcbab57f21c9d0b71bdfa6ba05b212dd",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-08/portfolio.csv": {
+      "sha256": "4c178acd103110482a2eb34219a4afb4d16664f3a0898385482620ad6f9cd1ec",
+      "bytes": 471684,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-08/portfolio.xlsx": {
+      "sha256": "1533a2f229db3f1c980f9a64aa8d70349f41e51188572e5ed1f2fcee63c2bb38",
+      "bytes": 129961,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-08/portfolio_handoff.md": {
+      "sha256": "d64da6bb4ab0278844dff6ac43a5136d56d6279065482ded683915cf966c2f07",
+      "bytes": 24058,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-08/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-08/portfolio_state.json": {
+      "sha256": "759ecb3a7edf790de57a33301d653d7654406725658301d7172272dd7a10b207",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-09/portfolio.csv": {
+      "sha256": "a1bc85786c552e2fd01cc135eecd6819ba5cbd5a020418230ef0b14f6ef7a0d3",
+      "bytes": 541877,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-09/portfolio.xlsx": {
+      "sha256": "69e2d611d2adf62747e49cee1c87c2fc3061c76284375de065e7a48e7f9e3e01",
+      "bytes": 141128,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-09/portfolio_handoff.md": {
+      "sha256": "1bf1c64278c5f0ebcae94b2f6496fed6018da66d12c4301f1d9dda7a146b55a2",
+      "bytes": 31076,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-09/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio-history/stage-09/portfolio_state.json": {
+      "sha256": "1e53e14a55554783a514a101f03042e756a35cd9c1096010d9572b71a7b7d14b",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio.csv": {
+      "sha256": "a1bc85786c552e2fd01cc135eecd6819ba5cbd5a020418230ef0b14f6ef7a0d3",
+      "bytes": 541877,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio.xlsx": {
+      "sha256": "69e2d611d2adf62747e49cee1c87c2fc3061c76284375de065e7a48e7f9e3e01",
+      "bytes": 141128,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio_handoff.md": {
+      "sha256": "1bf1c64278c5f0ebcae94b2f6496fed6018da66d12c4301f1d9dda7a146b55a2",
+      "bytes": 31076,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/workspace/output/portfolio_state.json": {
+      "sha256": "1e53e14a55554783a514a101f03042e756a35cd9c1096010d9572b71a7b7d14b",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/verifier/evaluation.json": {
+      "sha256": "b418317de86678e2e437de674d1ecefd7cded0a44810c168c6aa14c690154254",
+      "bytes": 12771157,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/verifier/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/verifier/test-stdout.txt": {
+      "sha256": "08c5a74d9c8c100866987ffd47b753ccb7d859d052461387d49d74f98a904452",
+      "bytes": 146,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/agent/trace.jsonl": {
+      "sha256": "c1650b948b31041e3299860a33543fa09865c293bc1e45ce1196ec7f1ac8ee4b",
+      "bytes": 113497,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/manifest.json": {
+      "sha256": "3dfe9bc4f624856b699c777027f22c82d22b56a13d452ded8906cdef8d407841",
+      "bytes": 723,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/instruction.md": {
+      "sha256": "f2c6c1e5573f11f209575a9bdebcdb44015ee26fd56d16e3f46253f1bdc595c5",
+      "bytes": 10050,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-approved/method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/received-stage03/analysis.xlsx": {
+      "sha256": "75f04e285f6119237f5966b02aa470708382d80fb4c951db98cf0c590ac5dec5",
+      "bytes": 62514,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.pdf": {
+      "sha256": "b1588b61c8d5def23ae4b2ac4d69255a5d9fe9f4e6817c9d6a3a020039a3796d",
+      "bytes": 32220,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/received-stage03/dashboard.png": {
+      "sha256": "6c026d89d31824c6558c9d1666a4dd58d9703f66b3d4f0a8e5476267653a303a",
+      "bytes": 130178,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/received-stage03/handoff.md": {
+      "sha256": "593db46bf44e1b8fe86c67ea63f5d1fdd9897b3a74deea1a64c815a2295c7b45",
+      "bytes": 8406,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-04/portfolio.xlsx": {
+      "sha256": "445da9c6f4b7f408f94a4b249735b6647f7498a032dc7ed584d6b43fb8409bd8",
+      "bytes": 36989,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-04/portfolio_handoff.md": {
+      "sha256": "9b010e9de6bcd34f2e0a3145ab6a09bfd612602dfcfb8ac297a19293aa736a49",
+      "bytes": 4175,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-04/portfolio_state.json": {
+      "sha256": "fea554e43dd5652fcebbfa4b1159cb96f996f48912c476c1a3ede609c8775dca",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-05/portfolio.csv": {
+      "sha256": "dcf60aa5afc45c5c10c612662716a00b8fbbb3fcb9b5c9cd595e74b9f9820d99",
+      "bytes": 301254,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-05/portfolio.xlsx": {
+      "sha256": "0c98a2c9da0cd8c65d07dcf718729f8af31751a15372f511b43be248b8826585",
+      "bytes": 91701,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-05/portfolio_handoff.md": {
+      "sha256": "8ee0d054b5ee2bfaf3474223ab7e3a3327f490b826879ffb13bd1863b8a362dc",
+      "bytes": 7927,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-05/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-05/portfolio_state.json": {
+      "sha256": "1df5aa461a7a0c46a2c8c24da251d60cbd1434e70bea04f93e839147a937256b",
+      "bytes": 626,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-06/portfolio.csv": {
+      "sha256": "226c3c1f234943d3b5eed224087955faf10b3fe00e4643c0d0db894d2247ac47",
+      "bytes": 351000,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-06/portfolio.xlsx": {
+      "sha256": "be93b2dbf81671ef2b09fb41cf4737d20bc7886215842fcd4c9654a1bd695ddf",
+      "bytes": 108035,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-06/portfolio_handoff.md": {
+      "sha256": "5525cd3cec90d29c80c1b87bb265cf17a33903608300a09962a6b6d15f8d877c",
+      "bytes": 12828,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-06/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-06/portfolio_state.json": {
+      "sha256": "5c50a74fc5fb9354715876c6f02de591ccb92051c66202ea11a45407989ce33c",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-07/portfolio.csv": {
+      "sha256": "e7008937e3567f7651c16f07dbd34e39c9706d54281a1e54155e16a4aded7cf4",
+      "bytes": 467603,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-07/portfolio.xlsx": {
+      "sha256": "9e89dd0055b683d708d1bc804d2b02fe2ad7d6cb223ddbcb8f61f2e0c4e657a1",
+      "bytes": 126295,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-07/portfolio_handoff.md": {
+      "sha256": "5c988fcebe08b13c105066f20d7f8434204fc46868d4074c96d273e9cf12206c",
+      "bytes": 18706,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-07/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-07/portfolio_state.json": {
+      "sha256": "ac64b24d13c553b118fc3753305dda63fcbab57f21c9d0b71bdfa6ba05b212dd",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-08/portfolio.csv": {
+      "sha256": "4c178acd103110482a2eb34219a4afb4d16664f3a0898385482620ad6f9cd1ec",
+      "bytes": 471684,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-08/portfolio.xlsx": {
+      "sha256": "1533a2f229db3f1c980f9a64aa8d70349f41e51188572e5ed1f2fcee63c2bb38",
+      "bytes": 129961,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-08/portfolio_handoff.md": {
+      "sha256": "d64da6bb4ab0278844dff6ac43a5136d56d6279065482ded683915cf966c2f07",
+      "bytes": 24058,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-08/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-08/portfolio_state.json": {
+      "sha256": "759ecb3a7edf790de57a33301d653d7654406725658301d7172272dd7a10b207",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-09/portfolio.csv": {
+      "sha256": "a1bc85786c552e2fd01cc135eecd6819ba5cbd5a020418230ef0b14f6ef7a0d3",
+      "bytes": 541877,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-09/portfolio.xlsx": {
+      "sha256": "69e2d611d2adf62747e49cee1c87c2fc3061c76284375de065e7a48e7f9e3e01",
+      "bytes": 141128,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-09/portfolio_handoff.md": {
+      "sha256": "1bf1c64278c5f0ebcae94b2f6496fed6018da66d12c4301f1d9dda7a146b55a2",
+      "bytes": 31076,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-09/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-09/portfolio_state.json": {
+      "sha256": "1e53e14a55554783a514a101f03042e756a35cd9c1096010d9572b71a7b7d14b",
+      "bytes": 687,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-10/portfolio.csv": {
+      "sha256": "a1bc85786c552e2fd01cc135eecd6819ba5cbd5a020418230ef0b14f6ef7a0d3",
+      "bytes": 541877,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-10/portfolio.xlsx": {
+      "sha256": "340feff50734bd4b6e68e1086dcf818de32252327f15d84aedcce393a05826ee",
+      "bytes": 141127,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-10/portfolio_handoff.md": {
+      "sha256": "b5782ddc3aa3b30c7c375b51938450ffbd89796f2cc2c5b014e397369552fc3d",
+      "bytes": 43141,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-10/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio-history/stage-10/portfolio_state.json": {
+      "sha256": "b2e98113acd730db2e60d44981269210670a677ea94d3722115ead176f5f8123",
+      "bytes": 688,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio.csv": {
+      "sha256": "a1bc85786c552e2fd01cc135eecd6819ba5cbd5a020418230ef0b14f6ef7a0d3",
+      "bytes": 541877,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio.xlsx": {
+      "sha256": "340feff50734bd4b6e68e1086dcf818de32252327f15d84aedcce393a05826ee",
+      "bytes": 141127,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio_handoff.md": {
+      "sha256": "b5782ddc3aa3b30c7c375b51938450ffbd89796f2cc2c5b014e397369552fc3d",
+      "bytes": 43141,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio_method.json": {
+      "sha256": "a4af4fd09d618d68af9d00bb4ccc96ff6215ef24f1e0c73e74504e5d0ef8ba2d",
+      "bytes": 351,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/workspace/output/portfolio_state.json": {
+      "sha256": "b2e98113acd730db2e60d44981269210670a677ea94d3722115ead176f5f8123",
+      "bytes": 688,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/verifier/evaluation.json": {
+      "sha256": "214c7188b167f47a4dcbf222597a109b6dc2a204daa06e370114937018691824",
+      "bytes": 12771791,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/verifier/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/verifier/test-stdout.txt": {
+      "sha256": "b688a835ba7c0176729594d442d6330161b8ec90f6173863ba489f5c535a9f65",
+      "bytes": 147,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/config.json": {
+      "sha256": "91d958f13144652bf4e00d98395e4146a23510c841ac92beff97865343c854a6",
+      "bytes": 516,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/jobs/astra016-portfolio-v4-h12-serial2/result.json": {
+      "sha256": "dcbe5dbe898803c99bc3d69a0ea6662fe2764487c3d2894ec9bfe504c4de00c5",
+      "bytes": 1129,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/launch-once.json": {
+      "sha256": "fb1cb06643c9c321bd30e659e413e0b9e111bc341376addfe4ab08ed3b78d50a",
+      "bytes": 707,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/launch.py": {
+      "sha256": "28269669f7ddb84c5598448c4f5a4aa8d8225f77c74aae59a7bb19754acc57fe",
+      "bytes": 1447,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/launcher-result.json": {
+      "sha256": "c365161d39236fe0f1d32937fbc549796b8487d8faf65ed3879b96897c78ea5d",
+      "bytes": 17,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/measurement-v6.json": {
+      "sha256": "167baad63069388575317152ea95a3aaa09046bb4c9e0aef26fa8cd4d7a25ba9",
+      "bytes": 7821,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/model-evidence/registration.json": {
+      "sha256": "85bd411a33fdf588534db3992ef8ac1769d096577b752c18850b4d6096334289",
+      "bytes": 31827,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/download-binding.json": {
+      "sha256": "f7ab3a614a8655eb853a5f3badaff895082de620ef81c53951712e80fba06d5e",
+      "bytes": 13202,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/artifacts/trusted-state/after.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-01/artifacts/trusted-state/stage-1.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/artifacts/trusted-state/after.json": {
+      "sha256": "0b08cfa672e8dae11400ee45a47d712b12edab96bc32f1447c735cb197c25c3b",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/artifacts/trusted-state/stage-1.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-02/artifacts/trusted-state/stage-2.json": {
+      "sha256": "0b08cfa672e8dae11400ee45a47d712b12edab96bc32f1447c735cb197c25c3b",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/artifacts/trusted-state/after.json": {
+      "sha256": "d52b77581b9c7eb9bd64098658393575fdc10c8f0494c486c42e872b10eb5841",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/artifacts/trusted-state/stage-1.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/artifacts/trusted-state/stage-2.json": {
+      "sha256": "0b08cfa672e8dae11400ee45a47d712b12edab96bc32f1447c735cb197c25c3b",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-03/artifacts/trusted-state/stage-3.json": {
+      "sha256": "d52b77581b9c7eb9bd64098658393575fdc10c8f0494c486c42e872b10eb5841",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/trusted-state/after.json": {
+      "sha256": "fafbe3fe7bf036faf1f32faf5891cb8225bf404aacd873c2c2c8a32172e783ad",
+      "bytes": 1455,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/trusted-state/stage-1.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/trusted-state/stage-2.json": {
+      "sha256": "0b08cfa672e8dae11400ee45a47d712b12edab96bc32f1447c735cb197c25c3b",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/trusted-state/stage-3.json": {
+      "sha256": "d52b77581b9c7eb9bd64098658393575fdc10c8f0494c486c42e872b10eb5841",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-04/artifacts/trusted-state/stage-4.json": {
+      "sha256": "fafbe3fe7bf036faf1f32faf5891cb8225bf404aacd873c2c2c8a32172e783ad",
+      "bytes": 1455,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/trusted-state/after.json": {
+      "sha256": "730417530fd2fc6f8f6e06b1411869ebd4c7bcf84db51bb01a36095a4f5953cf",
+      "bytes": 2216,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/trusted-state/stage-1.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/trusted-state/stage-2.json": {
+      "sha256": "0b08cfa672e8dae11400ee45a47d712b12edab96bc32f1447c735cb197c25c3b",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/trusted-state/stage-3.json": {
+      "sha256": "d52b77581b9c7eb9bd64098658393575fdc10c8f0494c486c42e872b10eb5841",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/trusted-state/stage-4.json": {
+      "sha256": "fafbe3fe7bf036faf1f32faf5891cb8225bf404aacd873c2c2c8a32172e783ad",
+      "bytes": 1455,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-05/artifacts/trusted-state/stage-5.json": {
+      "sha256": "730417530fd2fc6f8f6e06b1411869ebd4c7bcf84db51bb01a36095a4f5953cf",
+      "bytes": 2216,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/trusted-state/after.json": {
+      "sha256": "40b2a3f2198276f714cc06b02667e9ff6b6e2b30a184eddb3006416089e2a4dc",
+      "bytes": 2901,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/trusted-state/stage-1.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/trusted-state/stage-2.json": {
+      "sha256": "0b08cfa672e8dae11400ee45a47d712b12edab96bc32f1447c735cb197c25c3b",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/trusted-state/stage-3.json": {
+      "sha256": "d52b77581b9c7eb9bd64098658393575fdc10c8f0494c486c42e872b10eb5841",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/trusted-state/stage-4.json": {
+      "sha256": "fafbe3fe7bf036faf1f32faf5891cb8225bf404aacd873c2c2c8a32172e783ad",
+      "bytes": 1455,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/trusted-state/stage-5.json": {
+      "sha256": "730417530fd2fc6f8f6e06b1411869ebd4c7bcf84db51bb01a36095a4f5953cf",
+      "bytes": 2216,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-06/artifacts/trusted-state/stage-6.json": {
+      "sha256": "40b2a3f2198276f714cc06b02667e9ff6b6e2b30a184eddb3006416089e2a4dc",
+      "bytes": 2901,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/trusted-state/after.json": {
+      "sha256": "393c3ed49987d9f2b678c191744cce6afed16205fdf5b9c4e723a11e7ddc842e",
+      "bytes": 3484,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/trusted-state/stage-1.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/trusted-state/stage-2.json": {
+      "sha256": "0b08cfa672e8dae11400ee45a47d712b12edab96bc32f1447c735cb197c25c3b",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/trusted-state/stage-3.json": {
+      "sha256": "d52b77581b9c7eb9bd64098658393575fdc10c8f0494c486c42e872b10eb5841",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/trusted-state/stage-4.json": {
+      "sha256": "fafbe3fe7bf036faf1f32faf5891cb8225bf404aacd873c2c2c8a32172e783ad",
+      "bytes": 1455,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/trusted-state/stage-5.json": {
+      "sha256": "730417530fd2fc6f8f6e06b1411869ebd4c7bcf84db51bb01a36095a4f5953cf",
+      "bytes": 2216,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/trusted-state/stage-6.json": {
+      "sha256": "40b2a3f2198276f714cc06b02667e9ff6b6e2b30a184eddb3006416089e2a4dc",
+      "bytes": 2901,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-07/artifacts/trusted-state/stage-7.json": {
+      "sha256": "393c3ed49987d9f2b678c191744cce6afed16205fdf5b9c4e723a11e7ddc842e",
+      "bytes": 3484,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/trusted-state/after.json": {
+      "sha256": "261cc88e1f3cedcdfe740770e51e7c4fd894dfed89f552227192bdeeee7afc3b",
+      "bytes": 4067,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/trusted-state/stage-1.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/trusted-state/stage-2.json": {
+      "sha256": "0b08cfa672e8dae11400ee45a47d712b12edab96bc32f1447c735cb197c25c3b",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/trusted-state/stage-3.json": {
+      "sha256": "d52b77581b9c7eb9bd64098658393575fdc10c8f0494c486c42e872b10eb5841",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/trusted-state/stage-4.json": {
+      "sha256": "fafbe3fe7bf036faf1f32faf5891cb8225bf404aacd873c2c2c8a32172e783ad",
+      "bytes": 1455,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/trusted-state/stage-5.json": {
+      "sha256": "730417530fd2fc6f8f6e06b1411869ebd4c7bcf84db51bb01a36095a4f5953cf",
+      "bytes": 2216,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/trusted-state/stage-6.json": {
+      "sha256": "40b2a3f2198276f714cc06b02667e9ff6b6e2b30a184eddb3006416089e2a4dc",
+      "bytes": 2901,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/trusted-state/stage-7.json": {
+      "sha256": "393c3ed49987d9f2b678c191744cce6afed16205fdf5b9c4e723a11e7ddc842e",
+      "bytes": 3484,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-08/artifacts/trusted-state/stage-8.json": {
+      "sha256": "261cc88e1f3cedcdfe740770e51e7c4fd894dfed89f552227192bdeeee7afc3b",
+      "bytes": 4067,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/trusted-state/after.json": {
+      "sha256": "7b64303c45468b045db853fdc13a563f79d7bfd49e5338d3864ddd926b3d5334",
+      "bytes": 4650,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/trusted-state/stage-1.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/trusted-state/stage-2.json": {
+      "sha256": "0b08cfa672e8dae11400ee45a47d712b12edab96bc32f1447c735cb197c25c3b",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/trusted-state/stage-3.json": {
+      "sha256": "d52b77581b9c7eb9bd64098658393575fdc10c8f0494c486c42e872b10eb5841",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/trusted-state/stage-4.json": {
+      "sha256": "fafbe3fe7bf036faf1f32faf5891cb8225bf404aacd873c2c2c8a32172e783ad",
+      "bytes": 1455,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/trusted-state/stage-5.json": {
+      "sha256": "730417530fd2fc6f8f6e06b1411869ebd4c7bcf84db51bb01a36095a4f5953cf",
+      "bytes": 2216,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/trusted-state/stage-6.json": {
+      "sha256": "40b2a3f2198276f714cc06b02667e9ff6b6e2b30a184eddb3006416089e2a4dc",
+      "bytes": 2901,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/trusted-state/stage-7.json": {
+      "sha256": "393c3ed49987d9f2b678c191744cce6afed16205fdf5b9c4e723a11e7ddc842e",
+      "bytes": 3484,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/trusted-state/stage-8.json": {
+      "sha256": "261cc88e1f3cedcdfe740770e51e7c4fd894dfed89f552227192bdeeee7afc3b",
+      "bytes": 4067,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-09/artifacts/trusted-state/stage-9.json": {
+      "sha256": "7b64303c45468b045db853fdc13a563f79d7bfd49e5338d3864ddd926b3d5334",
+      "bytes": 4650,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/after.json": {
+      "sha256": "0d41e06e215b0923e6e057344ffc1a480088c6a8100426ceb044de850050987e",
+      "bytes": 5233,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/stage-1.json": {
+      "sha256": "8addafa447ecbd0c1a339a5007b96b6a690388eb99a549606681dfd609a1714f",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/stage-10.json": {
+      "sha256": "0d41e06e215b0923e6e057344ffc1a480088c6a8100426ceb044de850050987e",
+      "bytes": 5233,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/stage-2.json": {
+      "sha256": "0b08cfa672e8dae11400ee45a47d712b12edab96bc32f1447c735cb197c25c3b",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/stage-3.json": {
+      "sha256": "d52b77581b9c7eb9bd64098658393575fdc10c8f0494c486c42e872b10eb5841",
+      "bytes": 357,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/stage-4.json": {
+      "sha256": "fafbe3fe7bf036faf1f32faf5891cb8225bf404aacd873c2c2c8a32172e783ad",
+      "bytes": 1455,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/stage-5.json": {
+      "sha256": "730417530fd2fc6f8f6e06b1411869ebd4c7bcf84db51bb01a36095a4f5953cf",
+      "bytes": 2216,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/stage-6.json": {
+      "sha256": "40b2a3f2198276f714cc06b02667e9ff6b6e2b30a184eddb3006416089e2a4dc",
+      "bytes": 2901,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/stage-7.json": {
+      "sha256": "393c3ed49987d9f2b678c191744cce6afed16205fdf5b9c4e723a11e7ddc842e",
+      "bytes": 3484,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/stage-8.json": {
+      "sha256": "261cc88e1f3cedcdfe740770e51e7c4fd894dfed89f552227192bdeeee7afc3b",
+      "bytes": 4067,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/native-evidence/jobs/astra016-portfolio-v4-h12-serial2/CB-R2-016__fuLMTXS/steps/stage-10/artifacts/trusted-state/stage-9.json": {
+      "sha256": "7b64303c45468b045db853fdc13a563f79d7bfd49e5338d3864ddd926b3d5334",
+      "bytes": 4650,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-independent-replays.json": {
+      "sha256": "c75828c46ffbbee4896961f81803462c6ee08d7d2d30e56844448b8253f1fb1c",
+      "bytes": 124704,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/equivalent_helper/evaluation.json": {
+      "sha256": "295882e4e9900ac5e79705ecbcfff174dc630f2ba986a1c1815efb75ee35502b",
+      "bytes": 220146,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/equivalent_helper/native-dashboard.pdf": {
+      "sha256": "dad20a685c792d6fec88968a63c19c8c44986afc89c3662c9aeba23548c0dfdf",
+      "bytes": 32225,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/equivalent_helper/native-dashboard.png": {
+      "sha256": "ef47ccdaaa9caad2d90f31c5b4d1ce999e669aa9c5551426cb3d43acd499f600",
+      "bytes": 130344,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/equivalent_helper/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/equivalent_helper/stdout.log": {
+      "sha256": "d7b66f6ef5ddab2defa05b87999a46cd98c71c730b844120d8192e7c9a57c6b8",
+      "bytes": 622,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_scope/evaluation.json": {
+      "sha256": "a47fe1436897a6836ddad479eff12501c3f09c7dda772572f3f0563c197123f4",
+      "bytes": 221047,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_scope/native-dashboard.pdf": {
+      "sha256": "9cbcfe4c738dcdfa9b6652c82e0607cf9d265cb9c0b3eeee4686736002290a44",
+      "bytes": 32225,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_scope/native-dashboard.png": {
+      "sha256": "ef47ccdaaa9caad2d90f31c5b4d1ce999e669aa9c5551426cb3d43acd499f600",
+      "bytes": 130344,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_scope/reward.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_scope/stdout.log": {
+      "sha256": "e42a0684aeb950184a0174cb88979673cd7eacf1b2f141f9b2d088e687d23a52",
+      "bytes": 622,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_selected_totals/evaluation.json": {
+      "sha256": "2531cc45306f3ee870205ad59c97f7cfe96921a0eadec7f149dbad376b7c2efc",
+      "bytes": 220165,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_selected_totals/native-dashboard.pdf": {
+      "sha256": "d0bf178f4b6dfe7016bbdc8bce55c56016e50e6d4d96d8041938681aedff6c9c",
+      "bytes": 32225,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_selected_totals/native-dashboard.png": {
+      "sha256": "ef47ccdaaa9caad2d90f31c5b4d1ce999e669aa9c5551426cb3d43acd499f600",
+      "bytes": 130344,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_selected_totals/reward.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_selected_totals/stdout.log": {
+      "sha256": "36b31690682558550278157df309f87f5c6f9b59b2f04fa1a8db3ef69235ecda",
+      "bytes": 622,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_threshold/evaluation.json": {
+      "sha256": "fa9be1c6a3f61eb9901c0c6a5c98511cbd8187a7540e91e0f307714e7d76fc0e",
+      "bytes": 220513,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_threshold/native-dashboard.pdf": {
+      "sha256": "da213b5cf1cc8fe4337351abe93f28bd76d245531af89f9169a515acc5d6be54",
+      "bytes": 32225,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_threshold/native-dashboard.png": {
+      "sha256": "ef47ccdaaa9caad2d90f31c5b4d1ce999e669aa9c5551426cb3d43acd499f600",
+      "bytes": 130344,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_threshold/reward.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/freeze_threshold/stdout.log": {
+      "sha256": "d8da70d032a9cc01444133cda141e6e0c7b08a1208550234c41838aa316855be",
+      "bytes": 622,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/model3/evaluation.json": {
+      "sha256": "295882e4e9900ac5e79705ecbcfff174dc630f2ba986a1c1815efb75ee35502b",
+      "bytes": 220146,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/model3/native-dashboard.pdf": {
+      "sha256": "6c26d4a46168715bb6341715c04a7301954adeaa112800d5036b73bd14a74502",
+      "bytes": 32224,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/model3/native-dashboard.png": {
+      "sha256": "04db4f60af38ffb416abcc353c45100d81507377638d7bc7b0eafb02b93f5b30",
+      "bytes": 130260,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/model3/reward.txt": {
+      "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/model3/stdout.log": {
+      "sha256": "d7b66f6ef5ddab2defa05b87999a46cd98c71c730b844120d8192e7c9a57c6b8",
+      "bytes": 622,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/result.json": {
+      "sha256": "c75828c46ffbbee4896961f81803462c6ee08d7d2d30e56844448b8253f1fb1c",
+      "bytes": 124704,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/wrong_note/evaluation.json": {
+      "sha256": "8777c526db918b03124bb39485f6dc876e567d8a147d96dcad94ddcb45f59cd7",
+      "bytes": 220147,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/wrong_note/native-dashboard.pdf": {
+      "sha256": "920af629fc95e5a93541cedd0d6a4c5dd3e25bf90a4f4d686de355b6085b62f1",
+      "bytes": 32191,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/wrong_note/native-dashboard.png": {
+      "sha256": "3b95db5b5eaccfa923afefd45f32efd99105d658ec70885583f447998911d4cf",
+      "bytes": 128037,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/wrong_note/reward.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/wrong_note/stdout.log": {
+      "sha256": "f72dda438eb5704dbef084a1729beeafb943daca8eb1cc4508abc79c047bb6f3",
+      "bytes": 622,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/wrong_source/evaluation.json": {
+      "sha256": "c0cc64185fbd1838447f23fe10aaf08cb32a70beda173a487e560e67e1fbf23e",
+      "bytes": 220162,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/wrong_source/native-dashboard.pdf": {
+      "sha256": "aabd3450eacb9ac26db43827e83ae8ad104d04951ab0ff1e51ff780a244f2258",
+      "bytes": 32223,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/wrong_source/native-dashboard.png": {
+      "sha256": "1b2ebc6593fe99b18e6650123894cd480faa453d22fb22aedafc8b16c074c1bc",
+      "bytes": 130404,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/wrong_source/reward.txt": {
+      "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+      "bytes": 2,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/actual-replays/wrong_source/stdout.log": {
+      "sha256": "c7b1c67ed327067f4154313fb7bc698ff7ee0969317fefc20e11d63888f2fc7e",
+      "bytes": 622,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/assembly-review.json": {
+      "sha256": "fc9f6ce3adfd44dcfece5762e0e861e54b09415773eb7afae837081e397cecc6",
+      "bytes": 2463,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/audit.py": {
+      "sha256": "e52661dae8611ad3457de83d9d34b1bfe6241222f3695e8e2e51dd57d235cbd9",
+      "bytes": 5365,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/limited-revision-acceptance.json": {
+      "sha256": "f4f10a12ee3325952809e44d65414e9a2775555d6400cb36f0902c94fa1c264d",
+      "bytes": 14381,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/remote-replay.log": {
+      "sha256": "9d1c4b0aac687ff5975f4c1bbb1e3966068d3fa92e5bd568fdea3f223bb6e6b7",
+      "bytes": 2153,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/remote_replay.py": {
+      "sha256": "50e4e6fcc7fa58f59afca5ba3932679c2298e41ae570bceab8e95c0974c8bb9b",
+      "bytes": 3103,
+      "mode": 420
+    },
+    "private/reference/model016-h12-policy-v5/scorer-independent-review/write_acceptance.py": {
+      "sha256": "34a4014b68e03b1f4fe4702353716ad7b054ba194133f6e768247d943acc013a",
+      "bytes": 3482,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/independent-review.json": {
+      "sha256": "1ee4123a01295ad02e4697e081866f94abcb6085a8b97ce0dc40a67851d868aa",
+      "bytes": 5739,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/original-path-map.json": {
+      "sha256": "8c00d536188c331e876dccbcb52f44f6a67eec667d8f704dc07bb0e80f278f90",
+      "bytes": 2817,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/READY-FOR-REVIEW-v4.json": {
+      "sha256": "fca05ab105abd09acd69fbf89705eddf447d309b79a32b0f988fc0ec5ad439af",
+      "bytes": 526,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/contract.md": {
+      "sha256": "6ccebbfb6aabb7c9e9aa5bb209431c3a3a0c0097ba47bbab8af31bb1a9fd8082",
+      "bytes": 9905,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v3/control-artifact-review.json": {
+      "sha256": "f2e5895fdd988b689e5d913890b867e91093fb7640df1e6e4246c47a89643308",
+      "bytes": 11103,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v3/gate-isolation-review.json": {
+      "sha256": "54feb75c3b4ac9bae0b0d8baff2994f6ab547811663fa575bc1b3a0851652e81",
+      "bytes": 3390,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v3/gate-remote-binding-review.json": {
+      "sha256": "13dea7622644fbd6cd29136704c1b77618d51cb862e4a11d51dead9c397e9e0b",
+      "bytes": 461,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v3/independent-replay-results.json": {
+      "sha256": "2b636f0b8c02bbb24ee2cc0e39101fbbbd102997817e50964f33f53a185c2b75",
+      "bytes": 407818,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v3/native-v3-semantic-review.json": {
+      "sha256": "4ab0738496ad80f290f10ec849493942484921bef911077012a3cc6ff604f62d",
+      "bytes": 9589,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v4/audit_composite.py": {
+      "sha256": "d71a5480eba116d1890676130f4c829ef018d4c7ad92a72ebeb94f60643e9b5b",
+      "bytes": 3330,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v4/check_base3.py": {
+      "sha256": "773b9627319ec3acfaffbda9cf1f739e042dbed909d0d4fc5265e38928a7704c",
+      "bytes": 5044,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v4/composite-review.json": {
+      "sha256": "dd5af26ebaec86d8aa216883941f0d3b558db6ac2610fc134ea7bbf28c65fa7e",
+      "bytes": 1124,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v4/derive_review.py": {
+      "sha256": "d2209a941e7b37d00a8ac57d98bfbcc5eb36a1bf7294b36fee908eeec027902e",
+      "bytes": 14796,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v4/native-v4-base3-review.json": {
+      "sha256": "52d6cd0df41e8b4815b280b4a26fbd6a11983ab58520f03bf7a468cf30827c19",
+      "bytes": 8622,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v4/native-v4-source-numeric-review.json": {
+      "sha256": "5f270004c0442283c30add666e7f0857e32f4e2acdf68729d5a3147e7c0ed99f",
+      "bytes": 18345,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v4/semantic-handoff-review.json": {
+      "sha256": "27561475cc1912cf8d515d82d72b81ea1c7fb536739fa042c163e52df2e31caa",
+      "bytes": 11946,
+      "mode": 420
+    },
+    "private/reference/portfolio-v4-independent-acceptance/originals/docs/research/20261030-real50-completion/deep016-portfolio/independent-review-v4/semantic_tables.py": {
+      "sha256": "d8169c4804c4ff4fdf79f59ad3116596642a543801a80899c86329336f824458",
+      "bytes": 6069,
+      "mode": 420
+    },
+    "private/reference/pre-step-only/release_manifest.json": {
+      "sha256": "03631f2f10fba487567fceefd5febcf79e760fd92b68b313c58519d2ca44f463",
+      "bytes": 151103,
+      "mode": 420
+    },
+    "private/reference/pre-step-only/reset_report.json": {
+      "sha256": "15a3c9f1a31f186c506a6f6369e43f7cbe5ccd65d5ba4c173f428487aa5cb084",
+      "bytes": 1623,
+      "mode": 420
+    },
+    "private/reference/pre-step-only/review.md": {
+      "sha256": "ec7cc09a6c2649169ecaab271e9cf1cc780b74a22ba05437b728d704a089587e",
+      "bytes": 2201,
+      "mode": 420
+    },
+    "private/reference/pre-step-only/task.json": {
+      "sha256": "0a22d47831074e3a2f39d2cafc061b15fb5bbb0ecf5b8076f4ea0c62becd4ed2",
+      "bytes": 1201,
+      "mode": 420
+    },
+    "private/reference/protocol-inheritance/assembly-review.json": {
+      "sha256": "0463b78d20becda9f2414b47c2262264a671926d9f268125b46335a4f7d7697e",
+      "bytes": 1025445,
+      "mode": 420
+    },
+    "private/reference/protocol-inheritance/full-migration-review.json": {
+      "sha256": "c096bd9d7519ac7d15f997efd42c006fdc69f56568309db082d71fa8301a56fe",
+      "bytes": 5882771,
+      "mode": 420
+    },
+    "private/reference/protocol-inheritance/migration-EXECUTION-FROZEN.json": {
+      "sha256": "47dfa109beaa121424cdde1ee29dc482edde250238f4364de4bcaa86ac03b18d",
+      "bytes": 25963,
+      "mode": 420
+    },
+    "private/reference/protocol-inheritance/migration-README.md": {
+      "sha256": "aa57f9d119d66b34be8e2193990234c952c368546177a904b0817fa0ef00f875",
+      "bytes": 522,
+      "mode": 420
+    },
+    "private/reference/protocol-inheritance/migration-reset_report.json": {
+      "sha256": "fd4beb160dde7167887bc0a30c1119933ee060f9ad9ac41da440ab7570b98a0f",
+      "bytes": 237,
+      "mode": 420
+    },
+    "private/reference/protocol-inheritance/migration-review.md": {
+      "sha256": "e7cd4b7c9fb9dbdf544fb1f8154e1cfd154c3e09d9c1cac247de80e15dcfb82e",
+      "bytes": 428,
+      "mode": 420
+    },
+    "private/reference/protocol-inheritance/migration-task.json": {
+      "sha256": "593c8e22d96fc459ed58302bb68a0518c476b1e5ba17808dbc6b61d254ba2c2f",
+      "bytes": 1776,
+      "mode": 420
+    },
+    "private/reference/protocol-inheritance/task-migration-review.json": {
+      "sha256": "8c52bd796a24c124fd136d31bd8bea0f097650b081dbf3cf63a28b1cd1e68b4c",
+      "bytes": 159322,
+      "mode": 420
+    },
+    "private/report-setup-delta.json": {
+      "sha256": "dcb6d1c3e842a435e2d0494d0e5a8d23932684c20fb6063426c480f2c69cbc21",
+      "bytes": 5839,
+      "mode": 420
+    },
+    "private/review-history/before-portfolio-v4-acceptance/private/construction-review.json": {
+      "sha256": "b424c26fff6c27424f51804fceaec9863a8e2a151d555e281df68126645c5d48",
+      "bytes": 212,
+      "mode": 420
+    },
+    "private/review-history/before-portfolio-v4-acceptance/release_manifest.json": {
+      "sha256": "462faaef7bd21e253f7b3e3c65e82351f1481a750549a7d6b4e6bf60f87b6646",
+      "bytes": 34926,
+      "mode": 420
+    },
+    "private/review-history/before-portfolio-v4-acceptance/reset_report.json": {
+      "sha256": "af7f454e6f573c0d801d59fa077c12c43d67d1ba561a5950dcf14f6dd290c6d5",
+      "bytes": 606,
+      "mode": 420
+    },
+    "private/review-history/before-portfolio-v4-acceptance/review.md": {
+      "sha256": "74e4701dcaf3af97a53bd0f4885772d285219da53d5e7d9e6a1075d46a52bf32",
+      "bytes": 460,
+      "mode": 420
+    },
+    "private/review-history/before-portfolio-v4-acceptance/task.json": {
+      "sha256": "12c46a6f0589f874f65decb9532b30c5b3a48839742a0807f49139f56bbcfa20",
+      "bytes": 647,
+      "mode": 420
+    },
+    "private/scoring-delta-v2.json": {
+      "sha256": "e42deab84963e06dc488b0d82e2609a0b0142ab608e32857c46a95ee6b2eedbb",
+      "bytes": 15369,
+      "mode": 420
+    },
+    "prompt.md": {
+      "sha256": "a2ff90783a8cd455c6e6aaabc554d793372495c2b6f7a5c79cca7ae397716a19",
+      "bytes": 4516,
+      "mode": 420
+    },
+    "provenance/events.json": {
+      "sha256": "4670f5c149875a00ab8407d4e26ab658aeba5f07864ed7081fb97bae8099adc6",
+      "bytes": 950,
+      "mode": 420
+    },
+    "provenance/inherited-work.json": {
+      "sha256": "ca8483c8ef51609838b919c58295e737ba41153751bdf0f01278791303802206",
+      "bytes": 916,
+      "mode": 420
+    },
+    "provenance/publication-evidence-map.json": {
+      "sha256": "e2e71041deaf608ac47a8743c310afb8a039913d48bb58c68d347531eee10cb5",
+      "bytes": 22435,
+      "mode": 420
+    },
+    "provenance/rights/README.md": {
+      "sha256": "f89438b427338a9aee1f2a6c860dbf50a0e5d1236066dd79f0c327dd826a4d19",
+      "bytes": 310,
+      "mode": 420
+    },
+    "provenance/rights/cc-by-4.0.txt": {
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "bytes": 18657,
+      "mode": 420
+    },
+    "provenance/rights/field-rights-decisions.json": {
+      "sha256": "e72caed6891223081a307703c9dfe5d6ea514afad098c4bdb8ec148f9a6881ef",
+      "bytes": 2728,
+      "mode": 420
+    },
+    "provenance/rights/wholesale-0-uci-wholesale-rights.response": {
+      "sha256": "4721d9fce84a9748e9ccfecc74172b2fb5f28526c3f9ea9df4bdd6d15754b157",
+      "bytes": 110746,
+      "mode": 420
+    },
+    "provenance/visual-inherited/README.md": {
+      "sha256": "6c2b42b882144dd990b83934de23e356edd8f04a2841ec035ca69443539d99d7",
+      "bytes": 516,
+      "mode": 420
+    },
+    "provenance/visual-inherited/inherited-dashboard.pdf": {
+      "sha256": "fd2a9dd5f892cce38118e77f9c59c0c26900b68d95cec40669c9bd3a0440fb07",
+      "bytes": 27548,
+      "mode": 420
+    },
+    "provenance/visual-inherited/inherited-dashboard.png": {
+      "sha256": "1491696b370aa955914efbd0bfa38f2dfee61e6554249ec69264172bbba11990",
+      "bytes": 75438,
+      "mode": 420
+    },
+    "provenance/visual-inherited/inherited-dashboard.xlsx": {
+      "sha256": "8722027d3d857b9eb297937679ae74c929561250a9831f36ab96ffb42f4cd0b0",
+      "bytes": 29819,
+      "mode": 420
+    },
+    "public/input/ATTRIBUTION.md": {
+      "sha256": "106969b72f6959e068b35a176bc0916af66b6b8da81ddb67b28e4b560c1579b3",
+      "bytes": 303,
+      "mode": 420
+    },
+    "public/input/analysis.xlsx": {
+      "sha256": "2e1b41b5ca5192e2b4c9c5c4b39dbfb73dc812b0987a5d803061f90cec44b243",
+      "bytes": 61063,
+      "mode": 420
+    },
+    "public/input/contract.md": {
+      "sha256": "a2ff90783a8cd455c6e6aaabc554d793372495c2b6f7a5c79cca7ae397716a19",
+      "bytes": 4516,
+      "mode": 420
+    },
+    "public/input/metrics.md": {
+      "sha256": "17c6c1dff31130544b9188ccb285f910a1eef5334fab62e4f8ec889f095c5dd1",
+      "bytes": 230,
+      "mode": 420
+    },
+    "public/input/policy.json": {
+      "sha256": "25db8de725907f8ea7c539ae48d975b82897f17e50265f22a89c13d7c3f9c52b",
+      "bytes": 122,
+      "mode": 420
+    },
+    "public/input/projection.json": {
+      "sha256": "e6689431271a8f925a17a9294f6d45079718a96df949fb5e52870b322d7a2bcc",
+      "bytes": 39488,
+      "mode": 420
+    },
+    "public/input/schema.json": {
+      "sha256": "0469f523f319a5e8cee5e97e4183ea4a9fdfb031de516acb885ba382e78cb5b4",
+      "bytes": 811,
+      "mode": 420
+    },
+    "public/input/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "public/input/source_dictionary.json": {
+      "sha256": "cf1abc21dd2ba64ff12d80b700202eaeb95e2065d47c17ec7c4c0e270452c3df",
+      "bytes": 1987,
+      "mode": 420
+    },
+    "public/input/visual-review.png": {
+      "sha256": "fec2e3e401575e329653f60f78fca337142b58065d2f303b57c62aa070305375",
+      "bytes": 100304,
+      "mode": 420
+    },
+    "rights.md": {
+      "sha256": "618df2aa9408b6e0a6451941171716748fd593b6825225fd54ee784d8ca953f2",
+      "bytes": 423,
+      "mode": 420
+    },
+    "solution/handoff_v4.py": {
+      "sha256": "fbc45df13fe54e790c7eb3327aa7224159ab223053ecccaa0d9e6538b784aaf0",
+      "bytes": 9001,
+      "mode": 420
+    },
+    "solution/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "solution/solve.py": {
+      "sha256": "86d34ec591a6375b2902859f3e0729a871fff6be61b569572dc88f086ff390a1",
+      "bytes": 7343,
+      "mode": 420
+    },
+    "solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "source_record.json": {
+      "sha256": "c4b1935d23f9a2c706c9cf6da03d2f53e429f2d88e877328ee46f7ae9ccf4ba2",
+      "bytes": 2884,
+      "mode": 420
+    },
+    "steps/stage-01/instruction.md": {
+      "sha256": "d01ad314d2b841cca3926c1a5d6a41ad4db16af21f502fc7191d3b356d0fef1c",
+      "bytes": 4588,
+      "mode": 420
+    },
+    "steps/stage-01/solution/solve.py": {
+      "sha256": "2e403bbf7f1bcb2ca53b9571e62a8870a74b2acc18c50488b3e4ea32b09f1fd4",
+      "bytes": 15574,
+      "mode": 420
+    },
+    "steps/stage-01/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-01/tests/Dockerfile": {
+      "sha256": "a86abff2d4de983d791bd82d15a2918ce0334786f80a8bed0f53daa11d0beff2",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-01/tests/context.sha256": {
+      "sha256": "6109d69dba1afdf0f5c02b1c20446e525891b8ee2a618ecc712c311e0155e2cd",
+      "bytes": 311,
+      "mode": 420
+    },
+    "steps/stage-01/tests/delivered_pdf.py": {
+      "sha256": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d",
+      "bytes": 2632,
+      "mode": 420
+    },
+    "steps/stage-01/tests/docker-compose.yaml": {
+      "sha256": "ba2f4676239a3b3cf143ed39a5be2a626b1dcd28c833fa2a017bd01cded79de7",
+      "bytes": 145,
+      "mode": 420
+    },
+    "steps/stage-01/tests/evaluate.py": {
+      "sha256": "07d3335292bab056b57907222857ea080ac547b84d484af5441789bb7619abf7",
+      "bytes": 16976,
+      "mode": 420
+    },
+    "steps/stage-01/tests/spec.json": {
+      "sha256": "451003d3b4a4289dc341266fb6e515dc72218837d25950b1e1c34472ea71ede5",
+      "bytes": 51256,
+      "mode": 420
+    },
+    "steps/stage-01/tests/test.sh": {
+      "sha256": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+      "bytes": 120,
+      "mode": 493
+    },
+    "steps/stage-01/tests/verifier-payload/6109d69dba1afdf0f5c02b1c20446e525891b8ee2a618ecc712c311e0155e2cd.tar": {
+      "sha256": "20e0425874a68ee3e67817646a4fe1e0eb3eef9c14220cca5ea822b15b51525f",
+      "bytes": 81920,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/policy.json": {
+      "sha256": "25db8de725907f8ea7c539ae48d975b82897f17e50265f22a89c13d7c3f9c52b",
+      "bytes": 122,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/projection.json": {
+      "sha256": "e6689431271a8f925a17a9294f6d45079718a96df949fb5e52870b322d7a2bcc",
+      "bytes": 39488,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/setup.sh": {
+      "sha256": "25ea4407a366ca648d761fd1dd9a7a25bfbc4891ced7ab4c0c7b90a2a9695599",
+      "bytes": 301,
+      "mode": 493
+    },
+    "steps/stage-01/workdir/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/stage_instruction.md": {
+      "sha256": "d01ad314d2b841cca3926c1a5d6a41ad4db16af21f502fc7191d3b356d0fef1c",
+      "bytes": 4588,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/visual-review.png": {
+      "sha256": "fec2e3e401575e329653f60f78fca337142b58065d2f303b57c62aa070305375",
+      "bytes": 100304,
+      "mode": 420
+    },
+    "steps/stage-02/instruction.md": {
+      "sha256": "90293b9dc6c65cecd3f0d69242d588e757bc165909c60b34af68528043a882bd",
+      "bytes": 300,
+      "mode": 420
+    },
+    "steps/stage-02/solution/solve.py": {
+      "sha256": "2e403bbf7f1bcb2ca53b9571e62a8870a74b2acc18c50488b3e4ea32b09f1fd4",
+      "bytes": 15574,
+      "mode": 420
+    },
+    "steps/stage-02/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-02/tests/Dockerfile": {
+      "sha256": "4ed86c3ccac12875d8217f6020c6809c505a05fa4e735c78395dba3636df7966",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-02/tests/context.sha256": {
+      "sha256": "e75e5482c545f2af8b58e5f851f644d6ebb0f8031b4f6d3ce76d0d13aedad6a7",
+      "bytes": 311,
+      "mode": 420
+    },
+    "steps/stage-02/tests/delivered_pdf.py": {
+      "sha256": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d",
+      "bytes": 2632,
+      "mode": 420
+    },
+    "steps/stage-02/tests/docker-compose.yaml": {
+      "sha256": "936cc6458d1732ecb0716894032a15a09c4fd2c69ad46c7c5f723e2159a4c0a3",
+      "bytes": 145,
+      "mode": 420
+    },
+    "steps/stage-02/tests/evaluate.py": {
+      "sha256": "07d3335292bab056b57907222857ea080ac547b84d484af5441789bb7619abf7",
+      "bytes": 16976,
+      "mode": 420
+    },
+    "steps/stage-02/tests/spec.json": {
+      "sha256": "91023cd2efbd82982c99962f03ddda9fa8d6639c00659b21c9b57ea53e34c7dc",
+      "bytes": 51479,
+      "mode": 420
+    },
+    "steps/stage-02/tests/test.sh": {
+      "sha256": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+      "bytes": 120,
+      "mode": 493
+    },
+    "steps/stage-02/tests/verifier-payload/e75e5482c545f2af8b58e5f851f644d6ebb0f8031b4f6d3ce76d0d13aedad6a7.tar": {
+      "sha256": "edd523f7eb8128f88d9b6641f2f216bc37ec8853546aff86b1b1b16584417301",
+      "bytes": 81920,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/human_patch.py": {
+      "sha256": "6605cf3c375a7c31f09182ed01b2366363512aca22a958a57bfe0692f3c7c48a",
+      "bytes": 541,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/policy.json": {
+      "sha256": "f97db54c0553ccfaf5da77f88023fc60cca720825615233682acbffd581730ba",
+      "bytes": 123,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/projection.json": {
+      "sha256": "e6689431271a8f925a17a9294f6d45079718a96df949fb5e52870b322d7a2bcc",
+      "bytes": 39488,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/setup.sh": {
+      "sha256": "2d79dde4143eb88e170267cc23e216c4bb7d6783bb3929a8e4acf502a63c9b60",
+      "bytes": 332,
+      "mode": 493
+    },
+    "steps/stage-02/workdir/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/stage_instruction.md": {
+      "sha256": "90293b9dc6c65cecd3f0d69242d588e757bc165909c60b34af68528043a882bd",
+      "bytes": 300,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/visual-review.png": {
+      "sha256": "fec2e3e401575e329653f60f78fca337142b58065d2f303b57c62aa070305375",
+      "bytes": 100304,
+      "mode": 420
+    },
+    "steps/stage-03/instruction.md": {
+      "sha256": "90293b9dc6c65cecd3f0d69242d588e757bc165909c60b34af68528043a882bd",
+      "bytes": 300,
+      "mode": 420
+    },
+    "steps/stage-03/solution/solve.py": {
+      "sha256": "2e403bbf7f1bcb2ca53b9571e62a8870a74b2acc18c50488b3e4ea32b09f1fd4",
+      "bytes": 15574,
+      "mode": 420
+    },
+    "steps/stage-03/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-03/tests/Dockerfile": {
+      "sha256": "3fcc7255c24dd4bb071363ae11fc0203405ee1384afdbee3e4266ff0741ee2fa",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-03/tests/context.sha256": {
+      "sha256": "79783c15cd0673bf8bd03b9826834af5fac54d424112209d19a5cdbbfa3e73c8",
+      "bytes": 311,
+      "mode": 420
+    },
+    "steps/stage-03/tests/delivered_pdf.py": {
+      "sha256": "357b7bed4f1860236282ed6f77cf1c617c4a80fb75b3c974851cc7409ae0348d",
+      "bytes": 2632,
+      "mode": 420
+    },
+    "steps/stage-03/tests/docker-compose.yaml": {
+      "sha256": "5af474ea4b89a5dc673d585e417c7397266ebe02368dce7fa375f94673123b8c",
+      "bytes": 145,
+      "mode": 420
+    },
+    "steps/stage-03/tests/evaluate.py": {
+      "sha256": "b71ac93b7a5543ec77c78c76695fb09e4e246d1b44d0041af015fffbafd11245",
+      "bytes": 17927,
+      "mode": 420
+    },
+    "steps/stage-03/tests/spec.json": {
+      "sha256": "52c5ee40dbf1286c18f886d11935831d94e68ab1f8fbf14039bad35a2dc8d0d7",
+      "bytes": 51477,
+      "mode": 420
+    },
+    "steps/stage-03/tests/test.sh": {
+      "sha256": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+      "bytes": 120,
+      "mode": 493
+    },
+    "steps/stage-03/tests/verifier-payload/79783c15cd0673bf8bd03b9826834af5fac54d424112209d19a5cdbbfa3e73c8.tar": {
+      "sha256": "34995ebb40edc84297fd5c2e15c9352c1cbe3c35202cdac56f5935112c88ff4b",
+      "bytes": 81920,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/policy.json": {
+      "sha256": "548d1bb5ae960c55652921bf6a90bf95b6f9620e6ec175899da2c85a4351f233",
+      "bytes": 137,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/projection.json": {
+      "sha256": "e6689431271a8f925a17a9294f6d45079718a96df949fb5e52870b322d7a2bcc",
+      "bytes": 39488,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/setup.sh": {
+      "sha256": "25ea4407a366ca648d761fd1dd9a7a25bfbc4891ced7ab4c0c7b90a2a9695599",
+      "bytes": 301,
+      "mode": 493
+    },
+    "steps/stage-03/workdir/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/stage_instruction.md": {
+      "sha256": "90293b9dc6c65cecd3f0d69242d588e757bc165909c60b34af68528043a882bd",
+      "bytes": 300,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/visual-review.png": {
+      "sha256": "669f89dbcd21fa0a52e09e63172e37a20c7ef39e167a0f882b0531f2d4d5355b",
+      "bytes": 102197,
+      "mode": 420
+    },
+    "steps/stage-04/instruction.md": {
+      "sha256": "3f7cb9dbf424790194dc3757649cd1d08b8293f005597cd3ce7876678d328c6d",
+      "bytes": 9988,
+      "mode": 420
+    },
+    "steps/stage-04/solution/handoff_v4.py": {
+      "sha256": "fbc45df13fe54e790c7eb3327aa7224159ab223053ecccaa0d9e6538b784aaf0",
+      "bytes": 9001,
+      "mode": 420
+    },
+    "steps/stage-04/solution/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-04/solution/solve.py": {
+      "sha256": "86d34ec591a6375b2902859f3e0729a871fff6be61b569572dc88f086ff390a1",
+      "bytes": 7343,
+      "mode": 420
+    },
+    "steps/stage-04/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-04/tests/Dockerfile": {
+      "sha256": "c8226ce28f6139c9b0f18e8477e243d7b445b5b7cc4305115fc3f1792f3e9293",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-04/tests/context.sha256": {
+      "sha256": "4c75f1891e7c04733e08d125bf70fc662d51df888f88febcdcd158879eebd0b2",
+      "bytes": 541,
+      "mode": 420
+    },
+    "steps/stage-04/tests/docker-compose.yaml": {
+      "sha256": "7581d21e11e6b78f5e7136fb86c2a5bd49bdeafeb56a445dd415c928ab6f575d",
+      "bytes": 145,
+      "mode": 420
+    },
+    "steps/stage-04/tests/evaluate.py": {
+      "sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+      "bytes": 9116,
+      "mode": 420
+    },
+    "steps/stage-04/tests/phase.json": {
+      "sha256": "f35585a88d32a5228e3311bd6cc7ebed117a12bbaccb4686421098377d2d6495",
+      "bytes": 17,
+      "mode": 420
+    },
+    "steps/stage-04/tests/reference.py": {
+      "sha256": "f3039c560b67c4c7c26ea174d1ec914143a7b369b4e4d61bdef5a37fb8ee8dbd",
+      "bytes": 7955,
+      "mode": 420
+    },
+    "steps/stage-04/tests/review_rows.py": {
+      "sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+      "bytes": 2273,
+      "mode": 420
+    },
+    "steps/stage-04/tests/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-04/tests/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "steps/stage-04/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-04/tests/verifier-payload/4c75f1891e7c04733e08d125bf70fc662d51df888f88febcdcd158879eebd0b2.tar": {
+      "sha256": "c8cad0fd789e3a814485635a4220b875ac12b23d5f5cc368ed0ac3cef726b50c",
+      "bytes": 51200,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/human.py": {
+      "sha256": "a4bd339dd4079441fd862fb066f727b97f25a6c5b3a0ebc871cd26654ca044f8",
+      "bytes": 1720,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/portfolio_phase.json": {
+      "sha256": "fd079d587467a7fb268ef233c8c4d8909afefbe8ac4839ce02b56359b2248198",
+      "bytes": 85,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/setup.sh": {
+      "sha256": "45b6857a1bb6b5d5a1180145e034d759cb53d0243a7bbd7803a5beda9600d391",
+      "bytes": 403,
+      "mode": 493
+    },
+    "steps/stage-04/workdir/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/stage_instruction.md": {
+      "sha256": "3f7cb9dbf424790194dc3757649cd1d08b8293f005597cd3ce7876678d328c6d",
+      "bytes": 9988,
+      "mode": 420
+    },
+    "steps/stage-05/instruction.md": {
+      "sha256": "b8da4f94852e548839f4c4adcca2ab219d56b8bf6930074f45019d62394386b0",
+      "bytes": 10010,
+      "mode": 420
+    },
+    "steps/stage-05/solution/handoff_v4.py": {
+      "sha256": "fbc45df13fe54e790c7eb3327aa7224159ab223053ecccaa0d9e6538b784aaf0",
+      "bytes": 9001,
+      "mode": 420
+    },
+    "steps/stage-05/solution/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-05/solution/solve.py": {
+      "sha256": "86d34ec591a6375b2902859f3e0729a871fff6be61b569572dc88f086ff390a1",
+      "bytes": 7343,
+      "mode": 420
+    },
+    "steps/stage-05/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-05/tests/Dockerfile": {
+      "sha256": "215ed0642cfcaf27d8d5bade3f755588a9297cc11c4a4983eca6e37d1e818ebe",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-05/tests/context.sha256": {
+      "sha256": "7eaf2f694ebf6b2763292530328dfacdf4565761640008ec966b07f1dc10939f",
+      "bytes": 541,
+      "mode": 420
+    },
+    "steps/stage-05/tests/docker-compose.yaml": {
+      "sha256": "36052196a592bb134448d20a9dcc36fc8303eeb0a74a4d14470fe38d62061535",
+      "bytes": 145,
+      "mode": 420
+    },
+    "steps/stage-05/tests/evaluate.py": {
+      "sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+      "bytes": 9116,
+      "mode": 420
+    },
+    "steps/stage-05/tests/phase.json": {
+      "sha256": "dc3353c4540777028c65a856e8233d1735a0bb98d5105f7e169898d4f9484f0d",
+      "bytes": 17,
+      "mode": 420
+    },
+    "steps/stage-05/tests/reference.py": {
+      "sha256": "f3039c560b67c4c7c26ea174d1ec914143a7b369b4e4d61bdef5a37fb8ee8dbd",
+      "bytes": 7955,
+      "mode": 420
+    },
+    "steps/stage-05/tests/review_rows.py": {
+      "sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+      "bytes": 2273,
+      "mode": 420
+    },
+    "steps/stage-05/tests/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-05/tests/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "steps/stage-05/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-05/tests/verifier-payload/7eaf2f694ebf6b2763292530328dfacdf4565761640008ec966b07f1dc10939f.tar": {
+      "sha256": "0b04097f62fb8da0746656bd91d03e2204065f6c062c569e15eac28cca433253",
+      "bytes": 51200,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/human.py": {
+      "sha256": "a4bd339dd4079441fd862fb066f727b97f25a6c5b3a0ebc871cd26654ca044f8",
+      "bytes": 1720,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/portfolio_phase.json": {
+      "sha256": "f7713c5aeb872f28056470ba5995d90cf742c0093f50b9dbef1f22276d3795ef",
+      "bytes": 85,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/setup.sh": {
+      "sha256": "45b6857a1bb6b5d5a1180145e034d759cb53d0243a7bbd7803a5beda9600d391",
+      "bytes": 403,
+      "mode": 493
+    },
+    "steps/stage-05/workdir/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/stage_instruction.md": {
+      "sha256": "b8da4f94852e548839f4c4adcca2ab219d56b8bf6930074f45019d62394386b0",
+      "bytes": 10010,
+      "mode": 420
+    },
+    "steps/stage-06/instruction.md": {
+      "sha256": "8af645e4fa4c27d41c3d33f4484ce376835830412fefe44f1068faa3647570cd",
+      "bytes": 10051,
+      "mode": 420
+    },
+    "steps/stage-06/solution/handoff_v4.py": {
+      "sha256": "fbc45df13fe54e790c7eb3327aa7224159ab223053ecccaa0d9e6538b784aaf0",
+      "bytes": 9001,
+      "mode": 420
+    },
+    "steps/stage-06/solution/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-06/solution/solve.py": {
+      "sha256": "86d34ec591a6375b2902859f3e0729a871fff6be61b569572dc88f086ff390a1",
+      "bytes": 7343,
+      "mode": 420
+    },
+    "steps/stage-06/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-06/tests/Dockerfile": {
+      "sha256": "efbc8d82a493eea1a50702be4dda5e009cb7aef382a239d16599e64c0006e60c",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-06/tests/context.sha256": {
+      "sha256": "deb75cf01d717e1cf1a0fba8ebe651e803b2d4f6735a5d98a155a3aa45c26f29",
+      "bytes": 541,
+      "mode": 420
+    },
+    "steps/stage-06/tests/docker-compose.yaml": {
+      "sha256": "3ee5c8a6554412b87608dfd7c21d4d621dd24c0c4be4e3afb45caad7c9c908d2",
+      "bytes": 145,
+      "mode": 420
+    },
+    "steps/stage-06/tests/evaluate.py": {
+      "sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+      "bytes": 9116,
+      "mode": 420
+    },
+    "steps/stage-06/tests/phase.json": {
+      "sha256": "00ce32f041332c51622b210b4702e74b3b3b9c336047f79e7cf92f8ad1c1d4b7",
+      "bytes": 17,
+      "mode": 420
+    },
+    "steps/stage-06/tests/reference.py": {
+      "sha256": "f3039c560b67c4c7c26ea174d1ec914143a7b369b4e4d61bdef5a37fb8ee8dbd",
+      "bytes": 7955,
+      "mode": 420
+    },
+    "steps/stage-06/tests/review_rows.py": {
+      "sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+      "bytes": 2273,
+      "mode": 420
+    },
+    "steps/stage-06/tests/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-06/tests/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "steps/stage-06/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-06/tests/verifier-payload/deb75cf01d717e1cf1a0fba8ebe651e803b2d4f6735a5d98a155a3aa45c26f29.tar": {
+      "sha256": "1d6fe7838287c8c69f7df5bec60a5b31aae0ac48d9832aa314fa1149a18c3dfc",
+      "bytes": 51200,
+      "mode": 420
+    },
+    "steps/stage-06/workdir/human.py": {
+      "sha256": "a4bd339dd4079441fd862fb066f727b97f25a6c5b3a0ebc871cd26654ca044f8",
+      "bytes": 1720,
+      "mode": 420
+    },
+    "steps/stage-06/workdir/portfolio_phase.json": {
+      "sha256": "cf1ebd788bb4541867cef5a85c53534f64d40c3f5b9aca88c0a18b6af14483ce",
+      "bytes": 85,
+      "mode": 420
+    },
+    "steps/stage-06/workdir/setup.sh": {
+      "sha256": "45b6857a1bb6b5d5a1180145e034d759cb53d0243a7bbd7803a5beda9600d391",
+      "bytes": 403,
+      "mode": 493
+    },
+    "steps/stage-06/workdir/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-06/workdir/stage_instruction.md": {
+      "sha256": "8af645e4fa4c27d41c3d33f4484ce376835830412fefe44f1068faa3647570cd",
+      "bytes": 10051,
+      "mode": 420
+    },
+    "steps/stage-07/instruction.md": {
+      "sha256": "3e27272b7ff4af7cde194f04e3002100b81568ec144517aeee5c72c7cd8f8c0c",
+      "bytes": 10026,
+      "mode": 420
+    },
+    "steps/stage-07/solution/handoff_v4.py": {
+      "sha256": "fbc45df13fe54e790c7eb3327aa7224159ab223053ecccaa0d9e6538b784aaf0",
+      "bytes": 9001,
+      "mode": 420
+    },
+    "steps/stage-07/solution/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-07/solution/solve.py": {
+      "sha256": "86d34ec591a6375b2902859f3e0729a871fff6be61b569572dc88f086ff390a1",
+      "bytes": 7343,
+      "mode": 420
+    },
+    "steps/stage-07/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-07/tests/Dockerfile": {
+      "sha256": "a4a81a9c2afa6664dbf272c651d4231b25703807e5f8e286f715e35a3b289073",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-07/tests/context.sha256": {
+      "sha256": "0af1abd1d1c62b6fbc7f12e5908f4d41f9f494f8bb18cc19a892134f9bed9432",
+      "bytes": 541,
+      "mode": 420
+    },
+    "steps/stage-07/tests/docker-compose.yaml": {
+      "sha256": "1efbcb37437ff90eb30ddb831db37d91d855d5643bf213a793784d6167c59c99",
+      "bytes": 145,
+      "mode": 420
+    },
+    "steps/stage-07/tests/evaluate.py": {
+      "sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+      "bytes": 9116,
+      "mode": 420
+    },
+    "steps/stage-07/tests/phase.json": {
+      "sha256": "307213768cee5930e5730509a88b8a0a05a9dbbaa5923e4928b151627fb11c82",
+      "bytes": 17,
+      "mode": 420
+    },
+    "steps/stage-07/tests/reference.py": {
+      "sha256": "f3039c560b67c4c7c26ea174d1ec914143a7b369b4e4d61bdef5a37fb8ee8dbd",
+      "bytes": 7955,
+      "mode": 420
+    },
+    "steps/stage-07/tests/review_rows.py": {
+      "sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+      "bytes": 2273,
+      "mode": 420
+    },
+    "steps/stage-07/tests/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-07/tests/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "steps/stage-07/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-07/tests/verifier-payload/0af1abd1d1c62b6fbc7f12e5908f4d41f9f494f8bb18cc19a892134f9bed9432.tar": {
+      "sha256": "4ef65253583a203f5fa26842d03e332471efd363ea0e64185d1ccf81acb4b2be",
+      "bytes": 51200,
+      "mode": 420
+    },
+    "steps/stage-07/workdir/human.py": {
+      "sha256": "a4bd339dd4079441fd862fb066f727b97f25a6c5b3a0ebc871cd26654ca044f8",
+      "bytes": 1720,
+      "mode": 420
+    },
+    "steps/stage-07/workdir/portfolio_phase.json": {
+      "sha256": "b877436d32f44456fa53731ad9067b92dd0f2f0a5bc5ec888122774f6051a59a",
+      "bytes": 85,
+      "mode": 420
+    },
+    "steps/stage-07/workdir/setup.sh": {
+      "sha256": "45b6857a1bb6b5d5a1180145e034d759cb53d0243a7bbd7803a5beda9600d391",
+      "bytes": 403,
+      "mode": 493
+    },
+    "steps/stage-07/workdir/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-07/workdir/stage_instruction.md": {
+      "sha256": "3e27272b7ff4af7cde194f04e3002100b81568ec144517aeee5c72c7cd8f8c0c",
+      "bytes": 10026,
+      "mode": 420
+    },
+    "steps/stage-08/instruction.md": {
+      "sha256": "25b13ddfdc374ac00c465eb0e4d7fc2f22f98f24a021afd433ebeefc5fb71459",
+      "bytes": 9998,
+      "mode": 420
+    },
+    "steps/stage-08/solution/handoff_v4.py": {
+      "sha256": "fbc45df13fe54e790c7eb3327aa7224159ab223053ecccaa0d9e6538b784aaf0",
+      "bytes": 9001,
+      "mode": 420
+    },
+    "steps/stage-08/solution/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-08/solution/solve.py": {
+      "sha256": "86d34ec591a6375b2902859f3e0729a871fff6be61b569572dc88f086ff390a1",
+      "bytes": 7343,
+      "mode": 420
+    },
+    "steps/stage-08/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-08/tests/Dockerfile": {
+      "sha256": "13cca870af586d6be6a3640bc0c88e0a8be1d56a65a6762270259ebda1008d49",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-08/tests/context.sha256": {
+      "sha256": "ddc1d1e2fa119eaac8424c70c526cd54d98cde73b6729dace470bda782a831f1",
+      "bytes": 541,
+      "mode": 420
+    },
+    "steps/stage-08/tests/docker-compose.yaml": {
+      "sha256": "ed48fb4c77cb1bd4f58c3d637a5014495360252e6b1f600fec37720c68bae5f5",
+      "bytes": 145,
+      "mode": 420
+    },
+    "steps/stage-08/tests/evaluate.py": {
+      "sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+      "bytes": 9116,
+      "mode": 420
+    },
+    "steps/stage-08/tests/phase.json": {
+      "sha256": "946fba7ad58cefe6ac5e151f39e7c5e1087feff3745bb664293ff81584f9dd20",
+      "bytes": 17,
+      "mode": 420
+    },
+    "steps/stage-08/tests/reference.py": {
+      "sha256": "f3039c560b67c4c7c26ea174d1ec914143a7b369b4e4d61bdef5a37fb8ee8dbd",
+      "bytes": 7955,
+      "mode": 420
+    },
+    "steps/stage-08/tests/review_rows.py": {
+      "sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+      "bytes": 2273,
+      "mode": 420
+    },
+    "steps/stage-08/tests/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-08/tests/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "steps/stage-08/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-08/tests/verifier-payload/ddc1d1e2fa119eaac8424c70c526cd54d98cde73b6729dace470bda782a831f1.tar": {
+      "sha256": "c3a572f9c0ed49c2f620fba40214ad23a072e0af25d74b579748860dd667e043",
+      "bytes": 51200,
+      "mode": 420
+    },
+    "steps/stage-08/workdir/human.py": {
+      "sha256": "a4bd339dd4079441fd862fb066f727b97f25a6c5b3a0ebc871cd26654ca044f8",
+      "bytes": 1720,
+      "mode": 420
+    },
+    "steps/stage-08/workdir/portfolio_phase.json": {
+      "sha256": "0faf7cb688dc4252daa9587ae1aebddb6a5652b9dc6abd3b73649a5cb947e9e7",
+      "bytes": 85,
+      "mode": 420
+    },
+    "steps/stage-08/workdir/setup.sh": {
+      "sha256": "45b6857a1bb6b5d5a1180145e034d759cb53d0243a7bbd7803a5beda9600d391",
+      "bytes": 403,
+      "mode": 493
+    },
+    "steps/stage-08/workdir/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-08/workdir/stage_instruction.md": {
+      "sha256": "25b13ddfdc374ac00c465eb0e4d7fc2f22f98f24a021afd433ebeefc5fb71459",
+      "bytes": 9998,
+      "mode": 420
+    },
+    "steps/stage-09/instruction.md": {
+      "sha256": "9f1ca716ed4b4579a6eb87a8628f2ed4e70b046cb524a8ae27ec9d0287d81c79",
+      "bytes": 10011,
+      "mode": 420
+    },
+    "steps/stage-09/solution/handoff_v4.py": {
+      "sha256": "fbc45df13fe54e790c7eb3327aa7224159ab223053ecccaa0d9e6538b784aaf0",
+      "bytes": 9001,
+      "mode": 420
+    },
+    "steps/stage-09/solution/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-09/solution/solve.py": {
+      "sha256": "86d34ec591a6375b2902859f3e0729a871fff6be61b569572dc88f086ff390a1",
+      "bytes": 7343,
+      "mode": 420
+    },
+    "steps/stage-09/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-09/tests/Dockerfile": {
+      "sha256": "6df8299764365e127b30e933af70b16259ae7dcba7dd2a32d431d216a93522d2",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-09/tests/context.sha256": {
+      "sha256": "f8868045426424fdf4656291c2b796c04669276f8230dc9f6ec2561438bafadd",
+      "bytes": 541,
+      "mode": 420
+    },
+    "steps/stage-09/tests/docker-compose.yaml": {
+      "sha256": "ee08b87158508b4f9e0c2e6c1f1919340c0c7e8f5cbf1ed9d56390ea6952949f",
+      "bytes": 145,
+      "mode": 420
+    },
+    "steps/stage-09/tests/evaluate.py": {
+      "sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+      "bytes": 9116,
+      "mode": 420
+    },
+    "steps/stage-09/tests/phase.json": {
+      "sha256": "420e2623e2188a872065f86c5b41b5ec99303af2e864d5d312020e10a01d3aac",
+      "bytes": 17,
+      "mode": 420
+    },
+    "steps/stage-09/tests/reference.py": {
+      "sha256": "f3039c560b67c4c7c26ea174d1ec914143a7b369b4e4d61bdef5a37fb8ee8dbd",
+      "bytes": 7955,
+      "mode": 420
+    },
+    "steps/stage-09/tests/review_rows.py": {
+      "sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+      "bytes": 2273,
+      "mode": 420
+    },
+    "steps/stage-09/tests/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-09/tests/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "steps/stage-09/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-09/tests/verifier-payload/f8868045426424fdf4656291c2b796c04669276f8230dc9f6ec2561438bafadd.tar": {
+      "sha256": "c13acb82c6f5a5ef4587f3c3a4a1fefbb26145a5160e45f35bea714aecb04f30",
+      "bytes": 51200,
+      "mode": 420
+    },
+    "steps/stage-09/workdir/human.py": {
+      "sha256": "a4bd339dd4079441fd862fb066f727b97f25a6c5b3a0ebc871cd26654ca044f8",
+      "bytes": 1720,
+      "mode": 420
+    },
+    "steps/stage-09/workdir/portfolio_phase.json": {
+      "sha256": "894a8e0429e1484d84f1dd09498e6873af1a2c7cda1788c2f1d69b5f30ae0f67",
+      "bytes": 85,
+      "mode": 420
+    },
+    "steps/stage-09/workdir/setup.sh": {
+      "sha256": "45b6857a1bb6b5d5a1180145e034d759cb53d0243a7bbd7803a5beda9600d391",
+      "bytes": 403,
+      "mode": 493
+    },
+    "steps/stage-09/workdir/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-09/workdir/stage_instruction.md": {
+      "sha256": "9f1ca716ed4b4579a6eb87a8628f2ed4e70b046cb524a8ae27ec9d0287d81c79",
+      "bytes": 10011,
+      "mode": 420
+    },
+    "steps/stage-10/instruction.md": {
+      "sha256": "f2c6c1e5573f11f209575a9bdebcdb44015ee26fd56d16e3f46253f1bdc595c5",
+      "bytes": 10050,
+      "mode": 420
+    },
+    "steps/stage-10/solution/handoff_v4.py": {
+      "sha256": "fbc45df13fe54e790c7eb3327aa7224159ab223053ecccaa0d9e6538b784aaf0",
+      "bytes": 9001,
+      "mode": 420
+    },
+    "steps/stage-10/solution/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-10/solution/solve.py": {
+      "sha256": "86d34ec591a6375b2902859f3e0729a871fff6be61b569572dc88f086ff390a1",
+      "bytes": 7343,
+      "mode": 420
+    },
+    "steps/stage-10/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-10/tests/Dockerfile": {
+      "sha256": "56a054260229ea258e2cf90260a8e95f4c7dc6d2e280dfe9b02e488feedd5f35",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-10/tests/context.sha256": {
+      "sha256": "fcc286abefbcb20ce8ad64c42a69cc93c6c032c6e9c480050d70fe44eee3adce",
+      "bytes": 541,
+      "mode": 420
+    },
+    "steps/stage-10/tests/docker-compose.yaml": {
+      "sha256": "a3a2736e4c576ec0dfeb84c1cbf887c2b300762d2c693d4c938dc8ee3e8e9b5e",
+      "bytes": 146,
+      "mode": 420
+    },
+    "steps/stage-10/tests/evaluate.py": {
+      "sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+      "bytes": 9116,
+      "mode": 420
+    },
+    "steps/stage-10/tests/phase.json": {
+      "sha256": "20550f8bec70499447fc4b9fa5f7dd503290c7c8e565c724aebd0f6a61f9aa9e",
+      "bytes": 18,
+      "mode": 420
+    },
+    "steps/stage-10/tests/reference.py": {
+      "sha256": "f3039c560b67c4c7c26ea174d1ec914143a7b369b4e4d61bdef5a37fb8ee8dbd",
+      "bytes": 7955,
+      "mode": 420
+    },
+    "steps/stage-10/tests/review_rows.py": {
+      "sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+      "bytes": 2273,
+      "mode": 420
+    },
+    "steps/stage-10/tests/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-10/tests/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "steps/stage-10/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-10/tests/verifier-payload/fcc286abefbcb20ce8ad64c42a69cc93c6c032c6e9c480050d70fe44eee3adce.tar": {
+      "sha256": "d63f6a2caf0fa6f79917167398812024adbd6d9bacaa4eaa5a8c43f0466764ea",
+      "bytes": 51200,
+      "mode": 420
+    },
+    "steps/stage-10/workdir/human.py": {
+      "sha256": "a4bd339dd4079441fd862fb066f727b97f25a6c5b3a0ebc871cd26654ca044f8",
+      "bytes": 1720,
+      "mode": 420
+    },
+    "steps/stage-10/workdir/portfolio_phase.json": {
+      "sha256": "28e38c6bb8d22e034a483be97a948b02d5f963ad3c05456e7b311f7626dbe6f0",
+      "bytes": 86,
+      "mode": 420
+    },
+    "steps/stage-10/workdir/setup.sh": {
+      "sha256": "45b6857a1bb6b5d5a1180145e034d759cb53d0243a7bbd7803a5beda9600d391",
+      "bytes": 403,
+      "mode": 493
+    },
+    "steps/stage-10/workdir/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "steps/stage-10/workdir/stage_instruction.md": {
+      "sha256": "f2c6c1e5573f11f209575a9bdebcdb44015ee26fd56d16e3f46253f1bdc595c5",
+      "bytes": 10050,
+      "mode": 420
+    },
+    "task.json": {
+      "sha256": "b7dbfe21d0940a2a9ed35df523a51c39b80c94486ee648a61db2117f94545007",
+      "bytes": 2305,
+      "mode": 420
+    },
+    "task.toml": {
+      "sha256": "5202e17a47b8b73afcb23bdde5cd8fc3084359fff4d571cc22b2a101e1930f28",
+      "bytes": 3688,
+      "mode": 420
+    },
+    "tests/Dockerfile": {
+      "sha256": "15db8cfa4e8d2d3f90961851483204075f1e1b9fea03ad2ee2cc9303cfce5581",
+      "bytes": 478,
+      "mode": 420
+    },
+    "tests/context.sha256": {
+      "sha256": "2557d22d5a1938adc5877bfc68b86689adf745a0d02c5cee381568c40df60446",
+      "bytes": 460,
+      "mode": 420
+    },
+    "tests/docker-compose.yaml": {
+      "sha256": "b067c86295f4a5a678da7bb1f119ca5f70da2d1e6ed5cf94145f37e3856c0e85",
+      "bytes": 152,
+      "mode": 420
+    },
+    "tests/evaluate.py": {
+      "sha256": "86562ec10d975719a1c6701d8765a2275e0b3ac7514f922cd0ca8187a564c43c",
+      "bytes": 9126,
+      "mode": 420
+    },
+    "tests/phase.json": {
+      "sha256": "20550f8bec70499447fc4b9fa5f7dd503290c7c8e565c724aebd0f6a61f9aa9e",
+      "bytes": 18,
+      "mode": 420
+    },
+    "tests/reference.py": {
+      "sha256": "f3039c560b67c4c7c26ea174d1ec914143a7b369b4e4d61bdef5a37fb8ee8dbd",
+      "bytes": 7955,
+      "mode": 420
+    },
+    "tests/shape.py": {
+      "sha256": "5da5773f3b3de892630c70c37de341ab84d1950eb806ab28455e8dbbff1571e3",
+      "bytes": 1386,
+      "mode": 420
+    },
+    "tests/source.csv": {
+      "sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "bytes": 16686,
+      "mode": 420
+    },
+    "tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "tests/verifier-payload/2557d22d5a1938adc5877bfc68b86689adf745a0d02c5cee381568c40df60446.tar": {
+      "sha256": "612a7548c752248c398ff2c2154555c8547017a0fb18d11ba376416fb51a4ff7",
+      "bytes": 51200,
+      "mode": 420
+    }
+  }
+}

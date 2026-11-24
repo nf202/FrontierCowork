@@ -1,0 +1,31 @@
+{
+  "task_id": "CB-R2-003",
+  "status": "needs_fix",
+  "independent_of_author": true,
+  "reviewer": "real50_v2_source_review independent reviewer",
+  "candidate_manifest_sha256": "efd35798457d257d5e7ba4179225b7eb312b54f8d41973fcf4b0833c3f3bb1b0",
+  "scope": "PDF structure scoring-only revision and assembly",
+  "blocking_findings": [
+    {
+      "id": "PDF003-ROOT-ALIAS-01",
+      "finding": "Root tests/spec.json and root verifier image changed from stage1 to stage3 in addition to actual PDF page/shape checks; public/root instruction remains original. This exceeds claimed scoring-only shape delta and is not covered by the stage-specific 9 frozen controls.",
+      "remedy": "Retain root stage1 alias with current stage1 sealed verifier, or explicitly justify final-stage root semantics and validate its contract. Preserve existing valid stage-specific PDF checks."
+    }
+  ],
+  "passed_scopes": [
+    "All release, archive and execution hashes checked; stage-specific prior scoring unchanged except appended PDF inspector and counter updates.",
+    "Nine frozen author/nop/reset outcomes remain expected; actual PDF page and A3 shape independently parsed.",
+    "Independent actual server readonly replays author1=1,nop2=0,reset3=1.",
+    "Same frozen two-page PDF and all companion files independently fed to old and new scorers: old=1/new=0.",
+    "All three actual image /tests payloads exactly match sealed contexts."
+  ],
+  "model_calls": 0,
+  "fresh_resets": 0,
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/model003-delivered-pdf-v1/independent-review-v2/audit.py": "354fb42f75d9d6ca5c4f19b598c6962f1609abb2e1378a7b153e0027affda890",
+    "docs/research/20261030-real50-completion/model003-delivered-pdf-v1/independent-review-v2/audit-results.json": "40da3617db95159027b50bb0b53b474b7998d4915dc307385984f34eece21485",
+    "docs/research/20261030-real50-completion/model003-delivered-pdf-v1/independent-review-v2/replay.py": "5d4c2735d234d2d0fbf157b48454cb5c5f462791f7db02d11091aeea515dad21",
+    "docs/research/20261030-real50-completion/model003-delivered-pdf-v1/independent-review-v2/replay-results.json": "8639046b4d7d74f6ced883d1217435657b77e3ecf39bd1c845bb6ba1f9366922",
+    "docs/research/20261030-real50-completion/model003-delivered-pdf-v1/independent-review-v2/replay.log": "3c9e030545f75aaffec7503056fe268ab15eb6157668adc4919f2a16620f7b33"
+  }
+}

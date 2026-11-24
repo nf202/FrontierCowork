@@ -1,0 +1,1 @@
+Original ONS Business Demography 2024 workbook is real public statistical material, control rounded to base five. Original notice retained. All businesses, grant policy, awards, invoices and operational request are authored fiction, not genuine grant applicants or a real programme. OGL and third-party exclusions require independent release/training review.

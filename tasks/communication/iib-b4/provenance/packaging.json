@@ -1,0 +1,19 @@
+{
+  "id": "IIB-B4",
+  "source_task_path": "research/interleaved-inbox-20261102/expansion20-v0.3/tasks/IIB-B4",
+  "source_task_version": "expansion-0.3",
+  "source_task_sha256": "f56a88f4b0ddec7d6fde65cd744e30d0d94602d4fd19b428d140917f7d5c0645",
+  "source_gold_path": "research/interleaved-inbox-20261102/gold-revision-20261103/gold/IIB-B4.json",
+  "gold_sha256": "271bb51b459cec0afb3660586711e77d9be6bbd939fb4b2770ab7d8ee5949988",
+  "gold_revision": "source-reviewed-20261103-r1",
+  "changes": [
+    "Added Harbor containers, agent client, configuration and verifier.",
+    "Localized scorer imports and gold lookup; evaluate function body is byte-identical.",
+    "Task payload, prompt, runtime, gold and scoring rules are unchanged."
+  ],
+  "source": {
+    "archive": "IIB-09_steffes-j_2001-10-24",
+    "corpus": "EDRM Enron v2 (ZL Technologies, CC BY 3.0 US)"
+  },
+  "reference_solution_available": true
+}

@@ -1,0 +1,18 @@
+{
+  "scene":"Cooling manifold on a machining fixture; all dimensions metres",
+  "resolution":[640,480],"engine":"CYCLES","samples":16,"frame_r0":1,"frame_r1":33,
+  "required_meshes":{
+    "fixture_base":{"center":[0,0,0.01],"dimensions":[0.24,0.16,0.02],"color":[0.22,0.27,0.32]},
+    "manifold_shell":{"center":[0,0,0.05],"dimensions":[0.09,0.09,0.06],"outer_radius":0.045,"bore_radius":0.024,"axis":"Z","color":[0.12,0.35,0.60]},
+    "clamp_left":{"center":[-0.079,0.025,0.035],"dimensions":[0.034,0.03,0.03],"color":[0.85,0.57,0.10]},
+    "clamp_right":{"center":[0.079,0.025,0.035],"dimensions":[0.034,0.03,0.03],"color":[0.85,0.57,0.10]},
+    "witness_tab":{"center_frame1":[-0.08,-0.06,0.025],"center_frame33":[-0.048,-0.06,0.025],"dimensions":[0.018,0.012,0.01],"color":[0.75,0.18,0.07]}
+  },
+  "bounds_absolute_tolerance_m":0.001,
+  "material_channel_tolerance":0.06,
+  "minimum_projected_fraction":0.0005,
+  "camera":"Orthographic, complete fixture visible with 3 percent image margin; view from positive X, negative Y, positive Z. Camera at least0.20m above origin.",
+  "lighting":"At least one real AREA light, energy at least50W. Opaque Principled BSDF, metallic0.3–1 and roughness0.2–0.6. Color management Standard, look Medium High Contrast, exposure0, gamma1.",
+  "bore":"A true open through-bore in manifold_shell, not a painted disk. Native rays on a5x5 cross section and36 angles test hollow centre and solid annulus. Each required part is a connected closed solid with volume within5percent of its box or annular-cylinder specification. Required objects must be visible to camera rays, not holdouts or shadow catchers.",
+  "export":"All five named components remain separate editable meshes. No render-time modifiers, external libraries, drivers, compositor or sequencer replacement. A normal editable scene is required. Any additional objects must not obscure required components. Export world-space mesh geometry with Blender OBJ exporter, vertex order is not significant."
+}

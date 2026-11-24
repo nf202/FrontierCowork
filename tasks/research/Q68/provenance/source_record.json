@@ -1,0 +1,105 @@
+{
+  "source_type": "constructed_request",
+  "source_role": [
+    "constructed_request",
+    "native_public_material",
+    "method_evidence"
+  ],
+  "material_authenticity": "real_observations_or_official_statistics; projections described in provenance",
+  "request_authenticity": "constructed_request",
+  "rights": {
+    "view": {
+      "status": "allowed",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    },
+    "download": {
+      "status": "allowed",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    },
+    "internal_eval": {
+      "status": "restricted",
+      "evidence_date": "2026-10-10",
+      "scope": "仅本题当前公开输入、受控延迟素材及构造事件的内部参考/盲测；逐文件范围、署名和变换见rights.md及../../rights_internal_scope.json。"
+    },
+    "training": {
+      "status": "pending",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    },
+    "derivative_release": {
+      "status": "pending",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    },
+    "redistribution": {
+      "status": "pending",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    },
+    "personal_data": {
+      "status": "denied",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    }
+  },
+  "input_hashes": {
+    "F18/boundary_policy_summary.json": "a9bd47fb340ed5aa8a6bec5a9a3e9ed857b0cc3b2fd009d2432accb68f6a78c8",
+    "F18/naturalearth.zip": "0ceb18f633077f257b64c242204a475348ba6735fdd9f3b9de4c426580f340ba",
+    "F18/naturalearth_50m.zip": "16237f472b2d8a85bdd7719ad056322b3bda1406eedbddc290b55f405624fa94",
+    "F18/provenance.csv": "303790561cf4467e07cba97a1c441a22b582030e66947178926c3ee66c3ef8eb",
+    "F18/source_index.json": "0943af5e06b7b58562cfdc4174f5476fe22289164e29acf40486b34ad1a99c1c",
+    "F24/catalog.csv": "0a761f4a375ec5bef66bd147ef114fae0aec1a8d8857bc2037105ec46f110a3a",
+    "F24/source_notes.md": "686ac9a1289acf873d1edbca1a1e40d53fea07ec15aeab0be831cfc9b258cd1f",
+    "F24/study_brief.json": "e7cdc0a4fa41af3e8ddb96cc297225afd733a944fcb79f65da49ab073bea5e02",
+    "legacy.py": "99174914832850b9d544b1953475e12587b814ac4290d8e6bcc48d820c52532c"
+  },
+  "task_id": "Q68",
+  "source_groups": [
+    "F18",
+    "F24"
+  ],
+  "release_permissions": {
+    "training": "pending",
+    "redistribution": "pending",
+    "derivative_release": "pending"
+  },
+  "local_source_and_license_files": [
+    "provenance/F18/materials_snapshot/boundary_policy_summary.json",
+    "provenance/F18/materials_snapshot/naturalearth.zip",
+    "provenance/F18/materials_snapshot/naturalearth_50m.zip",
+    "provenance/F18/materials_snapshot/provenance.csv",
+    "provenance/F18/materials_snapshot/source_index.json",
+    "provenance/F18/rights_evidence/license_naturalearth.html",
+    "provenance/F24/materials_snapshot/catalog.csv",
+    "provenance/F24/materials_snapshot/source_notes.md",
+    "provenance/F24/materials_snapshot/study_brief.json",
+    "provenance/F24/original_materials/pandas_2_0_changes.html",
+    "provenance/F24/original_materials/pandas_license.txt",
+    "provenance/F24/original_materials/registry.json",
+    "provenance/F24/original_materials/usgs_2023.csv",
+    "provenance/F24/original_materials/usgs_copyright.html",
+    "provenance/F24/original_materials/usgs_csv.html",
+    "provenance/F24/original_materials/usgs_data_policy.html",
+    "provenance/F24/original_materials/usgs_service.html",
+    "provenance/F24/rights_current/official_license.html"
+  ],
+  "source_catalog": [
+    {
+      "name": "Natural Earth Admin-0：110m/50m",
+      "provider": "Natural Earth",
+      "license": "Public domain",
+      "license_url": "https://www.naturalearthdata.com/about/terms-of-use/",
+      "source_url": "https://www.naturalearthdata.com/downloads/110m-cultural-vectors/110m-admin-0-countries/",
+      "conditions": "地图数据可修改/商业使用/再分发；记录版本及边界政策；页面图片/讨论文本不自动获同样许可。"
+    },
+    {
+      "name": "USGS地震目录",
+      "provider": "USGS",
+      "license": "USGS版权与署名政策；第三方材料除外",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    }
+  ]
+}

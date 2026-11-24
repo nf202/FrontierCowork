@@ -1,0 +1,55 @@
+{
+  "stage_artifacts_checked": 4,
+  "stages": [
+    {
+      "source_rows": 73,
+      "groups": 6,
+      "independent_checks": 993,
+      "native_journals": 4,
+      "stage": "stage-01",
+      "variant": "author",
+      "scope_checks": 36,
+      "decision_count": 6,
+      "selected_count": 4,
+      "workbook_sha256": "16ed02ca29f948af92ef902a58384889705d4ebed6a26498b9845ceed98fe0e3"
+    },
+    {
+      "source_rows": 73,
+      "groups": 6,
+      "independent_checks": 1007,
+      "native_journals": 5,
+      "stage": "stage-02",
+      "variant": "author",
+      "scope_checks": 36,
+      "decision_count": 6,
+      "selected_count": 5,
+      "workbook_sha256": "6b33415b21e0c3db0442084ff6651ececb10783aed400e1a8f3a36fb14e1f7af"
+    },
+    {
+      "source_rows": 73,
+      "groups": 6,
+      "independent_checks": 993,
+      "native_journals": 4,
+      "stage": "stage-01",
+      "variant": "reset",
+      "scope_checks": 36,
+      "decision_count": 6,
+      "selected_count": 4,
+      "workbook_sha256": "20b33643526a7c4e52828b7c24ba242c753be7dd70e6fbfd4de27463af0d5bc3"
+    },
+    {
+      "source_rows": 73,
+      "groups": 6,
+      "independent_checks": 1007,
+      "native_journals": 5,
+      "stage": "stage-02",
+      "variant": "reset",
+      "scope_checks": 36,
+      "decision_count": 6,
+      "selected_count": 5,
+      "workbook_sha256": "6e0492f43bdd54d21cf00e2b92afa079fa99c4dd93fc8af2823dc8951bdbb4a2"
+    }
+  ],
+  "status": "independent_source_and_scope_comparison_pass",
+  "limits": "Native controls, scorer counterexamples and reviewer-note preservation still require candidate receipts before final construction signoff."
+}

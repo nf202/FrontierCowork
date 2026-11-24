@@ -1,0 +1,4 @@
+FROM coworkbench/runner-verifier-base:ee3da51f918d1c3e86c6af0c
+USER root
+COPY runtime-verifier/ /tests/
+RUN cd /tests && sha256sum --check context.sha256

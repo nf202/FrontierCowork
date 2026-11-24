@@ -1,0 +1,81 @@
+{
+  "phase": "revision",
+  "technical_diagnostic": false,
+  "draft_ready": false,
+  "strict_pass": null,
+  "partial_score": null,
+  "professional_status": "pending",
+  "visual_status": "pending",
+  "runtime_validity": "pending",
+  "assertions": [
+    {
+      "assertion_id": "native.research.xlsx",
+      "checker": "ooxml.structure",
+      "required": true,
+      "weight": 1,
+      "evidence": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/authoring/batch01/business_revision_v1/P04/task/tests/fixtures/empty/out/research.xlsx",
+      "passed": false,
+      "error": "[Errno 2] No such file or directory: '/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/authoring/batch01/business_revision_v1/P04/task/tests/fixtures/empty/out/research.xlsx'"
+    },
+    {
+      "assertion_id": "native.research_note.docx",
+      "checker": "ooxml.structure",
+      "required": true,
+      "weight": 1,
+      "evidence": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/authoring/batch01/business_revision_v1/P04/task/tests/fixtures/empty/out/research_note.docx",
+      "passed": false,
+      "error": "[Errno 2] No such file or directory: '/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/authoring/batch01/business_revision_v1/P04/task/tests/fixtures/empty/out/research_note.docx'"
+    }
+  ],
+  "semantic_review_queue": [
+    {
+      "assertion_id": "scope_evidence",
+      "status": "pending",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1
+    },
+    {
+      "assertion_id": "service_interfaces",
+      "status": "pending",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1
+    },
+    {
+      "assertion_id": "fees_stage_conditions",
+      "status": "pending",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1
+    },
+    {
+      "assertion_id": "delivery_and_capability",
+      "status": "pending",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1
+    },
+    {
+      "assertion_id": "dynamic_cross_resource",
+      "status": "pending",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1
+    },
+    {
+      "assertion_id": "office_usability",
+      "status": "pending",
+      "checker": "independent_semantic_review",
+      "required": true,
+      "weight": 1
+    }
+  ],
+  "inventory": {},
+  "extracted_content": {},
+  "errors": [
+    "research.xlsx: [Errno 2] No such file or directory: '/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/authoring/batch01/business_revision_v1/P04/task/tests/fixtures/empty/out/research.xlsx'",
+    "research_note.docx: [Errno 2] No such file or directory: '/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/authoring/batch01/business_revision_v1/P04/task/tests/fixtures/empty/out/research_note.docx'"
+  ],
+  "limits": "No source, fee, role, business, visual or D/X correctness inferred from structure. No sheet-name, text-length, exact-byte or citation-whitelist gate. All equivalent representations receive independent review."
+}

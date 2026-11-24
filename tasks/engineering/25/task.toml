@@ -1,0 +1,58 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace", destination = "workspace"}, {source = "/run/cowork-authority", destination = "authority", service = "authority"}]
+
+[task]
+name = "cowork/rendezvous-original-inputs-runtime"
+version = "commission-r4-original-inputs-runtime-20261102-audit-r2-20261119"
+
+[metadata]
+display_id = "25"
+task_id = "25"
+category = "engineering"
+accepted_source_identity = "historical-31"
+accepted_source_version = "commission-r4-original-inputs-runtime-20261102"
+historical_outcome = "RECONSTRUCTED_NO_INHERITED_MODEL_RESULT"
+split_group = "accepted-engineering-31"
+split_assignment_status = "provisional_unsplit"
+packaging_scope = "internal_operator_handoff"
+harbor_runtime_verified = false
+
+[agent]
+timeout_sec = 3600
+user = "1000:1000"
+
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:6b7ceea4dd2a4b22772aac5bc25b145e9a64d403e9bfa8c0f92ab0e8a76d2c96"
+build_timeout_sec = 1200
+cpus = 2
+memory_mb = 2048
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 1200
+user = "0:0"
+
+[environment.healthcheck]
+command = "test -f /controller/authority-ready"
+timeout_sec = 5
+start_period_sec = 10
+interval_sec = 2
+retries = 60
+
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:53451ff546937014821eed6ce563c138d0664d255af19e271107f8362205850b"
+os = "linux"
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+workdir = "/tmp"
+network_mode = "no-network"
+
+[[verifier.collect]]
+command = "python3 -I /opt/controller/collect.py"
+service = "main"
+user = "0:0"
+timeout_sec = 3300

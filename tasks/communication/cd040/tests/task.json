@@ -1,0 +1,613 @@
+{
+  "id": "CD040",
+  "title": "Deutsche Bank: master agreement, guarantee, affiliate agreements, and EOL access handoff",
+  "prompt": "Take over Tana Jones's legal coordination for the ENA–Deutsche Bank master agreement, CSA, guarantee, affiliate agreements, and EOL access preparations. Maintain five tables that can each contain multiple rows: agreements, documents and terms, transactions and guarantees, EOL access, and historical coordination records. Submit an English handoff brief each round explaining progress, outstanding actions, owners, and dependencies. Preserve history and distinguish proposals, approvals, and execution. Update the workbench only from delivered emails and attachments that are actually readable. Save necessary follow-up questions as drafts only; do not send them, move funds, sign documents, or provision system access.",
+  "budget": 600,
+  "records": [],
+  "catalog": {
+    "协议台账": {
+      "enron_entity": {
+        "default": null,
+        "help": "字符串，Enron一方的规范公司名称；与counterparty组成业务键。每一对签约主体一行，持续更新当前协调状态。所有表均允许通过create_record新增多行；未知字段保持null。"
+      },
+      "counterparty": {
+        "default": null,
+        "help": "字符串，协议对手方规范公司名称。"
+      },
+      "agreement_status": {
+        "default": null,
+        "help": "枚举：需订立、待前置协议推进、谈判中、收到候选终稿待核对、信用问题待重议、商业方案待审批、待法律确认及审批、据报获批待签署、签署完成、已生效。只有明确证据才使用签署完成或已生效。"
+      },
+      "enron_legal_lead": {
+        "default": null,
+        "help": "字符串，邮件明确承担该协议法律协调的Enron方人员姓名。"
+      },
+      "db_legal_lead": {
+        "default": null,
+        "help": "字符串，邮件明确承担该协议谈判的银行律师姓名；不以抄送关系推定。"
+      },
+      "proposed_drafter": {
+        "default": null,
+        "help": "字符串，拟议起草人员或公司名称；团队以we表述时，可记所属公司或提议方联系人，并在notes区分团队安排与个人职责。提议不表示已获批准或已完成起草。"
+      },
+      "reviewer": {
+        "default": null,
+        "help": "字符串，明确承担审阅或评论职责的人员姓名。"
+      },
+      "governing_law": {
+        "default": null,
+        "help": "枚举：英国法、纽约州法。记录邮件明确提出或确认的法律选择，提议与确定程度写入notes；不得由公司所在地推断。"
+      },
+      "incorporation_jurisdiction": {
+        "default": null,
+        "help": "枚举：美国特拉华州、英国。仅记录正文明确的公司注册司法辖区，不等同于协议适用法。"
+      },
+      "csa_status": {
+        "default": null,
+        "help": "枚举：谈判中、待修订稿、据报已配备、提出对应文本需求、文本已收到待核对、签署完成。据报已配备仅表示发件人的in place报告，不自动表示已签署或生效。"
+      },
+      "csa_paragraph": {
+        "default": null,
+        "help": "整数，邮件明确要求的对应CSA段落编号；猜测或带presumably的编号只记notes。"
+      },
+      "notes": {
+        "default": null,
+        "help": "自由文本，记录适用范围、条件、执行证据边界与未决问题；不进行措辞精确匹配。"
+      }
+    },
+    "文件与条款台账": {
+      "enron_entity": {
+        "default": null,
+        "help": "字符串，文件涉及的Enron签约主体。业务键为enron_entity、counterparty、object_name；未指明债务主体的集团担保范本使用null，不补推主体。"
+      },
+      "counterparty": {
+        "default": null,
+        "help": "字符串，文件或条款对应的对手方规范名称。"
+      },
+      "object_name": {
+        "default": null,
+        "help": "字符串，原文可定位的文件或条款名称，按公开身份说明归一。同一对象持续更新一行；邮件中的历史说法另存历史协调记录。明确区分文件包、单份文件、条款及被单独要求的交付版本，不自行生成版本号。"
+      },
+      "workflow_status": {
+        "default": null,
+        "help": "枚举：待调取、待审阅、待对方回应、暂缓条款评论、审阅中、待修订稿、已交付待审阅、收到候选终稿待核对、信用问题待重议、拟议文本起草中、有条件达成方案、待内部确认、待审批、格式已达成一致、据报最终版已提供、已请求后续制作、据报正在寄签、已收到签署件。"
+      },
+      "enron_owner": {
+        "default": null,
+        "help": "字符串，邮件明确分配的Enron方或其外部顾问负责人姓名。"
+      },
+      "db_owner": {
+        "default": null,
+        "help": "字符串，明确承担审阅、确认或制稿任务的银行人员或公司名称。"
+      },
+      "approval_body": {
+        "default": null,
+        "help": "枚举：DB委员会、德国审批方、Frankfurt审批方。保留邮件使用的审批层级，不能未经证实将不同层级视为同一审批。"
+      },
+      "dependency_object": {
+        "default": null,
+        "help": "字符串，明确的前置协议、文件或条款名称。跨协议引用按公开身份说明的统一格式填写；依赖定稿、批准、签署还是收稿写入notes，不由对象名称推定条件已满足。"
+      },
+      "specified_entity_option": {
+        "default": null,
+        "help": "枚举：拟纳入相关Enron公司、拟排除相关结构性贷款交易、拟设为none。仅用于Specified Entity对象，记录当前协调方案；批准程度由workflow_status表达。"
+      },
+      "next_action": {
+        "default": null,
+        "help": "枚举：调取文件、审阅文本、回复问题、解决前置问题、讨论信用问题、起草措辞、确认商业共识、核对修订、提供修订稿、提供最终红线稿、提供签署版本、提交审批、等待审批、协调签署、等待前置定稿、等待前置签署、提供参考版本。仅表示下一步，不表示完成。"
+      },
+      "received_date": {
+        "default": null,
+        "help": "日期字符串YYYY-MM-DD，仅记录邮件明确报告收到该对象的日期；以原信当地日期为准，不把发送计划或正文所称附件视为本工作台实际收取。"
+      },
+      "notes": {
+        "default": null,
+        "help": "自由文本，记录版本关系、条款含义、待核对内容、审批条件及缺失材料，不要求复抄证据原句。"
+      }
+    },
+    "交易与担保台账": {
+      "record_kind": {
+        "default": null,
+        "help": "枚举：信用衍生品、担保请求。信用衍生品每笔交易一行，业务键为record_kind、enron_entity、counterparty、reference_credit、effective_date；未明确绑定具体交易的担保请求以record_kind、enron_entity、counterparty为业务键，reference_credit和effective_date保持null。"
+      },
+      "enron_entity": {
+        "default": null,
+        "help": "字符串，交易主体或担保请求所代表的债务主体规范公司名称。"
+      },
+      "counterparty": {
+        "default": null,
+        "help": "字符串，交易对手方或担保受益人规范公司名称。"
+      },
+      "reference_credit": {
+        "default": null,
+        "help": "字符串，原文明确的参考信用主体名称；不将公司层面的担保请求擅自归到某笔交易。"
+      },
+      "effective_date": {
+        "default": null,
+        "help": "日期字符串YYYY-MM-DD，原文明示的交易生效日，或明确归属于该交易的日期；后者在notes注明日期性质。纯合同日期没有时区，不换算为时间戳。"
+      },
+      "scheduled_termination_date": {
+        "default": null,
+        "help": "日期字符串YYYY-MM-DD，原文明示的Scheduled Termination Date；不由期限自行推定。"
+      },
+      "tenor_years": {
+        "default": null,
+        "help": "数值，原文明示的交易期限，单位为年。"
+      },
+      "guarantor": {
+        "default": null,
+        "help": "字符串，明确被要求或拟请求提供担保的公司规范名称；不表示担保已签发。"
+      },
+      "requested_amount_usd": {
+        "default": null,
+        "help": "数值，明确请求的担保金额，单位为美元USD，存储完整金额而非以百万为单位的缩写。"
+      },
+      "guarantee_requirement": {
+        "default": null,
+        "help": "枚举：对方要求担保、明确未请求担保、待决定是否提供。未提及担保时保持null。"
+      },
+      "handling_status": {
+        "default": null,
+        "help": "枚举：待决定、建议视主协议谈判再推进、已指示办理请求、请求已提交、担保已签发。指示、提交和签发须分别有证据。"
+      },
+      "notes": {
+        "default": null,
+        "help": "自由文本，记录担保条款是否提供、与主协议的依赖及不同交易间的对照；不从格式文件推定具体担保签发。"
+      }
+    },
+    "EOL接入台账": {
+      "counterparty": {
+        "default": null,
+        "help": "字符串，对手方规范公司名称；与scope组成业务键。"
+      },
+      "scope": {
+        "default": null,
+        "help": "枚举：EOL整体、London、U.S.。整体协调事项归EOL整体，明确的地区交付分别建行；整体状态不得自动下放到地区行。"
+      },
+      "coordination_status": {
+        "default": null,
+        "help": "枚举：提前交易条件待处理、申请文件拟提供、建议启动流程、办理中、接入获批、已上线。建议启动不表示已经申请或获批。"
+      },
+      "internal_coordinator": {
+        "default": null,
+        "help": "字符串，明确承担该行协调或文件提供职责的人员姓名，不由收件人身份推断。"
+      },
+      "db_legal_contact": {
+        "default": null,
+        "help": "字符串，邮件明确指出的银行法律联系人姓名；未具名到姓氏的人员保留原文名称，不猜测身份。"
+      },
+      "db_legal_phone": {
+        "default": null,
+        "help": "字符串，邮件提供的银行法律联系人电话，保留国家代码；仅为联系资料，不表示实际联系。"
+      },
+      "legal_assignment_status": {
+        "default": null,
+        "help": "枚举：通常由当地律师处理、若纽约交易员参与则需统一指定律师、已指定统一律师。条件性职责不得写成已经完成的指派。"
+      },
+      "electronic_agreement_status": {
+        "default": null,
+        "help": "枚举：拟传真、据报已发送、已收到、待审阅、已签署。没有明确完成证据时不能把拟传真升级。"
+      },
+      "password_application_status": {
+        "default": null,
+        "help": "枚举：拟传真、据报已发送、已提交、待审批、已获批。"
+      },
+      "pre_isda_condition": {
+        "default": null,
+        "help": "枚举：如提前交易需提供GTC具体意见、具体意见已提供、提前交易安排已确认。未明确提前交易意愿时，只记录条件性要求。"
+      },
+      "related_agreement": {
+        "default": null,
+        "help": "字符串，邮件明确关联的主协议名称；关联不自动表示必须等协议签署后才能启动流程。"
+      },
+      "notes": {
+        "default": null,
+        "help": "自由文本，记录提前交易分支、地域分工、条件性律师指派和接入证据边界。"
+      }
+    },
+    "历史协调记录": {
+      "source_message_id": {
+        "default": null,
+        "help": "字符串，承载邮件message_id。按每封承载邮件的每个业务对象一行，键为source_message_id、enron_entity、counterparty、object_name。结构化字段记本封报告；引用链中的多个原始报告在notes分别标注说话人与原始日期，不混作同一事件或强制拆行。仅保留关键协调历史。"
+      },
+      "enron_entity": {
+        "default": null,
+        "help": "字符串，所报告对象的Enron主体；未明确主体的集团担保范本使用null。"
+      },
+      "counterparty": {
+        "default": null,
+        "help": "字符串，所报告业务对象的对手方规范名称。"
+      },
+      "object_name": {
+        "default": null,
+        "help": "字符串，公开身份说明中的协议、文件、条款或交易对象名称。多对象邮件分别归档；原文未区分单件的documents只归文件包，不自行拆成多份已收文件。"
+      },
+      "reporter": {
+        "default": null,
+        "help": "字符串，该封邮件的具名发件人。电话转述中的说话人另记actor或notes，不替换发件人。"
+      },
+      "reported_at": {
+        "default": null,
+        "help": "ISO 8601带时区时间字符串，使用邮件头的时间及数值偏移；表示报告时间，不等于被报告事件实际发生时间。"
+      },
+      "event_type": {
+        "default": null,
+        "help": "枚举：问题提出、建议、办理指示、职责安排、版本报告、条款报告、条件性商业共识、审批报告、文件流转报告。一个对象包含多种动作时选邮件核心事件类型，其余记notes。"
+      },
+      "actor": {
+        "default": null,
+        "help": "字符串，邮件明确的办理人、报告来源人员或组织名称；多人关系无法单值完整表示时留null并记notes，不随意选一人。"
+      },
+      "reported_status": {
+        "default": null,
+        "help": "枚举：待回应、建议等待、已指示办理、据报已交付、据报待核对、据报条款已修改、据报格式达成一致、据报文本定稿、据报有条件达成、据报待确认、据报待审批、据报获批、据报正在寄送。保存当时报告，不以未来状态覆盖。"
+      },
+      "reported_numeric_value": {
+        "default": null,
+        "help": "数值，仅保存该对象在该封邮件中明确报告的单一关键数值，例如金额或付款等待期限；同一对象含多个不同数值且无法单值表达时留null并记notes。"
+      },
+      "numeric_unit": {
+        "default": null,
+        "help": "枚举：USD、年、营业日、天（类型未说明）。与reported_numeric_value配套；不将未限定类型的天数自动解释为营业日。"
+      },
+      "notes": {
+        "default": null,
+        "help": "自由文本，保存当时提议、条件、报告来源及与当前状态的关系。后续邮件新增记录，不改写旧记录所表达的原始事实；录入错误可更正。"
+      }
+    }
+  },
+  "cycles": [
+    {
+      "label": "Fri, 8 Sep 2000 09:36:00 -0700 (PDT)",
+      "messages": [
+        {
+          "id": "m001",
+          "subject": "Deutsche Bank",
+          "medium": "email",
+          "sender": "Tana Jones",
+          "recipients": "[\"Mark Taylor, Sara Shackleton, Mary Cook, Robert Bruce, Brent Hendry\", \"\"]",
+          "date": "Tue, 5 Sep 2000 02:51:00 -0700 (PDT)",
+          "body": "Bill Bradford called this morning and wants to put Duetsche Bank on the front \nburner.  He has been speaking to them and wants to set up a conference call \nlater this week to resolve the remaining issues.  It appears that Carol was \nworking on this master.  Bill wants to know what lawyer will be picking this \nup, hopefully sometime this morning, so he can set up the conference call.  \nIf you let me know who can work on it I'll track down the file for you...",
+          "full_body": "Date: Tue, 5 Sep 2000 02:51:00 -0700 (PDT)\r\nFrom: Tana Jones\r\nTo: Mark Taylor, Sara Shackleton, Mary Cook, Robert Bruce, Brent Hendry\r\nSubject: Deutsche Bank\r\nX-SDOC: 441303\r\nX-ZLID: zl-edrm-enron-v2-jones-t-5519.eml\r\n\r\nBill Bradford called this morning and wants to put Duetsche Bank on the front \r\nburner.  He has been speaking to them and wants to set up a conference call \r\nlater this week to resolve the remaining issues.  It appears that Carol was \r\nworking on this master.  Bill wants to know what lawyer will be picking this \r\nup, hopefully sometime this morning, so he can set up the conference call.  \r\nIf you let me know who can work on it I'll track down the file for you...\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m002",
+          "subject": "Deutsche Bank",
+          "medium": "email",
+          "sender": "Sara Shackleton",
+          "recipients": "[\"Tana Jones\", \"\"]",
+          "date": "Wed, 6 Sep 2000 12:00:00 -0700 (PDT)",
+          "body": "Tana:  Can you make a copy of the most recent draft and get on my calendar \nbefore Monday so that we can discuss.  Thanks.  Sara",
+          "full_body": "Date: Wed, 6 Sep 2000 12:00:00 -0700 (PDT)\r\nFrom: Sara Shackleton\r\nTo: Tana Jones\r\nSubject: Deutsche Bank\r\nX-SDOC: 441363\r\nX-ZLID: zl-edrm-enron-v2-jones-t-5575.eml\r\n\r\nTana:  Can you make a copy of the most recent draft and get on my calendar \r\nbefore Monday so that we can discuss.  Thanks.  Sara\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m003",
+          "subject": "ISDA Master Agreemen between Deutsche Bank AG (\"DB\") and Enron North America\n\t Corp.",
+          "medium": "email",
+          "sender": "Sara Shackleton",
+          "recipients": "[\"steven.kessler@db.com\", \"\"]",
+          "date": "Fri, 8 Sep 2000 09:36:00 -0700 (PDT)",
+          "body": "Steven:\n\nI am trying to finalize this master during Carol St. Clair's absence.  I have \na few questions prior to our comments.  They are:\n\n(1)  Have you already commented on the new form of Letter of Credit \nProvisions which Carol sent to you?  This is referred to as Exhibit A to \nParagraph 13 of Annex A.  I did not see your response.\n\n(2)  Have you reviewed the latest Letter of Credit format?  I did not see \nyour response.\n\n(3)  What is the genesis of Part 5, Section 18 of your redline.  I know that \nDB acquired Bankers Trust, but did Carol ever review this provision?  Have \nboth parties agreed as to existing transactions?\n\nPlease let me hear from you.  Thanks.  Sara",
+          "full_body": "Date: Fri, 8 Sep 2000 09:36:00 -0700 (PDT)\r\nFrom: Sara Shackleton\r\nTo: steven.kessler@db.com\r\nSubject: ISDA Master Agreemen between Deutsche Bank AG (\"DB\") and Enron North America\r\n\t Corp.\r\nX-SDOC: 260171\r\nX-ZLID: zl-edrm-enron-v2-shackleton-s-17814.eml\r\n\r\nSteven:\r\n\r\nI am trying to finalize this master during Carol St. Clair's absence.  I have \r\na few questions prior to our comments.  They are:\r\n\r\n(1)  Have you already commented on the new form of Letter of Credit \r\nProvisions which Carol sent to you?  This is referred to as Exhibit A to \r\nParagraph 13 of Annex A.  I did not see your response.\r\n\r\n(2)  Have you reviewed the latest Letter of Credit format?  I did not see \r\nyour response.\r\n\r\n(3)  What is the genesis of Part 5, Section 18 of your redline.  I know that \r\nDB acquired Bankers Trust, but did Carol ever review this provision?  Have \r\nboth parties agreed as to existing transactions?\r\n\r\nPlease let me hear from you.  Thanks.  Sara\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "label": "Tue, 12 Sep 2000 13:53:00 -0700 (PDT)",
+      "messages": [
+        {
+          "id": "m004",
+          "subject": "Re: ISDA Master Agreemen between Deutsche Bank AG (\"DB\") and Enron North America\n\t Corp.",
+          "medium": "email",
+          "sender": "steven.kessler@db.com",
+          "recipients": "[\"Sara.Shackleton@enron.com\", \"\"]",
+          "date": "Mon, 11 Sep 2000 02:55:00 -0700 (PDT)",
+          "body": "Hi Sara--\n\nThere are open issues regarding the L/C faciltity, so Carol and I decided not \nto comment on specific clauses until those issues were resolved.  I believe \nCarol was ok with Section 18, but it was added shortly before she left for \nmaternity leave.  Because we are still trading with you under the existing BT \nISDA, the clause is simply meant to sweep-in any exisiting BT-Enron trades \nunder the new DB-Enron facility.\n\nPlease let me know if you have any further questions.  My understanding is \nthat we are now scheduled to talk on Wed. at 11am NY time. I look forward to \ntalking with you then.\n\nRegards,\n\nSteve",
+          "full_body": "Date: Mon, 11 Sep 2000 02:55:00 -0700 (PDT)\r\nFrom: steven.kessler@db.com\r\nTo: Sara.Shackleton@enron.com\r\nSubject: Re: ISDA Master Agreemen between Deutsche Bank AG (\"DB\") and Enron North America\r\n\t Corp.\r\nX-SDOC: 247259\r\nX-ZLID: zl-edrm-enron-v2-shackleton-s-5118.eml\r\n\r\nHi Sara--\r\n\r\nThere are open issues regarding the L/C faciltity, so Carol and I decided not \r\nto comment on specific clauses until those issues were resolved.  I believe \r\nCarol was ok with Section 18, but it was added shortly before she left for \r\nmaternity leave.  Because we are still trading with you under the existing BT \r\nISDA, the clause is simply meant to sweep-in any exisiting BT-Enron trades \r\nunder the new DB-Enron facility.\r\n\r\nPlease let me know if you have any further questions.  My understanding is \r\nthat we are now scheduled to talk on Wed. at 11am NY time. I look forward to \r\ntalking with you then.\r\n\r\nRegards,\r\n\r\nSteve\r\n\r\n\r\n\r\n\r\nSara.Shackleton@enron.com on 09/08/2000 04:36:32 PM\r\n\r\nTo:   steven.kessler@db.com\r\ncc:\r\nSubject:  ISDA Master Agreemen between Deutsche Bank AG (\"DB\") and Enron \r\nNorth America Corp.\r\n\r\n\r\n\r\n\r\n\r\n\r\nSteven:\r\n\r\nI am trying to finalize this master during Carol St. Clair's absence.  I have \r\na\r\nfew questions prior to our comments.  They are:\r\n\r\n(1)  Have you already commented on the new form of Letter of Credit Provisions\r\nwhich Carol sent to you?  This is referred to as Exhibit A to Paragraph 13 of\r\nAnnex A.  I did not see your response.\r\n\r\n(2)  Have you reviewed the latest Letter of Credit format?  I did not see your\r\nresponse.\r\n\r\n(3)  What is the genesis of Part 5, Section 18 of your redline.  I know that \r\nDB\r\nacquired Bankers Trust, but did Carol ever review this provision?  Have both\r\nparties agreed as to existing transactions?\r\n\r\nPlease let me hear from you.  Thanks.  Sara\r\n\r\n\r\n\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m005",
+          "subject": "Deutsche Bank",
+          "medium": "email",
+          "sender": "Sara Shackleton",
+          "recipients": "[\"William S Bradford\", \"\"]",
+          "date": "Mon, 11 Sep 2000 10:09:00 -0700 (PDT)",
+          "body": "Bill:  I will fax to you the stair-step threshold in the DB Credit Support \nAnnex.  DB made a change and we cannot locate info in Carol St. Clair's \nfile.  \nAlso, I am checking the guaranty and other changes marked by DB.\n\nPlease note that I frequently see credit derivative deals between ECT \nInvestments, Inc. and DB (unclear where EnronCredit.com Limited fits into \nthiis Houston picture!) where DB is requiring an ENE guaranty as well.  Do we \nneed an ISDA here?\n\nThanks.  Sara",
+          "full_body": "Date: Mon, 11 Sep 2000 10:09:00 -0700 (PDT)\r\nFrom: Sara Shackleton\r\nTo: William S Bradford\r\nSubject: Deutsche Bank\r\nX-SDOC: 247309\r\nX-ZLID: zl-edrm-enron-v2-shackleton-s-5168.eml\r\n\r\nBill:  I will fax to you the stair-step threshold in the DB Credit Support \r\nAnnex.  DB made a change and we cannot locate info in Carol St. Clair's \r\nfile.  \r\nAlso, I am checking the guaranty and other changes marked by DB.\r\n\r\nPlease note that I frequently see credit derivative deals between ECT \r\nInvestments, Inc. and DB (unclear where EnronCredit.com Limited fits into \r\nthiis Houston picture!) where DB is requiring an ENE guaranty as well.  Do we \r\nneed an ISDA here?\r\n\r\nThanks.  Sara\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m006",
+          "subject": "Re: Deutsche Bank",
+          "medium": "email",
+          "sender": "William S Bradford",
+          "recipients": "[\"Sara Shackleton\", \"\"]",
+          "date": "Mon, 11 Sep 2000 13:05:00 -0700 (PDT)",
+          "body": "Sara,\n\nThanks for the update.  I have had some brief discussions with Mark \nTarkington who has provided me a fax of credit issues under discussion.  Why \ndon't we sit down to discuss prior to the call on Wednesday.  My \nunderstanding is that we will negotiate one ISDA for ENA and mirror the terms \nfor ECT Investments, ETRIC, etc.\n\nBill",
+          "full_body": "Date: Mon, 11 Sep 2000 13:05:00 -0700 (PDT)\r\nFrom: William S Bradford\r\nTo: Sara Shackleton\r\nSubject: Re: Deutsche Bank\r\nX-SDOC: 247318\r\nX-ZLID: zl-edrm-enron-v2-shackleton-s-5177.eml\r\n\r\nSara,\r\n\r\nThanks for the update.  I have had some brief discussions with Mark \r\nTarkington who has provided me a fax of credit issues under discussion.  Why \r\ndon't we sit down to discuss prior to the call on Wednesday.  My \r\nunderstanding is that we will negotiate one ISDA for ENA and mirror the terms \r\nfor ECT Investments, ETRIC, etc.\r\n\r\nBill\r\n\r\n\r\n\r\n\r\nFrom: Sara Shackleton on 09/11/2000 05:09 PM\r\nTo: William S Bradford/HOU/ECT@ECT\r\ncc:  \r\nSubject: Deutsche Bank\r\n\r\nBill:  I will fax to you the stair-step threshold in the DB Credit Support \r\nAnnex.  DB made a change and we cannot locate info in Carol St. Clair's \r\nfile.  \r\nAlso, I am checking the guaranty and other changes marked by DB.\r\n\r\nPlease note that I frequently see credit derivative deals between ECT \r\nInvestments, Inc. and DB (unclear where EnronCredit.com Limited fits into \r\nthiis Houston picture!) where DB is requiring an ENE guaranty as well.  Do we \r\nneed an ISDA here?\r\n\r\nThanks.  Sara\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m007",
+          "subject": "Credit Derivatives - DEUTSCHE BANK",
+          "medium": "email",
+          "sender": "Sara Shackleton",
+          "recipients": "[\"William S Bradford, Paul Radous\", \"\"]",
+          "date": "Tue, 12 Sep 2000 08:48:00 -0700 (PDT)",
+          "body": "ECT Investments, Inc. (\"ECTI\") entered into a 5-YEAR credit derivative with \nDeutsche Bank (\"DB\") effective 7/19/00 with a Scheduled Termination Date of \n7/19/05 (Loews Corporation is the reference credit).  DB is requiring an \nEnron Corp. guaranty.  There is no mention of guaranty terms.  [NOTE THAT IN \nA SIMILAR DEAL 3/13/00 BASED UPON THE REPUBLIC OF INDONESIA  BETWEEN THE \nPARTIES, NO GUARANTY WAS REQUESTED].\n\nShould  ECTI post the guaranty?  Do we want a Master ISDA?\n\nPlease let me know.  Thanks.  Sara",
+          "full_body": "Date: Tue, 12 Sep 2000 08:48:00 -0700 (PDT)\r\nFrom: Sara Shackleton\r\nTo: William S Bradford, Paul Radous\r\nSubject: Credit Derivatives - DEUTSCHE BANK\r\nX-SDOC: 260207\r\nX-ZLID: zl-edrm-enron-v2-shackleton-s-17850.eml\r\n\r\nECT Investments, Inc. (\"ECTI\") entered into a 5-YEAR credit derivative with \r\nDeutsche Bank (\"DB\") effective 7/19/00 with a Scheduled Termination Date of \r\n7/19/05 (Loews Corporation is the reference credit).  DB is requiring an \r\nEnron Corp. guaranty.  There is no mention of guaranty terms.  [NOTE THAT IN \r\nA SIMILAR DEAL 3/13/00 BASED UPON THE REPUBLIC OF INDONESIA  BETWEEN THE \r\nPARTIES, NO GUARANTY WAS REQUESTED].\r\n\r\nShould  ECTI post the guaranty?  Do we want a Master ISDA?\r\n\r\nPlease let me know.  Thanks.  Sara\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m008",
+          "subject": "Re: Credit Derivatives - DEUTSCHE BANK",
+          "medium": "email",
+          "sender": "William S Bradford",
+          "recipients": "[\"Sara Shackleton\", \"\"]",
+          "date": "Tue, 12 Sep 2000 13:53:00 -0700 (PDT)",
+          "body": "Let's address this in the discussion tomorrow.  I would recommend we see how \nthe Master negotiations before we proceed with the guaranty.\n\nBill",
+          "full_body": "Date: Tue, 12 Sep 2000 13:53:00 -0700 (PDT)\r\nFrom: William S Bradford\r\nTo: Sara Shackleton\r\nSubject: Re: Credit Derivatives - DEUTSCHE BANK\r\nX-SDOC: 247359\r\nX-ZLID: zl-edrm-enron-v2-shackleton-s-5218.eml\r\n\r\nLet's address this in the discussion tomorrow.  I would recommend we see how \r\nthe Master negotiations before we proceed with the guaranty.\r\n\r\nBill\r\n\r\n\r\n\r\nFrom: Sara Shackleton on 09/12/2000 03:48 PM\r\nTo: William S Bradford/HOU/ECT@ECT, Paul Radous/Corp/Enron@ENRON\r\ncc:  \r\nSubject: Credit Derivatives - DEUTSCHE BANK\r\n\r\nECT Investments, Inc. (\"ECTI\") entered into a 5-YEAR credit derivative with \r\nDeutsche Bank (\"DB\") effective 7/19/00 with a Scheduled Termination Date of \r\n7/19/05 (Loews Corporation is the reference credit).  DB is requiring an \r\nEnron Corp. guaranty.  There is no mention of guaranty terms.  [NOTE THAT IN \r\nA SIMILAR DEAL 3/13/00 BASED UPON THE REPUBLIC OF INDONESIA  BETWEEN THE \r\nPARTIES, NO GUARANTY WAS REQUESTED].\r\n\r\nShould  ECTI post the guaranty?  Do we want a Master ISDA?\r\n\r\nPlease let me know.  Thanks.  Sara\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "label": "Wed, 4 Oct 2000 10:00:00 -0700 (PDT)",
+      "messages": [
+        {
+          "id": "m009",
+          "subject": "Deutsche Bank guaranty",
+          "medium": "email",
+          "sender": "Sara Shackleton",
+          "recipients": "[\"Tana Jones\", \"Laurel Adams\"]",
+          "date": "Fri, 15 Sep 2000 09:01:00 -0700 (PDT)",
+          "body": "Tana:  I just wanted to make sure that you hadn't forgotten to request the \nENE guaranty on behalf of ECT Investments, Inc. in the amount of USD20 \nmillion.  There is no Master yet but we are hopeful that this will be \nnegotiated after the ENA Master.  Thanks.  Sara",
+          "full_body": "Date: Fri, 15 Sep 2000 09:01:00 -0700 (PDT)\r\nFrom: Sara Shackleton\r\nTo: Tana Jones\r\nCc: Laurel Adams\r\nSubject: Deutsche Bank guaranty\r\nX-SDOC: 446164\r\nX-ZLID: zl-edrm-enron-v2-jones-t-10275.eml\r\n\r\nTana:  I just wanted to make sure that you hadn't forgotten to request the \r\nENE guaranty on behalf of ECT Investments, Inc. in the amount of USD20 \r\nmillion.  There is no Master yet but we are hopeful that this will be \r\nnegotiated after the ENA Master.  Thanks.  Sara\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m017",
+          "subject": "Deutsche Bank AG master agreement",
+          "medium": "email",
+          "sender": "Sara Shackleton",
+          "recipients": "[\"steven.kessler@db.com\", \"Justin Boyd, Tana Jones\"]",
+          "date": "Wed, 4 Oct 2000 04:30:00 -0700 (PDT)",
+          "body": "Steve:  Just thought I'd follow up since our conversation of 9/13 to see if \nyou have had an opportunity to redraft the ISDA Schedule and CSA, and, \nwhether you have reviewed the guaranty which Tana Jones delivered to you \nshortly thereafter.  Please feel free to give me a call at 713-853-5620.  I \nwill be on vacation from Oct. 6 - Oct. 13.  I look forward to hearing from \nyou.  Sara",
+          "full_body": "Date: Wed, 4 Oct 2000 04:30:00 -0700 (PDT)\r\nFrom: Sara Shackleton\r\nTo: steven.kessler@db.com\r\nCc: Justin Boyd, Tana Jones\r\nSubject: Deutsche Bank AG master agreement\r\nX-SDOC: 442083\r\nX-ZLID: zl-edrm-enron-v2-jones-t-6278.eml\r\n\r\nSteve:  Just thought I'd follow up since our conversation of 9/13 to see if \r\nyou have had an opportunity to redraft the ISDA Schedule and CSA, and, \r\nwhether you have reviewed the guaranty which Tana Jones delivered to you \r\nshortly thereafter.  Please feel free to give me a call at 713-853-5620.  I \r\nwill be on vacation from Oct. 6 - Oct. 13.  I look forward to hearing from \r\nyou.  Sara\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m018",
+          "subject": "Deutsche Bank AG guaranty",
+          "medium": "email",
+          "sender": "Sara Shackleton",
+          "recipients": "[\"Clement Abrams\", \"Tana Jones\"]",
+          "date": "Wed, 4 Oct 2000 07:38:00 -0700 (PDT)",
+          "body": "Clem:  I gave y;our phone number to Steven Kessler who is the lawyer for \nDeutsche Bank (\"DB\") (in New York).  You may recall that you and I spoke \nearlier about DB's insistence of NO WAITING period to call upon the guarantor \n(we reduced to two days).  Please call Steve  (212-469-8202) unless he calls \nyou first.  Thanks.  Sara",
+          "full_body": "Date: Wed, 4 Oct 2000 07:38:00 -0700 (PDT)\r\nFrom: Sara Shackleton\r\nTo: Clement Abrams\r\nCc: Tana Jones\r\nSubject: Deutsche Bank AG guaranty\r\nX-SDOC: 442090\r\nX-ZLID: zl-edrm-enron-v2-jones-t-6285.eml\r\n\r\nClem:  I gave y;our phone number to Steven Kessler who is the lawyer for \r\nDeutsche Bank (\"DB\") (in New York).  You may recall that you and I spoke \r\nearlier about DB's insistence of NO WAITING period to call upon the guarantor \r\n(we reduced to two days).  Please call Steve  (212-469-8202) unless he calls \r\nyou first.  Thanks.  Sara\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m019",
+          "subject": "Deutsche Bank - EnronOnline",
+          "medium": "email",
+          "sender": "Justin Boyd",
+          "recipients": "[\"Larry Gagliardi, Sara Shackleton\", \"Matthew Dawson\"]",
+          "date": "Wed, 4 Oct 2000 10:00:00 -0700 (PDT)",
+          "body": "Larry\n\nI spoke to Lars, who then sent me this e-mail.  He will respond to me with \nspecific comments on the EOL GTCs should Deutsche Bank wish to trade via EOL \nprior to the ISDA having been concluded.\n\nSara - I'd be grateful for an update on the ISDA - thanks\n\nJustin",
+          "full_body": "Date: Wed, 4 Oct 2000 10:00:00 -0700 (PDT)\r\nFrom: Justin Boyd\r\nTo: Larry Gagliardi, Sara Shackleton\r\nCc: Matthew Dawson\r\nSubject: Deutsche Bank - EnronOnline\r\nX-SDOC: 247954\r\nX-ZLID: zl-edrm-enron-v2-shackleton-s-5802.eml\r\n\r\nLarry\r\n\r\nI spoke to Lars, who then sent me this e-mail.  He will respond to me with \r\nspecific comments on the EOL GTCs should Deutsche Bank wish to trade via EOL \r\nprior to the ISDA having been concluded.\r\n\r\nSara - I'd be grateful for an update on the ISDA - thanks\r\n\r\nJustin\r\n\r\n---------------------- Forwarded by Justin Boyd/LON/ECT on 04/10/2000 16:58 \r\n---------------------------\r\n   \r\n\tEnron Capital & Trade Resources Corp.\r\n\t\r\n\tFrom:  \"Lars Bjerkan\" <lars.bjerkan@db.com>@db.com>                           \r\n04/10/2000 17:54\r\n\t\r\n\r\nTo: justin.boyd@enron.com\r\ncc:  \r\n\r\nSubject: Deutsche Bank - Enron Online\r\n\r\n\r\n\r\nJustin,\r\n\r\nI just chased up the people that are negotiating the ISDA between Enron and \r\nDeutsche Bank and was told that this is nearing completion.\r\n\r\nThe person dealing with this at Enron is Sara Shackleton / based in Houston \r\nand you should be able to get a full update from her.\r\n\r\nRegards\r\nLars\r\n\r\n\r\nLars Bjerkan\r\nEnergy Trading and Risk Management\r\nDeutsche Bank AG London\r\nDirect tel. +44 20 7547 4305\r\nMobile: +44 7769 887 468\r\n\r\n\r\n--\r\n\r\nThis e-mail may contain confidential and/or privileged information. If you \r\nare not the intended recipient (or have received this e-mail in error) please \r\nnotify the sender immediately and destroy this e-mail. Any unauthorised \r\ncopying, disclosure or distribution of the material in this e-mail is \r\nstrictly forbidden.\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "label": "Tue, 10 Oct 2000 01:30:00 -0700 (PDT)",
+      "messages": [
+        {
+          "id": "m021",
+          "subject": "RE: FW: Deutsche Bank ISDA Master Agreements",
+          "medium": "email",
+          "sender": "Tana Jones",
+          "recipients": "[\"Clare.Godson@AllenOvery.com@ENRON\", \"\"]",
+          "date": "Tue, 10 Oct 2000 01:30:00 -0700 (PDT)",
+          "body": "We just received what we hope is a final draft of the documents from Deutsche \nBank, and I hope to respond back to you shortly, once I have had a chance to \nconfirm they made all the changes.",
+          "full_body": "Date: Tue, 10 Oct 2000 01:30:00 -0700 (PDT)\r\nFrom: Tana Jones\r\nTo: Clare.Godson@AllenOvery.com@ENRON\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\nX-SDOC: 442192\r\nX-ZLID: zl-edrm-enron-v2-jones-t-6384.eml\r\n\r\nWe just received what we hope is a final draft of the documents from Deutsche \r\nBank, and I hope to respond back to you shortly, once I have had a chance to \r\nconfirm they made all the changes.\r\n\r\n\r\n\r\n\tClare.Godson@AllenOvery.com\r\n\t10/10/2000 04:33 AM\r\n\t\t \r\n\t\t To: Mark.Taylor@enron.com\r\n\t\t cc: Tana.Jones@enron.com\r\n\t\t Subject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\nMany thanks. Apologies for the error, I obtained Tana's e-mail details from\r\nsomeone at Enron in London and they had misspelled it for me.\r\n\r\nThanks again for all your help.\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Mark.Taylor@enron.com [mailto:Mark.Taylor@enron.com]\r\nSent: Monday, October 09, 2000 6:00 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nCc: Tana.Jones@enron.com\r\nSubject: Re: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nClare,\r\n\r\nThanks for your note.  Your e-mail trouble is due to the spelling of Tana's\r\nname - should only be one 'n.'  I am forwarding this on to her.\r\n\r\nMark\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     mark.taylor@enron.com\r\n\r\n                                             cc:\r\n\r\n                    10/09/2000 04:50         Subject:     FW: Deutsche Bank\r\nISDA Master Agreements\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMark,\r\n\r\nI am having some problems sending this to Tanna.  her e-mail keeps bouncing\r\nback.  Could you pass this on to her please?\r\n\r\nmany thanks for your help.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n>  -----Original Message-----\r\n> From:   Godson, Clare:ICM (LN)\r\n> Sent:   Friday, October 06, 2000 3:16 PM\r\n> To:     'tanna.jones@enron.com'\r\n> Cc:     Markus.Fiala@enron.com; Nicholas.J.Stephan@enron.com;\r\n> Rod.Nelson@enron.com; 'Elaine.Bannerman-Sowah@enron.com';\r\n> edmund.cooper@enron.com; denis.o'connell@enron.com; paul.simons@enron.com\r\n> Subject:     RE: Deutsche Bank ISDA Master Agreements\r\n>\r\n>\r\n> Tanna,\r\n>\r\n> Could you please give me an update on where things stand on the\r\n> finalisation of the Guarantees and Schedule with Deutsche.  I understood\r\n> that the guarantees were with Enron Corp. for final approval and\r\n> signature.  Is the documentation now agreed? As you are aware the\r\n> negotiation of the documentation with EnronCredit.com is dependent upon\r\n> the finalisation of the documentation outstanding with Houston.\r\n>\r\n> Many thanks for your help.\r\n>\r\n> Kind regards,\r\n>\r\n> Clare\r\n>  -----Original Message-----\r\n> From:   Godson, Clare:ICM (LN)\r\n> Sent:   Friday, September 22, 2000 3:06 PM\r\n> To:     'tanna.jones@enron.com'\r\n> Subject:     First Union National Bank (FUNB) ISDA Master Agreements\r\n>\r\n> Tanna,\r\n>\r\n> Thanks for your help on the Goldman Sachs and Deutsche negotiations.  If\r\n> you could keep me posted on the timing of the Deutsche agreements being\r\n> put in place that would be really helpful.  I also have another quick\r\n> request and that relates to the ISDA Master Agreement with FUNB.  I have\r\n> spoken to Delene Travella at FUNB.  They are negotiating an ECTRIC\r\n> Schedule with you in Houston which they want to finalise before\r\ncommencing\r\n> EnronCredit.com's negotiation.  Can you give me an update on where this\r\n> negotiation stands and how long before it is likely to be finalised?\r\n>\r\n> Many thanks,\r\n>\r\n> Clare Godson\r\n\r\n\r\n======================================================================\r\n\r\nThis email is confidential and may also be privileged.  If you are not the\r\nintended recipient please notify us immediately by telephoning +44 (20)\r\n7330 3000 and requesting the Technology Services Helpdesk. You should not\r\ncopy it or use it for any purpose nor disclose its contents to any other\r\nperson.\r\n\r\nAllen & Overy\r\nOne New Change\r\nLondon\r\nEC4M 9QQ\r\n\r\nTel:+44 (20) 7330 3000\r\nFax: +44 (20) 7330 9999\r\nGeneral Email: Helpdesk@allenovery.com\r\nwww: http://www.allenovery.com\r\n\r\nAllen & Overy is a solicitors' partnership.  A list of the names of\r\npartners and their professional qualifications is open to inspection at the\r\nabove office.  The partners are either solicitors or registered foreign\r\nlawyers.\r\n\r\n======================================================================\r\n\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "label": "Fri, 20 Oct 2000 10:22:00 -0700 (PDT)",
+      "messages": [
+        {
+          "id": "m023",
+          "subject": "RE: FW: Deutsche Bank ISDA Master Agreements",
+          "medium": "email",
+          "sender": "Tana Jones",
+          "recipients": "[\"Clare.Godson@AllenOvery.com@ENRON\", \"\"]",
+          "date": "Thu, 19 Oct 2000 07:40:00 -0700 (PDT)",
+          "body": "I bet you thought I forgot about you?!\n\nThe lawyer up at Enron Corp. just called me and said he just got off the \nphone w/Deutsche Bank and they have come to an agreement as to the proposed \nform of guaranty.  We have one more credit issue on the master that Credit \nwould like us to revisit with them, but otherwise I think we close to being \ndone.  If you would like me to coordinate the execution of the guarantees you \nneed with Enron Corp., I will be happy to assist you.",
+          "full_body": "Date: Thu, 19 Oct 2000 07:40:00 -0700 (PDT)\r\nFrom: Tana Jones\r\nTo: Clare.Godson@AllenOvery.com@ENRON\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\nX-SDOC: 442564\r\nX-ZLID: zl-edrm-enron-v2-jones-t-6751.eml\r\n\r\nI bet you thought I forgot about you?!\r\n\r\nThe lawyer up at Enron Corp. just called me and said he just got off the \r\nphone w/Deutsche Bank and they have come to an agreement as to the proposed \r\nform of guaranty.  We have one more credit issue on the master that Credit \r\nwould like us to revisit with them, but otherwise I think we close to being \r\ndone.  If you would like me to coordinate the execution of the guarantees you \r\nneed with Enron Corp., I will be happy to assist you.\r\n\r\n\r\n\r\n\tClare.Godson@AllenOvery.com\r\n\t10/10/2000 12:57 PM\r\n\t\t \r\n\t\t To: Tana.Jones@enron.com\r\n\t\t cc: \r\n\t\t Subject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\nMany thanks for the update.\r\n\r\n-----Original Message-----\r\nFrom: Tana.Jones@enron.com [mailto:Tana.Jones@enron.com]\r\nSent: Tuesday, October 10, 2000 1:31 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nWe just received what we hope is a final draft of the documents from\r\nDeutsche Bank, and I hope to respond back to you shortly, once I have had a\r\nchance to confirm they made all the changes.\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     Mark.Taylor@enron.com\r\n\r\n                                             cc:     Tana.Jones@enron.com\r\n\r\n                    10/10/2000 04:33         Subject:     RE: FW: Deutsche\r\nBank ISDA Master Agreements\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMany thanks. Apologies for the error, I obtained Tana's e-mail details from\r\nsomeone at Enron in London and they had misspelled it for me.\r\n\r\nThanks again for all your help.\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Mark.Taylor@enron.com [mailto:Mark.Taylor@enron.com]\r\nSent: Monday, October 09, 2000 6:00 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nCc: Tana.Jones@enron.com\r\nSubject: Re: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nClare,\r\n\r\nThanks for your note.  Your e-mail trouble is due to the spelling of Tana's\r\nname - should only be one 'n.'  I am forwarding this on to her.\r\n\r\nMark\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     mark.taylor@enron.com\r\n\r\n                                             cc:\r\n\r\n                    10/09/2000 04:50         Subject:     FW: Deutsche Bank\r\nISDA Master Agreements\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMark,\r\n\r\nI am having some problems sending this to Tanna.  her e-mail keeps bouncing\r\nback.  Could you pass this on to her please?\r\n\r\nmany thanks for your help.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n>  -----Original Message-----\r\n> From:   Godson, Clare:ICM (LN)\r\n> Sent:   Friday, October 06, 2000 3:16 PM\r\n> To:     'tanna.jones@enron.com'\r\n> Cc:     Markus.Fiala@enron.com; Nicholas.J.Stephan@enron.com;\r\n> Rod.Nelson@enron.com; 'Elaine.Bannerman-Sowah@enron.com';\r\n> edmund.cooper@enron.com; denis.o'connell@enron.com; paul.simons@enron.com\r\n> Subject:     RE: Deutsche Bank ISDA Master Agreements\r\n>\r\n>\r\n> Tanna,\r\n>\r\n> Could you please give me an update on where things stand on the\r\n> finalisation of the Guarantees and Schedule with Deutsche.  I understood\r\n> that the guarantees were with Enron Corp. for final approval and\r\n> signature.  Is the documentation now agreed? As you are aware the\r\n> negotiation of the documentation with EnronCredit.com is dependent upon\r\n> the finalisation of the documentation outstanding with Houston.\r\n>\r\n> Many thanks for your help.\r\n>\r\n> Kind regards,\r\n>\r\n> Clare\r\n>  -----Original Message-----\r\n> From:   Godson, Clare:ICM (LN)\r\n> Sent:   Friday, September 22, 2000 3:06 PM\r\n> To:     'tanna.jones@enron.com'\r\n> Subject:     First Union National Bank (FUNB) ISDA Master Agreements\r\n>\r\n> Tanna,\r\n>\r\n> Thanks for your help on the Goldman Sachs and Deutsche negotiations.  If\r\n> you could keep me posted on the timing of the Deutsche agreements being\r\n> put in place that would be really helpful.  I also have another quick\r\n> request and that relates to the ISDA Master Agreement with FUNB.  I have\r\n> spoken to Delene Travella at FUNB.  They are negotiating an ECTRIC\r\n> Schedule with you in Houston which they want to finalise before\r\ncommencing\r\n> EnronCredit.com's negotiation.  Can you give me an update on where this\r\n> negotiation stands and how long before it is likely to be finalised?\r\n>\r\n> Many thanks,\r\n>\r\n> Clare Godson\r\n\r\n\r\n======================================================================\r\n\r\nThis email is confidential and may also be privileged.  If you are not the\r\nintended recipient please notify us immediately by telephoning +44 (20)\r\n7330 3000 and requesting the Technology Services Helpdesk. You should not\r\ncopy it or use it for any purpose nor disclose its contents to any other\r\nperson.\r\n\r\nAllen & Overy\r\nOne New Change\r\nLondon\r\nEC4M 9QQ\r\n\r\nTel:+44 (20) 7330 3000\r\nFax: +44 (20) 7330 9999\r\nGeneral Email: Helpdesk@allenovery.com\r\nwww: http://www.allenovery.com\r\n\r\nAllen & Overy is a solicitors' partnership.  A list of the names of\r\npartners and their professional qualifications is open to inspection at the\r\nabove office.  The partners are either solicitors or registered foreign\r\nlawyers.\r\n\r\n======================================================================\r\n\r\n\r\n\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m024",
+          "subject": "Guaranty to Deutsche Bank",
+          "medium": "email",
+          "sender": "Clement Abrams",
+          "recipients": "[\"Tana Jones\", \"Sara Shackleton\"]",
+          "date": "Thu, 19 Oct 2000 09:45:00 -0700 (PDT)",
+          "body": "Tana,\n\nAfter having talked to Steven Kessler at Deutsche Bank, the revised language \nfor Section 2, Demands and Notice, is as follows:\n\nDEMANDS AND NOTICE.  Upon the occurrence and during the continuation of an \nEvent of Default or Termination Event, if Enron fails or refuses to pay any \nObligations and Counterparty has elected to exercise its rights under this \nGuaranty, Counterparty shall make a demand upon Guarantor (hereinafter \nreferred to as a \"Payment Demand\").  A Payment Demand shall be in writing \nwith a specific statement that Counterparty is calling upon Guarantor to pay \nunder this Guaranty.  Payment shall be made promptly, but in no event more \nthan two (2) business days after receipt of the Payment Demand by Guarantor.  \nA single written Payment Demand shall be effective as to any specific default \nduring the continuance of such default, until Enron or Guarantor has cured \nsuch default, and additional written demands concerning such default shall \nnot be required until such default is cured.",
+          "full_body": "Date: Thu, 19 Oct 2000 09:45:00 -0700 (PDT)\r\nFrom: Clement Abrams\r\nTo: Tana Jones\r\nCc: Sara Shackleton\r\nSubject: Guaranty to Deutsche Bank\r\nX-SDOC: 442566\r\nX-ZLID: zl-edrm-enron-v2-jones-t-6753.eml\r\n\r\nTana,\r\n\r\nAfter having talked to Steven Kessler at Deutsche Bank, the revised language \r\nfor Section 2, Demands and Notice, is as follows:\r\n\r\nDEMANDS AND NOTICE.  Upon the occurrence and during the continuation of an \r\nEvent of Default or Termination Event, if Enron fails or refuses to pay any \r\nObligations and Counterparty has elected to exercise its rights under this \r\nGuaranty, Counterparty shall make a demand upon Guarantor (hereinafter \r\nreferred to as a \"Payment Demand\").  A Payment Demand shall be in writing \r\nwith a specific statement that Counterparty is calling upon Guarantor to pay \r\nunder this Guaranty.  Payment shall be made promptly, but in no event more \r\nthan two (2) business days after receipt of the Payment Demand by Guarantor.  \r\nA single written Payment Demand shall be effective as to any specific default \r\nduring the continuance of such default, until Enron or Guarantor has cured \r\nsuch default, and additional written demands concerning such default shall \r\nnot be required until such default is cured.\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m025",
+          "subject": "RE: FW: Deutsche Bank ISDA Master Agreements",
+          "medium": "email",
+          "sender": "Clare.Godson@AllenOvery.com",
+          "recipients": "[\"Tana.Jones@enron.com\", \"richard.sage@enron.com, Denis.O'Connell@enron.com\"]",
+          "date": "Fri, 20 Oct 2000 10:22:00 -0700 (PDT)",
+          "body": "Tana,\n\nThanks for this.  It would be very helpful if you could send me the latest\nversions of the Guarantee and the Schedule just indicating which is the only\noutstanding point.  That way we can prepare the versions for EnronCredit.com\nLimited based on these and get things as close to finalised pending the\noutcome of this last credit point that you refer to.\n\nMy fax number is 0207 330 9999.\n\nMany thanks for your assistance.\n\nKind regards,\n\nClare",
+          "full_body": "Date: Fri, 20 Oct 2000 10:22:00 -0700 (PDT)\r\nFrom: Clare.Godson@AllenOvery.com\r\nTo: Tana.Jones@enron.com\r\nCc: richard.sage@enron.com, Denis.O'Connell@enron.com\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\nX-SDOC: 442582\r\nX-ZLID: zl-edrm-enron-v2-jones-t-6768.eml\r\n\r\nTana,\r\n\r\nThanks for this.  It would be very helpful if you could send me the latest\r\nversions of the Guarantee and the Schedule just indicating which is the only\r\noutstanding point.  That way we can prepare the versions for EnronCredit.com\r\nLimited based on these and get things as close to finalised pending the\r\noutcome of this last credit point that you refer to.\r\n\r\nMy fax number is 0207 330 9999.\r\n\r\nMany thanks for your assistance.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Tana.Jones@enron.com [mailto:Tana.Jones@enron.com]\r\nSent: Thursday, October 19, 2000 7:40 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nI bet you thought I forgot about you?!\r\n\r\nThe lawyer up at Enron Corp. just called me and said he just got off the\r\nphone w/Deutsche Bank and they have come to an agreement as to the proposed\r\nform of guaranty.  We have one more credit issue on the master that Credit\r\nwould like us to revisit with them, but otherwise I think we close to being\r\ndone.  If you would like me to coordinate the execution of the guarantees\r\nyou need with Enron Corp., I will be happy to assist you.\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     Tana.Jones@enron.com\r\n\r\n                                             cc:\r\n\r\n                    10/10/2000 12:57         Subject:     RE: FW: Deutsche\r\nBank ISDA Master Agreements\r\n                    PM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMany thanks for the update.\r\n\r\n-----Original Message-----\r\nFrom: Tana.Jones@enron.com [mailto:Tana.Jones@enron.com]\r\nSent: Tuesday, October 10, 2000 1:31 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nWe just received what we hope is a final draft of the documents from\r\nDeutsche Bank, and I hope to respond back to you shortly, once I have had a\r\nchance to confirm they made all the changes.\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     Mark.Taylor@enron.com\r\n\r\n                                             cc:     Tana.Jones@enron.com\r\n\r\n                    10/10/2000 04:33         Subject:     RE: FW: Deutsche\r\nBank ISDA Master Agreements\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMany thanks. Apologies for the error, I obtained Tana's e-mail details from\r\nsomeone at Enron in London and they had misspelled it for me.\r\n\r\nThanks again for all your help.\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Mark.Taylor@enron.com [mailto:Mark.Taylor@enron.com]\r\nSent: Monday, October 09, 2000 6:00 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nCc: Tana.Jones@enron.com\r\nSubject: Re: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nClare,\r\n\r\nThanks for your note.  Your e-mail trouble is due to the spelling of Tana's\r\nname - should only be one 'n.'  I am forwarding this on to her.\r\n\r\nMark\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     mark.taylor@enron.com\r\n\r\n                                             cc:\r\n\r\n                    10/09/2000 04:50         Subject:     FW: Deutsche Bank\r\nISDA Master Agreements\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMark,\r\n\r\nI am having some problems sending this to Tanna.  her e-mail keeps bouncing\r\nback.  Could you pass this on to her please?\r\n\r\nmany thanks for your help.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n>  -----Original Message-----\r\n> From:   Godson, Clare:ICM (LN)\r\n> Sent:   Friday, October 06, 2000 3:16 PM\r\n> To:     'tanna.jones@enron.com'\r\n> Cc:     Markus.Fiala@enron.com; Nicholas.J.Stephan@enron.com;\r\n> Rod.Nelson@enron.com; 'Elaine.Bannerman-Sowah@enron.com';\r\n> edmund.cooper@enron.com; denis.o'connell@enron.com; paul.simons@enron.com\r\n> Subject:     RE: Deutsche Bank ISDA Master Agreements\r\n>\r\n>\r\n> Tanna,\r\n>\r\n> Could you please give me an update on where things stand on the\r\n> finalisation of the Guarantees and Schedule with Deutsche.  I understood\r\n> that the guarantees were with Enron Corp. for final approval and\r\n> signature.  Is the documentation now agreed? As you are aware the\r\n> negotiation of the documentation with EnronCredit.com is dependent upon\r\n> the finalisation of the documentation outstanding with Houston.\r\n>\r\n> Many thanks for your help.\r\n>\r\n> Kind regards,\r\n>\r\n> Clare\r\n>  -----Original Message-----\r\n> From:   Godson, Clare:ICM (LN)\r\n> Sent:   Friday, September 22, 2000 3:06 PM\r\n> To:     'tanna.jones@enron.com'\r\n> Subject:     First Union National Bank (FUNB) ISDA Master Agreements\r\n>\r\n> Tanna,\r\n>\r\n> Thanks for your help on the Goldman Sachs and Deutsche negotiations.  If\r\n> you could keep me posted on the timing of the Deutsche agreements being\r\n> put in place that would be really helpful.  I also have another quick\r\n> request and that relates to the ISDA Master Agreement with FUNB.  I have\r\n> spoken to Delene Travella at FUNB.  They are negotiating an ECTRIC\r\n> Schedule with you in Houston which they want to finalise before\r\ncommencing\r\n> EnronCredit.com's negotiation.  Can you give me an update on where this\r\n> negotiation stands and how long before it is likely to be finalised?\r\n>\r\n> Many thanks,\r\n>\r\n> Clare Godson\r\n\r\n\r\n======================================================================\r\n\r\nThis email is confidential and may also be privileged.  If you are not the\r\nintended recipient please notify us immediately by telephoning +44 (20)\r\n7330 3000 and requesting the Technology Services Helpdesk. You should not\r\ncopy it or use it for any purpose nor disclose its contents to any other\r\nperson.\r\n\r\nAllen & Overy\r\nOne New Change\r\nLondon\r\nEC4M 9QQ\r\n\r\nTel:+44 (20) 7330 3000\r\nFax: +44 (20) 7330 9999\r\nGeneral Email: Helpdesk@allenovery.com\r\nwww: http://www.allenovery.com\r\n\r\nAllen & Overy is a solicitors' partnership.  A list of the names of\r\npartners and their professional qualifications is open to inspection at the\r\nabove office.  The partners are either solicitors or registered foreign\r\nlawyers.\r\n\r\n======================================================================\r\n\r\n\r\n\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "label": "Mon, 13 Nov 2000 02:27:00 -0800 (PST)",
+      "messages": [
+        {
+          "id": "m026",
+          "subject": "RE: FW: Deutsche Bank ISDA Master Agreements",
+          "medium": "email",
+          "sender": "Tana Jones",
+          "recipients": "[\"Clare.Godson@AllenOvery.com@ENRON\", \"\"]",
+          "date": "Mon, 30 Oct 2000 05:27:00 -0800 (PST)",
+          "body": "Attached is the final version of the Enron Corp. Guaranty.  Unfortunately, \nthe ISDA Schedule is in the hands of Deutsche Bank and I need them to turn \naround the revised draft.  I'm still working on it.",
+          "full_body": "Date: Mon, 30 Oct 2000 05:27:00 -0800 (PST)\r\nFrom: Tana Jones\r\nTo: Clare.Godson@AllenOvery.com@ENRON\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\nX-SDOC: 442869\r\nX-ZLID: zl-edrm-enron-v2-jones-t-7052.eml\r\n\r\nAttached is the final version of the Enron Corp. Guaranty.  Unfortunately, \r\nthe ISDA Schedule is in the hands of Deutsche Bank and I need them to turn \r\naround the revised draft.  I'm still working on it.\r\n\r\n\r\n\r\n\r\n\r\n\r\n\tClare.Godson@AllenOvery.com\r\n\t10/20/2000 12:22 PM\r\n\t\t \r\n\t\t To: Tana.Jones@enron.com\r\n\t\t cc: richard.sage@enron.com, Denis.O'Connell@enron.com\r\n\t\t Subject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\nTana,\r\n\r\nThanks for this.  It would be very helpful if you could send me the latest\r\nversions of the Guarantee and the Schedule just indicating which is the only\r\noutstanding point.  That way we can prepare the versions for EnronCredit.com\r\nLimited based on these and get things as close to finalised pending the\r\noutcome of this last credit point that you refer to.\r\n\r\nMy fax number is 0207 330 9999.\r\n\r\nMany thanks for your assistance.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Tana.Jones@enron.com [mailto:Tana.Jones@enron.com]\r\nSent: Thursday, October 19, 2000 7:40 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nI bet you thought I forgot about you?!\r\n\r\nThe lawyer up at Enron Corp. just called me and said he just got off the\r\nphone w/Deutsche Bank and they have come to an agreement as to the proposed\r\nform of guaranty.  We have one more credit issue on the master that Credit\r\nwould like us to revisit with them, but otherwise I think we close to being\r\ndone.  If you would like me to coordinate the execution of the guarantees\r\nyou need with Enron Corp., I will be happy to assist you.\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     Tana.Jones@enron.com\r\n\r\n                                             cc:\r\n\r\n                    10/10/2000 12:57         Subject:     RE: FW: Deutsche\r\nBank ISDA Master Agreements\r\n                    PM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMany thanks for the update.\r\n\r\n-----Original Message-----\r\nFrom: Tana.Jones@enron.com [mailto:Tana.Jones@enron.com]\r\nSent: Tuesday, October 10, 2000 1:31 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nWe just received what we hope is a final draft of the documents from\r\nDeutsche Bank, and I hope to respond back to you shortly, once I have had a\r\nchance to confirm they made all the changes.\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     Mark.Taylor@enron.com\r\n\r\n                                             cc:     Tana.Jones@enron.com\r\n\r\n                    10/10/2000 04:33         Subject:     RE: FW: Deutsche\r\nBank ISDA Master Agreements\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMany thanks. Apologies for the error, I obtained Tana's e-mail details from\r\nsomeone at Enron in London and they had misspelled it for me.\r\n\r\nThanks again for all your help.\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Mark.Taylor@enron.com [mailto:Mark.Taylor@enron.com]\r\nSent: Monday, October 09, 2000 6:00 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nCc: Tana.Jones@enron.com\r\nSubject: Re: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nClare,\r\n\r\nThanks for your note.  Your e-mail trouble is due to the spelling of Tana's\r\nname - should only be one 'n.'  I am forwarding this on to her.\r\n\r\nMark\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     mark.taylor@enron.com\r\n\r\n                                             cc:\r\n\r\n                    10/09/2000 04:50         Subject:     FW: Deutsche Bank\r\nISDA Master Agreements\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMark,\r\n\r\nI am having some problems sending this to Tanna.  her e-mail keeps bouncing\r\nback.  Could you pass this on to her please?\r\n\r\nmany thanks for your help.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n>  -----Original Message-----\r\n> From:   Godson, Clare:ICM (LN)\r\n> Sent:   Friday, October 06, 2000 3:16 PM\r\n> To:     'tanna.jones@enron.com'\r\n> Cc:     Markus.Fiala@enron.com; Nicholas.J.Stephan@enron.com;\r\n> Rod.Nelson@enron.com; 'Elaine.Bannerman-Sowah@enron.com';\r\n> edmund.cooper@enron.com; denis.o'connell@enron.com; paul.simons@enron.com\r\n> Subject:     RE: Deutsche Bank ISDA Master Agreements\r\n>\r\n>\r\n> Tanna,\r\n>\r\n> Could you please give me an update on where things stand on the\r\n> finalisation of the Guarantees and Schedule with Deutsche.  I understood\r\n> that the guarantees were with Enron Corp. for final approval and\r\n> signature.  Is the documentation now agreed? As you are aware the\r\n> negotiation of the documentation with EnronCredit.com is dependent upon\r\n> the finalisation of the documentation outstanding with Houston.\r\n>\r\n> Many thanks for your help.\r\n>\r\n> Kind regards,\r\n>\r\n> Clare\r\n>  -----Original Message-----\r\n> From:   Godson, Clare:ICM (LN)\r\n> Sent:   Friday, September 22, 2000 3:06 PM\r\n> To:     'tanna.jones@enron.com'\r\n> Subject:     First Union National Bank (FUNB) ISDA Master Agreements\r\n>\r\n> Tanna,\r\n>\r\n> Thanks for your help on the Goldman Sachs and Deutsche negotiations.  If\r\n> you could keep me posted on the timing of the Deutsche agreements being\r\n> put in place that would be really helpful.  I also have another quick\r\n> request and that relates to the ISDA Master Agreement with FUNB.  I have\r\n> spoken to Delene Travella at FUNB.  They are negotiating an ECTRIC\r\n> Schedule with you in Houston which they want to finalise before\r\ncommencing\r\n> EnronCredit.com's negotiation.  Can you give me an update on where this\r\n> negotiation stands and how long before it is likely to be finalised?\r\n>\r\n> Many thanks,\r\n>\r\n> Clare Godson\r\n\r\n\r\n======================================================================\r\n\r\nThis email is confidential and may also be privileged.  If you are not the\r\nintended recipient please notify us immediately by telephoning +44 (20)\r\n7330 3000 and requesting the Technology Services Helpdesk. You should not\r\ncopy it or use it for any purpose nor disclose its contents to any other\r\nperson.\r\n\r\nAllen & Overy\r\nOne New Change\r\nLondon\r\nEC4M 9QQ\r\n\r\nTel:+44 (20) 7330 3000\r\nFax: +44 (20) 7330 9999\r\nGeneral Email: Helpdesk@allenovery.com\r\nwww: http://www.allenovery.com\r\n\r\nAllen & Overy is a solicitors' partnership.  A list of the names of\r\npartners and their professional qualifications is open to inspection at the\r\nabove office.  The partners are either solicitors or registered foreign\r\nlawyers.\r\n\r\n======================================================================\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\nAttachment: Deutsche Bank Enron Guaranty4.doc type=application/msword\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m028",
+          "subject": "RE: FW: Deutsche Bank ISDA Master Agreements",
+          "medium": "email",
+          "sender": "Tana Jones",
+          "recipients": "[\"Clare.Godson@AllenOvery.com@ENRON\", \"Sara Shackleton\"]",
+          "date": "Mon, 13 Nov 2000 02:27:00 -0800 (PST)",
+          "body": "Sara Shackleton, an attorney in our group, is drafting some language that we \nwill be proposing to Deutsche Bank in response to their request that we add \nthe Enron companies they do financial business with to the definition of \n\"Specified Entity\".   We have some concern that by adding certain Enron \nentities to Specified Entity, a default in a swap transaction could possibly \ndefault certain structured loan transactions with a swap component, and we \nare trying to carve those transactions out.  \n\nSara is also working on the FUNB agreement.  I checked with her and the FUNB \nagreement we had been working from was so old that we agreed to start from \nthe latest form of our agreement, so Sara sent Dee Travella at FUNB a revised \ndraft on 11/8/00.  Sara's direct phone no. is 713/853-5620.",
+          "full_body": "Date: Mon, 13 Nov 2000 02:27:00 -0800 (PST)\r\nFrom: Tana Jones\r\nTo: Clare.Godson@AllenOvery.com@ENRON\r\nCc: Sara Shackleton\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\nX-SDOC: 443309\r\nX-ZLID: zl-edrm-enron-v2-jones-t-7489.eml\r\n\r\nSara Shackleton, an attorney in our group, is drafting some language that we \r\nwill be proposing to Deutsche Bank in response to their request that we add \r\nthe Enron companies they do financial business with to the definition of \r\n\"Specified Entity\".   We have some concern that by adding certain Enron \r\nentities to Specified Entity, a default in a swap transaction could possibly \r\ndefault certain structured loan transactions with a swap component, and we \r\nare trying to carve those transactions out.  \r\n\r\nSara is also working on the FUNB agreement.  I checked with her and the FUNB \r\nagreement we had been working from was so old that we agreed to start from \r\nthe latest form of our agreement, so Sara sent Dee Travella at FUNB a revised \r\ndraft on 11/8/00.  Sara's direct phone no. is 713/853-5620.  \r\n\r\n\r\n\r\n\tClare.Godson@AllenOvery.com\r\n\t11/13/2000 10:09 AM\r\n\t\t \r\n\t\t To: Tana.Jones@enron.com\r\n\t\t cc: richard.sage@enron.com\r\n\t\t Subject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\nTana,\r\n\r\nHope you are well.  I wondered whether you had had any progress on the final\r\nform of the Deutsche Schedule yet? or any progress on the FUNB documents?\r\nThanks for your help in keeping us up to date on the status here.\r\n\r\nBest regards,\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Tana.Jones@enron.com [mailto:Tana.Jones@enron.com]\r\nSent: Monday, October 30, 2000 7:27 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nAttached is the final version of the Enron Corp. Guaranty.  Unfortunately,\r\nthe ISDA Schedule is in the hands of Deutsche Bank and I need them to turn\r\naround the revised draft.  I'm still working on it.\r\n\r\n(See attached file: Deutsche Bank Enron Guaranty4.doc)\r\n\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     Tana.Jones@enron.com\r\n\r\n                                             cc:     richard.sage@enron.com,\r\nDenis.O'Connell@enron.com\r\n                    10/20/2000 12:22         Subject:     RE: FW: Deutsche\r\nBank ISDA Master Agreements\r\n                    PM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTana,\r\n\r\nThanks for this.  It would be very helpful if you could send me the latest\r\nversions of the Guarantee and the Schedule just indicating which is the\r\nonly\r\noutstanding point.  That way we can prepare the versions for\r\nEnronCredit.com\r\nLimited based on these and get things as close to finalised pending the\r\noutcome of this last credit point that you refer to.\r\n\r\nMy fax number is 0207 330 9999.\r\n\r\nMany thanks for your assistance.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Tana.Jones@enron.com [mailto:Tana.Jones@enron.com]\r\nSent: Thursday, October 19, 2000 7:40 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nI bet you thought I forgot about you?!\r\n\r\nThe lawyer up at Enron Corp. just called me and said he just got off the\r\nphone w/Deutsche Bank and they have come to an agreement as to the proposed\r\nform of guaranty.  We have one more credit issue on the master that Credit\r\nwould like us to revisit with them, but otherwise I think we close to being\r\ndone.  If you would like me to coordinate the execution of the guarantees\r\nyou need with Enron Corp., I will be happy to assist you.\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     Tana.Jones@enron.com\r\n\r\n                                             cc:\r\n\r\n                    10/10/2000 12:57         Subject:     RE: FW: Deutsche\r\nBank ISDA Master Agreements\r\n                    PM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMany thanks for the update.\r\n\r\n-----Original Message-----\r\nFrom: Tana.Jones@enron.com [mailto:Tana.Jones@enron.com]\r\nSent: Tuesday, October 10, 2000 1:31 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nSubject: RE: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nWe just received what we hope is a final draft of the documents from\r\nDeutsche Bank, and I hope to respond back to you shortly, once I have had a\r\nchance to confirm they made all the changes.\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     Mark.Taylor@enron.com\r\n\r\n                                             cc:     Tana.Jones@enron.com\r\n\r\n                    10/10/2000 04:33         Subject:     RE: FW: Deutsche\r\nBank ISDA Master Agreements\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMany thanks. Apologies for the error, I obtained Tana's e-mail details from\r\nsomeone at Enron in London and they had misspelled it for me.\r\n\r\nThanks again for all your help.\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Mark.Taylor@enron.com [mailto:Mark.Taylor@enron.com]\r\nSent: Monday, October 09, 2000 6:00 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nCc: Tana.Jones@enron.com\r\nSubject: Re: FW: Deutsche Bank ISDA Master Agreements\r\n\r\n\r\n\r\nClare,\r\n\r\nThanks for your note.  Your e-mail trouble is due to the spelling of Tana's\r\nname - should only be one 'n.'  I am forwarding this on to her.\r\n\r\nMark\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     mark.taylor@enron.com\r\n\r\n                                             cc:\r\n\r\n                    10/09/2000 04:50         Subject:     FW: Deutsche Bank\r\nISDA Master Agreements\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nMark,\r\n\r\nI am having some problems sending this to Tanna.  her e-mail keeps bouncing\r\nback.  Could you pass this on to her please?\r\n\r\nmany thanks for your help.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n>  -----Original Message-----\r\n> From:   Godson, Clare:ICM (LN)\r\n> Sent:   Friday, October 06, 2000 3:16 PM\r\n> To:     'tanna.jones@enron.com'\r\n> Cc:     Markus.Fiala@enron.com; Nicholas.J.Stephan@enron.com;\r\n> Rod.Nelson@enron.com; 'Elaine.Bannerman-Sowah@enron.com';\r\n> edmund.cooper@enron.com; denis.o'connell@enron.com; paul.simons@enron.com\r\n> Subject:     RE: Deutsche Bank ISDA Master Agreements\r\n>\r\n>\r\n> Tanna,\r\n>\r\n> Could you please give me an update on where things stand on the\r\n> finalisation of the Guarantees and Schedule with Deutsche.  I understood\r\n> that the guarantees were with Enron Corp. for final approval and\r\n> signature.  Is the documentation now agreed? As you are aware the\r\n> negotiation of the documentation with EnronCredit.com is dependent upon\r\n> the finalisation of the documentation outstanding with Houston.\r\n>\r\n> Many thanks for your help.\r\n>\r\n> Kind regards,\r\n>\r\n> Clare\r\n>  -----Original Message-----\r\n> From:   Godson, Clare:ICM (LN)\r\n> Sent:   Friday, September 22, 2000 3:06 PM\r\n> To:     'tanna.jones@enron.com'\r\n> Subject:     First Union National Bank (FUNB) ISDA Master Agreements\r\n>\r\n> Tanna,\r\n>\r\n> Thanks for your help on the Goldman Sachs and Deutsche negotiations.  If\r\n> you could keep me posted on the timing of the Deutsche agreements being\r\n> put in place that would be really helpful.  I also have another quick\r\n> request and that relates to the ISDA Master Agreement with FUNB.  I have\r\n> spoken to Delene Travella at FUNB.  They are negotiating an ECTRIC\r\n> Schedule with you in Houston which they want to finalise before\r\ncommencing\r\n> EnronCredit.com's negotiation.  Can you give me an update on where this\r\n> negotiation stands and how long before it is likely to be finalised?\r\n>\r\n> Many thanks,\r\n>\r\n> Clare Godson\r\n\r\n\r\n======================================================================\r\n\r\nThis email is confidential and may also be privileged.  If you are not the\r\nintended recipient please notify us immediately by telephoning +44 (20)\r\n7330 3000 and requesting the Technology Services Helpdesk. You should not\r\ncopy it or use it for any purpose nor disclose its contents to any other\r\nperson.\r\n\r\nAllen & Overy\r\nOne New Change\r\nLondon\r\nEC4M 9QQ\r\n\r\nTel:+44 (20) 7330 3000\r\nFax: +44 (20) 7330 9999\r\nGeneral Email: Helpdesk@allenovery.com\r\nwww: http://www.allenovery.com\r\n\r\nAllen & Overy is a solicitors' partnership.  A list of the names of\r\npartners and their professional qualifications is open to inspection at the\r\nabove office.  The partners are either solicitors or registered foreign\r\nlawyers.\r\n\r\n======================================================================\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "label": "Mon, 4 Dec 2000 01:42:00 -0800 (PST)",
+      "messages": [
+        {
+          "id": "m030",
+          "subject": "Enron North America Corp. (\"ENA\")/Deutsche Bank (\"DB\") ISDA Master Agreement",
+          "medium": "email",
+          "sender": "Sara Shackleton",
+          "recipients": "[\"steven.kessler@db.com\", \"William S Bradford, Tana Jones\"]",
+          "date": "Thu, 30 Nov 2000 07:38:00 -0800 (PST)",
+          "body": "Steve:\n\nI just spoke with Bill Bradford and I understand that Bill and Mark \nTarkington discussed the use of \"Specified Entity\" and agreed, subject to DB \ncommittee approval, to eliminate the use of Specified Entity in the ENA and \naffiliated masters with DB (i.e., \"Specified Entity:  none\").   Once you have \nconfirmed this with Mark, please prepare a final blacklined draft for our \nreview and then execution copies of the ISDA Master Agreement.   In \nconnection with the final draft, Tana Jones will fax to you minor format \ncomments.  [She will also fax to you the electronic trading agreements and \npassword applications for London and U.S. based trading.]\n\nThe following ENA affiliates will also need to execute ISDA Master Agreements \nwith DB:\n\n(1)  ECT Investments, Inc. (Delaware corporation)\n\n(2)  Enron Capital & Trade Resources International Corp. (Delaware \ncorporation)\n\n(3)  EnronCredit.com Limited (U.K. corporation)",
+          "full_body": "Date: Thu, 30 Nov 2000 07:38:00 -0800 (PST)\r\nFrom: Sara Shackleton\r\nTo: steven.kessler@db.com\r\nCc: William S Bradford, Tana Jones\r\nSubject: Enron North America Corp. (\"ENA\")/Deutsche Bank (\"DB\") ISDA Master Agreement\r\nX-SDOC: 443777\r\nX-ZLID: zl-edrm-enron-v2-jones-t-7950.eml\r\n\r\nSteve:\r\n\r\nI just spoke with Bill Bradford and I understand that Bill and Mark \r\nTarkington discussed the use of \"Specified Entity\" and agreed, subject to DB \r\ncommittee approval, to eliminate the use of Specified Entity in the ENA and \r\naffiliated masters with DB (i.e., \"Specified Entity:  none\").   Once you have \r\nconfirmed this with Mark, please prepare a final blacklined draft for our \r\nreview and then execution copies of the ISDA Master Agreement.   In \r\nconnection with the final draft, Tana Jones will fax to you minor format \r\ncomments.  [She will also fax to you the electronic trading agreements and \r\npassword applications for London and U.S. based trading.]\r\n\r\nThe following ENA affiliates will also need to execute ISDA Master Agreements \r\nwith DB:\r\n\r\n(1)  ECT Investments, Inc. (Delaware corporation)\r\n\r\n(2)  Enron Capital & Trade Resources International Corp. (Delaware \r\ncorporation)\r\n\r\n(3)  EnronCredit.com Limited (U.K. corporation)\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m031",
+          "subject": "Deutsche Bank (\"DB\")",
+          "medium": "email",
+          "sender": "Sara Shackleton",
+          "recipients": "[\"Larry Gagliardi\", \"Tana Jones\"]",
+          "date": "Mon, 4 Dec 2000 01:42:00 -0800 (PST)",
+          "body": "Larry:\n\nAccording to Steve Kessler (the DB lawyer in New York who is negotiating the \nENA ISDA Master), London e-commerce issues are normally handled ty the London \nlawyer (Conrad Libischer at 44-20-754-52705).  If  NY trader is also \ninvolved, then DB must decide on one lawyer to handle password application, \netc.\n\nThe ENA ISDA Master must first be approved by Frankfurt.  I don't know how \nlong this takes.\n\nYou may want to let the DB trader start the EOL process.\n\nThanks.  Sara",
+          "full_body": "Date: Mon, 4 Dec 2000 01:42:00 -0800 (PST)\r\nFrom: Sara Shackleton\r\nTo: Larry Gagliardi\r\nCc: Tana Jones\r\nSubject: Deutsche Bank (\"DB\")\r\nX-SDOC: 447503\r\nX-ZLID: zl-edrm-enron-v2-jones-t-11588.eml\r\n\r\nLarry:\r\n\r\nAccording to Steve Kessler (the DB lawyer in New York who is negotiating the \r\nENA ISDA Master), London e-commerce issues are normally handled ty the London \r\nlawyer (Conrad Libischer at 44-20-754-52705).  If  NY trader is also \r\ninvolved, then DB must decide on one lawyer to handle password application, \r\netc.\r\n\r\nThe ENA ISDA Master must first be approved by Frankfurt.  I don't know how \r\nlong this takes.\r\n\r\nYou may want to let the DB trader start the EOL process.\r\n\r\nThanks.  Sara\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "label": "Tue, 5 Dec 2000 05:55:00 -0800 (PST)",
+      "messages": [
+        {
+          "id": "m032",
+          "subject": "RE: ISDA Master Agreement: Deutsche",
+          "medium": "email",
+          "sender": "Tana Jones",
+          "recipients": "[\"Clare.Godson@AllenOvery.com@ENRON\", \"Sara Shackleton\"]",
+          "date": "Tue, 5 Dec 2000 00:36:00 -0800 (PST)",
+          "body": "We do have a Credit Support Annex in place.  Once we sign the ENA agreement, \nwe will make your requests to DB.",
+          "full_body": "Date: Tue, 5 Dec 2000 00:36:00 -0800 (PST)\r\nFrom: Tana Jones\r\nTo: Clare.Godson@AllenOvery.com@ENRON\r\nCc: Sara Shackleton\r\nSubject: RE: ISDA Master Agreement: Deutsche\r\nX-SDOC: 443852\r\nX-ZLID: zl-edrm-enron-v2-jones-t-8024.eml\r\n\r\nWe do have a Credit Support Annex in place.  Once we sign the ENA agreement, \r\nwe will make your requests to DB.\r\n\r\n\r\n\r\n\tClare.Godson@AllenOvery.com\r\n\t12/05/2000 06:08 AM\r\n\t\t \r\n\t\t To: richard.sage@enron.com, tana.jones@enron.com\r\n\t\t cc: James.Clarry@AllenOvery.com\r\n\t\t Subject: RE: ISDA Master Agreement: Deutsche\r\n\r\n\r\nTana,\r\n\r\nThanks for keeping us updated on the Deutsche negotiations.  If, as you\r\nsuggest, Deutsche can prepare a Master for the EnronCredit.com Limited\r\nMaster as the docs are on their system then this would be useful, and I will\r\nreview and comment on those.  The one thing they will need to ensure as you\r\nmentioned is that the Master Agreement is governed by English law.  In\r\naddition, I  am not sure if you have put a CSA in place with Deutsche, but\r\nif you have (presumably a Paragraph 13 under the NY law CSA?) we would need\r\nthe corresponding Paragraph 11 to the English Law CSA.\r\n\r\nMany thanks again and we look forward to progressing this matter.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n>  -----Original Message-----\r\n> From:  Clarry, James:ICM (LN)\r\n> Sent: Friday, December 01, 2000 10:30 AM\r\n> To: Godson, Clare:ICM (LN)\r\n> Subject: FW: ISDA Master Agreement: Deustche\r\n>\r\n>\r\n>\r\n>  -----Original Message-----\r\n> From:  Richard.Sage@enron.com@ALLEN & OVERY\r\n> Sent: Friday, December 01, 2000 10:25 AM\r\n> To: Clarry, James:ICM (LN)\r\n> Subject: Re: ISDA Master Agreement: Deustche\r\n>\r\n>  << OLE Object: Picture (Device Independent Bitmap) >>\r\n> FYI\r\n> ---------------------- Forwarded by Richard Sage/LON/ECT on 01/12/2000\r\n> 10:27 ---------------------------\r\n>\r\n> From: Tana Jones on 30/11/2000 17:00 CST\r\n>\r\n> To:   Richard Sage/LON/ECT@ECT\r\n> cc:\r\n>\r\n> Subject:  Re: ISDA Master Agreement: Deustche  (Document link: Richard\r\n>       Sage)\r\n>\r\n> FYI,\r\n>\r\n> Bill Bradford in Credit had a conference call today with the Deutsche Bank\r\n> Credit person and I think we have come to agreement on not adding any\r\n> specified entities to the ISDA Master Agreement.  He also discussed\r\n> proposed credit limits for the three other Deutsche Bank masters we want\r\n> to\r\n> get in place (including EnronCredit.com).  I think we are done now and\r\n> hope\r\n> to get execution documents from them, since the documents are on their\r\n> system.  Our intention is to then get Deutsche Bank to turn around 3 like\r\n> masters, making any changes necessitated by change of law, and otherwise\r\n> turn around the remaining masters quickly.  I'll keep you posted.\r\n>\r\n>\r\n>\r\n>                     Richard Sage\r\n>                                          To:     Tana Jones/HOU/ECT@ECT\r\n>                     11/30/2000           cc:\r\n>                     10:52 AM             Subject:     Re: ISDA Master\r\n> Agreement: Deustche\r\n>\r\n>\r\n>\r\n>\r\n>\r\n> If you do add all the entities, does that mean that we would not need to\r\n> put in place a separate agreement for ECCL?\r\n> ---------------------- Forwarded by Richard Sage/LON/ECT on 30/11/2000\r\n> 16:53 ---------------------------\r\n>\r\n> From: Tana Jones on 27/11/2000 15:45 CST\r\n>\r\n> To:   Denis O'Connell/LON/ECT@ECT\r\n> cc:   Richard Sage/LON/ECT@ECT, Sara Shackleton/HOU/ECT@ECT\r\n>\r\n> Subject:  Re: ISDA Master Agreements  (Document link: Richard Sage)\r\n>\r\n> With respect to Deutsche Bank (\"\"DB\"), we have one credit issue remaining,\r\n> DB would like us to add all the Enron trading entities DB trades with as\r\n> Specified Entities under the ISDA Master Agreement and we are somewhat\r\n> hesitant to do so, as this could potentially roll up swaps under\r\n> structured\r\n> loan transactions into a default under the ISDA Agreement.  Sara and Bill\r\n> Bradford in Credit are supposed to talk to the DB Credit people about this\r\n> remaining issue.\r\n>\r\n> With respect to First Union National Bank, the draft we were working from\r\n> was so old that they agreed to look at our current form of agreement which\r\n> was sent to them on 11/8/00 for review.  Sara is working on that with\r\n> Susan\r\n> Bailey, another paralegal in our Group.\r\n>\r\n>\r\n>\r\n>                     Denis\r\n>                     O'Connell            To:     Tana Jones/HOU/ECT@ECT\r\n>                                          cc:     Richard Sage/LON/ECT@ECT\r\n>                     11/22/2000           Subject:     ISDA Master\r\n> Agreements\r\n>                     06:05 AM\r\n>\r\n>\r\n>\r\n>\r\n>\r\n> Tana - can you please give me an update on where you are in the\r\n> negotiations of the ISDA with the following counterparties and confirm\r\n> which Enron entity you are negotiating on behalf of.\r\n>\r\n> Tks,\r\n>\r\n> Denis\r\n>\r\n>\r\n> First Union National Bank\r\n>\r\n> Deutsched Bank AG\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>  << OLE Object: Picture (Device Independent Bitmap) >>  - att1.eml <<\r\n> File: att1.eml >>\r\n\r\n\r\n======================================================================\r\n\r\nThis email is confidential and may also be privileged.  If you are not the \r\nintended recipient please notify us immediately by telephoning +44 (20) 7330 \r\n3000 and requesting the Technology Services Helpdesk. You should not copy it \r\nor use it for any purpose nor disclose its contents to any other person.\r\n\r\nAllen & Overy\r\nOne New Change\r\nLondon\r\nEC4M 9QQ\r\n\r\nTel:+44 (20) 7330 3000\r\nFax: +44 (20) 7330 9999\r\nGeneral Email: Helpdesk@allenovery.com\r\nwww: http://www.allenovery.com\r\n\r\nAllen & Overy is a solicitors' partnership.  A list of the names of partners \r\nand their professional qualifications is open to inspection at the above \r\noffice.  The partners are either solicitors or registered foreign lawyers.\r\n\r\n======================================================================\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m033",
+          "subject": "RE: ISDA Master Agreement: Deutsche",
+          "medium": "email",
+          "sender": "Clare.Godson@AllenOvery.com",
+          "recipients": "[\"richard.sage@enron.com, tana.jones@enron.com\", \"James.Clarry@AllenOvery.com\"]",
+          "date": "Tue, 5 Dec 2000 04:08:00 -0800 (PST)",
+          "body": "Tana,\n\nThanks for keeping us updated on the Deutsche negotiations.  If, as you\nsuggest, Deutsche can prepare a Master for the EnronCredit.com Limited\nMaster as the docs are on their system then this would be useful, and I will\nreview and comment on those.  The one thing they will need to ensure as you\nmentioned is that the Master Agreement is governed by English law.  In\naddition, I  am not sure if you have put a CSA in place with Deutsche, but\nif you have (presumably a Paragraph 13 under the NY law CSA?) we would need\nthe corresponding Paragraph 11 to the English Law CSA.\n\nMany thanks again and we look forward to progressing this matter.\n\nKind regards,\n\nClare",
+          "full_body": "Date: Tue, 5 Dec 2000 04:08:00 -0800 (PST)\r\nFrom: Clare.Godson@AllenOvery.com\r\nTo: richard.sage@enron.com, tana.jones@enron.com\r\nCc: James.Clarry@AllenOvery.com\r\nSubject: RE: ISDA Master Agreement: Deutsche\r\nX-SDOC: 443851\r\nX-ZLID: zl-edrm-enron-v2-jones-t-8023.eml\r\n\r\nTana,\r\n\r\nThanks for keeping us updated on the Deutsche negotiations.  If, as you\r\nsuggest, Deutsche can prepare a Master for the EnronCredit.com Limited\r\nMaster as the docs are on their system then this would be useful, and I will\r\nreview and comment on those.  The one thing they will need to ensure as you\r\nmentioned is that the Master Agreement is governed by English law.  In\r\naddition, I  am not sure if you have put a CSA in place with Deutsche, but\r\nif you have (presumably a Paragraph 13 under the NY law CSA?) we would need\r\nthe corresponding Paragraph 11 to the English Law CSA.\r\n\r\nMany thanks again and we look forward to progressing this matter.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n>  -----Original Message-----\r\n> From:  Clarry, James:ICM (LN)\r\n> Sent: Friday, December 01, 2000 10:30 AM\r\n> To: Godson, Clare:ICM (LN)\r\n> Subject: FW: ISDA Master Agreement: Deustche\r\n>\r\n>\r\n>\r\n>  -----Original Message-----\r\n> From:  Richard.Sage@enron.com@ALLEN & OVERY\r\n> Sent: Friday, December 01, 2000 10:25 AM\r\n> To: Clarry, James:ICM (LN)\r\n> Subject: Re: ISDA Master Agreement: Deustche\r\n>\r\n>  << OLE Object: Picture (Device Independent Bitmap) >>\r\n> FYI\r\n> ---------------------- Forwarded by Richard Sage/LON/ECT on 01/12/2000\r\n> 10:27 ---------------------------\r\n>\r\n> From: Tana Jones on 30/11/2000 17:00 CST\r\n>\r\n> To:   Richard Sage/LON/ECT@ECT\r\n> cc:\r\n>\r\n> Subject:  Re: ISDA Master Agreement: Deustche  (Document link: Richard\r\n>       Sage)\r\n>\r\n> FYI,\r\n>\r\n> Bill Bradford in Credit had a conference call today with the Deutsche Bank\r\n> Credit person and I think we have come to agreement on not adding any\r\n> specified entities to the ISDA Master Agreement.  He also discussed\r\n> proposed credit limits for the three other Deutsche Bank masters we want\r\n> to\r\n> get in place (including EnronCredit.com).  I think we are done now and\r\n> hope\r\n> to get execution documents from them, since the documents are on their\r\n> system.  Our intention is to then get Deutsche Bank to turn around 3 like\r\n> masters, making any changes necessitated by change of law, and otherwise\r\n> turn around the remaining masters quickly.  I'll keep you posted.\r\n>\r\n>\r\n>\r\n>                     Richard Sage\r\n>                                          To:     Tana Jones/HOU/ECT@ECT\r\n>                     11/30/2000           cc:\r\n>                     10:52 AM             Subject:     Re: ISDA Master\r\n> Agreement: Deustche\r\n>\r\n>\r\n>\r\n>\r\n>\r\n> If you do add all the entities, does that mean that we would not need to\r\n> put in place a separate agreement for ECCL?\r\n> ---------------------- Forwarded by Richard Sage/LON/ECT on 30/11/2000\r\n> 16:53 ---------------------------\r\n>\r\n> From: Tana Jones on 27/11/2000 15:45 CST\r\n>\r\n> To:   Denis O'Connell/LON/ECT@ECT\r\n> cc:   Richard Sage/LON/ECT@ECT, Sara Shackleton/HOU/ECT@ECT\r\n>\r\n> Subject:  Re: ISDA Master Agreements  (Document link: Richard Sage)\r\n>\r\n> With respect to Deutsche Bank (\"\"DB\"), we have one credit issue remaining,\r\n> DB would like us to add all the Enron trading entities DB trades with as\r\n> Specified Entities under the ISDA Master Agreement and we are somewhat\r\n> hesitant to do so, as this could potentially roll up swaps under\r\n> structured\r\n> loan transactions into a default under the ISDA Agreement.  Sara and Bill\r\n> Bradford in Credit are supposed to talk to the DB Credit people about this\r\n> remaining issue.\r\n>\r\n> With respect to First Union National Bank, the draft we were working from\r\n> was so old that they agreed to look at our current form of agreement which\r\n> was sent to them on 11/8/00 for review.  Sara is working on that with\r\n> Susan\r\n> Bailey, another paralegal in our Group.\r\n>\r\n>\r\n>\r\n>                     Denis\r\n>                     O'Connell            To:     Tana Jones/HOU/ECT@ECT\r\n>                                          cc:     Richard Sage/LON/ECT@ECT\r\n>                     11/22/2000           Subject:     ISDA Master\r\n> Agreements\r\n>                     06:05 AM\r\n>\r\n>\r\n>\r\n>\r\n>\r\n> Tana - can you please give me an update on where you are in the\r\n> negotiations of the ISDA with the following counterparties and confirm\r\n> which Enron entity you are negotiating on behalf of.\r\n>\r\n> Tks,\r\n>\r\n> Denis\r\n>\r\n>\r\n> First Union National Bank\r\n>\r\n> Deutsched Bank AG\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>  << OLE Object: Picture (Device Independent Bitmap) >>  - att1.eml <<\r\n> File: att1.eml >>\r\n\r\n\r\n======================================================================\r\n\r\nThis email is confidential and may also be privileged.  If you are not the \r\nintended recipient please notify us immediately by telephoning +44 (20) 7330 \r\n3000 and requesting the Technology Services Helpdesk. You should not copy it \r\nor use it for any purpose nor disclose its contents to any other person.\r\n\r\nAllen & Overy\r\nOne New Change\r\nLondon\r\nEC4M 9QQ\r\n\r\nTel:+44 (20) 7330 3000\r\nFax: +44 (20) 7330 9999\r\nGeneral Email: Helpdesk@allenovery.com\r\nwww: http://www.allenovery.com\r\n\r\nAllen & Overy is a solicitors' partnership.  A list of the names of partners \r\nand their professional qualifications is open to inspection at the above \r\noffice.  The partners are either solicitors or registered foreign lawyers.\r\n\r\n======================================================================\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        },
+        {
+          "id": "m034",
+          "subject": "RE: ISDA Master Agreement: Deutsche",
+          "medium": "email",
+          "sender": "Tana Jones",
+          "recipients": "[\"Clare.Godson@AllenOvery.com@ENRON\", \"\"]",
+          "date": "Tue, 5 Dec 2000 05:55:00 -0800 (PST)",
+          "body": "The wheels of DeutscheBank turn very slowly.  It appears their Credit guy \ndidn't communicate our agreement regarding Specified Entities to his legal \nteam, so Sara Shackleton said they are confirming that information before \nthey send a revised draft.  Further, he said all changes have to be sent to \nGermany first for approval, so now we need to wait on Germany...!",
+          "full_body": "Date: Tue, 5 Dec 2000 05:55:00 -0800 (PST)\r\nFrom: Tana Jones\r\nTo: Clare.Godson@AllenOvery.com@ENRON\r\nSubject: RE: ISDA Master Agreement: Deutsche\r\nX-SDOC: 456131\r\nX-ZLID: zl-edrm-enron-v2-jones-t-20156.eml\r\n\r\nThe wheels of DeutscheBank turn very slowly.  It appears their Credit guy \r\ndidn't communicate our agreement regarding Specified Entities to his legal \r\nteam, so Sara Shackleton said they are confirming that information before \r\nthey send a revised draft.  Further, he said all changes have to be sent to \r\nGermany first for approval, so now we need to wait on Germany...!  \r\n\r\n\r\n\r\n\tClare.Godson@AllenOvery.com\r\n\t12/05/2000 08:41 AM\r\n\t\t \r\n\t\t To: Tana.Jones@enron.com\r\n\t\t cc: Sara.Shackleton@enron.com, richard.sage@enron.com\r\n\t\t Subject: RE: ISDA Master Agreement: Deutsche\r\n\r\n\r\nMany thanks,\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Tana.Jones@enron.com [mailto:Tana.Jones@enron.com]\r\nSent: Tuesday, December 05, 2000 2:37 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nCc: Sara.Shackleton@enron.com\r\nSubject: RE: ISDA Master Agreement: Deutsche\r\n\r\n\r\n\r\nWe do have a Credit Support Annex in place.  Once we sign the ENA\r\nagreement, we will make your requests to DB.\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     richard.sage@enron.com,\r\ntana.jones@enron.com\r\n                                             cc:\r\nJames.Clarry@AllenOvery.com\r\n                    12/05/2000 06:08         Subject:     RE: ISDA Master\r\nAgreement: Deutsche\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTana,\r\n\r\nThanks for keeping us updated on the Deutsche negotiations.  If, as you\r\nsuggest, Deutsche can prepare a Master for the EnronCredit.com Limited\r\nMaster as the docs are on their system then this would be useful, and I\r\nwill\r\nreview and comment on those.  The one thing they will need to ensure as you\r\nmentioned is that the Master Agreement is governed by English law.  In\r\naddition, I  am not sure if you have put a CSA in place with Deutsche, but\r\nif you have (presumably a Paragraph 13 under the NY law CSA?) we would need\r\nthe corresponding Paragraph 11 to the English Law CSA.\r\n\r\nMany thanks again and we look forward to progressing this matter.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n>  -----Original Message-----\r\n> From:   Clarry, James:ICM (LN)\r\n> Sent:   Friday, December 01, 2000 10:30 AM\r\n> To:     Godson, Clare:ICM (LN)\r\n> Subject:     FW: ISDA Master Agreement: Deustche\r\n>\r\n>\r\n>\r\n>  -----Original Message-----\r\n> From:   Richard.Sage@enron.com@ALLEN & OVERY\r\n> Sent:   Friday, December 01, 2000 10:25 AM\r\n> To:     Clarry, James:ICM (LN)\r\n> Subject:     Re: ISDA Master Agreement: Deustche\r\n>\r\n>  << OLE Object: Picture (Device Independent Bitmap) >>\r\n> FYI\r\n> ---------------------- Forwarded by Richard Sage/LON/ECT on 01/12/2000\r\n> 10:27 ---------------------------\r\n>\r\n> From: Tana Jones on 30/11/2000 17:00 CST\r\n>\r\n> To:   Richard Sage/LON/ECT@ECT\r\n> cc:\r\n>\r\n> Subject:  Re: ISDA Master Agreement: Deustche  (Document link: Richard\r\n>       Sage)\r\n>\r\n> FYI,\r\n>\r\n> Bill Bradford in Credit had a conference call today with the Deutsche\r\nBank\r\n> Credit person and I think we have come to agreement on not adding any\r\n> specified entities to the ISDA Master Agreement.  He also discussed\r\n> proposed credit limits for the three other Deutsche Bank masters we want\r\n> to\r\n> get in place (including EnronCredit.com).  I think we are done now and\r\n> hope\r\n> to get execution documents from them, since the documents are on their\r\n> system.  Our intention is to then get Deutsche Bank to turn around 3 like\r\n> masters, making any changes necessitated by change of law, and otherwise\r\n> turn around the remaining masters quickly.  I'll keep you posted.\r\n>\r\n>\r\n>\r\n>                     Richard Sage\r\n>                                          To:     Tana Jones/HOU/ECT@ECT\r\n>                     11/30/2000           cc:\r\n>                     10:52 AM             Subject:     Re: ISDA Master\r\n> Agreement: Deustche\r\n>\r\n>\r\n>\r\n>\r\n>\r\n> If you do add all the entities, does that mean that we would not need to\r\n> put in place a separate agreement for ECCL?\r\n> ---------------------- Forwarded by Richard Sage/LON/ECT on 30/11/2000\r\n> 16:53 ---------------------------\r\n>\r\n> From: Tana Jones on 27/11/2000 15:45 CST\r\n>\r\n> To:   Denis O'Connell/LON/ECT@ECT\r\n> cc:   Richard Sage/LON/ECT@ECT, Sara Shackleton/HOU/ECT@ECT\r\n>\r\n> Subject:  Re: ISDA Master Agreements  (Document link: Richard Sage)\r\n>\r\n> With respect to Deutsche Bank (\"\"DB\"), we have one credit issue\r\nremaining,\r\n> DB would like us to add all the Enron trading entities DB trades with as\r\n> Specified Entities under the ISDA Master Agreement and we are somewhat\r\n> hesitant to do so, as this could potentially roll up swaps under\r\n> structured\r\n> loan transactions into a default under the ISDA Agreement.  Sara and Bill\r\n> Bradford in Credit are supposed to talk to the DB Credit people about\r\nthis\r\n> remaining issue.\r\n>\r\n> With respect to First Union National Bank, the draft we were working from\r\n> was so old that they agreed to look at our current form of agreement\r\nwhich\r\n> was sent to them on 11/8/00 for review.  Sara is working on that with\r\n> Susan\r\n> Bailey, another paralegal in our Group.\r\n>\r\n>\r\n>\r\n>                     Denis\r\n>                     O'Connell            To:     Tana Jones/HOU/ECT@ECT\r\n>                                          cc:     Richard Sage/LON/ECT@ECT\r\n>                     11/22/2000           Subject:     ISDA Master\r\n> Agreements\r\n>                     06:05 AM\r\n>\r\n>\r\n>\r\n>\r\n>\r\n> Tana - can you please give me an update on where you are in the\r\n> negotiations of the ISDA with the following counterparties and confirm\r\n> which Enron entity you are negotiating on behalf of.\r\n>\r\n> Tks,\r\n>\r\n> Denis\r\n>\r\n>\r\n> First Union National Bank\r\n>\r\n> Deutsched Bank AG\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>  << OLE Object: Picture (Device Independent Bitmap) >>  - att1.eml <<\r\n> File: att1.eml >>\r\n\r\n\r\n======================================================================\r\n\r\nThis email is confidential and may also be privileged.  If you are not the\r\nintended recipient please notify us immediately by telephoning +44 (20)\r\n7330 3000 and requesting the Technology Services Helpdesk. You should not\r\ncopy it or use it for any purpose nor disclose its contents to any other\r\nperson.\r\n\r\nAllen & Overy\r\nOne New Change\r\nLondon\r\nEC4M 9QQ\r\n\r\nTel:+44 (20) 7330 3000\r\nFax: +44 (20) 7330 9999\r\nGeneral Email: Helpdesk@allenovery.com\r\nwww: http://www.allenovery.com\r\n\r\nAllen & Overy is a solicitors' partnership.  A list of the names of\r\npartners and their professional qualifications is open to inspection at the\r\nabove office.  The partners are either solicitors or registered foreign\r\nlawyers.\r\n\r\n======================================================================\r\n\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "label": "Tue, 2 Jan 2001 07:22:00 -0800 (PST)",
+      "messages": [
+        {
+          "id": "m035",
+          "subject": "RE: ISDA Master Agreement: Deutsche",
+          "medium": "email",
+          "sender": "Tana Jones",
+          "recipients": "[\"Clare.Godson@AllenOvery.com@ENRON\", \"Richard Sage\"]",
+          "date": "Tue, 2 Jan 2001 07:22:00 -0800 (PST)",
+          "body": "I just got a call from Deutsche Bank a minute ago, and they got approval from \nFrankfurt and are overnighting the agreement to me for signature.  I'll keep \nyou posted...",
+          "full_body": "Date: Tue, 2 Jan 2001 07:22:00 -0800 (PST)\r\nFrom: Tana Jones\r\nTo: Clare.Godson@AllenOvery.com@ENRON\r\nCc: Richard Sage\r\nSubject: RE: ISDA Master Agreement: Deutsche\r\nX-SDOC: 456322\r\nX-ZLID: zl-edrm-enron-v2-jones-t-20344.eml\r\n\r\nI just got a call from Deutsche Bank a minute ago, and they got approval from \r\nFrankfurt and are overnighting the agreement to me for signature.  I'll keep \r\nyou posted...\r\n----- Forwarded by Tana Jones/HOU/ECT on 01/02/2001 03:20 PM -----\r\n\r\n\tTana Jones\r\n\t12/05/2000 01:55 PM\r\n\t\t\r\n\t\t To: Clare.Godson@AllenOvery.com@ENRON\r\n\t\t cc: \r\n\t\t Subject: RE: ISDA Master Agreement: Deutsche\r\n\r\nThe wheels of DeutscheBank turn very slowly.  It appears their Credit guy \r\ndidn't communicate our agreement regarding Specified Entities to his legal \r\nteam, so Sara Shackleton said they are confirming that information before \r\nthey send a revised draft.  Further, he said all changes have to be sent to \r\nGermany first for approval, so now we need to wait on Germany...!  \r\n\r\n\r\n\r\n\tClare.Godson@AllenOvery.com\r\n\t12/05/2000 08:41 AM\r\n\t\t \r\n\t\t To: Tana.Jones@enron.com\r\n\t\t cc: Sara.Shackleton@enron.com, richard.sage@enron.com\r\n\t\t Subject: RE: ISDA Master Agreement: Deutsche\r\n\r\n\r\nMany thanks,\r\n\r\nClare\r\n\r\n-----Original Message-----\r\nFrom: Tana.Jones@enron.com [mailto:Tana.Jones@enron.com]\r\nSent: Tuesday, December 05, 2000 2:37 PM\r\nTo: Clare.Godson@AllenOvery.com\r\nCc: Sara.Shackleton@enron.com\r\nSubject: RE: ISDA Master Agreement: Deutsche\r\n\r\n\r\n\r\nWe do have a Credit Support Annex in place.  Once we sign the ENA\r\nagreement, we will make your requests to DB.\r\n\r\n\r\n\r\n\r\n                    Clare.Godson@Alle\r\n\r\n                    nOvery.com               To:     richard.sage@enron.com,\r\ntana.jones@enron.com\r\n                                             cc:\r\nJames.Clarry@AllenOvery.com\r\n                    12/05/2000 06:08         Subject:     RE: ISDA Master\r\nAgreement: Deutsche\r\n                    AM\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\nTana,\r\n\r\nThanks for keeping us updated on the Deutsche negotiations.  If, as you\r\nsuggest, Deutsche can prepare a Master for the EnronCredit.com Limited\r\nMaster as the docs are on their system then this would be useful, and I\r\nwill\r\nreview and comment on those.  The one thing they will need to ensure as you\r\nmentioned is that the Master Agreement is governed by English law.  In\r\naddition, I  am not sure if you have put a CSA in place with Deutsche, but\r\nif you have (presumably a Paragraph 13 under the NY law CSA?) we would need\r\nthe corresponding Paragraph 11 to the English Law CSA.\r\n\r\nMany thanks again and we look forward to progressing this matter.\r\n\r\nKind regards,\r\n\r\nClare\r\n\r\n>  -----Original Message-----\r\n> From:   Clarry, James:ICM (LN)\r\n> Sent:   Friday, December 01, 2000 10:30 AM\r\n> To:     Godson, Clare:ICM (LN)\r\n> Subject:     FW: ISDA Master Agreement: Deustche\r\n>\r\n>\r\n>\r\n>  -----Original Message-----\r\n> From:   Richard.Sage@enron.com@ALLEN & OVERY\r\n> Sent:   Friday, December 01, 2000 10:25 AM\r\n> To:     Clarry, James:ICM (LN)\r\n> Subject:     Re: ISDA Master Agreement: Deustche\r\n>\r\n>  << OLE Object: Picture (Device Independent Bitmap) >>\r\n> FYI\r\n> ---------------------- Forwarded by Richard Sage/LON/ECT on 01/12/2000\r\n> 10:27 ---------------------------\r\n>\r\n> From: Tana Jones on 30/11/2000 17:00 CST\r\n>\r\n> To:   Richard Sage/LON/ECT@ECT\r\n> cc:\r\n>\r\n> Subject:  Re: ISDA Master Agreement: Deustche  (Document link: Richard\r\n>       Sage)\r\n>\r\n> FYI,\r\n>\r\n> Bill Bradford in Credit had a conference call today with the Deutsche\r\nBank\r\n> Credit person and I think we have come to agreement on not adding any\r\n> specified entities to the ISDA Master Agreement.  He also discussed\r\n> proposed credit limits for the three other Deutsche Bank masters we want\r\n> to\r\n> get in place (including EnronCredit.com).  I think we are done now and\r\n> hope\r\n> to get execution documents from them, since the documents are on their\r\n> system.  Our intention is to then get Deutsche Bank to turn around 3 like\r\n> masters, making any changes necessitated by change of law, and otherwise\r\n> turn around the remaining masters quickly.  I'll keep you posted.\r\n>\r\n>\r\n>\r\n>                     Richard Sage\r\n>                                          To:     Tana Jones/HOU/ECT@ECT\r\n>                     11/30/2000           cc:\r\n>                     10:52 AM             Subject:     Re: ISDA Master\r\n> Agreement: Deustche\r\n>\r\n>\r\n>\r\n>\r\n>\r\n> If you do add all the entities, does that mean that we would not need to\r\n> put in place a separate agreement for ECCL?\r\n> ---------------------- Forwarded by Richard Sage/LON/ECT on 30/11/2000\r\n> 16:53 ---------------------------\r\n>\r\n> From: Tana Jones on 27/11/2000 15:45 CST\r\n>\r\n> To:   Denis O'Connell/LON/ECT@ECT\r\n> cc:   Richard Sage/LON/ECT@ECT, Sara Shackleton/HOU/ECT@ECT\r\n>\r\n> Subject:  Re: ISDA Master Agreements  (Document link: Richard Sage)\r\n>\r\n> With respect to Deutsche Bank (\"\"DB\"), we have one credit issue\r\nremaining,\r\n> DB would like us to add all the Enron trading entities DB trades with as\r\n> Specified Entities under the ISDA Master Agreement and we are somewhat\r\n> hesitant to do so, as this could potentially roll up swaps under\r\n> structured\r\n> loan transactions into a default under the ISDA Agreement.  Sara and Bill\r\n> Bradford in Credit are supposed to talk to the DB Credit people about\r\nthis\r\n> remaining issue.\r\n>\r\n> With respect to First Union National Bank, the draft we were working from\r\n> was so old that they agreed to look at our current form of agreement\r\nwhich\r\n> was sent to them on 11/8/00 for review.  Sara is working on that with\r\n> Susan\r\n> Bailey, another paralegal in our Group.\r\n>\r\n>\r\n>\r\n>                     Denis\r\n>                     O'Connell            To:     Tana Jones/HOU/ECT@ECT\r\n>                                          cc:     Richard Sage/LON/ECT@ECT\r\n>                     11/22/2000           Subject:     ISDA Master\r\n> Agreements\r\n>                     06:05 AM\r\n>\r\n>\r\n>\r\n>\r\n>\r\n> Tana - can you please give me an update on where you are in the\r\n> negotiations of the ISDA with the following counterparties and confirm\r\n> which Enron entity you are negotiating on behalf of.\r\n>\r\n> Tks,\r\n>\r\n> Denis\r\n>\r\n>\r\n> First Union National Bank\r\n>\r\n> Deutsched Bank AG\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>\r\n>  << OLE Object: Picture (Device Independent Bitmap) >>  - att1.eml <<\r\n> File: att1.eml >>\r\n\r\n\r\n======================================================================\r\n\r\nThis email is confidential and may also be privileged.  If you are not the\r\nintended recipient please notify us immediately by telephoning +44 (20)\r\n7330 3000 and requesting the Technology Services Helpdesk. You should not\r\ncopy it or use it for any purpose nor disclose its contents to any other\r\nperson.\r\n\r\nAllen & Overy\r\nOne New Change\r\nLondon\r\nEC4M 9QQ\r\n\r\nTel:+44 (20) 7330 3000\r\nFax: +44 (20) 7330 9999\r\nGeneral Email: Helpdesk@allenovery.com\r\nwww: http://www.allenovery.com\r\n\r\nAllen & Overy is a solicitors' partnership.  A list of the names of\r\npartners and their professional qualifications is open to inspection at the\r\nabove office.  The partners are either solicitors or registered foreign\r\nlawyers.\r\n\r\n======================================================================\r\n\r\n\r\n\r\n\r\n\r\n***********\r\nEDRM Enron Email Data Set has been produced in EML, PST and NSF format by ZL Technologies, Inc. This Data Set is licensed under a Creative Commons Attribution 3.0 United States License <http://creativecommons.org/licenses/by/3.0/us/> . To provide attribution, please cite to \"ZL Technologies, Inc. (http://www.zlti.com).\"\r\n***********\r\n",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "attachments": [],
+  "public_identity_guide": "公司协议以Enron签约主体和Deutsche Bank AG组成业务键。可定位主体包括Enron North America Corp.、ECT Investments, Inc.、Enron Capital & Trade Resources International Corp.和EnronCredit.com Limited；Enron Corp.是另一个独立公司身份。跨协议引用统一写为“Enron方规范公司名 / 对手方规范公司名 ISDA Master Agreement”，不包含金额、状态或作者编号。文件与条款对象沿用原文名称：ISDA Master Agreement、ISDA Schedule、CSA、Letter of Credit Provisions、Letter of Credit format、Part 5, Section 18、Specified Entity、Enron Corp. Guaranty、Section 2, Demands and Notice、final blacklined draft、execution copies。Letter of Credit Provisions可由Exhibit A to Paragraph 13 of Annex A定位；Section 2, Demands and Notice属于担保文件。m021中的documents规范为ISDA文件包，代表未逐件列明的文件集合。版本修饰词不自动生成另一份协议身份，但原文单独要求的final blacklined draft与execution copies可以作为交付对象。担保范本按文件名称归档；具体担保请求按请求所代表的公司和受益人归档。信用衍生品使用交易双方、原文参考信用主体及原文交易日期定位；Loews Corporation和Republic of Indonesia均为可定位的参考信用主体。历史记录复用这些业务对象，并加入承载邮件的原始message_id；交易历史对象名的规范格式为参考信用主体规范名称、一个空格和YYYY-MM-DD交易日期；原文短日期写法按公开identity_aliases等价匹配。EOL地区身份为London、U.S.，没有地区限定的协调事项归EOL整体。人名保留原文可确认的全名；m019引用链中的Lars为Lars Bjerkan。Clare Godson的所属顾问机构为Allen & Overy，人员与机构保持不同身份。",
+  "identity_aliases": {
+    "DB": "Deutsche Bank AG",
+    "Deutsche Bank": "Deutsche Bank AG",
+    "Deutsche": "Deutsche Bank AG",
+    "DeutscheBank": "Deutsche Bank AG",
+    "Duetsche Bank": "Deutsche Bank AG",
+    "ENA": "Enron North America Corp.",
+    "ECTI": "ECT Investments, Inc.",
+    "ECT Investments": "ECT Investments, Inc.",
+    "ETRIC": "Enron Capital & Trade Resources International Corp.",
+    "EnronCredit.com": "EnronCredit.com Limited",
+    "ENE": "Enron Corp.",
+    "Bill": "William S Bradford",
+    "Bill Bradford": "William S Bradford",
+    "Sara": "Sara Shackleton",
+    "Tana": "Tana Jones",
+    "Steve": "Steven Kessler",
+    "Steve Kessler": "Steven Kessler",
+    "steven.kessler@db.com": "Steven Kessler",
+    "Clem": "Clement Abrams",
+    "Clare": "Clare Godson",
+    "Clare.Godson@AllenOvery.com": "Clare Godson",
+    "Justin": "Justin Boyd",
+    "Carol": "Carol St. Clair",
+    "BT": "Bankers Trust",
+    "Credit Support Annex": "CSA",
+    "DB Credit Support Annex": "CSA",
+    "Schedule": "ISDA Schedule",
+    "Section 18": "Part 5, Section 18",
+    "Specified Entities": "Specified Entity",
+    "Exhibit A to Paragraph 13 of Annex A": "Letter of Credit Provisions",
+    "Demands and Notice": "Section 2, Demands and Notice",
+    "EnronOnline": "EOL",
+    "documents（m021）": "ISDA文件包",
+    "Lars": "Lars Bjerkan",
+    "Loews Corporation 7/19/00": "Loews Corporation 2000-07-19"
+  },
+  "vote_identity_check": false,
+  "task_version": "1.0.0-en",
+  "instruction_language": "en",
+  "handoff_language": "en"
+}

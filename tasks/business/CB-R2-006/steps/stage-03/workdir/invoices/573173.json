@@ -1,0 +1,290 @@
+{
+  "origin": "reconstructed_complete_published_invoice_unit_not_original_document",
+  "source_dataset": "UCI Online Retail",
+  "source_family": "retail",
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "citation": "Daqing Chen, Online Retail, DOI10.24432/C5BW33, CC BY4.0",
+  "invoice_id": "573173",
+  "complete_in_published_table": true,
+  "line_count": 27,
+  "row_locator": "source_row is the 1-based logical CSV record ordinal including the header; embedded line breaks are not separate records.",
+  "limits": [
+    "No original invoice PDF or company ledger obtained.",
+    "No invented payment, refund, shipment, tax, stock or invoice-to-cancellation link.",
+    "Published missing values and duplicate-looking lines retained; product descriptions excluded under existing reviewed projection scope."
+  ],
+  "lines": [
+    {
+      "source_row": "423963",
+      "InvoiceNo": "573173",
+      "StockCode": "23319",
+      "Quantity": "12",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "2.49",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423964",
+      "InvoiceNo": "573173",
+      "StockCode": "85230B",
+      "Quantity": "24",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "0.29",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423965",
+      "InvoiceNo": "573173",
+      "StockCode": "22750",
+      "Quantity": "4",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "3.75",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423966",
+      "InvoiceNo": "573173",
+      "StockCode": "22751",
+      "Quantity": "4",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "3.75",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423967",
+      "InvoiceNo": "573173",
+      "StockCode": "22110",
+      "Quantity": "6",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "2.55",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423968",
+      "InvoiceNo": "573173",
+      "StockCode": "21481",
+      "Quantity": "4",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "3.75",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423969",
+      "InvoiceNo": "573173",
+      "StockCode": "21485",
+      "Quantity": "3",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "4.95",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423970",
+      "InvoiceNo": "573173",
+      "StockCode": "23313",
+      "Quantity": "5",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "4.95",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423971",
+      "InvoiceNo": "573173",
+      "StockCode": "22940",
+      "Quantity": "4",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "4.25",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423972",
+      "InvoiceNo": "573173",
+      "StockCode": "22941",
+      "Quantity": "2",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "8.5",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423973",
+      "InvoiceNo": "573173",
+      "StockCode": "22943",
+      "Quantity": "3",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "4.95",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423974",
+      "InvoiceNo": "573173",
+      "StockCode": "22942",
+      "Quantity": "2",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "8.5",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423975",
+      "InvoiceNo": "573173",
+      "StockCode": "22589",
+      "Quantity": "6",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "2.89",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423976",
+      "InvoiceNo": "573173",
+      "StockCode": "22588",
+      "Quantity": "6",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "2.89",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423977",
+      "InvoiceNo": "573173",
+      "StockCode": "22580",
+      "Quantity": "3",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "5.95",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423978",
+      "InvoiceNo": "573173",
+      "StockCode": "23320",
+      "Quantity": "12",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "2.89",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423979",
+      "InvoiceNo": "573173",
+      "StockCode": "23378",
+      "Quantity": "24",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "0.39",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423980",
+      "InvoiceNo": "573173",
+      "StockCode": "21080",
+      "Quantity": "12",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "0.85",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423981",
+      "InvoiceNo": "573173",
+      "StockCode": "23108",
+      "Quantity": "2",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "6.25",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423982",
+      "InvoiceNo": "573173",
+      "StockCode": "21731",
+      "Quantity": "12",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "1.65",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423983",
+      "InvoiceNo": "573173",
+      "StockCode": "23480",
+      "Quantity": "4",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "3.75",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423984",
+      "InvoiceNo": "573173",
+      "StockCode": "23283",
+      "Quantity": "2",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "8.25",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423985",
+      "InvoiceNo": "573173",
+      "StockCode": "20685",
+      "Quantity": "2",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "8.25",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423986",
+      "InvoiceNo": "573173",
+      "StockCode": "48194",
+      "Quantity": "2",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "8.25",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423987",
+      "InvoiceNo": "573173",
+      "StockCode": "48188",
+      "Quantity": "2",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "8.25",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423988",
+      "InvoiceNo": "573173",
+      "StockCode": "48185",
+      "Quantity": "2",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "8.25",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    },
+    {
+      "source_row": "423989",
+      "InvoiceNo": "573173",
+      "StockCode": "POST",
+      "Quantity": "4",
+      "InvoiceDate": "10/28/2011 10:10",
+      "UnitPrice": "15",
+      "CustomerID": "12362",
+      "Country": "Belgium"
+    }
+  ]
+}

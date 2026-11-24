@@ -1,0 +1,51 @@
+{
+  "task_id": "CB-R2-033",
+  "schema_version": "CoworkBench-task-v0.2",
+  "title": "财政分析发布版本、累计粒度与局部重发",
+  "origin_kind": "public_material_plus_constructed_workflow",
+  "apps": [
+    "LibreOffice Calc",
+    "ERPNext"
+  ],
+  "execution": {
+    "mode": "tool_api",
+    "stage_count": 14
+  },
+  "construction_status": "revision_pending_independent_acceptance",
+  "design_targets": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation",
+    "long_horizon"
+  ],
+  "features_accepted": [],
+  "long_horizon_accepted": false,
+  "validation": {
+    "independent_review": "revision_pending",
+    "current_version_model_runs": 0,
+    "technically_valid_model_runs": 0,
+    "native_control_scope": "New revision native controls pending; historical controls retain their original scope."
+  },
+  "candidate_version": "standard-v2-h13-header-approval-v2",
+  "long_horizon_claim": false,
+  "stages": 14,
+  "historical_features_accepted": [
+    "continuation",
+    "cross_resource",
+    "dynamic_adaptation",
+    "long_horizon"
+  ],
+  "measurement_protocol": "h13_step_only",
+  "current_version_model_runs": 0,
+  "validation_scope": {
+    "business_content": "January historical-row boundary clarified; empty-column scoring and runtime risk approval corrected.",
+    "protocol_delta": "No change to h13 step-only protocol.",
+    "previous_evidence": "private/revisions/before-header-approval-v2",
+    "new_protocol_performance": "new_complete_trial_required"
+  },
+  "model_measurement": "new_revision_not_run_under_h13",
+  "long_horizon": "not_measured_under_h13",
+  "independent_reference": "private/reference/current-portable/portable_reference.py",
+  "construction_review": "private/reference/current-portable/review.json",
+  "assembly_review": "pending"
+}

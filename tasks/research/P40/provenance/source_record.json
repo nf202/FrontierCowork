@@ -1,0 +1,287 @@
+{
+  "task_id": "P40",
+  "author_revision": "v4",
+  "source_family": "F26",
+  "reuse": "Q76 main retain; known public legacy task and reference overlap, not novel sealed data",
+  "split_group": "F26_USGS_daily_hydrology_Q59_Q61_Q66_Q76",
+  "source_type": "constructed_request_with_real_official_observations",
+  "source_version": "Frozen legacy 2020–2023 daily-values response, archive date inherited and not asserted as new observation retrieval",
+  "current_review_date": "2026-11-02",
+  "raw_acquisition_time": "unknown in inherited asset; current copy verification not re-acquisition",
+  "current_rights_acquisition": "sources/batch04/P40/acquisition_20261102.json",
+  "archived_citations": "sources/batch04/P40/legacy_source_citations.json",
+  "rights": {
+    "view": {
+      "status": "allowed",
+      "scope": "USGS-authored data and method body; public official source"
+    },
+    "download": {
+      "status": "allowed",
+      "scope": "Frozen public USGS statistical observations and documentation"
+    },
+    "internal_eval": {
+      "status": "restricted",
+      "scope": "This task internal research/calibration; no logos, people, third-party imagery or added personal data"
+    },
+    "training": {
+      "status": "pending",
+      "scope": "No whole-package training clearance asserted"
+    },
+    "redistribution": {
+      "status": "pending",
+      "scope": "Whole task release and embedded software/font conditions require separate release review"
+    },
+    "derivative_release": {
+      "status": "pending",
+      "scope": "Per-product release review; USGS data public-domain statement is not a whole-package license"
+    }
+  },
+  "assets": [
+    {
+      "path": "environment/public/input/F26/discharge.csv",
+      "sha256": "d169c0d72db94c9abdc29fd6110ef40e2de13c6f61720ad39668c7844681cb0f",
+      "bytes": 358927,
+      "authenticity": "derived_convenience",
+      "use": "Searchable convenience snapshot, never overrides JSON",
+      "transformation": "Exact site/date-prefix/value/qualifier join and original-index mapping, all 4383 rows verified",
+      "rights": {
+        "view": {
+          "status": "allowed",
+          "scope": "USGS-authored data and method body; public official source"
+        },
+        "download": {
+          "status": "allowed",
+          "scope": "Frozen public USGS statistical observations and documentation"
+        },
+        "internal_eval": {
+          "status": "restricted",
+          "scope": "This task internal research/calibration; no logos, people, third-party imagery or added personal data"
+        },
+        "training": {
+          "status": "pending",
+          "scope": "No whole-package training clearance asserted"
+        },
+        "redistribution": {
+          "status": "pending",
+          "scope": "Whole task release and embedded software/font conditions require separate release review"
+        },
+        "derivative_release": {
+          "status": "pending",
+          "scope": "Per-product release review; USGS data public-domain statement is not a whole-package license"
+        }
+      },
+      "source_family": "F26",
+      "archived_source": {
+        "path": "sources/batch04/P40/legacy_F26/materials_snapshot/discharge.csv",
+        "sha256": "d169c0d72db94c9abdc29fd6110ef40e2de13c6f61720ad39668c7844681cb0f",
+        "role": "historical source bytes, not current calibration",
+        "retrieval_time": "unknown"
+      }
+    },
+    {
+      "path": "environment/public/input/F26/discharge_2020_2023.json",
+      "sha256": "8d8782bccffd73aa91927e21d795f30f8ceaa7a4730a3b5b50bdc18eed52711f",
+      "bytes": 329347,
+      "authenticity": "official_observations",
+      "use": "Daily flow, qualifier, station and original date/value evidence",
+      "transformation": "unchanged legacy original bytes",
+      "rights": {
+        "view": {
+          "status": "allowed",
+          "scope": "USGS-authored data and method body; public official source"
+        },
+        "download": {
+          "status": "allowed",
+          "scope": "Frozen public USGS statistical observations and documentation"
+        },
+        "internal_eval": {
+          "status": "restricted",
+          "scope": "This task internal research/calibration; no logos, people, third-party imagery or added personal data"
+        },
+        "training": {
+          "status": "pending",
+          "scope": "No whole-package training clearance asserted"
+        },
+        "redistribution": {
+          "status": "pending",
+          "scope": "Whole task release and embedded software/font conditions require separate release review"
+        },
+        "derivative_release": {
+          "status": "pending",
+          "scope": "Per-product release review; USGS data public-domain statement is not a whole-package license"
+        }
+      },
+      "source_family": "F26",
+      "archived_source": {
+        "path": "sources/batch04/P40/legacy_F26/original_materials/discharge_2020_2023.json",
+        "sha256": "8d8782bccffd73aa91927e21d795f30f8ceaa7a4730a3b5b50bdc18eed52711f",
+        "role": "historical source bytes, not current calibration",
+        "retrieval_time": "unknown"
+      }
+    },
+    {
+      "path": "environment/public/input/F26/method_excerpt.txt",
+      "sha256": "71b00c9d52526bd4a978bf5393fc67bc57b19c50e6233f91e307a7940134d7e2",
+      "bytes": 6259,
+      "authenticity": "official_method_excerpt",
+      "use": "How daily values/statistic codes/qualifiers work",
+      "transformation": "Excerpt of archived text from You can use this service through before Error codes; no navigation or images",
+      "rights": {
+        "view": {
+          "status": "allowed",
+          "scope": "USGS-authored data and method body; public official source"
+        },
+        "download": {
+          "status": "allowed",
+          "scope": "Frozen public USGS statistical observations and documentation"
+        },
+        "internal_eval": {
+          "status": "restricted",
+          "scope": "This task internal research/calibration; no logos, people, third-party imagery or added personal data"
+        },
+        "training": {
+          "status": "pending",
+          "scope": "No whole-package training clearance asserted"
+        },
+        "redistribution": {
+          "status": "pending",
+          "scope": "Whole task release and embedded software/font conditions require separate release review"
+        },
+        "derivative_release": {
+          "status": "pending",
+          "scope": "Per-product release review; USGS data public-domain statement is not a whole-package license"
+        }
+      },
+      "source_family": "F26",
+      "archived_source": {
+        "path": "sources/batch04/P40/legacy_F26/materials_snapshot/usgs_daily_method.txt",
+        "sha256": "a07c9d4518026a8e0c769210b688964efe35ce51cf5b150599a01948f9c3ee0d",
+        "role": "historical source bytes, not current calibration",
+        "retrieval_time": "unknown"
+      }
+    },
+    {
+      "path": "environment/public/input/F26/site_metadata.json",
+      "sha256": "bf8010be819243e949afa00b67c30753995ba3a528d87bfbce2e653ca96a1c10",
+      "bytes": 7157,
+      "authenticity": "derived_metadata",
+      "use": "Station, variable, timezone and qualifier interpretation",
+      "transformation": "Exact sourceInfo/variable/first-values qualifier projection verified",
+      "rights": {
+        "view": {
+          "status": "allowed",
+          "scope": "USGS-authored data and method body; public official source"
+        },
+        "download": {
+          "status": "allowed",
+          "scope": "Frozen public USGS statistical observations and documentation"
+        },
+        "internal_eval": {
+          "status": "restricted",
+          "scope": "This task internal research/calibration; no logos, people, third-party imagery or added personal data"
+        },
+        "training": {
+          "status": "pending",
+          "scope": "No whole-package training clearance asserted"
+        },
+        "redistribution": {
+          "status": "pending",
+          "scope": "Whole task release and embedded software/font conditions require separate release review"
+        },
+        "derivative_release": {
+          "status": "pending",
+          "scope": "Per-product release review; USGS data public-domain statement is not a whole-package license"
+        }
+      },
+      "source_family": "F26",
+      "archived_source": {
+        "path": "sources/batch04/P40/legacy_F26/materials_snapshot/site_metadata.json",
+        "sha256": "bf8010be819243e949afa00b67c30753995ba3a528d87bfbce2e653ca96a1c10",
+        "role": "historical source bytes, not current calibration",
+        "retrieval_time": "unknown"
+      }
+    },
+    {
+      "path": "environment/public/input/project_policy.json",
+      "sha256": "aa91ea4be43ef3f08ccb5c7b696ceae467895fb567461a050264130e8733be7c",
+      "bytes": 396,
+      "authenticity": "constructed_commission",
+      "use": "Current initial research inclusion policy",
+      "transformation": "Author local policy, not USGS quality advice",
+      "rights": {
+        "internal_eval": {
+          "status": "allowed",
+          "scope": "Constructed task text authored for this benchmark"
+        },
+        "training": {
+          "status": "pending"
+        },
+        "redistribution": {
+          "status": "pending"
+        }
+      },
+      "source_family": "P40_local",
+      "authored_current": "local P40 contract; not an official USGS source"
+    },
+    {
+      "path": "environment/public/input/review_rubric.json",
+      "sha256": "0d7cb2237bddce27afd2e4c76122a23bf1b11f04dec341059b7eaa450300acd8",
+      "bytes": 2471,
+      "authenticity": "constructed_acceptance_contract",
+      "use": "Public scientific and visual acceptance anchors",
+      "transformation": "Author-authored v2: explicitly accepts evidence-based broad seasonal timing and follow-up advice; 0–3 anchors unchanged",
+      "rights": {
+        "internal_eval": {
+          "status": "allowed",
+          "scope": "Constructed task text authored for this benchmark"
+        },
+        "training": {
+          "status": "pending"
+        },
+        "redistribution": {
+          "status": "pending"
+        }
+      },
+      "source_family": "P40_local",
+      "authored_current": "local P40 contract; not an official USGS source"
+    },
+    {
+      "path": "environment/public/input/SOURCE_NOTES.md",
+      "sha256": "495f369f0748497a984e13a3ee8fe93ef51d2211ff2be32623ff77955c2e21bf",
+      "authenticity": "constructed_source_summary",
+      "use": "Attribution and scope",
+      "rights": {
+        "internal_eval": {
+          "status": "allowed"
+        },
+        "training": {
+          "status": "pending"
+        },
+        "redistribution": {
+          "status": "pending"
+        }
+      },
+      "bytes": 579,
+      "authored_current": "local P40 contract; not an official USGS source"
+    }
+  ],
+  "conversion_verification": "sources/batch04/P40/v4/conversion_verification.json",
+  "official_fact_notes": [
+    "A=approved; e=estimated; R=records revised, as embedded qualifier descriptions",
+    "00060 discharge; statistic 00003 mean; unit ft3/s",
+    "Daily calendar date used without timezone date shifts by local study contract"
+  ],
+  "constructed_notes": [
+    "WY2021–2023 research question and 90% comparison threshold",
+    "Default exclusion of e and user-controlled inclusion toggle",
+    "Verification missing-week, duplicate, signed value, out-of-window and empty-month/year controls are synthetic and never new USGS releases"
+  ],
+  "exclusions": [
+    "No navigation, logos, remote tracking assets or third-party images in agent input",
+    "Historical model output not used as current reference or result"
+  ],
+  "historical_source_manifest": "sources/batch04/P40/v3/asset_manifest_v3.json",
+  "current_manifest": "sources/batch04/P40/v4/asset_manifest_v4.json",
+  "version_difference": "V3 separates mandatory array counts from supplemental source facts and binds full native replay to final verifier bytes; real observations, study window, numeric definitions, and source rights unchanged.",
+  "asset_path_base": "tasks/P40"
+}

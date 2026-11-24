@@ -1,0 +1,45 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace",destination="workspace"},{source="/run/cowork-authority",destination="authority",service="authority"}]
+
+[task]
+name = "cowork/evacuation-corridor-ordered-review-release"
+version = "delivery-20261102-or2q-capability-alias-audit-r2-20261119"
+description = "Native traffic/load commissioning with 24 ordered scoped comments, invalidation and authenticated three-revision release"
+
+[metadata]
+display_id = "37"
+source_id = "45"
+primary_scene = "engineering"
+status = "capability-alias-prepared-unqualified"
+local_image_only = true
+
+[agent]
+user = "1000:1000"
+timeout_sec = 7200
+
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:7177d3f84a7a8d6d01ae5fcda12fffeb90ff6618b18c364b75db01dbf082bda9"
+os = "linux"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 1024
+storage_mb = 4096
+workdir = "/workspace"
+build_timeout_sec = 1800
+
+[verifier]
+user = "root"
+environment_mode = "separate"
+timeout_sec = 1800
+
+[verifier.environment]
+docker_image="registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:e963817a39f68aff4faf2bd23b837be8bfa5c95f3ca9e17bb3303981beb4864c"
+cpus=1
+memory_mb=1024
+network_mode="no-network"
+
+[[verifier.collect]]
+command="python3 -I /opt/controller/collect.py"
+service="main"
+user="0:0"
+timeout_sec=1900

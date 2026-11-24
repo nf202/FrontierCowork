@@ -1,0 +1,12 @@
+FROM coworkbench/runner-codex-toolkit:0.164.0-62659fefd9a8 AS runner_toolkit
+FROM coworkbench/runner-source-cb-r2-033:20261113
+USER 0:0
+COPY --from=runner_toolkit /codex /usr/local/bin/codex
+RUN echo 'b93f6811d3f653f0fb83be4050d857fb9abbb111dfa2ce160563327daff7f306  /usr/local/bin/codex' | sha256sum -c - && chmod 0755 /usr/local/bin/codex
+COPY --from=runner_toolkit /codex-code-mode-host /usr/local/lib/node_modules/@openai/codex/bin/codex-code-mode-host
+RUN echo '8ee4f472e92ac226a189e98998633b2d07f989f208515750764db660369f2926  /usr/local/lib/node_modules/@openai/codex/bin/codex-code-mode-host' | sha256sum -c - && chmod 0755 /usr/local/lib/node_modules/@openai/codex/bin/codex-code-mode-host
+COPY --from=runner_toolkit /rg /usr/local/bin/rg
+RUN echo 'e62198eb19b136b88c330af83647b5a962cb99b6b1f066758568f12de1974849  /usr/local/bin/rg' | sha256sum -c - && chmod 0755 /usr/local/bin/rg
+RUN ln -sf /usr/local/lib/node_modules/@openai/codex/bin/codex-code-mode-host /usr/local/bin/codex-code-mode-host
+RUN codex --version && rg --version
+USER 1000:1000

@@ -1,0 +1,224 @@
+{
+  "status": "accepted_with_conditions",
+  "scope": "033 portable public-only base6/forecast4/risk4 reference and archived observed-author14stage comparison; source-original certification inherited separately",
+  "candidate": "bench/business-real50-v2/construction/candidates/standard-v2-step-only-batch-a/CB-R2-033",
+  "check_count": 48597,
+  "parts": {
+    "output-review.json": {
+      "checks": 13544,
+      "sha256": "88d8698aa83045bfb20cd223e1e79d50e5f26540b8dacdc1185ddb122d71ecd1"
+    },
+    "base-forecast-source-native.json": {
+      "checks": 12670,
+      "sha256": "63bafef8ea2a29a28ed67b937b6c92450e74cbf95369c00aefd7e2cf45a363ac"
+    },
+    "independent-source-native.json": {
+      "checks": 19099,
+      "sha256": "7b80f1dfae4d38c719152aeab072766be6f6d0d467500d14b749fe451306c739"
+    },
+    "portability-and-binding.json": {
+      "checks": 3284,
+      "sha256": "f0edad0b92616d89b3c729fffb3a95f270de7fa97c869bfb5c2d2b2962fc3801"
+    }
+  },
+  "portable_reference_sha256": "9d3ce25abb430b8d46caea7342de0e0d78d3f65f4a04a3341da5b1fbcb8ee659",
+  "expected_sha256": "45fd94898253e825c7eceb0eb16bf399974b59e871deac3982c2fe8dd1af0a05",
+  "public_input_files": 51,
+  "source_public_counts": {
+    "balances": 244,
+    "flows": 11163,
+    "cumulative": 122,
+    "business_dates": 61
+  },
+  "inherited_independent_algorithms": {
+    "private/reference/risk-v6-independent-acceptance/originals/docs/research/20261030-real50-completion/deep033-risk/independent-review-v6/derive_review.py": "822c501ad4f4e2b1605b02202bec8f472ac0ed29f8c38941a00c0079d92ae273",
+    "private/reference/risk-v6-independent-acceptance/originals/docs/research/20261030-real50-completion/deep033-risk/independent-review-v6/check_baseforecast.py": "7eaf5d1992c0335ccc1b628aaf3da059beea8a66e940f08cd28494f3f4b2d70e",
+    "private/reference/risk-v6-independent-acceptance/originals/docs/research/20261030-real50-completion/deep033-risk/independent-review-v6/derive_base_source.py": "cf3e4a404ab891c84420039f0354465b2b0d8b1bb5b13f29f9c2e3c8acefefa8",
+    "private/reference/risk-v6-independent-acceptance/originals/docs/research/20261030-real50-completion/deep033-risk/independent-review-v6/check_base6.py": "20c1c3df4f6032e7c2df89f75555c3cc5f458690ee372f0f62d6d40eef642724"
+  },
+  "prior_observer_review_sha256": "b204191faa66742f4dd544ecade28d91d6e843e1578e7b316a6a1a4b38b428bd",
+  "portability": "stdlib --task/--output; shallow isolated temporary directory and Python -I; only public delivered CSVs/policies/instructions; no old candidate path, source API archive, tests, author or private expectations",
+  "source_boundary": "Original API byte/projection/unit/reuse-grant certification remains earlier independent review; new computation derives only public delivered projections. Repeated initial/late CSV receipts are idempotent, not extra resources.",
+  "observed_native": {
+    "role": "observed_author_not_model",
+    "stages": 14,
+    "rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "server_files": 1226,
+    "new_runs": 0
+  },
+  "facts": {
+    "selection_period": "2025-02",
+    "selection_n": 19,
+    "selection_method": "mean5",
+    "holdout_n": 21,
+    "descriptive_holdout_best": "median5",
+    "frozen_method_remains": "mean5",
+    "fixed_calibration_n": 19,
+    "levels": [
+      0.8,
+      0.9
+    ],
+    "calibration": "nearest_rank_no_interpolation",
+    "rolling": "strictly earlier residuals only, last19",
+    "sensitivity": {
+      "full_n": 21,
+      "full_mae_musd": 35349.65714285714,
+      "included_n": 17,
+      "included_mae_musd": 37630.16470588235
+    },
+    "risk_summary": [
+      {
+        "mode": "fixed",
+        "nominal": 0.8,
+        "calendar_group": "all",
+        "n": 21,
+        "covered": 11,
+        "coverage": 0.5238095238095238,
+        "mean_width_musd": 53881.4,
+        "mean_interval_score_musd": 224338.82857142857
+      },
+      {
+        "mode": "fixed",
+        "nominal": 0.8,
+        "calendar_group": "first_half",
+        "n": 10,
+        "covered": 5,
+        "coverage": 0.5,
+        "mean_width_musd": 53881.4,
+        "mean_interval_score_musd": 104501.0
+      },
+      {
+        "mode": "fixed",
+        "nominal": 0.8,
+        "calendar_group": "second_half",
+        "n": 11,
+        "covered": 6,
+        "coverage": 0.5454545454545454,
+        "mean_width_musd": 53881.4,
+        "mean_interval_score_musd": 333282.3090909091
+      },
+      {
+        "mode": "fixed",
+        "nominal": 0.9,
+        "calendar_group": "all",
+        "n": 21,
+        "covered": 18,
+        "coverage": 0.8571428571428571,
+        "mean_width_musd": 124746.0,
+        "mean_interval_score_musd": 264921.2380952381
+      },
+      {
+        "mode": "fixed",
+        "nominal": 0.9,
+        "calendar_group": "first_half",
+        "n": 10,
+        "covered": 10,
+        "coverage": 1.0,
+        "mean_width_musd": 124746.0,
+        "mean_interval_score_musd": 124746.0
+      },
+      {
+        "mode": "fixed",
+        "nominal": 0.9,
+        "calendar_group": "second_half",
+        "n": 11,
+        "covered": 8,
+        "coverage": 0.7272727272727273,
+        "mean_width_musd": 124746.0,
+        "mean_interval_score_musd": 392353.2727272727
+      },
+      {
+        "mode": "rolling19",
+        "nominal": 0.8,
+        "calendar_group": "all",
+        "n": 21,
+        "covered": 15,
+        "coverage": 0.7142857142857143,
+        "mean_width_musd": 91210.39047619047,
+        "mean_interval_score_musd": 205740.86666666667
+      },
+      {
+        "mode": "rolling19",
+        "nominal": 0.8,
+        "calendar_group": "first_half",
+        "n": 10,
+        "covered": 8,
+        "coverage": 0.8,
+        "mean_width_musd": 75058.3,
+        "mean_interval_score_musd": 102929.9
+      },
+      {
+        "mode": "rolling19",
+        "nominal": 0.8,
+        "calendar_group": "second_half",
+        "n": 11,
+        "covered": 7,
+        "coverage": 0.6363636363636364,
+        "mean_width_musd": 105894.10909090909,
+        "mean_interval_score_musd": 299205.38181818184
+      },
+      {
+        "mode": "rolling19",
+        "nominal": 0.9,
+        "calendar_group": "all",
+        "n": 21,
+        "covered": 19,
+        "coverage": 0.9047619047619048,
+        "mean_width_musd": 167684.91428571427,
+        "mean_interval_score_musd": 254885.6761904762
+      },
+      {
+        "mode": "rolling19",
+        "nominal": 0.9,
+        "calendar_group": "first_half",
+        "n": 10,
+        "covered": 10,
+        "coverage": 1.0,
+        "mean_width_musd": 124746.0,
+        "mean_interval_score_musd": 124746.0
+      },
+      {
+        "mode": "rolling19",
+        "nominal": 0.9,
+        "calendar_group": "second_half",
+        "n": 11,
+        "covered": 9,
+        "coverage": 0.8181818181818182,
+        "mean_width_musd": 206720.29090909092,
+        "mean_interval_score_musd": 373194.4727272727
+      }
+    ]
+  },
+  "coverage": [
+    "Official-label daily cash bridge, carry/component gaps, month MTD/FYTD differences and release packets",
+    "January scoped approval, March arrival, duplicate late receipt, Q1-v1 withdrawal/supersession and Q1-v2 approval",
+    "Four retrospective forecast methods, strict historical windows, February-only selection, frozen approval and March sensitivity",
+    "Fixed/causal rolling intervals, exact rational order statistics, coverage/width/interval scores, subgroup screens",
+    "Actual Task/Issue/Project identities and dependency chains, approved file hashes, workbook formulas and immutable history"
+  ],
+  "limitations": [
+    "033 stage3 Grain human note is proved written and present in native state; no same-stage author GET or current input note confirmed, so no read/use claim.",
+    "Actual input availability and retained GET evidence inherit prior 6323 scoped observer review; not proof every material was used.",
+    "No new model results, effective20minute duration or feature acceptance.",
+    "Source original API validation and rights are prior certification, not repeated by portable script.",
+    "February is used for both method selection and calibration; temporal residuals and post-hoc March diagnostics do not establish probability or production guarantees."
+  ],
+  "model_calls": 0,
+  "new_native_runs": 0,
+  "features_accepted": []
+}

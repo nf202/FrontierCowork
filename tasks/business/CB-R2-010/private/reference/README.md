@@ -1,0 +1,1 @@
+Prior independent source/visual construction reference is retained in original-task.tar.gz; original-model.tar.gz includes full independent result/visual review. New PDF correction requires limited independent review.

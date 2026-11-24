@@ -1,0 +1,35 @@
+{
+  "tables": {
+    "poc": [
+      "site",
+      "poc",
+      "valid_days"
+    ],
+    "site_month": [
+      "site",
+      "poc",
+      "month",
+      "valid_days",
+      "calendar_days",
+      "coverage",
+      "mean",
+      "rank"
+    ]
+  },
+  "stages": [
+    "complete"
+  ],
+  "current_tables": {},
+  "tolerance": "public scientific tolerances; semantic equivalence permitted",
+  "scenario_tables": {
+    "scenario_summary": [
+      "site",
+      "month",
+      "coverage",
+      "mean",
+      "eligible",
+      "rank",
+      "plotted_mean"
+    ]
+  }
+}

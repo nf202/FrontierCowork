@@ -1,0 +1,57 @@
+{
+  "schema": "task01-ready-handoff/v1",
+  "status": "READY_FOR_ROOT_EXPLICIT_DIRECT_BROKER_LAUNCH",
+  "task": {
+    "display_id": "01",
+    "canonical_id": "SF5-01",
+    "source_identity_version": "SF5-01@sha256:7c1d340728278e59b35e116b4c4681a2adffe3e63de8b3698b8a2e17a0292862",
+    "version": "delivery-20261008-r1"
+  },
+  "public_digest": "5856cf968f8efaca0cb993616bc60b95733983079ffe6f18ed987ad204015b4e",
+  "evaluator_code_digest": "86baa6606258565bc7b8549da0c4a457580774fc681e16ec8a7ce884382e8b69",
+  "reviewer_code_digest": "043907133dd0e8868939566579b1df0c5edf779117746e627423ffba5f4cb4e0",
+  "review": {
+    "path": "validator/review.json",
+    "sha256": "651ff42b70fb2a630bf78d78ca0c2428d39da3cc1041648dcff26dd276facb73"
+  },
+  "admission": {
+    "path": "admission_manifest.json",
+    "sha256": "c982b117d41eb1a49f134594e446251105d8e161f5d85fe4d0a6b16aa096e490",
+    "checker_exit_code": 0,
+    "checker_status": "READY",
+    "missing": [],
+    "argv": [
+      "python3", "-B",
+      "/Users/mac/Documents/ChatGPT/COWORK/_repairs/delivery_admission_20261008/admission.py",
+      "--identity-registry",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/delivery_identity_20261008_r5.json",
+      "--check",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/admission_manifest.json"
+    ]
+  },
+  "candidate": {
+    "run_id": "candidate-01",
+    "container_id": "85dd230b2dcd676cad004547fb126a3c08fbc925ef717e6eb09fa6b034b14df7",
+    "initial_goal": false,
+    "initial_output_files": ["events.json"],
+    "broker_requests_before_model": 0,
+    "broker_argv": [
+      "/Library/Developer/CommandLineTools/usr/bin/python3", "-B",
+      "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/_repairs/task01_delivery_20261008/operator/candidate.py",
+      "--run-id", "candidate-01"
+    ]
+  },
+  "hard_model_tool_confinement": false,
+  "trial_access_condition": "Broker-only model protocol and complete external tool-trace audit; any outside/private read invalidates the trial.",
+  "native_evidence_reused": true,
+  "compatibility_evidence": "validator/evidence/final_cout_delta/report.json",
+  "original_helper_post_goal_metadata_exit_code": 1,
+  "qualified_native_stage_exit_codes": {"pnr": 0, "spice": 0, "cad": 0},
+  "evidence_finalizer_exit_code": 0,
+  "harbor_status": "SOURCE_ONLY_HOLD_NATIVE_BRIDGE",
+  "harbor_structural_parser_valid": true,
+  "harbor_runtime_verified": false,
+  "publication_admitted": false,
+  "model_started": false,
+  "model_result": null
+}

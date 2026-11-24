@@ -1,0 +1,96 @@
+{
+  "scope": "Only listed source fields; does not certify new fields, software/image redistribution or final task acceptance.",
+  "sources": [
+    {
+      "source_id": "fts-02b21a",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "provenance/rights/fts-02b21a-0-ocds-h6vhtk-02b21a-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-02b21a",
+          "sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332"
+        }
+      ],
+      "reviewed_cleaned_sha256": "5e308dba3f7c152985c4ba36739ab5413e1fbb27742fb9ceacd704f11311805d",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency",
+        "period.durationInDays"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency",
+        "period.durationInDays"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency",
+        "period.durationInDays"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      },
+      "license_text": {
+        "path": "provenance/rights/ogl-v3.html",
+        "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5"
+      }
+    }
+  ]
+}

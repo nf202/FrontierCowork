@@ -1,0 +1,1533 @@
+{
+  "reviewed_at": "2026-10-29T08:20:06.706438+00:00",
+  "scope": "Exact candidate field sets; source clearance does not certify task validity or software licensing",
+  "sources": [
+    {
+      "source_id": "retail",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "CC-BY-4.0",
+      "evidence": [
+        {
+          "path": "/Users/xfz/enisia/CoworkAgent/docs/research/20261029-real50-v2/source-review/evidence/uci-retail-rights.html",
+          "url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+          "sha256": "6ba52107546205b50644356e27b727fbe42cfedf65ec518863662c2a788741fb"
+        }
+      ],
+      "reviewed_cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+      "public_release_fields": [
+        "source_row",
+        "InvoiceNo",
+        "StockCode",
+        "Quantity",
+        "InvoiceDate",
+        "UnitPrice",
+        "CustomerID",
+        "Country"
+      ],
+      "training_fields": [
+        "source_row",
+        "InvoiceNo",
+        "StockCode",
+        "Quantity",
+        "InvoiceDate",
+        "UnitPrice",
+        "CustomerID",
+        "Country"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "InvoiceNo",
+        "StockCode",
+        "Quantity",
+        "InvoiceDate",
+        "UnitPrice",
+        "CustomerID",
+        "Country"
+      ],
+      "excluded_fields": [
+        "Unreviewed free-text Description; reviewed short product descriptions and special-code mappings may be added under CC BY 4.0",
+        "Personal contacts if encountered; raw source account data beyond selected fields"
+      ],
+      "semantic_limits": [
+        "Cancellation C-prefix is not proof of payment, refund settlement or original-invoice matching.",
+        "Rows can represent discount/manual/postage/write-off; do not treat every StockCode as stocked merchandise.",
+        "CSV dates use month/day/year; absent CustomerID remains absent; dates do not specify timezone."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review.",
+        "Attribute dataset creator and DOI, link CC BY 4.0 and indicate modifications."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "bank",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "CC-BY-4.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261029-business-real50-v2/raw/uci-bank-rights.response",
+          "url": "https://archive.ics.uci.edu/dataset/222/",
+          "sha256": "5e7be2bce33639cec4028ca48e5210600fce0a6cf39d3ece704dacb676e87221"
+        }
+      ],
+      "reviewed_cleaned_sha256": "adefe4b8cb0fdc7ec0e3e5f6594035d60d6b2065ac37f7d4aa34a50162c27daf",
+      "public_release_fields": [
+        "source_row",
+        "contact",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome",
+        "y",
+        "last_contact_day_of_month"
+      ],
+      "training_fields": [
+        "source_row",
+        "contact",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome",
+        "y",
+        "last_contact_day_of_month"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "contact",
+        "month",
+        "duration",
+        "campaign",
+        "pdays",
+        "previous",
+        "poutcome",
+        "y",
+        "last_contact_day_of_month"
+      ],
+      "excluded_fields": [
+        "age",
+        "job",
+        "marital",
+        "education",
+        "default",
+        "balance",
+        "housing",
+        "loan",
+        "Real contacts or inferred customer identities"
+      ],
+      "semantic_limits": [
+        "day_of_week is mislabeled upstream; 1–31 means last contact day of month, now corrected.",
+        "No year, unique customer identifier, chronological contact event log or consent evidence.",
+        "duration and y are post-contact outcomes; exclude from pre-contact prediction or reveal after simulated contact."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review.",
+        "Attribute dataset creator and DOI, link CC BY 4.0 and indicate modifications."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "wholesale",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "CC-BY-4.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261029-business-real50-v2/raw/uci-wholesale-rights.response",
+          "url": "https://archive.ics.uci.edu/dataset/292/",
+          "sha256": "4721d9fce84a9748e9ccfecc74172b2fb5f28526c3f9ea9df4bdd6d15754b157"
+        }
+      ],
+      "reviewed_cleaned_sha256": "1d4d0d1b631408d987bf0088cef668f937c92941023e5ca2ddffadaf19c46bd8",
+      "public_release_fields": [
+        "source_row",
+        "Channel",
+        "Region",
+        "Fresh",
+        "Milk",
+        "Grocery",
+        "Frozen",
+        "Detergents_Paper",
+        "Delicassen"
+      ],
+      "training_fields": [
+        "source_row",
+        "Channel",
+        "Region",
+        "Fresh",
+        "Milk",
+        "Grocery",
+        "Frozen",
+        "Detergents_Paper",
+        "Delicassen"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "Channel",
+        "Region",
+        "Fresh",
+        "Milk",
+        "Grocery",
+        "Frozen",
+        "Detergents_Paper",
+        "Delicassen"
+      ],
+      "excluded_fields": [
+        "Invented company identity or transaction date presented as original"
+      ],
+      "semantic_limits": [
+        "Six category amounts are annual spending in monetary units (m.u.), not EUR/GBP, stock quantities or revenue.",
+        "source_row is derived surrogate; no original company identity, invoice, date or profit."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review.",
+        "Attribute dataset creator and DOI, link CC BY 4.0 and indicate modifications."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "rushmoor",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261008-office-workflow-sources/derived/rushmoor-v1/publisher-context.json",
+          "url": "https://www.data.gov.uk/dataset/rushmoor-250-spend",
+          "sha256": "a89086626e3940e8db11bc9f49b66836c87d679ca0cb4676cb591049fc226604"
+        }
+      ],
+      "reviewed_cleaned_sha256": "ec708a21fcf346353e710ca8da81c9832fa40ef3461631e3dbb8be45867d3254",
+      "public_release_fields": [
+        "source_id",
+        "source_record",
+        "source_line_start",
+        "source_line_end",
+        "source_month",
+        "service_area",
+        "cost_centre",
+        "expense_type",
+        "payment_date_as_published",
+        "transaction_no_as_published",
+        "amount_gbp",
+        "capital_revenue_as_published",
+        "publisher_supplier_name_status",
+        "supplier_alias"
+      ],
+      "training_fields": [
+        "source_id",
+        "source_record",
+        "source_line_start",
+        "source_line_end",
+        "source_month",
+        "service_area",
+        "cost_centre",
+        "expense_type",
+        "payment_date_as_published",
+        "transaction_no_as_published",
+        "amount_gbp",
+        "capital_revenue_as_published",
+        "publisher_supplier_name_status",
+        "supplier_alias"
+      ],
+      "internal_candidate_fields": [
+        "source_id",
+        "source_record",
+        "source_line_start",
+        "source_line_end",
+        "source_month",
+        "service_area",
+        "cost_centre",
+        "expense_type",
+        "payment_date_as_published",
+        "transaction_no_as_published",
+        "amount_gbp",
+        "capital_revenue_as_published",
+        "publisher_supplier_name_status",
+        "supplier_alias"
+      ],
+      "excluded_fields": [
+        "Original supplier names and IDs",
+        "Emails, phones, personal addresses",
+        "Unlicensed invoice attachments"
+      ],
+      "semantic_limits": [
+        "Amounts include non-recoverable VAT; no net VAT inference.",
+        "Repeated transaction IDs can be allocations; negatives do not prove refund.",
+        "Aliases preserve source equality but are not irreversible anonymisation."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "treasury",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "Treasury explicit commercial reuse permission",
+      "evidence": [
+        {
+          "path": "/Users/xfz/enisia/CoworkAgent/docs/research/20261029-real50-v2/source-review/evidence/treasury-about.html",
+          "url": "https://fiscaldata.treasury.gov/about-us/",
+          "sha256": "e57acb676d3939f229a61d3e50a6849fa9f4aa57ceb77ce9fe833e1022b48efa"
+        }
+      ],
+      "reviewed_cleaned_sha256": "94b07fe62f766f75df24409ade9e934db7b070da07a28509c6d3c0bb3bc86b49",
+      "public_release_fields": [
+        "source_row",
+        "record_date",
+        "account_type",
+        "open_today_bal",
+        "open_month_bal",
+        "open_fiscal_year_bal",
+        "close_today_bal"
+      ],
+      "training_fields": [
+        "source_row",
+        "record_date",
+        "account_type",
+        "open_today_bal",
+        "open_month_bal",
+        "open_fiscal_year_bal",
+        "close_today_bal"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "record_date",
+        "account_type",
+        "open_today_bal",
+        "open_month_bal",
+        "open_fiscal_year_bal",
+        "close_today_bal"
+      ],
+      "excluded_fields": [
+        "Government logos",
+        "Unrelated third-party material"
+      ],
+      "semantic_limits": [
+        "USD millions rounded independently; preserve null, do not make it zero.",
+        "Use account_type with open_today_bal in this 2025 table; close_today_bal is null.",
+        "61 day arithmetic residuals are 0 (40), +1 (11), -1 (10) million; no forced balancing.",
+        "Table II category and total rows must not all be summed together; cumulative MTD/FYTD are not daily flows.",
+        "Federal TGA public accounts, not a company bank account."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "nhtsa",
+      "decision": "HOLD",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "pending exact redistribution/training basis",
+      "evidence": [
+        {
+          "path": "docs/materials/20261029-business-real50-v2/raw/nhtsa-api-docs.response",
+          "url": "https://api.nhtsa.gov/",
+          "sha256": "63b87e6466dd8c761f3cf9e279b8f48c87032d9bbf4346440b4de956b7a64fa2"
+        }
+      ],
+      "reviewed_cleaned_sha256": "c6e77f7c2b3c74cde8452842d9cf79f485ba3054d52cebdb743c59d55bd76313",
+      "public_release_fields": [],
+      "training_fields": [],
+      "internal_candidate_fields": [
+        "source_file",
+        "source_row",
+        "Manufacturer",
+        "NHTSACampaignNumber",
+        "ReportReceivedDate",
+        "Component",
+        "ModelYear",
+        "Make",
+        "Model",
+        "parkIt",
+        "parkOutSide",
+        "overTheAirUpdate",
+        "report_received_iso"
+      ],
+      "excluded_fields": [
+        "Summary",
+        "Consequence",
+        "Remedy",
+        "Notes",
+        "VINs or owner data",
+        "Bulk VIN queries"
+      ],
+      "semantic_limits": [
+        "DD/MM/YYYY source date, ISO derived explicitly.",
+        "Make/model/year/campaign is not VIN-specific applicability or proof of repair.",
+        "False parkIt is not unconditional safe-to-drive advice.",
+        "Multiple models can share same campaign; do not double count campaign as unique incident."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review.",
+        "Existing API-use policy only concerns access; missing redistribution/training evidence. Fetch official grant/catalog licence or independently substantiate narrow factual-use basis before public/train release."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fsa",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "/Users/xfz/enisia/CoworkAgent/docs/research/20261029-real50-v2/source-review/evidence/fsa-terms.html",
+          "url": "https://www.gov.uk/government/organisations/food-standards-agency/about/about-our-services",
+          "sha256": "e9c3c8dfe5883c9b322f340cfea1d1f6918e01b5c7560371fe1937bebee2f695"
+        }
+      ],
+      "reviewed_cleaned_sha256": "d380208f0a2b2e28a8eb527c7b352b632e09ad12bc146b00cf1c5c9863041103",
+      "public_release_fields": [
+        "source_row",
+        "FHRSID",
+        "BusinessTypeID",
+        "BusinessType",
+        "RatingValue",
+        "RatingDate",
+        "LocalAuthorityCode",
+        "SchemeType",
+        "NewRatingPending",
+        "Scores_Hygiene",
+        "Scores_Structural",
+        "Scores_ConfidenceInManagement"
+      ],
+      "training_fields": [
+        "source_row",
+        "FHRSID",
+        "BusinessTypeID",
+        "BusinessType",
+        "RatingValue",
+        "RatingDate",
+        "LocalAuthorityCode",
+        "SchemeType",
+        "NewRatingPending",
+        "Scores_Hygiene",
+        "Scores_Structural",
+        "Scores_ConfidenceInManagement"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "FHRSID",
+        "BusinessTypeID",
+        "BusinessType",
+        "RatingValue",
+        "RatingDate",
+        "LocalAuthorityCode",
+        "SchemeType",
+        "NewRatingPending",
+        "Scores_Hygiene",
+        "Scores_Structural",
+        "Scores_ConfidenceInManagement"
+      ],
+      "excluded_fields": [
+        "BusinessName",
+        "LocalAuthorityBusinessID",
+        "AddressLine1/2/3/4",
+        "PostCode",
+        "Geocode",
+        "LocalAuthorityEmailAddress",
+        "FSA logo and rating imagery"
+      ],
+      "semantic_limits": [
+        "Snapshot ExtractDate 2026-10-29 must travel with record, not current perpetual safety certification.",
+        "Exempt/AwaitingInspection are not zero ratings.",
+        "119 absent RatingDate and 120 absent Hygiene score values remain missing.",
+        "FHRSID can identify original establishment: minimization, not complete anonymity.",
+        "Procurement eligibility threshold is constructed policy, not an FSA legal rule."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fda",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "CC0-1.0 excluding third-party/GMDN",
+      "evidence": [
+        {
+          "path": "docs/materials/20261029-business-real50-v2/raw/fda-data-license.response",
+          "url": "https://open.fda.gov/license/",
+          "sha256": "7fda0041a24f8d7139a1781d4462ae39643a2ee6f3b0f079946c989a8e1982d2"
+        }
+      ],
+      "reviewed_cleaned_sha256": "ca9ffd47edd409be88b3bb48c80b0d06c07f2b14dade4c319bb57d600ec6e05b",
+      "public_release_fields": [
+        "source_row",
+        "cfres_id",
+        "product_res_number",
+        "event_date_initiated",
+        "event_date_posted",
+        "recall_status",
+        "res_event_number",
+        "product_code",
+        "root_cause_description",
+        "product_quantity"
+      ],
+      "training_fields": [
+        "source_row",
+        "cfres_id",
+        "product_res_number",
+        "event_date_initiated",
+        "event_date_posted",
+        "recall_status",
+        "res_event_number",
+        "product_code",
+        "root_cause_description",
+        "product_quantity"
+      ],
+      "internal_candidate_fields": [
+        "source_row",
+        "cfres_id",
+        "product_res_number",
+        "event_date_initiated",
+        "event_date_posted",
+        "recall_status",
+        "res_event_number",
+        "product_code",
+        "root_cause_description",
+        "product_quantity"
+      ],
+      "excluded_fields": [
+        "openfda",
+        "GMDN code/name/definition",
+        "product_description",
+        "code_info",
+        "recalling_firm",
+        "firm_fei_number",
+        "address_1/2",
+        "city/state/postal_code",
+        "additional_info_contact",
+        "reason_for_recall",
+        "action",
+        "distribution_pattern"
+      ],
+      "semantic_limits": [
+        "product_code is top-level FDA classification identifier, distinct from GMDN; do not add GMDN mapping.",
+        "100 responses represent 43 event IDs out of 3279 matching records, not exhaustive recall universe.",
+        "Quantity is raw unit-bearing text; no automatic sum or extraction of every digit.",
+        "Current status at retrieval is not historical status as of initiated date.",
+        "Recall records do not establish local stock, patient exposure, clinical instructions or completed remediation."
+      ],
+      "conditions": [
+        "Attach evidence, source attribution, modification notice, field dictionary and snapshot date.",
+        "Keep constructed request, policy, feedback, software state and derived data distinct from original facts.",
+        "Only reviewed field set covered; final task and release manifest require independent review.",
+        "Exclude ALL GMDN and nested openfda additions; CC0 is not blanket coverage for third-party text."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fts-02b21a",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261005-business-hard20/raw/retries/history/ocds-h6vhtk-02b21a-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-02b21a",
+          "sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332"
+        }
+      ],
+      "reviewed_cleaned_sha256": "5e308dba3f7c152985c4ba36739ab5413e1fbb27742fb9ceacd704f11311805d",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency",
+        "period.durationInDays"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency",
+        "period.durationInDays"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency",
+        "period.durationInDays"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fts-03a10a",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261005-business-hard20/raw/retries/history/ocds-h6vhtk-03a10a-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-03a10a",
+          "sha256": "d438b0f810f8da76ca2eb06ad8d6971a1801abb59c0f812ae839e14f845fd37b"
+        }
+      ],
+      "reviewed_cleaned_sha256": "804dd0a5af6b38fe3d2f0c6ff76c054e39d604d2e5f22c5503e4e7d5624a143d",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency",
+        "period.durationInDays"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency",
+        "period.durationInDays"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency",
+        "period.durationInDays"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fts-03c25f",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261005-business-hard20/raw/retries/history/ocds-h6vhtk-03c25f-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-03c25f",
+          "sha256": "5d1e01db549555c31d54af758592edea6d9016334ec3aa11a67d9e84fd7e04c1"
+        }
+      ],
+      "reviewed_cleaned_sha256": "e7c7284d297a37d7f71f7c73c9548a72c039b7786674fa6e572fdc65a139da27",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fts-03598c",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261005-business-hard20/raw/retries/history/ocds-h6vhtk-03598c-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-03598c",
+          "sha256": "7215b5608202e9602cc3b8829c836a5010ca1c00338d4b15e3deb2fa9620abed"
+        }
+      ],
+      "reviewed_cleaned_sha256": "fbee3d74c80c2df885b21e381b219fdaf86156c96ecda4b73ec596ffd04841eb",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fts-0544a3",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261005-business-hard20/raw/retries/history/ocds-h6vhtk-0544a3-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0544a3",
+          "sha256": "93a5f1d52cd5e7d5cf58f48ea99c3c11675add46a77863859de7abc2712f4b89"
+        }
+      ],
+      "reviewed_cleaned_sha256": "b7bd1d7a7c92721390bb0dad88b7a2d05179c8d4d4eba2b3b8118c548ec1bb8f",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.amountGross",
+        "value.currency",
+        "period.startDate",
+        "period.endDate",
+        "period.maxExtentDate",
+        "date",
+        "contractPeriod.startDate",
+        "contractPeriod.endDate"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.amountGross",
+        "value.currency",
+        "period.startDate",
+        "period.endDate",
+        "period.maxExtentDate",
+        "date",
+        "contractPeriod.startDate",
+        "contractPeriod.endDate"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.amountGross",
+        "value.currency",
+        "period.startDate",
+        "period.endDate",
+        "period.maxExtentDate",
+        "date",
+        "contractPeriod.startDate",
+        "contractPeriod.endDate"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fts-04999e",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261005-business-hard20/raw/retries/history/ocds-h6vhtk-04999e-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-04999e",
+          "sha256": "7138485fb3af6d5fae8c557292a5c737af35bffd5bd502d1c74321318e72e58b"
+        }
+      ],
+      "reviewed_cleaned_sha256": "041d72d7b3a1bf7aa516d0869a20b3eddc24e384ee18ce12256114a38d614d87",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fts-0468ed",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261005-business-hard20/raw/retries/history/ocds-h6vhtk-0468ed-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0468ed",
+          "sha256": "038446fcff9fbce1c4ac1a597cdf5cd878a76fc3cb4fc12c8bc110907d286462"
+        }
+      ],
+      "reviewed_cleaned_sha256": "96bde0f9ecb0a5b5ee20977e29114b7a78b7c066b996cffffab8e2505e7c7a4c",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fts-0495dc",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261005-business-hard20/raw/retries/history/ocds-h6vhtk-0495dc-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-0495dc",
+          "sha256": "3eab621f913d6f8b93bc6d1ea12a72f776d74946e85f65872587fa67027d1433"
+        }
+      ],
+      "reviewed_cleaned_sha256": "5ccfc6fd53f347068b9a009384c5501cc7f00d3a3a8039a679e221b416cd687c",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fts-04d745",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261005-business-hard20/raw/retries/history/ocds-h6vhtk-04d745-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-04d745",
+          "sha256": "b78e2db9632b9fee8201e5fbdaed6326d995a19d7a870a8b4f463a4c130a2016"
+        }
+      ],
+      "reviewed_cleaned_sha256": "c3411f4edb0703dffd0f7427e9b1d48ce6b594c49101a11dc99ea881581519a3",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "relatedLots",
+        "awardID",
+        "dateSigned",
+        "value.amount",
+        "value.currency"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fts-050a95",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "real published business or government records, not an original user commission; dataset provenance per publisher",
+      "license_basis": "OGL-UK-3.0",
+      "evidence": [
+        {
+          "path": "docs/materials/20261005-business-hard20/raw/retries/history/ocds-h6vhtk-050a95-p1.json",
+          "url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-050a95",
+          "sha256": "d3c10c882cc52533caeb6f81c7d506537554e9adb8931dea35ea55a0a75c2cf4"
+        }
+      ],
+      "reviewed_cleaned_sha256": "e901aa8f241ae852f75bfb1b2b9ca688ade9730baaea9d09040ae585f43f8387",
+      "public_release_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "date",
+        "value.amount",
+        "value.amountGross",
+        "value.currency",
+        "contractPeriod.startDate",
+        "contractPeriod.endDate",
+        "relatedLots"
+      ],
+      "training_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "date",
+        "value.amount",
+        "value.amountGross",
+        "value.currency",
+        "contractPeriod.startDate",
+        "contractPeriod.endDate",
+        "relatedLots"
+      ],
+      "internal_candidate_fields": [
+        "ocid",
+        "release_id",
+        "release_date",
+        "tag",
+        "section",
+        "object_id",
+        "source_pointer",
+        "status",
+        "date",
+        "value.amount",
+        "value.amountGross",
+        "value.currency",
+        "contractPeriod.startDate",
+        "contractPeriod.endDate",
+        "relatedLots"
+      ],
+      "excluded_fields": [
+        "Contacts/addresses, supplier private names, external attachments, logos",
+        "Unreviewed new long-text additions"
+      ],
+      "semantic_limits": [
+        "OCID/release/section/object keys and omission/null must be preserved.",
+        "An OCID package can contain distinct procurements/awards; same OCID does not mean same contract.",
+        "Amendment publication is not proof of legal effectiveness or actual spending/receipts.",
+        "Retain monetary amount vs gross amount distinctions and units; no invented unit prices."
+      ],
+      "conditions": [
+        "Keep Cabinet Office/FTS OGL attribution, exact source/pointer/hash and transformation log.",
+        "Nested scalar CSV cells currently JSON-encoded; document decoding or normalize with typed/presence schema.",
+        "Keep source_group together with prior tasks; not independent unseen benchmark data.",
+        "Only use exact reviewed text excerpts under excerpt decisions; sanitize one external link."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed",
+        "derivative_release": "allowed",
+        "redistribution": "allowed",
+        "personal_data": "minimized_not_complete_anonymity"
+      }
+    },
+    {
+      "source_id": "fsa-recalls",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "Real FSA published risk/recall summaries, not internal business commissions.",
+      "license_basis": "OGL-v3.0",
+      "evidence": [
+        {
+          "path": "/Users/xfz/enisia/CoworkAgent/docs/research/20261029-real50-v2/source-review/replacements/product-recalls-data.response",
+          "url": "https://www.data.gov.uk/dataset/dd196518-9447-40ad-a097-f0a055b07af1/product-recalls-and-withdrawals",
+          "sha256": "c9c127afbffee1c2b4b1fc1dfc211b6062ae8d8712036415cc02489c3c5edc0c"
+        },
+        {
+          "path": "/Users/xfz/enisia/CoworkAgent/docs/research/20261029-real50-v2/source-review/replacements/fsa-recalls-reviewed-sample.json",
+          "url": "https://www.data.gov.uk/dataset/dd196518-9447-40ad-a097-f0a055b07af1/product-recalls-and-withdrawals",
+          "sha256": "b2554f5f16867eed36761d3d7dc72e8773ca46923f002d4d56c49af2c69cc81f"
+        }
+      ],
+      "reviewed_cleaned_sha256": "656b0f4e0ac391e89941e0b0a7561a1f74e39cb68dcc130a08df9de29c6f1fa9",
+      "public_release_fields": [
+        "DescriptionOfIncident",
+        "ActionTaken",
+        "RiskToConsumers",
+        "LinkToNotice",
+        "IssuedDate"
+      ],
+      "training_fields": [
+        "DescriptionOfIncident",
+        "ActionTaken",
+        "RiskToConsumers",
+        "LinkToNotice",
+        "IssuedDate"
+      ],
+      "derived_fields": [
+        "source_file",
+        "source_row",
+        "notice_id",
+        "notice_family",
+        "source_encoding_warning"
+      ],
+      "excluded_fields": [
+        "Linked web pages, third-party attachments, logos and images"
+      ],
+      "semantic_limits": [
+        "Only reviewed five CSV fields are covered; no linked attachments, images or logos.",
+        "Notice URLs are provenance, not evidence that linked content has been downloaded or licensed.",
+        "Company/product names are factual identifiers; do not imply endorsement.",
+        "Preserve source question marks and punctuation corruption; do not silently repair names.",
+        "No stock, order, lot code, distribution, receipt, refund or closure evidence is present in CSV; any constructed completion must be marked.",
+        "Updates are notice history; do not infer precise changed lot scope without underlying notice detail.",
+        "No claim of licensing third-party material elsewhere on linked pages; no claim that OGL expressly mentions AI training."
+      ],
+      "conditions": [
+        "Contains public sector information licensed under the Open Government Licence v3.0. Source: Food Standards Agency, Product Recalls and Withdrawals.",
+        "Only five source fields and declared derived metadata; preserve original character damage. Any internal requirements and completion documents must be marked constructed."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed_under_OGL_conditions_not_explicit_AI_clause",
+        "derivative_release": "allowed_under_OGL_conditions",
+        "redistribution": "allowed_under_OGL_conditions"
+      }
+    }
+  ]
+}

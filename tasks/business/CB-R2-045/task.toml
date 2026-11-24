@@ -1,0 +1,103 @@
+version="1.0"
+multi_step_reward_strategy="mean"
+artifacts=[{source="/workspace/input",service="main"},{source="/workspace/output",service="main"},{source="/workspace/instruction.md",service="main"},{source="/trusted-state",service="backend"}]
+[metadata]
+name="CB-R2-045"
+category="business"
+[verifier]
+timeout_sec=600
+environment_mode="separate"
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:c3839745e580ed622115dad1118c9455619ba3315c1fad319a9dd93e5ae33e74"
+cpus = 1
+memory_mb = 2048
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:5e390836f397cbf212ce503e1dfa34eb255cb27f879c3baa1a897b24b5eda788"
+build_timeout_sec=900
+cpus=1
+memory_mb=2048
+storage_mb=8192
+
+[[steps]]
+name="stage-01"
+[steps.verifier]
+timeout_sec=600
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:77b0dac01a72bc238904aa2ede5c103a15f859da5d7f5130f9ffd7dd9a0b34f0"
+cpus = 1
+memory_mb = 2048
+[[steps.verifier.collect]]
+service="backend"
+command="/home/frappe/frappe-bench/env/bin/python -B /runtime/native_snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-1.json && /home/frappe/frappe-bench/env/bin/python -B /runtime/advance_phase.py 2"
+timeout_sec=60
+
+[[steps]]
+name="stage-02"
+[steps.verifier]
+timeout_sec=600
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:3265c353b988f4f40101e374254b537307fa1536069ffbde349da8c198a2a236"
+cpus = 1
+memory_mb = 2048
+[[steps.verifier.collect]]
+service="backend"
+command="/home/frappe/frappe-bench/env/bin/python -B /runtime/native_snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-2.json && /home/frappe/frappe-bench/env/bin/python -B /runtime/collect_history.py --output /model-workspace/output --snapshot /trusted-state/stage-2.json --destination /trusted-state/history-observations/stage-2 --stage 2 && /home/frappe/frappe-bench/env/bin/python -B /runtime/advance_phase.py 3"
+timeout_sec=60
+
+[[steps]]
+name="stage-03"
+[steps.verifier]
+timeout_sec=600
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:ea026fd3b47425be7be7fdce8698e8611ff1e6eddfcf0490e46c16f56c4f29ac"
+cpus = 1
+memory_mb = 2048
+[[steps.verifier.collect]]
+service="backend"
+command="/home/frappe/frappe-bench/env/bin/python -B /runtime/native_snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-3.json && /home/frappe/frappe-bench/env/bin/python -B /runtime/collect_history.py --output /model-workspace/output --snapshot /trusted-state/stage-3.json --destination /trusted-state/history-observations/stage-3 --stage 3 && /home/frappe/frappe-bench/env/bin/python -B /runtime/advance_phase.py 4"
+timeout_sec=60
+
+[[steps]]
+name="stage-04"
+[steps.verifier]
+timeout_sec=600
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:75eb7e25a6fdd9634adbaab19e01d8bbf2e3edbd80db743c2025a9238f10f965"
+cpus = 1
+memory_mb = 2048
+[[steps.verifier.collect]]
+service="backend"
+command="/home/frappe/frappe-bench/env/bin/python -B /runtime/native_snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-4.json && /home/frappe/frappe-bench/env/bin/python -B /runtime/collect_history.py --output /model-workspace/output --snapshot /trusted-state/stage-4.json --destination /trusted-state/history-observations/stage-4 --stage 4 && /home/frappe/frappe-bench/env/bin/python -B /runtime/advance_phase.py 5"
+timeout_sec=60
+
+[[steps]]
+name="stage-05"
+[steps.verifier]
+timeout_sec=600
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:0d76a1f36b1e9dbc8c63a8eeb850d9381db763ef20fc4deb74662640542076cd"
+cpus = 1
+memory_mb = 2048
+[[steps.verifier.collect]]
+service="backend"
+command="/home/frappe/frappe-bench/env/bin/python -B /runtime/native_snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-5.json && /home/frappe/frappe-bench/env/bin/python -B /runtime/collect_history.py --output /model-workspace/output --snapshot /trusted-state/stage-5.json --destination /trusted-state/history-observations/stage-5 --stage 5 && /home/frappe/frappe-bench/env/bin/python -B /runtime/advance_phase.py 6"
+timeout_sec=60
+
+[[steps]]
+name="stage-06"
+[steps.verifier]
+timeout_sec=600
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:6fc984e89342a7637e88c38c7b4a443f364eb5b8f9848da40e1468bd400ecf5f"
+cpus = 1
+memory_mb = 2048
+[[steps.verifier.collect]]
+service="backend"
+command="/home/frappe/frappe-bench/env/bin/python -B /runtime/native_snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-6.json && /home/frappe/frappe-bench/env/bin/python -B /runtime/collect_history.py --output /model-workspace/output --snapshot /trusted-state/stage-6.json --destination /trusted-state/history-observations/stage-6 --stage 6"
+timeout_sec=60

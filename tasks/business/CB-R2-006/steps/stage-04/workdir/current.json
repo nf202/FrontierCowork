@@ -1,0 +1,32 @@
+{
+  "stage": 4,
+  "origin": "constructed_internal_authorization",
+  "capacity": {
+    "analyst_hours": 18,
+    "qa_hours": 10,
+    "budget_gbp": 1200
+  },
+  "holds": [
+    "12347",
+    "12362"
+  ],
+  "options": [
+    {
+      "id": "analyst_extension",
+      "capacity": {
+        "analyst_hours": 24,
+        "qa_hours": 10,
+        "budget_gbp": 1700
+      }
+    },
+    {
+      "id": "qa_extension",
+      "capacity": {
+        "analyst_hours": 18,
+        "qa_hours": 14,
+        "budget_gbp": 1700
+      }
+    }
+  ],
+  "approved_option": null
+}

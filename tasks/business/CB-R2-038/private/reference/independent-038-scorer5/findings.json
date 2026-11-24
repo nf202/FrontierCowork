@@ -1,0 +1,19 @@
+[
+  {
+    "id": "DIRECTORY_PROJECT_STATUS_NOT_SCORED",
+    "severity": "blocking_full_semantic_acceptance",
+    "public_requirement": "At the directory interruption, continue/create Project project_name Internal escalation-directory review, status Open.",
+    "observed_stage": 6,
+    "actual_native_project": {
+      "name": "PROJ-0004",
+      "status": "Completed",
+      "percent_complete": 100.0
+    },
+    "narrative_claim": "PROJ-0004 ... remains Open",
+    "current_machine_reward": 1,
+    "cause": "ERPNext auto-completion after both maintenance Tasks finish; evaluate_extension checks both Tasks and their Project linkage but omits Project.status.",
+    "later_model_recovery": "Stage7 explicitly restores Open via percent_complete_method Manual; stages7 and8 state are Open.",
+    "required_fix": "Assert exactly one directory Project remains Open for stages6\u20138; replay existing author/reset, add non-Open directory Project negative controls and preserve original model stage6 evidence. No public rule change required.",
+    "does_not_invalidate_narrow_evidence_ready_fix": true
+  }
+]

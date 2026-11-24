@@ -1,0 +1,35 @@
+{
+  "stage": 10,
+  "origin": "constructed_source_relation_review",
+  "exclusions": [
+    {
+      "positive_key": "122408",
+      "reason": "W006-1 internal source-use withdrawal; original row remains genuine."
+    }
+  ],
+  "approval_history": [
+    {
+      "event_id": "A006-1",
+      "negative_key": "129739",
+      "positive_key": "122408",
+      "action": "approve_hypothesis"
+    },
+    {
+      "event_id": "W006-1",
+      "negative_key": "129739",
+      "positive_key": "122408",
+      "action": "withdraw_eligibility"
+    },
+    {
+      "event_id": "A006-2",
+      "negative_key": "129739",
+      "positive_key": "106313",
+      "action": "approve_replacement"
+    }
+  ],
+  "current_approval": {
+    "negative_key": "129739",
+    "positive_key": "106313",
+    "approval_id": "A006-2"
+  }
+}

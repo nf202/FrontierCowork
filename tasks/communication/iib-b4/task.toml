@@ -1,0 +1,39 @@
+schema_version = "1.4"
+
+[task]
+name = "cowork-communication64/iib-b4"
+version = "1.0.0-audit-r1-20261119"
+description = "James Steffes inbox (2001-10-24 – 2001-10-26)"
+keywords = ["cowork", "email", "interleaved-inbox", "multi-round"]
+
+[metadata]
+source_task_id = "IIB-B4"
+source_task_version = "expansion-0.3"
+cycles = 5
+tool_budget = 1500
+scoring_protocol = "inbox-item-source-reviewed-r1"
+gold_revision = "source-reviewed-20261103-r1"
+category = "B"
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+build_timeout_sec = 900.0
+cpus = 1
+memory_mb = 1024
+storage_mb = 2048
+
+[[environment.mcp_servers]]
+name = "cowork_business"
+transport = "stdio"
+command = "python3"
+args = ["/opt/cowork/client.py", "--stdio"]
+
+[verifier]
+timeout_sec = 600.0
+
+[[artifacts]]
+source = "/state"
+destination = "workbench-state"
+service = "workbench"

@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "checks": {
+    "main_unprivileged_uid": true,
+    "main_workspace_only": true,
+    "main_capabilities_dropped": true,
+    "main_no_new_privileges": true,
+    "internal_networks": true,
+    "db_outside_agent_network": true,
+    "no_host_published_ports": true,
+    "new_setups_public_only": true,
+    "verifiers_network_none": true,
+    "exact_main_image_dockerfile": true,
+    "fresh_image_probe_pass": true
+  },
+  "interpretation": "Actual main Dockerfile independently rebuilt offline with installed openpyxl3.1.5/LibreOffice and UID1000; tests/solution empty and trusted/runtime/socket absent. Existing native environment exact previous independently accepted version. Main prior trial tag unavailable after cleanup, so no retrospective full-container claim. Newly added public setup only copies specification/instructions, with trusted native observer and separate no-network verifier unchanged.",
+  "evidence_sha256": {
+    "bench/business-real50-v2/construction/candidates/root040-contingency-ready-v2/CB-R2-040/environment/Dockerfile": "8561f95716f61f93d8383944b5c8094f2859e960538ac37da74adcadf29fa00c",
+    "bench/business-real50-v2/construction/candidates/root040-contingency-ready-v2/CB-R2-040/environment/docker-compose.yaml": "89a5cc3f9c70778d5f6c7f2fe684800e5b4a2de95efb7bdb6ff927bfc89a3f89",
+    "docs/research/20261030-real50-completion/deep040-contingency/independent-review/environment-image-probe.json": "bb7b4467255686599adfbbc28027b809a580f6881764f42f034f162bf6b10235",
+    "docs/research/20261030-real50-completion/deep040-contingency/independent-review/assembly-review.json": "4fa13eaa32d21c28fdd49c7c3e53ed21c1602ffdbf1a17e428ed0820a3f3a162",
+    "docs/research/20261030-real50-completion/deep040-contingency/independent-review/actual-independent-replays.json": "4d00fe1ba4342f7fd6692c75227daacdce3945b8b8407bac107e9fa0f3f13f59"
+  }
+}

@@ -1,0 +1,3 @@
+# Independent invoice-input reference
+
+Run `python3 portable_reference.py --task /path/to/CB-R2-006 --output reference.json`. It uses Python standard libraries and derives exact original-string row hashes, Decimal account/monthly values and candidate relationships from the received projections, without importing author or verifier. The optional --raw original.csv additionally checks the original541909-row file against its recorded SHA. That source verification was performed independently before construction; projection-only reexecution does not claim to repeat the original-table scan. Complete original Description fields are not needed for this portable calculation. The signed review defines the accepted scope and inheritance.

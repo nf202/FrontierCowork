@@ -1,0 +1,60 @@
+{
+  "schema": "authorized-reconstruction-provenance/v1",
+  "display_id": "06",
+  "revision": "20261029-r3",
+  "historical_score_inherited": false,
+  "authorization": "User explicitly allowed reconstruction and new revision on 2026-10-29",
+  "frozen_source_root": "/Users/mac/Documents/ChatGPT/COWORK/engineering_lab/submission_delivery_20261012/tasks/06/source/engineering_lab/_repairs/task07_runtime_final_20261008",
+  "files": {
+    "README.md": "e8c8c9708ca7254c2a6a488ea2046e2385f0783c016b860f0de856104f6d748b",
+    "evaluator/evaluate.py": "e6c18ca0e0b4ffa94b1175cd2ca831aa40753ba1fd7fc9484b5b40b562effc56",
+    "runtime/frozen_source_manifests/07.json": "2bdcd0e336b8c9812e939f9477a6759d1d0f15f21512120928ce66eed59a0eff",
+    "runtime_manifest.json": "ef1437ffba780c073162ffcfcf29f482a398714f7d7838bc891c955893c22c12",
+    "starter/ASSET_MANIFEST.tsv": "719b4800473446d1e0014f0b8f0eaa86dc8a1cbcb6bc123ce4c8abd0ee544abd",
+    "starter/README.md": "b8a2c7d6aeb7d6d38bb66e7bf9ee2806e423dfdd7683e0f2687c71da9723d243",
+    "starter/assets/NOTICE_energyplus_testfixture.txt": "3077f19c16fe8c1b55d7a1106b67c503a5ca423fc38e12e12f6b4c3a2bc303a4",
+    "starter/assets/feeder.xml": "52f074bfb245a56b755987aa14b2f129602793b6032d01901cf9a32001bf308b",
+    "starter/assets/load.idf": "916ecf2be85cd6a3187bd75049627c109fc0d2aa6f4fcaf9faaebaab264d2bdc",
+    "starter/assets/load_profile.csv": "46f0cb7865d9d3433f587002f9338a85ecaf388b3ebe6fee9e7f23be675ddae6",
+    "starter/assets/old_study_note.md": "879a136cfb5e2ab804c946ead727405da5a88814edbc64786d76866b13f9d9d2",
+    "starter/assets/operator_message.md": "3ec2b11d46dc2fc0fe0a46ba775e3ac166b6243b7a52e05a2328a18de5023780",
+    "starter/assets/params.csv": "37af6b03c7ccea45a70061bd900ac75acdd698aeff267becd05f4520c682cd0b",
+    "starter/assets/protected_baseline.csv": "6eb4c3107573122c598bdf931b286ba02367e07a1436957f060020616e326768",
+    "starter/assets/protection_policy.md": "e5391a0af6595561ce1cf5cb77c509c84277f99f52c9e6398e2f3e632a806678",
+    "starter/assets/reconciliation_template.csv": "8ed0b7c77b40457d32eae1f620c9ca67dc164668ba3ac283620d8abf5464189f",
+    "starter/assets/relay_limits.csv": "b59dc41f71d673ea1067b83bd17d6df1924a599c8025a3b3012c998459826542",
+    "starter/assets/sensor_stream.csv": "cbb84bfe1a168b1f1d21bb27bb58dc3d2964e265d7bd294c1461871c7478bee6",
+    "starter/assets/switch_state.csv": "1e502e46b9bfdcd3d5d57049827d77729e8cafc2f81ec3825eaac9276e36071e",
+    "starter/assets/tariff.csv": "a9fe88f487c6f0710ddb958c24cbf5f6bbefdd21ea2259e19ec9932ab07b77ed",
+    "starter/assets/topology.svg": "3ecb44b2bd0e2fa52117b9d0f861686d11f2c0e540649c707293b1567d54d1e1",
+    "starter/assets/weather.epw": "0d064b4b13d1003a9abd79b03668c56ce3e62497de3169582d41b9eaa09ea96b",
+    "starter/assets/workbook_template.ods": "29e5868fc3a57142e6e1d0d9aea3e2cee050a61f036dc53ae91623ba784cf4fa",
+    "starter/tools/energyplus_container.sh": "512889511afc91321ace0d741849b6a3d951796e9a64a11c07d474676dde6bf3",
+    "starter/tools/make_synthetic_epw.py": "fad33e26a384dc6dec45ea7e2dbda9aeeccf0a46d5b112e6f2d8a16974c8bfde",
+    "starter/tools/make_workbook_template.py": "16747a4deda76f9c9f3366854bfc2a1bfe348a62f61073eefb9c384630c21503",
+    "starter/tools/run_smoke.sh": "88e7f269570483a5caaeb8901993f9789fa26481a3d9d32236da4340f9509de0",
+    "starter/tools/run_study.py": "a2d6487e5500067fb7cf3e02d14e4ee4518f908c73f93962aaad4cd9e900e753"
+  },
+  "image": {
+    "tag": "cowork-r3-06:20261029",
+    "id": "sha256:b63bb0748cc2a2f87bb605d501ec4cc9d0d5a82491979f01689c7e027e9bf3c0",
+    "native_bundle_id": "sha256:57397e12c9b01417780376500a53215835ed08a9ce918226dc0429826ee3aa61",
+    "base_id": "sha256:49072e169cc6d0244ce8a326af3f77d7ce5e43d890cdeaa5eaab4cc21a0648af",
+    "energyplus_source_id": "sha256:f5049166677456ca9d7aa88c514119b4ff893b92be7e10c0c30e53eea4d3494b",
+    "architecture": "arm64 with registered x86-64 ELF emulation"
+  },
+  "source_content_changes": [],
+  "permission_repair": "root-owned public files owner writable but candidate read-only; copy2 inherits writable owner bits in agent-owned runtime workspace",
+  "r3_corrections": [
+    "Actual hourly cost integration",
+    "Global graph reachability for energized status",
+    "Read-only root ownership but writable agent-owned runtime copies",
+    "Direct ELF execution preserves EnergyPlus embedded Python home"
+  ],
+  "extension_hashes": {
+    "environment/public/run_study_r3.py": "1c5870430fb7b4b3d6fccbe9866d1ab1de3cfe9c4cf2cf3a8cddea9fbdfd6a06",
+    "tests/trusted/run_study_r3.py": "1c5870430fb7b4b3d6fccbe9866d1ab1de3cfe9c4cf2cf3a8cddea9fbdfd6a06",
+    "solution/submission_baseline/agent_workbook.ods": "4687c93b1a33519d45ff736b0bb8454a8fab9c8477944e44e7ac7fe7c38f56e1",
+    "solution/submission_restoration/agent_workbook.ods": "3bb20fc2e28c0688633280ae2096a1a0dacd173b39b2b402ddd78d27ee6f3ffe"
+  }
+}

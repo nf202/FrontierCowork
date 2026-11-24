@@ -1,0 +1,5 @@
+P09 business-v1 reuses the inherited restricted internal Defra material, original ODS, official prose extracts and author-only HTML/licensing evidence. No download, live URL verification or licence expansion occurred. Original rights.md and inherited source records remain evidence, not a new release clearance.
+
+P09-COM-01 and P09-ED-02 are constructed office records written 2026-10-31. Their simulated office and editorial authority have no official status. The event adds a local purpose, not a Defra release, new UK observation or methodology statement. Units: tonnes, percent, percentage points. Internal authoring/evaluation of these constructed records and author code is allowed; assembled training, derivative publication and redistribution stay pending, with inherited third-party exceptions intact.
+
+The unchanged source contains public sector information under OGL v3.0 within its scope and exceptions; attribution remains Department for Environment, Food & Rural Affairs, UK Statistics on Waste, September 2026. Derived Rest-of-UK, standardized decomposition, editorial recommendations and reference charts are not official Defra statistics or endorsement.

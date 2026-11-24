@@ -1,0 +1,272 @@
+{
+  "networks": {
+    "agent": {
+      "internal": true
+    },
+    "business": {
+      "internal": true
+    },
+    "model-egress": {}
+  },
+  "services": {
+    "backend": {
+      "command": [
+        "/home/frappe/frappe-bench/env/bin/gunicorn",
+        "--bind=0.0.0.0:8000",
+        "--workers=1",
+        "--threads=2",
+        "--timeout=180",
+        "frappe.app:application"
+      ],
+      "depends_on": {
+        "setup": {
+          "condition": "service_completed_successfully"
+        }
+      },
+      "healthcheck": {
+        "interval": "3s",
+        "retries": 60,
+        "test": [
+          "CMD",
+          "curl",
+          "-fsS",
+          "-H",
+          "Host: business.real50.localhost",
+          "http://localhost:8000/api/method/ping"
+        ]
+      },
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:794a9498b57cfa6cd99575f1cf0c3933117ed6df10ce4d46dcd226508b3dd0d2",
+      "mem_limit": "768m",
+      "networks": [
+        "business",
+        "agent"
+      ],
+      "pull_policy": "missing",
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "user": "frappe",
+      "volumes": [
+        "sites:/home/frappe/frappe-bench/sites",
+        "logs:/home/frappe/frappe-bench/logs",
+        "./bootstrap:/runtime:ro",
+        "state:/trusted-state"
+      ],
+      "working_dir": "/home/frappe/frappe-bench/sites"
+    },
+    "db": {
+      "command": [
+        "--character-set-server=utf8mb4",
+        "--collation-server=utf8mb4_unicode_ci"
+      ],
+      "depends_on": {
+        "secrets": {
+          "condition": "service_completed_successfully"
+        }
+      },
+      "environment": {
+        "MARIADB_ROOT_PASSWORD_FILE": "/run/secrets/db_password"
+      },
+      "healthcheck": {
+        "interval": "3s",
+        "retries": 60,
+        "test": [
+          "CMD",
+          "healthcheck.sh",
+          "--connect",
+          "--innodb_initialized"
+        ]
+      },
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:79d9a07ac87a59b064de874c4abcf785d63545c9099b2bf120d2d671609104bb",
+      "mem_limit": "768m",
+      "networks": [
+        "business"
+      ],
+      "pull_policy": "missing",
+      "volumes": [
+        "secrets:/run/secrets:ro",
+        "database:/var/lib/mysql"
+      ]
+    },
+    "main": {
+      "cap_drop": [
+        "ALL"
+      ],
+      "depends_on": {
+        "backend": {
+          "condition": "service_healthy"
+        },
+        "cowork-model-relay": {
+          "condition": "service_healthy"
+        }
+      },
+      "environment": {
+        "MAX_CONCURRENCY": "2",
+        "SAL_DISABLE_OPENCL": "1"
+      },
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:985c5ef4d5e69783bbb9929d5927e20ef021de54460ce8cb006f975e090d6e10",
+      "mem_limit": "2g",
+      "networks": [
+        "agent"
+      ],
+      "pids_limit": 256,
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "user": "1000:1000",
+      "volumes": [
+        "workspace:/workspace",
+        "./opening_archive:/opt/coworkbench/fixed-opening:ro",
+        "./model-relay:/model-relay:ro",
+        "model-channel:/model-channel:ro"
+      ],
+      "working_dir": "/workspace",
+      "pull_policy": "missing",
+      "command": [
+        "sh",
+        "-c",
+        "python3 -I /model-relay/gateway_loopback_bridge.py & exec sleep infinity"
+      ]
+    },
+    "redis": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:71ae3941079fcd27e810d4d009cc4b0cb37e19a186861315070d293c11d2c950",
+      "mem_limit": "128m",
+      "networks": [
+        "business"
+      ],
+      "pull_policy": "missing"
+    },
+    "secrets": {
+      "entrypoint": [
+        "python3",
+        "/generate_secrets.py"
+      ],
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:12e0ea0321ee59b786d59349e825227677949f9e737afd9f02a8aeb3aaba63d3",
+      "mem_limit": "64m",
+      "network_mode": "none",
+      "pull_policy": "missing",
+      "user": "0:0",
+      "volumes": [
+        "secrets:/run/episode-secrets",
+        "./bootstrap/generate_secrets.py:/generate_secrets.py:ro"
+      ]
+    },
+    "setup": {
+      "depends_on": {
+        "db": {
+          "condition": "service_healthy"
+        },
+        "redis": {
+          "condition": "service_started"
+        }
+      },
+      "entrypoint": [
+        "/home/frappe/frappe-bench/env/bin/python",
+        "-B",
+        "/runtime/setup.py"
+      ],
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:794a9498b57cfa6cd99575f1cf0c3933117ed6df10ce4d46dcd226508b3dd0d2",
+      "mem_limit": "1536m",
+      "networks": [
+        "business"
+      ],
+      "pull_policy": "missing",
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "user": "root",
+      "volumes": [
+        "sites:/home/frappe/frappe-bench/sites",
+        "logs:/home/frappe/frappe-bench/logs",
+        "./bootstrap:/runtime:ro",
+        "./task:/task:ro",
+        "./public:/public:ro",
+        "secrets:/run/secrets:ro",
+        "workspace:/workspace",
+        "state:/trusted-state"
+      ],
+      "working_dir": "/home/frappe/frappe-bench"
+    },
+    "cowork-model-relay": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:f42ffb587de1387fe914837423a412983f341e9942bb55289218c9e526588689",
+      "pull_policy": "missing",
+      "user": "65534:65534",
+      "entrypoint": [
+        "python3",
+        "-I",
+        "-u",
+        "/relay/gateway_relay.py"
+      ],
+      "environment": {
+        "RELAY_UNIX_SOCKET": "/model-channel/gateway.sock"
+      },
+      "working_dir": "/tmp",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "cpus": 0.25,
+      "mem_limit": "128m",
+      "networks": [
+        "model-egress"
+      ],
+      "volumes": [
+        "./model-relay:/relay:ro",
+        "model-channel:/model-channel"
+      ],
+      "depends_on": {
+        "model-channel-init": {
+          "condition": "service_completed_successfully"
+        }
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python3",
+          "-I",
+          "-c",
+          "import socket;s=socket.socket(socket.AF_UNIX);s.connect('/model-channel/gateway.sock');s.close()"
+        ],
+        "interval": "2s",
+        "timeout": "3s",
+        "retries": 15
+      }
+    },
+    "model-channel-init": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:f42ffb587de1387fe914837423a412983f341e9942bb55289218c9e526588689",
+      "pull_policy": "missing",
+      "user": "0:0",
+      "entrypoint": [
+        "sh",
+        "-c",
+        "chmod 0777 /model-channel"
+      ],
+      "network_mode": "none",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "volumes": [
+        "model-channel:/model-channel"
+      ],
+      "cpus": 0.1,
+      "mem_limit": "32m"
+    }
+  },
+  "volumes": {
+    "database": {},
+    "logs": {},
+    "secrets": {},
+    "sites": {},
+    "state": {},
+    "workspace": {},
+    "model-channel": {}
+  }
+}

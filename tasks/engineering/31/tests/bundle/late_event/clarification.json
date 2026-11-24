@@ -1,0 +1,10 @@
+{
+  "task": "SF5-38",
+  "version": "2.0.0",
+  "event_id": "LC-01",
+  "authority": "owner_load_clarification",
+  "crowd_span": 2,
+  "wind_service_only": true,
+  "unchanged": ["load_magnitudes", "survey", "section_dimensions", "material"],
+  "message": "Wind applies only to serviceability. Crowd applies only to span 2, station 20-40 m, in both cases. Retain r00 and rerun affected dependencies."
+}

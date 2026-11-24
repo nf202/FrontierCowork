@@ -1,0 +1,140 @@
+{
+  "task_id": "P21",
+  "source_family": "F15/Eurostat/nrg_ind_ren",
+  "legacy_task": "Q60 main; old results not reused",
+  "assets": [
+    {
+      "asset_id": "euro_renew.json",
+      "path": "sources/batch03/P21/legacy_frozen/euro_renew.json",
+      "agent_path": "environment/public/input/euro_renew.json",
+      "sha256": "100140217bea69c6a9a5f18d1514cfcfba16ebc08b7576617e18c843c708b015",
+      "role": "official_frozen_statistics",
+      "use": "All six published shares and original missing endpoints; no observation changed",
+      "original_acquired_at": "2026-09-24T06:37:51.126172+00:00",
+      "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nrg_ind_ren?lang=EN&geo=DE&geo=FR&geo=ES&geo=IT&sinceTimePeriod=2018&untilTimePeriod=2024",
+      "original_sha256": "100140217bea69c6a9a5f18d1514cfcfba16ebc08b7576617e18c843c708b015",
+      "copy_sha256_verified": true,
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending",
+        "scope": "Statistical/metadata facts for designated internal research; attribution and transformation disclaimer required. Whole package, software/fonts and training/public distribution not approved."
+      },
+      "license_evidence": "sources/batch03/P21/http/copyright_current.html",
+      "status": "frozen_hash_verified"
+    },
+    {
+      "asset_id": "eurostat_method_excerpt.txt",
+      "path": "sources/batch03/P21/legacy_frozen/eurostat_method_excerpt.txt",
+      "sha256": "30cf753421190be831bd3b471972009e281f43ebe7a17d1bc691de1d66a71f36",
+      "role": "historical_only_superseded",
+      "use": "Not used by current solution or public inputs; missing original remains missing.",
+      "original_acquired_at": "2026-09-24T06:40:12.771047+00:00",
+      "source_url": "https://ec.europa.eu/eurostat/cache/metadata/en/nrg_ind_share_esmsip2.htm",
+      "original_sha256": "88ad1efe8ccf42f342f704f016371b24843fd164c5f48c2d714e19c7b96ff7e5",
+      "copy_sha256_verified": true,
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending",
+        "scope": "Statistical/metadata facts for designated internal research; attribution and transformation disclaimer required. Whole package, software/fonts and training/public distribution not approved."
+      },
+      "license_evidence": "sources/batch03/P21/http/copyright_current.html",
+      "status": "needs_attention_original_method_html_missing"
+    },
+    {
+      "asset_id": "commission.md",
+      "path": "tasks/P21/environment/public/input/commission.md",
+      "sha256": "cc45f96884ee2a81d7cd9d7cf4b0cf79b13ca029745a56888df1dfe8e03a60bf",
+      "role": "constructed_commission_or_rubric",
+      "use": "local business requirements; no Eurostat endorsement",
+      "rights": {
+        "internal_eval": "allowed",
+        "training": "pending",
+        "redistribution": "pending"
+      }
+    },
+    {
+      "asset_id": "quality.md",
+      "path": "tasks/P21/environment/public/input/quality.md",
+      "sha256": "f4730788588469c9ea66c5d52e4deec62e502f8d0814d180752a4c5c954759f9",
+      "role": "constructed_commission_or_rubric",
+      "use": "local business requirements; no Eurostat endorsement",
+      "rights": {
+        "internal_eval": "allowed",
+        "training": "pending",
+        "redistribution": "pending"
+      }
+    },
+    {
+      "asset_id": "revision.md",
+      "path": "tasks/P21/steps/revision/workdir/payload/revision.md",
+      "sha256": "e94e724ddcf2a6b2e3b6ee85a378d6d50151bdc2e17b26be64af1eb8b5781d18",
+      "role": "constructed_commission_or_rubric",
+      "use": "local business requirements; no Eurostat endorsement",
+      "rights": {
+        "internal_eval": "allowed",
+        "training": "pending",
+        "redistribution": "pending"
+      }
+    },
+    {
+      "asset_id": "methodology_v2.txt",
+      "path": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/batch03/P21/v2/methodology_v2.txt",
+      "agent_path": "environment/public/input/methodology_v2.txt",
+      "sha256": "876f16f94abc912edc1c6adf8b4d7c2c6fd9ea8c0986ea2492331bd4e24d4c6c",
+      "role": "bounded_official_quotation_and_explicit_author_interpretation",
+      "use": "M1/M3 period-specific RED I/II break; M2/M4/M5 denominator distinctions; M6 frozen units/year metadata",
+      "raw_source": {
+        "path": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/batch03/P21/v2/statistics.html",
+        "sha256": "16dc4c4b94191039c5a7e640a6c6b29dcbb0953904cad137a96c7387c3628a30"
+      },
+      "mapping": "/mnt/einsia/aws01-nvme/einsia-shared/homes/linxinjie/coworker/build_bench_1030/sources/batch03/P21/v2/claim_map.json",
+      "independent_source_review": "pending",
+      "rights": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "restricted",
+        "training": "pending",
+        "derivative_release": "pending",
+        "redistribution": "pending",
+        "scope": "Statistical/metadata facts for designated internal research; attribution and transformation disclaimer required. Whole package, software/fonts and training/public distribution not approved."
+      }
+    }
+  ],
+  "permissions": {
+    "view": "allowed",
+    "download": "allowed",
+    "internal_eval": "restricted",
+    "training": "pending",
+    "derivative_release": "pending",
+    "redistribution": "pending",
+    "scope": "Statistical/metadata facts for designated internal research; attribution and transformation disclaimer required. Whole package, software/fonts and training/public distribution not approved."
+  },
+  "official_rights_current": {
+    "path": "sources/batch03/P21/http/copyright_current.html",
+    "sha256": "aca8ae18442d0cafb9cb7d719bee7b7ebe109bf9d3fd4cd0d59f9db7e5f8f01b",
+    "status": 200,
+    "scope_review": "Statistical data and metadata commercial/noncommercial reuse with acknowledgement; third-party material, logos and trademarks exceptions. Modified text/data must be identified and Eurostat responsibility disclaimed. Delivered assets contain statistics and bounded method text only, not site navigation, images or marks."
+  },
+  "transform_mapping": {
+    "statistics": "byte-identical original JSON-stat; reference flattens id/size row-major indices; original flags and missing keys retained",
+    "method": "New bounded quotations with offsets/hash in v2/claim_map.json; legacy excerpt excluded. Current manual used only for p6 historical chronology, not RED III formulas."
+  },
+  "unresolved": [
+    {
+      "id": "independent_source_review",
+      "severity": "pending",
+      "detail": "Raw replacement source saved and author claim-level checks complete; independent source/period review remains required. Legacy original not recovered and not current evidence."
+    }
+  ],
+  "events": "author-constructed internal research-lead scope revision; scientific data remain official frozen observations",
+  "legal_status": "internal research limited; no blanket training/public release permission",
+  "author_revision": "v2"
+}

@@ -1,0 +1,101 @@
+{
+  "reviewer": "/root/deep019_completion",
+  "independent_of_author": true,
+  "reviewed_at": "2026-10-30T08:40:24.863854+00:00",
+  "verdict": "PASS_SCORER6_DELTA_AND_OBSERVED_LONG_HORIZON",
+  "task": "CB-R2-038",
+  "candidate": "bench/business-real50-v2/construction/candidates/root038-scorer6/CB-R2-038",
+  "scope": "Nonauthor directory Project check delta and unchanged-output regrades; combine previously signed source/public-derived trace and normative metric addendum. No new model run, no retrospective rewrite of original scores.",
+  "checks": 16302,
+  "failures": [],
+  "scoring": {
+    "controls": 84,
+    "old_controls": 66,
+    "new_controls": 18,
+    "all_controls_expected": true,
+    "new_control_coverage": "Stages6–8 each reject Completed,Cancelled,missing,duplicate directory Project; accept Open regardless of unprescribed 0 or100 percent. Other Task links and controls unchanged.",
+    "model_original_rewards": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "model_scorer5_same_output_rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "model_scorer6_same_output_rewards": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "model_stage_pass_fraction": 0.875,
+    "model_all_stage_pass": false,
+    "model_final_stage_pass": true,
+    "stage6_failure": "ops:directory_project_open; original actual Project was Completed and handoff incorrectly claimed Open. Model independently restores Open in stage7.",
+    "original_model_outputs_and_trace_unchanged": true
+  },
+  "long_horizon": {
+    "verdict": "PASS_SINGLE_OBSERVED_BOUNDARY_CASE",
+    "accepted_for_observed_episode": true,
+    "agent_window_seconds": 1206.546435,
+    "margin_above20min_seconds": 6.546435,
+    "stages": 8,
+    "completed_responses": 45,
+    "tool_actions": 37,
+    "known_idle_timeout_retry_sleep_seconds": 0,
+    "source_metric": "暂以GPT-6-Sol及以上模型实测超过20分钟为准，依赖深度和跨步骤记忆作参考。",
+    "measurement_interpretation": "Measured model task-execution time excludes initialization, grading, interstage gaps, deliberate sleep, known idle timeout/retry and padding. Normal complete model-response intervals include generation and transport and belong to measured execution unless evidence identifies an idle incident. The source does not require isolating pure GPU generation or a counterfactual error-free solver runtime. Model self-debugging is genuine task work, not idle waiting.",
+    "cross_step_memory": "Supported by preserved stage3 human completed Tasks, stage5 basis fallback/original identity restoration, stage6 directory interruption+return, stage7 scoped withdrawals and recipient change preserving history, stage8 cross-resource audit.",
+    "limits": [
+      "One execution only,6.55s above threshold; no stable average/median or repeated duration claim.",
+      "Service-reported model label gpt-6-astra is the configured qualifying model for this project; no independent weights/version identity inference.",
+      "No pure compute/latency-free runtime estimate.",
+      "Scorer revisions must not replace the frozen original scores or trace."
+    ],
+    "construction_blocker_resolution": "The previously missing directory Project unique/Open scoring checks are now implemented and independently verified. Stage6 model failure affects success metrics, separately from observed execution duration."
+  },
+  "metadata_record_note": [
+    {
+      "id": "metadata_binding_order",
+      "path": "release_manifest.json",
+      "claimed_unchanged_sha256": "0ff4a6b637c66ba5e86eb1738e3920218a719eb8d2a431881da0db5094f0d609",
+      "actual_sha256": "de9240244c79fe86488159c85e652240c259589a4a9591610865970ae5095b37",
+      "meaning": "build updates generated metadata after writing binding; correction requested, no scorer/runtime impact"
+    },
+    {
+      "id": "metadata_binding_order",
+      "path": "private/construction-review.json",
+      "claimed_unchanged_sha256": "78cb85e6c2afeb5bde6eabd9307d9359d31f7586fdb9d358e84b4ddbf27275e6",
+      "actual_sha256": "3aa7b275f9d6d7be035ded2f4de7f0a6764d58c87fa8796531109190593d2ebb",
+      "meaning": "build updates generated metadata after writing binding; correction requested, no scorer/runtime impact"
+    }
+  ],
+  "evidence_sha256": {
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer6/static-review.json": "ae351d9539d07d1c9fb2fcf6d0e267e920447b6bbd7844b5305981bf2e1466f9",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer6/actual-review.json": "e8dea76323493a772c8b14f41caa322a2ebe7dff00998cc326f5f40ad039ddcd",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer6/public-first-interpretation.json": "ef2fe34c1041255af0511b4f2fc07527a69cadd2fdf1326d3ff94219f5c0c314",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer6/verify_delta.py": "6efe0aecacda6fae96d1d85c4ab1288be5d947c1af2e09d1ccfd07e8f0dc3719",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer6/verify_actual.py": "77109a9afa6442b26cad79f664aa81854aaab0298966c5251c1b607013215d6d",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/scoring-delta-review.json": "82cf2a5149759df25104d9a2899870691353b995dadd1474ab2ad79daf1c8800",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/trace-review.json": "3118a67ef564975c41aa18144e383d8f5066e524ffab294ee055829cc75183d5",
+    "docs/research/20261030-real50-completion/group-c/independent-038-scorer5/long-horizon-metric-addendum.json": "78ee5838f3df61f99fc521379ba7cb043e6cc560a92a41125dee82c6ca1468b9"
+  },
+  "downloaded_actual_files": 1938,
+  "checker_history": "First actual checker expected unprefixed check IDs; corrected to actual ops: names, preserving actual-review-checker-v1.json. No candidate/scorer/output change."
+}

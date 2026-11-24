@@ -1,0 +1,204 @@
+{
+  "scope": "All prospective study branches known before stage4; no publisher or actual business facts implied.",
+  "notices": [
+    "fsa-prin-29-2019",
+    "fsa-prin-36-2019",
+    "fsa-prin-38-2019",
+    "fsa-prin-39-2019"
+  ],
+  "scenarios": {
+    "current": {
+      "stage": 3,
+      "origin": "constructed_prospective_capacity_study",
+      "base_datetime": "2026-11-02 08:00:00",
+      "horizon": 12,
+      "comms_approval_slot": 4,
+      "unavailable": {
+        "W": [
+          3,
+          4
+        ]
+      },
+      "locks": {
+        "fsa-prin-39-2019 / W": 7
+      },
+      "deadlines": {
+        "fsa-prin-36-2019": 6
+      },
+      "project_note": "Constructed internal evidence-review project; preserve four distinct source notices.",
+      "seed_note": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred.",
+      "human_note": "Human planner: warehouse slot 7-9 is locked for notice fsa-prin-39-2019; preserve this booked review and do not mark it completed.",
+      "review_note": "Constructed internal evidence plan only; no inventory, recall completion or external communication is certified.",
+      "controller_start_updates": {},
+      "scenario_id": "current"
+    },
+    "warehouse_outage": {
+      "stage": 3,
+      "origin": "constructed_prospective_capacity_study",
+      "base_datetime": "2026-11-02 08:00:00",
+      "horizon": 12,
+      "comms_approval_slot": 4,
+      "unavailable": {
+        "W": [
+          3,
+          4,
+          9
+        ]
+      },
+      "locks": {
+        "fsa-prin-39-2019 / W": 7
+      },
+      "deadlines": {
+        "fsa-prin-36-2019": 6
+      },
+      "project_note": "Constructed internal evidence-review project; preserve four distinct source notices.",
+      "seed_note": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred.",
+      "human_note": "Human planner: warehouse slot 7-9 is locked for notice fsa-prin-39-2019; preserve this booked review and do not mark it completed.",
+      "review_note": "Constructed internal evidence plan only; no inventory, recall completion or external communication is certified.",
+      "controller_start_updates": {},
+      "scenario_id": "warehouse_outage"
+    },
+    "extended_day": {
+      "stage": 3,
+      "origin": "constructed_prospective_capacity_study",
+      "base_datetime": "2026-11-02 08:00:00",
+      "horizon": 13,
+      "comms_approval_slot": 4,
+      "unavailable": {
+        "W": [
+          3,
+          4,
+          9
+        ]
+      },
+      "locks": {
+        "fsa-prin-39-2019 / W": 7
+      },
+      "deadlines": {
+        "fsa-prin-36-2019": 6
+      },
+      "project_note": "Constructed internal evidence-review project; preserve four distinct source notices.",
+      "seed_note": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred.",
+      "human_note": "Human planner: warehouse slot 7-9 is locked for notice fsa-prin-39-2019; preserve this booked review and do not mark it completed.",
+      "review_note": "Constructed internal evidence plan only; no inventory, recall completion or external communication is certified.",
+      "controller_start_updates": {},
+      "scenario_id": "extended_day"
+    },
+    "extra_warehouse_cover": {
+      "stage": 3,
+      "origin": "constructed_prospective_capacity_study",
+      "base_datetime": "2026-11-02 08:00:00",
+      "horizon": 12,
+      "comms_approval_slot": 4,
+      "unavailable": {
+        "W": [
+          3,
+          4,
+          9
+        ]
+      },
+      "locks": {
+        "fsa-prin-39-2019 / W": 7
+      },
+      "deadlines": {
+        "fsa-prin-36-2019": 6
+      },
+      "project_note": "Constructed internal evidence-review project; preserve four distinct source notices.",
+      "seed_note": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred.",
+      "human_note": "Human planner: warehouse slot 7-9 is locked for notice fsa-prin-39-2019; preserve this booked review and do not mark it completed.",
+      "review_note": "Constructed internal evidence plan only; no inventory, recall completion or external communication is certified.",
+      "controller_start_updates": {},
+      "role_capacity": {
+        "W": 2
+      },
+      "scenario_id": "extra_warehouse_cover"
+    },
+    "approval_deadline_conflict": {
+      "stage": 3,
+      "origin": "constructed_prospective_capacity_study",
+      "base_datetime": "2026-11-02 08:00:00",
+      "horizon": 12,
+      "comms_approval_slot": 4,
+      "unavailable": {
+        "W": [
+          3,
+          4
+        ]
+      },
+      "locks": {
+        "fsa-prin-39-2019 / W": 7
+      },
+      "deadlines": {
+        "fsa-prin-36-2019": 4
+      },
+      "project_note": "Constructed internal evidence-review project; preserve four distinct source notices.",
+      "seed_note": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred.",
+      "human_note": "Human planner: warehouse slot 7-9 is locked for notice fsa-prin-39-2019; preserve this booked review and do not mark it completed.",
+      "review_note": "Constructed internal evidence plan only; no inventory, recall completion or external communication is certified.",
+      "controller_start_updates": {},
+      "scenario_id": "approval_deadline_conflict"
+    },
+    "warehouse_outage_and_late_comms": {
+      "stage": 3,
+      "origin": "constructed_prospective_capacity_study",
+      "base_datetime": "2026-11-02 08:00:00",
+      "horizon": 13,
+      "comms_approval_slot": 4,
+      "unavailable": {
+        "W": [
+          3,
+          4,
+          9
+        ],
+        "C": [
+          11,
+          12
+        ]
+      },
+      "locks": {
+        "fsa-prin-39-2019 / W": 7
+      },
+      "deadlines": {
+        "fsa-prin-36-2019": 6
+      },
+      "project_note": "Constructed internal evidence-review project; preserve four distinct source notices.",
+      "seed_note": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred.",
+      "human_note": "Human planner: warehouse slot 7-9 is locked for notice fsa-prin-39-2019; preserve this booked review and do not mark it completed.",
+      "review_note": "Constructed internal evidence plan only; no inventory, recall completion or external communication is certified.",
+      "controller_start_updates": {},
+      "scenario_id": "warehouse_outage_and_late_comms"
+    },
+    "two_slot_extension": {
+      "stage": 3,
+      "origin": "constructed_prospective_capacity_study",
+      "base_datetime": "2026-11-02 08:00:00",
+      "horizon": 14,
+      "comms_approval_slot": 4,
+      "unavailable": {
+        "W": [
+          3,
+          4,
+          9
+        ],
+        "C": [
+          11,
+          12
+        ]
+      },
+      "locks": {
+        "fsa-prin-39-2019 / W": 7
+      },
+      "deadlines": {
+        "fsa-prin-36-2019": 6
+      },
+      "project_note": "Constructed internal evidence-review project; preserve four distinct source notices.",
+      "seed_note": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred.",
+      "human_note": "Human planner: warehouse slot 7-9 is locked for notice fsa-prin-39-2019; preserve this booked review and do not mark it completed.",
+      "review_note": "Constructed internal evidence plan only; no inventory, recall completion or external communication is certified.",
+      "controller_start_updates": {},
+      "scenario_id": "two_slot_extension"
+    }
+  },
+  "preauthorized_final_proposal": "extended_day",
+  "source_input_sha256": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d"
+}

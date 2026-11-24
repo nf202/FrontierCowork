@@ -1,0 +1,14 @@
+FROM sf5-task30-native-arm64:20261008 AS native_tools
+FROM debian:bookworm-slim
+# Tool-only donor has apt-installed binaries/libraries and no task COPY layers.
+# The final image does not inherit the donor's filesystem layers.
+COPY --from=native_tools /usr /usr
+COPY --from=native_tools /etc/alternatives /etc/alternatives
+COPY --from=native_tools /etc/fonts /etc/fonts
+ENV LANG=C.UTF-8 LC_ALL=C.UTF-8 FOAM_ETC=/usr/share/openfoam/etc WM_PROJECT_DIR=/usr/share/openfoam OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+COPY public /task
+RUN mkdir -p /workspace /home/engineer && chmod -R a-w /task && chown -R 60000:60000 /workspace /home/engineer
+ENV HOME=/home/engineer
+WORKDIR /workspace
+USER 60000:60000
+CMD ["sleep","infinity"]

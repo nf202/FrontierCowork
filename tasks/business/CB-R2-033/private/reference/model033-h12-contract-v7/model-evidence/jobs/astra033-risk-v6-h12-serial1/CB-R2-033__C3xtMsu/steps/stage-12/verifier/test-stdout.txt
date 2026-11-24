@@ -1,0 +1,8 @@
+evaluate.py: OK
+risk_delivery.py: OK
+risk_policy.json: OK
+risk_reference.py: OK
+source_balances.csv: OK
+source_flows.csv: OK
+test.sh: OK
+{"reward": 0, "checks": 14589, "failed": [{"name": "review_preserved:('scope', 'Stage 11 only: approved mean5 point predictions, fixed February calibration from 19 residuals and March fixed empirical intervals at nominal 0.8 and 0.9 over 21 targets. No rolling intervals, calendar-half summaries or recommendation commissioned yet. Calibration awaits exact-version human review.')", "passed": false, "detail": null}, {"name": "review_preserved:('residual_sign', 'Residual is actual minus predicted, opposite to the original point forecast error. January is history, February calibration and March diagnostic evaluation. Offsets use only the 19 February residuals.')", "passed": false, "detail": null}]}

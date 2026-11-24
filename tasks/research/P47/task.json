@@ -1,0 +1,52 @@
+{
+  "schema_version": "CoworkBench-task-v0.2",
+  "task_version": 1,
+  "task_id": "P47",
+  "family_id": "bibliographic_scope_revision",
+  "instance_id": "openalex_battery_title_2018_2024",
+  "variant_id": "v1_broaden_restore_review",
+  "primary_scene": "research",
+  "features": [
+    "dynamic_collaboration"
+  ],
+  "research": {
+    "audit_features": {
+      "D": {
+        "status": "candidate",
+        "mechanism": "post-draft trusted delivery of changed title scope and withdrawn exclusion"
+      },
+      "X": {
+        "status": "candidate",
+        "mechanism": "ledger membership -> annual/type atlas -> independent DOCX recommendation"
+      }
+    }
+  },
+  "source": {
+    "type": "synthetic_anchored",
+    "request_authenticity": "constructed_request",
+    "source_id": "S13",
+    "manifest": "source_record.json"
+  },
+  "rights": {
+    "internal_eval": "allowed",
+    "training": "pending",
+    "redistribution": "pending"
+  },
+  "environment": {
+    "image": "coworkbench-research:20261031",
+    "image_id": "sha256:a26107e5bb02ad06e22351ad59c81ec1774d3620919f9e8a06c17cdfaca24541",
+    "network": "no-network",
+    "agent_user": "research",
+    "verifier": "separate no-network, artifacts copied"
+  },
+  "execution": {
+    "seconds": 5400,
+    "actions": 600,
+    "cumulative_across_stages": true,
+    "watchdog_seconds": 7200,
+    "formal_entry": "scripts/harbor_job.py + scripts/harbor_entry.py",
+    "missing_raw_telemetry": "infrastructure_invalid"
+  },
+  "status": "author_candidate_pending_independent_review_and_formal_reference",
+  "split_group": "S13_openalex_battery_title_scope"
+}

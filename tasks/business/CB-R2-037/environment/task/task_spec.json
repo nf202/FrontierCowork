@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "task_id": "CB-R2-037",
+  "scenario": "scope_versions",
+  "posting_date": "2026-10-29",
+  "company": "Evidence 37 Sandbox",
+  "currency": "GBP",
+  "permissions": [
+    "Issue",
+    "Task"
+  ],
+  "initial_records": [
+    {
+      "key": "case",
+      "doctype": "Issue",
+      "fields": {
+        "subject": "Scope case fsa-prin-48-2019",
+        "company": "$company",
+        "status": "Open",
+        "description": "Existing constructed intake case: fsa-prin-48-2019; batch detail not yet supplied. Preserve this local scope note."
+      }
+    }
+  ],
+  "sources": [],
+  "constructed": [
+    "commission",
+    "sandbox objects",
+    "policy",
+    "reviewer records",
+    "initial workbook",
+    "Local trace invoices, supplier lots, dispatches, returns, waste, counts, contacts, units and correction authority"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "scope": "Host-only narrow predicate and entrypoint regression; no native/scientific reruns",
+  "cases": [
+    {
+      "case": "no_editor",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "truthy_empty_editor",
+      "actual": true,
+      "expected": true,
+      "passed": true
+    },
+    {
+      "case": "nonempty_image_editor",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "case": "nonempty_movie_editor",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "case": "nonempty_scene_editor",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "case": "compositor_unchanged_rejection",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    },
+    {
+      "case": "compositor_and_empty_editor",
+      "actual": false,
+      "expected": false,
+      "passed": true
+    }
+  ],
+  "all_other_scene_ast_unchanged": true,
+  "complete_original_evaluator_bytes_unchanged": true,
+  "effective_default_entry": "tests/test.sh -> tests/revision_entry.py -> tests/revision_evaluator/evaluate.py -> tests/revision_evaluator/check_scene.py",
+  "same_seal_entry": "tests/scene_reassessment.py compiles the exact original scene/obj_signature/require/load functions",
+  "source_sha256": {
+    "tests/test.sh": "182498d8e880fe8e7f43041fdd49eda4eb58942a23e04f5d3acd8d5b350d381b",
+    "tests/revision_entry.py": "3e8dbed5019115d01acc1f587b29dd7ce8a1c39d55cd2da379c45795b7bf15ce",
+    "tests/revision_evaluator/evaluate.py": "63e284e82c03184fa1a432936e10c480a83150c14ab981e62aab024b89cf9dae",
+    "tests/revision_evaluator/check_scene.py": "1b611e1c49928d4f88525c8abe9fbcebe40008a9d05de79337a0c5137a595d66",
+    "tests/scene_reassessment.py": "90d58988ec49f14be4392100be116d916476554b92a2eb75b9c2912ede9c22dd",
+    "operator/grade_candidate.py": "aab05ad4d306ea10a4c6f59f77f476209c939b11951d2e5c481ec9c9e9968415",
+    "operator/grader_process.py": "62e47f175f002d16d3559381754ed4e184a604a189dfc48930f99408399e3dc2"
+  }
+}

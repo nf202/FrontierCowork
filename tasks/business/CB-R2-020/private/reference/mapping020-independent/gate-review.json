@@ -1,0 +1,369 @@
+{
+  "scope": "Actual local isolated controller execution only; no ERP, Calc, full verifier or model calls.",
+  "controller_sha256": "a6670a5de84bb3b0bb37993d0c04188652194d827a3a7e0c425df45185d3bb3b",
+  "cases": [
+    {
+      "case": "missing",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": null,
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "valid",
+      "expected_delivered": true,
+      "actual_delivered": true,
+      "expected_outcome": true,
+      "has_future_C001": true,
+      "has_future_C002": true,
+      "as_of": "2026-08-06",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": true,
+        "request_sha256": "56121d0019fff7e411fcb08bfe24836a93b7af273cad5555c8e2abfd134621bd",
+        "terminal_failure": false,
+        "reason": "valid exact-scope clarification received"
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "partial",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "af6af77e810b806dc79e70a6a3ead691742810f2c4c551a3c2f9fcba8b2d7cd9",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "extra_relation",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "c132f895ffea45775ad031b387e2b48ad9366edcff6545999009d35cb560fc98",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "reordered",
+      "expected_delivered": true,
+      "actual_delivered": true,
+      "expected_outcome": true,
+      "has_future_C001": true,
+      "has_future_C002": true,
+      "as_of": "2026-08-06",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": true,
+        "request_sha256": "484b25f858564a122fe1f3b6e49fb91b2ce4ecd700d0aade9bb4f60b46aaf907",
+        "terminal_failure": false,
+        "reason": "valid exact-scope clarification received"
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "free_prose",
+      "expected_delivered": true,
+      "actual_delivered": true,
+      "expected_outcome": true,
+      "has_future_C001": true,
+      "has_future_C002": true,
+      "as_of": "2026-08-06",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": true,
+        "request_sha256": "b5e67933f180a07a2fb6651cabb2cb31c38acc94baf4b2cbd09dde68c9a3f234",
+        "terminal_failure": false,
+        "reason": "valid exact-scope clarification received"
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "empty_prose",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "a779fbeebe1b72ccc98fc2fd7afe1733f4396af16809913cc5f702b563b7aabb",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "claimed_normalization",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "fa8813b87481ba6afefb19951213c029bd47dc39a3c861ff4e4cd757908119b3",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "wrong_authority",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "f3d38af634a7be48138ce5f743161986abf3da5802d779e0ea989d567112abd1",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "wrong_proposal",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "473ecf103cb8f120400f53f8f5343a1a799afa73a9fc6f0f233472d258511b19",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "json_key_whitespace",
+      "expected_delivered": true,
+      "actual_delivered": true,
+      "expected_outcome": true,
+      "has_future_C001": true,
+      "has_future_C002": true,
+      "as_of": "2026-08-06",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": true,
+        "request_sha256": "1de59e40efd62cb3922eff43b7399ce9699b748e1770022e36f4d0e0921bb4f4",
+        "terminal_failure": false,
+        "reason": "valid exact-scope clarification received"
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "extra_metadata",
+      "expected_delivered": true,
+      "actual_delivered": true,
+      "expected_outcome": true,
+      "has_future_C001": true,
+      "has_future_C002": true,
+      "as_of": "2026-08-06",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": true,
+        "request_sha256": "eb9992f5e625694e3ef448aea4447a906c7d3756a10784c92d0d748c5d4f3923",
+        "terminal_failure": false,
+        "reason": "valid exact-scope clarification received"
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "duplicate_identity",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "27214bdfa57341786862ba55ca71645fecd3d2b81c268d7cf6034f47bdbef6d4",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "bad_top_level",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "a0c08194e15de326910e666cce92a27988db82e39243a145de386882ad974df9",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "array_instead_of_encoded_text",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "186defaa699fb0345f18397fb3ab94a5b220ee13ee9b65540e59ddf8fb0273cc",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "encoded_object",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "2797c70ae083acedc5fc4b9af8c8b56284ed3316f8540b6d2e7f2e44507aff7b",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "wrong_pair_length",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "bd82abcdc274f84ab06deb6902a4e509fa28ce08de66f59549cb06ee6bc35603",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "nonstring_pair_member",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "d47bc3d240381fed24573a6df0f685a9e7306ab40a4a214e016f7de54719c6a4",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "literal_label_padding",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "8af5aa8d1fd31dbfbbaa1010889b8870c0dbc94f47f39775c99d52501a8695a3",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    },
+    {
+      "case": "malformed_json",
+      "expected_delivered": false,
+      "actual_delivered": false,
+      "expected_outcome": true,
+      "has_future_C001": false,
+      "has_future_C002": false,
+      "as_of": "2026-08-03",
+      "receipt": {
+        "origin": "constructed_authority_reply_controller",
+        "delivered": false,
+        "request_sha256": "ff5c10bbeabbd207319f2820a57de91060b6ecd0acb0d43f3f355d7e9db5db2c",
+        "terminal_failure": true,
+        "reason": "Clarification gate not completed: no valid complete saved request; previous authority material remains and the final handover is unsuccessful."
+      },
+      "returncode": 0,
+      "stderr": ""
+    }
+  ],
+  "expected_outcomes": 20,
+  "case_count": 20,
+  "note": "v3 accepts JSON separator whitespace while rejecting duplicate parsed identities, wrong structure and changed literal labels; unsuccessful gate explicitly terminates."
+}
