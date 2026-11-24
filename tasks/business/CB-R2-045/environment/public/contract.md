@@ -1,4 +1,4 @@
-# CB-R2-045: 卫生证据更新待定与审批隔离
+# CB-R2-045: Pending hygiene-evidence updates and approval isolation
 
 Operate the installed native ERPNext Supplier workflow "Candidate evidence review". It has Draft, Needs Evidence and Approved states. Policy and independently supplied internal signoffs are available now; signature decisions are constructed, explicitly labeled and scoped to a policy ID. A signature for another policy does not authorize the present one.
 

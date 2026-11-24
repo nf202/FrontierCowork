@@ -1,10 +1,10 @@
-# constructed｜采购研究委托 BR-P04-01
-场景日期：2024-01-08 18:00 UTC。主体：模拟客户采购负责人。作者：P04业务修订作者；实际编制日期2026-10-31。权限：本地内部评估使用，非真实客户授权，不可联系任何机构。
+# constructed｜Procurement Research Commission BR-P04-01
+Scenario date: 2024-01-08 18:00 UTC. Principal: simulated client procurement lead. Author: P04 business revision author; actual preparation date 2026-10-31. Authority: for local internal evaluation only; not a real client authorization; do not contact any institution.
 
-会议要决定下一轮问什么、向谁问、何时问，以及哪些金额能作有条件预算讨论。官方13个工作流与预计15项资本计划须分清；不能自行扩成15份服务。两lot、RIBA阶段、建设额及差额、分聘与共同设计接口均应从公告确认。
+The meeting must decide what to ask in the next round, whom to ask, and when, and which amounts may be used for conditional budget discussion. The 13 official workstreams must be kept distinct from the anticipated 15-item capital plan; do not expand them into 15 services on your own. The two lots, RIBA stages, construction values and differences, and the separate-appointment and joint-design interfaces should all be confirmed from the notices.
 
-新增 SR-A/B/C 为模拟供应商给采购桌的范围回复，SF-01 是同一轮费用的阶段分配，SD-01 是模拟客户资料管理员的请求/交付清单。回复中的假设不是官方范围，计划日期不是已完成证明。清单没有附带任何真实调查成果。官方公告支撑公开采购事实，新增材料仅支撑模拟情景内的询证判断。后到官方事实可检验这些假设，但不能使模拟记录变成真实内部证据。
+The new SR-A/B/C are scope replies from simulated suppliers to the procurement desk, SF-01 is the stage allocation of the same round of fees, and SD-01 is the request/delivery list of the simulated client's records administrator. Assumptions in the replies are not official scope, and planned dates are not proof of completion. The list does not come with any real survey outputs. The official notices support public procurement facts; the new materials support only inquiry judgments within the simulated scenario. Later-arriving official facts may test these assumptions, but cannot turn simulated records into real internal evidence.
 
-报价总额、旧两类补项、预先约定的lead减项保持原值。新增回复细化包含和假设，不构成新的最终承诺，也未取消quote_terms。请辨认阶段表中的金额分配能说明什么、不能说明什么；不把阶段分配当服务拆价，不把条件小计当完整同口径净价。
+The quote totals, the two old categories of add-ons, and the pre-agreed lead credits keep their original values. The new replies refine inclusions and assumptions; they are not new final commitments and do not cancel quote_terms. Identify what the amount allocations in the stage table can and cannot show; do not treat stage allocations as service price breakdowns, and do not treat conditional subtotals as complete like-for-like net prices.
 
-给负责人一份可交接的闭合清单：问题对应的工作流/服务、依据及冲突、应答主体、所需证据/接受条件、受阻决定与询证先后。无需机械逐文件摘录，不设条目、字数或页数门槛。保留有价值且有据的原研究，允许询证结论不变。
+Give the lead a handover-ready closure list: the workstream/service each question relates to, the basis and conflicts, the responding party, the evidence/acceptance conditions required, the blocked decision, and the inquiry sequence. No mechanical file-by-file excerpting is needed, and there are no thresholds for items, word count, or page count. Retain valuable, evidence-based original research; an unchanged inquiry conclusion is allowed.

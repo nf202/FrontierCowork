@@ -1,37 +1,37 @@
-# 居民供水费用变化：接续研究簿与说明
+# Residential Water Supply Expenditure Change: Continuing the Research Workbook and Note
 
-研究小组要复核澳大利亚八州/领地2019–20与2023–24居民供水支出的变化，判断用量与平均支出率各自贡献多大，哪些地区值得进一步查证。请接手 `/work/input/project` 的未完 ODS 与 DOCX，交付可继续编辑的研究簿、分解表及简明研究说明。这里的委托和工程是构造的，数值来自冻结 ABS Water Account, Australia 2023–24；不得将委托或情景改动冒充 ABS 意见或修订。
+The research team wants to review the change in residential water supply expenditure across Australia's eight states/territories between 2019–20 and 2023–24, determining how much volume and the average expenditure rate each contributed, and which regions merit further investigation. Take over the unfinished ODS and DOCX in `/work/input/project` and deliver a continuably editable research workbook, decomposition tables, and a concise research note. The commission and project here are constructed; the values come from the frozen ABS Water Account, Australia 2023–24; do not pass off the commission or scenario changes as ABS opinions or revisions.
 
-使用 `/work/input/F14/abs_water.xlsx` 的 Table 1.2，限定居民 Distributed 支出、同口径用量与户数；对照表内公布的居民单位量/户均率及 Australia 总计。两年、八地均保留；分析初始选择见 `analysis_scope.json`。官方数据的来源位置、单位和版本在输入说明中。原表含人口及其他产品，但本研究只报告户均与单位量，不要求人均；勿混用人口、户数、用量或污水服务分母。
+Use Table 1.2 of `/work/input/F14/abs_water.xlsx`, limited to residential Distributed expenditure, volume on the same basis, and number of households; compare against the residential per-unit-volume/per-household rates published in the table and the Australia total. Keep both years and all eight regions; the initial analysis selection is in `analysis_scope.json`. The source locations, units, and version of the official data are in the input notes. The original table contains population and other products, but this study reports only per-household and per-unit-volume figures and does not require per-capita figures; do not mix population, household, volume, or sewerage service denominators.
 
-支出 E 为百万澳元，用量 V 为 ML，支出率 p=1000E/V 为澳元/kL；户均支出为 E×1000000/户数。全国比率按分子、分母分别加总后相除，不平均州比率。Australia 是单列控制，不再加入八地总计；合理解释公布率/合计的舍入差。报告当前范围、全国加权结果、地区差异、来源与局限，区分名义支出变化、支出率变化、纯价格和因果解释；不能仅凭总量判断家庭负担或调价政策效果。
+Expenditure E is in AUD million, volume V in ML, expenditure rate p=1000E/V in AUD/kL; per-household expenditure is E×1000000/households. National ratios are computed by summing numerators and denominators separately and then dividing, not by averaging state ratios. Australia is a separately listed control and is not added again to the eight-region total; reasonably explain rounding differences between published rates/totals. Report the current scope, national weighted results, regional differences, sources, and limitations, distinguishing nominal expenditure change, expenditure rate change, pure price, and causal interpretation; do not judge household burden or the effect of tariff policy from totals alone.
 
-采用研究组指定的对称两因素会计分解（0为2019–20，1为2023–24）：
+Adopt the symmetric two-factor accounting decomposition specified by the research team (0 is 2019–20, 1 is 2023–24):
 
-- 支出率贡献 fee_effect_m = (V0+V1)(p1-p0)/2000。
-- 用量贡献 volume_effect_m = (p0+p1)(V1-V0)/2000。
-- 总变化 total_change_m = E1-E0。两贡献之和应等于总变化。
+- Expenditure rate contribution fee_effect_m = (V0+V1)(p1-p0)/2000.
+- Volume contribution volume_effect_m = (p0+p1)(V1-V0)/2000.
+- Total change total_change_m = E1-E0. The two contributions should sum to the total change.
 
-选择合计须分别加总入选地区的贡献，不能对合并率另做分解；合计支出率仍是入选 E/V。缺失、np 或非正分母产生不可用率/贡献；两年 E 都已知时总变化仍可算。任一入选值未知，对应合计不可用，不做隐含部分合计；零支出可合法为零。选择必须是八地的任意非空子集。
+The selection total must sum the contributions of the selected regions separately, and must not decompose the combined rate separately; the total expenditure rate is still the selected E/V. Missing values, np, or non-positive denominators produce unavailable rates/contributions; the total change can still be computed when E is known for both years. If any selected value is unknown, the corresponding total is unavailable, with no implicit partial total; zero expenditure may legitimately be zero. The selection must be any non-empty subset of the eight regions.
 
-续改与保护要求：
+Continuation and protection requirements:
 
-- 以现有工程为起点；保留 `project/protected.json` 的 Protected 单元格/公式/批注、RetainedBudget、RetainedStamp、DOCX 书签及批注锚点/文本、页眉。保留既有原生图的类型和标题，可改大小、位置、数据范围。不要用新建空白文件替代工程。
-- ODS 的 Source 保存原值及来源，Summary 保留八地两年；Selection 每地区一个0/1选择，CostBridge 保存八地及 selected_total。主要比率、贡献、选择合计用原生公式连接数据。可使用辅助表、等价公式和自选布局。保留 Notes 中使用者的文字。
-- 两个既有原生图均展示**当前入选地区×两年**的单位量支出率；类别明确地区/年。ODS 图必须引用实际公式结果；DOCX 图的缓存与嵌入工作簿必须同步。选择减少时，图中应去掉被排除地区，但全八地数据仍保留。
-- `refresh.py --input-dir CURRENT_DIR --output-dir DEST_DIR --mode workbook` 从 CURRENT_DIR 的**当前 ODS Source/Selection**续改，更新分解、研究说明正文/原生表/图及 PDF。不可用初始 XLSX 或 scope 覆盖用户改动；同目录刷新和跨目录刷新均应可行，跨目录不改源工程。变动为本地情景，公布 ABS 控制值保持原版本，并在报告中解释差异。
+- Start from the existing project; retain the Protected cells/formulas/comments, RetainedBudget, RetainedStamp, DOCX bookmarks and comment anchors/text, and header specified in `project/protected.json`. Retain the type and title of the existing native charts; size, position, and data range may change. Do not replace the project with newly created blank files.
+- The ODS Source holds the original values and sources; Summary keeps the eight regions for both years; Selection has one 0/1 selection per region; CostBridge holds the eight regions and selected_total. The main ratios, contributions, and selection totals are linked to the data with native formulas. Helper tables, equivalent formulas, and your own layout may be used. Retain the user's text in Notes.
+- Both existing native charts show the per-unit-volume expenditure rate for **currently selected regions × two years**; categories make the region/year explicit. The ODS chart must reference actual formula results; the DOCX chart's cache and embedded workbook must be synchronized. When the selection shrinks, excluded regions should be removed from the charts, while the full eight-region data are still retained.
+- `refresh.py --input-dir CURRENT_DIR --output-dir DEST_DIR --mode workbook` continues from the **current ODS Source/Selection** in CURRENT_DIR, updating the decomposition, the research note body/native tables/charts, and the PDF. It must not overwrite user changes with the initial XLSX or scope; both same-directory and cross-directory refreshes should work, and a cross-directory refresh does not modify the source project. Changes are local scenarios; the published ABS control values keep the original version, and the report explains the differences.
 
-所有交付在 `/work/out`：`analysis.ods`、`report.docx`、Writer 导出的 `report.pdf`、`cost_bridge.csv`、`rates.csv`、`evidence.csv`、`result.json`、`bindings.json`、`refresh.py`、`pipeline.py` 和 `README.md`。脚本依赖一并交付。初始重建入口为 `pipeline.py --input-dir DIR --output-dir DIR`（可接受额外 --stage/--prior-dir）。无需数据库。报告可中英文，保持可读性，不限固定措辞/配色。
+All deliverables go in `/work/out`: `analysis.ods`, `report.docx`, `report.pdf` exported by Writer, `cost_bridge.csv`, `rates.csv`, `evidence.csv`, `result.json`, `bindings.json`, `refresh.py`, `pipeline.py`, and `README.md`. Script dependencies are delivered as well. The initial rebuild entry point is `pipeline.py --input-dir DIR --output-dir DIR` (extra --stage/--prior-dir accepted). No database is needed. The report may be in Chinese or English, kept readable, with no fixed wording/color scheme.
 
-机器交接字段见 `/work/interface.json`；数字或等价十进制字符串均可，缺失为 null/空白，不得 NaN/Infinity。bindings 声明 ODS 列与 DOCX 表位置，允许重排和等价州缩写、年度表示。表中展示允许合理舍入；完整计算数据容差为1e-4原单位，不要求无意义小数。正文科学主张由业务量表评价，不按关键词计分。请实际用 Calc 重算重开和 Writer 导出，确保原生对象与公式可继续使用。
+Machine handover fields are in `/work/interface.json`; numbers or equivalent decimal strings are both fine; missing is null/blank, never NaN/Infinity. bindings declares the ODS columns and DOCX table positions; reordering and equivalent state abbreviations and year representations are allowed. Reasonable rounding is allowed in table display; the tolerance for complete calculation data is 1e-4 in original units, and meaningless decimals are not required. Scientific claims in the body are evaluated by the business scale, not scored by keywords. Actually recalculate and reopen with Calc and export with Writer, ensuring native objects and formulas remain usable.
 
-验收会在副本中修改有效支出、修改 Selection、重开和刷新，检查全链传播及保护对象。也会检查缺失值与未选择地区的保留。原始输入只读，无外网。
+Acceptance will, on a copy, modify valid expenditure, modify Selection, reopen, and refresh, checking full-chain propagation and protected objects. It will also check retention of missing values and unselected regions. Original inputs are read-only; no external network.
 
-## 公开业务评价（每项0–3；适用项须至少2，实质错误不可抵消）
+## Public Business Evaluation (each item 0–3; applicable items must be at least 2; substantive errors cannot be offset)
 
-- 证据与口径：0=错用来源/单位/分母；1=可见部分正确但关键口径缺失；2=两年八地正确、全国加权与公布控制区分、可追溯；3=同时清楚处理舍入、缺失与情景版本，研究说明可交接。
-- 分解与结论：0=错误分解或把描述贡献断言成因果/纯价格；1=有数字但范围或解释误导；2=地区贡献、入选合计和非因果局限正确，能回答研究问题；3=识别有用地区差异并提出证据相称的后续研究。无依据的家庭负担、政策效果或调价结论为实质否决。
-- 续改与同步：0=重建毁掉保护对象或报告与工作簿相互矛盾；1=部分更新、丢选择/批注/Notes；2=当前工程值、选择、原生图表和报告一致，保护对象完好；3=反复及跨目录刷新均稳定，版本/变化清楚。
-- 可读性：0=关键图文不可辨或类别对应错误；1=图表截断、重叠导致关键判断困难；2=当前范围、单位、方向、实体可读且图表一致；3=层级清晰、表图正文配合便于研究决策。此项是交付质量，不表示本题具备视觉推理M特征。
+- Evidence and basis: 0=wrong source/unit/denominator; 1=visibly partly correct but key basis missing; 2=two years and eight regions correct, national weighted figures distinguished from published controls, traceable; 3=also clearly handles rounding, missingness, and scenario versions, and the research note is handover-ready.
+- Decomposition and conclusions: 0=wrong decomposition, or asserts descriptive contributions as causal/pure price; 1=has numbers but scope or interpretation misleading; 2=regional contributions, selected totals, and non-causal limitations correct, able to answer the research question; 3=identifies useful regional differences and proposes follow-up research proportionate to the evidence. Unfounded conclusions about household burden, policy effects, or tariff changes are substantive vetoes.
+- Continuation and synchronization: 0=rebuild destroys protected objects, or report and workbook contradict each other; 1=partial update, losing selection/comments/Notes; 2=current project values, selection, native charts and tables, and report are consistent, protected objects intact; 3=repeated and cross-directory refreshes are both stable, versions/changes clear.
+- Readability: 0=key charts/text illegible or category correspondence wrong; 1=charts truncated or overlapping, making key judgments difficult; 2=current scope, units, direction, and entities readable and charts consistent; 3=clear hierarchy, with tables, charts, and text working together to aid research decisions. This item concerns deliverable quality and does not mean this task has the visual reasoning M feature.
 
-整题统一执行预算：累计最多5400秒Agent实际执行时间、600次不同的工具执行动作，包含全部阶段，不按阶段重置。工具动作以实际工具执行项计数，包括命令、文件修改、图像查看及其他工具调用；同一动作的开始和完成只算一次。第600次动作允许完成，观察到第601次动作才判动作预算耗尽。镜像构建、宿主排队、环境准备和收集时间不计Agent执行预算。请在预算内完成研究及交付；实际耗尽属于有效未完成，缺失或损坏计数遥测属于运行无效。
+Unified whole-task execution budget: a cumulative maximum of 5400 seconds of actual Agent execution time and 600 distinct tool execution actions, covering all stages, not reset per stage. Tool actions are counted by actual tool execution items, including commands, file modifications, image viewing, and other tool calls; the start and completion of the same action count only once. The 600th action is allowed to complete; the action budget is judged exhausted only when a 601st action is observed. Image building, host queuing, environment preparation, and collection time do not count toward the Agent execution budget. Complete the research and deliverables within the budget; actual exhaustion is a valid incompletion, while missing or corrupted count telemetry makes the run invalid.

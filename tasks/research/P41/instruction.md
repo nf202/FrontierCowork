@@ -1,12 +1,12 @@
-# 出版日期口径的交接裁定
-你接手城市热环境文献组的一份未完成日期证据簿。请读 `/work/input` 的移交说明、已签计划、固定Crossref元数据和工作簿批注，确定本次publication口径与研究窗口，续改工作簿供编辑会使用。
+# Handover Ruling on the Publication Date Basis
+You are taking over an unfinished date evidence workbook from the urban heat environment literature group. Read the handover note, the signed plan, the fixed Crossref metadata, and the workbook comments in `/work/input`, determine the publication basis and research window for this round, and continue the workbook for use at the editorial meeting.
 
-交付 `/work/out/evidence.xlsx` 一份原生可编辑工作簿：完成全部固定候选的confirmed/possible/excluded/missing清单（可用等价中文标签），逐条可追溯到DOI、实际日期字段及原数组，说明粒度、区间与判定；汇总清单计数，记录范围裁定依据、旧预览受影响处、未决问题及其影响/补证建议。无需额外报告、脚本或图。
+Deliver one native editable workbook, `/work/out/evidence.xlsx`: complete the confirmed/possible/excluded/missing list for all fixed candidates (equivalent Chinese labels may be used), with each entry traceable to the DOI, the actual date field, and the original array, explaining the granularity, interval, and determination; summarize the list counts, and record the basis for the scope ruling, the places affected by the old preview, open issues, and their impact/evidence-gathering recommendations. No additional report, script, or chart is needed.
 
-按附件明确的续改授权保护已完成工作、既有批注和历史记录；可新增答复及更正。已完成区域不得删掉后重造。待修区域可用便于接手的等价布局、列名与日期类型。单一可筛选总表或分别列四张清单均可；无须特定颜色、公式实现或固定措辞。必要的范围、证据和不确定性须在本簿直接读到。
+Following the continuation authorization stated in the attachment, protect completed work, existing comments, and historical records; replies and corrections may be added. Completed areas must not be deleted and recreated. Areas to be fixed may use equivalent layouts, column names, and date types convenient for the successor. A single filterable master table or four separate lists are both fine; no specific colors, formula implementation, or fixed wording are required. The necessary scope, evidence, and uncertainty must be directly readable in this workbook.
 
-只用冻结输入；不要下载全文或做外部通信。材料中的项目、签批、人员角色及半成品均为构造；原始书目记录来自真实固定Crossref样本。日期筛选与全文纳入判断须分清。
+Use only the frozen inputs; do not download full texts or communicate externally. The project, sign-offs, personnel roles, and half-finished work in the materials are all constructed; the original bibliographic records come from a real fixed Crossref sample. Distinguish date screening from full-text inclusion judgments.
 
-公开验收标准见 `/work/rubric.md`。交付后应在原生表格应用中重开核对可读、可编辑和计数一致。
+The public acceptance criteria are in `/work/rubric.md`. After delivery, reopen it in a native spreadsheet application to check that it is readable, editable, and that counts are consistent.
 
-整题统一执行预算：累计最多5400秒Agent实际执行时间、600次不同的工具执行动作，包含全部阶段，不按阶段重置。工具动作以实际工具执行项计数，包括命令、文件修改、图像查看及其他工具调用；同一动作的开始和完成只算一次。第600次动作允许完成，观察到第601次动作才判动作预算耗尽。镜像构建、宿主排队、环境准备和收集时间不计Agent执行预算。请在预算内完成研究及交付；实际耗尽属于有效未完成，缺失或损坏计数遥测属于运行无效。
+Unified whole-task execution budget: a cumulative maximum of 5400 seconds of actual Agent execution time and 600 distinct tool execution actions, covering all stages, not reset per stage. Tool actions are counted by actual tool execution items, including commands, file modifications, image viewing, and other tool calls; the start and completion of the same action count only once. The 600th action is allowed to complete; the action budget is judged exhausted only when a 601st action is observed. Image building, host queuing, environment preparation, and collection time do not count toward the Agent execution budget. Complete the research and deliverables within the budget; actual exhaustion is a valid incompletion, while missing or corrupted count telemetry makes the run invalid.

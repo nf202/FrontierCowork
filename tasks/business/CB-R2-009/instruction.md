@@ -65,7 +65,7 @@ Read the standing contract in input/contract.md.
 
 ## Fixed checkpoint 2
 
-按开题委托单列矛盾组合证据，不静默修正；保留材料解歧并更新分层。
+As commissioned at opening, report the contradictory-combination evidence separately without silently correcting it; preserve the material-based disambiguation and update the segmentation.
 
 Continue the scoped packet and preserve its decision/history under input/contract.md.
 

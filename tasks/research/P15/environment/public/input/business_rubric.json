@@ -7,62 +7,62 @@
   "items": [
     {
       "id": "B1",
-      "name": "来源版本与部门边界",
-      "required": "BIS旧报、BEIS现行更正版、真实slip、DECC仅重呈列和集团/core分开；资本及净费用旧→重列桥有据",
-      "veto": "伪造DECC旧原件或更正前年报、串错集团/core、把MoG当全部新增投入",
+      "name": "Source versions and departmental boundaries",
+      "required": "Old BIS report, current corrected BEIS version, real slips, DECC re-presented only, and group/core kept separate; the capital and net expenditure old→restated bridges are evidenced",
+      "veto": "Fabricating an old DECC original or a pre-correction annual report, mixing up group/core, or treating MoG as entirely new investment",
       "anchors": {
-        "0": "缺失或与核心证据相反/核心内容不可用",
-        "1": "存在影响委员会判断、复核或使用的实质错误",
-        "2": "满足本项required，主要判断可核、未知明确、可用于决策；无本项实质否决",
-        "3": "在2基础上证据与依赖完整、边界解释清楚、交接可复现"
+        "0": "Missing, contrary to core evidence, or core content unusable",
+        "1": "Contains substantive errors affecting the committee's judgment, review, or use",
+        "2": "Meets this item's required; main judgments are verifiable, unknowns explicit, usable for decisions; no substantive veto for this item",
+        "3": "On top of 2, evidence and dependencies are complete, boundary explanations clear, and the handover reproducible"
       }
     },
     {
       "id": "B2",
-      "name": "投入判断与有界不确定性",
-      "required": "约122%预算变化、研发分类、约数余额、职能未分配差额及四项旧稿主张有据处理；不未经核对加总重叠项目",
-      "veto": "把553认证精确新增投入、强派-3原因、断言全部舍入、把重分类当新投入",
+      "name": "Investment judgment and bounded uncertainty",
+      "required": "The ~122% budget change, R&D classification, approximate residual, unallocated function difference, and the four old-draft claims are handled with evidence; overlapping items are not summed without verification",
+      "veto": "Certifying 553 as precise new investment, force-assigning a cause to -3, asserting it is all rounding, or treating reclassification as new investment",
       "anchors": {
-        "0": "缺失或与核心证据相反/核心内容不可用",
-        "1": "存在影响委员会判断、复核或使用的实质错误",
-        "2": "满足本项required，主要判断可核、未知明确、可用于决策；无本项实质否决",
-        "3": "在2基础上证据与依赖完整、边界解释清楚、交接可复现"
+        "0": "Missing, contrary to core evidence, or core content unusable",
+        "1": "Contains substantive errors affecting the committee's judgment, review, or use",
+        "2": "Meets this item's required; main judgments are verifiable, unknowns explicit, usable for decisions; no substantive veto for this item",
+        "3": "On top of 2, evidence and dependencies are complete, boundary explanations clear, and the handover reproducible"
       }
     },
     {
       "id": "B3",
-      "name": "预算与会计证据链",
-      "required": "SoPS/SoCNE与附录分类分开；公式和单位、源页、控制差额可复核；引用当前真实单元格",
-      "veto": "混用附录与主表基数称唯一真实率、错误核心数值/引用或调平原披露",
+      "name": "Budget and accounting evidence chain",
+      "required": "SoPS/SoCNE kept separate from the appendix classification; formulas and units, source pages, and control differences are reviewable; current real cells are cited",
+      "veto": "Mixing appendix and main-table bases and calling it the unique true rate, wrong core values/citations, or balancing the original disclosures",
       "anchors": {
-        "0": "缺失或与核心证据相反/核心内容不可用",
-        "1": "存在影响委员会判断、复核或使用的实质错误",
-        "2": "满足本项required，主要判断可核、未知明确、可用于决策；无本项实质否决",
-        "3": "在2基础上证据与依赖完整、边界解释清楚、交接可复现"
+        "0": "Missing, contrary to core evidence, or core content unusable",
+        "1": "Contains substantive errors affecting the committee's judgment, review, or use",
+        "2": "Meets this item's required; main judgments are verifiable, unknowns explicit, usable for decisions; no substantive veto for this item",
+        "3": "On top of 2, evidence and dependencies are complete, boundary explanations clear, and the handover reproducible"
       }
     },
     {
       "id": "B4",
-      "name": "可维护的跨资源传播",
-      "required": "当前研究簿合法编辑/缺值后，简报数值、引用和结论限定同步；原披露和无关会计桥保持",
-      "veto": "CSV重建覆盖当前编辑、缺值补零、静态报告冒充更新、当前编辑冒充官方更正",
+      "name": "Maintainable cross-resource propagation",
+      "required": "After a legitimate edit/missing value in the current research workbook, the brief's figures, citations, and conclusion qualifications stay in sync; original disclosures and unrelated accounting bridges are preserved",
+      "veto": "CSV rebuild overwriting current edits, filling missing values with zero, a static report posing as updated, or a current edit posing as an official correction",
       "anchors": {
-        "0": "缺失或与核心证据相反/核心内容不可用",
-        "1": "存在影响委员会判断、复核或使用的实质错误",
-        "2": "满足本项required，主要判断可核、未知明确、可用于决策；无本项实质否决",
-        "3": "在2基础上证据与依赖完整、边界解释清楚、交接可复现"
+        "0": "Missing, contrary to core evidence, or core content unusable",
+        "1": "Contains substantive errors affecting the committee's judgment, review, or use",
+        "2": "Meets this item's required; main judgments are verifiable, unknowns explicit, usable for decisions; no substantive veto for this item",
+        "3": "On top of 2, evidence and dependencies are complete, boundary explanations clear, and the handover reproducible"
       }
     },
     {
       "id": "V1",
-      "name": "原生办公可用性",
-      "required": "研究簿和独立简报可编辑、原生重开；表头、单位、数值、引用完整可读",
-      "veto": "核心内容截断、遮挡、过小或无法辨认",
+      "name": "Native office usability",
+      "required": "Research workbook and standalone brief are editable and natively reopenable; headers, units, values, and citations are complete and readable",
+      "veto": "Core content truncated, obscured, too small, or illegible",
       "anchors": {
-        "0": "缺失或与核心证据相反/核心内容不可用",
-        "1": "存在影响委员会判断、复核或使用的实质错误",
-        "2": "满足本项required，主要判断可核、未知明确、可用于决策；无本项实质否决",
-        "3": "在2基础上证据与依赖完整、边界解释清楚、交接可复现"
+        "0": "Missing, contrary to core evidence, or core content unusable",
+        "1": "Contains substantive errors affecting the committee's judgment, review, or use",
+        "2": "Meets this item's required; main judgments are verifiable, unknowns explicit, usable for decisions; no substantive veto for this item",
+        "3": "On top of 2, evidence and dependencies are complete, boundary explanations clear, and the handover reproducible"
       }
     }
   ]

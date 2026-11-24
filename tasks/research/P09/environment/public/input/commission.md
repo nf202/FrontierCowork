@@ -1,9 +1,9 @@
-# 委托身份与使用边界 — constructed
+# Commission Identity and Usage Boundaries — constructed
 
-记录ID：P09-COM-01；场景时间：2026-10-01 09:00 UTC（模拟，非实际通信时间）。主体：模拟政策研究办公室；签发角色：编辑负责人；收件角色：环境政策研究员。作者编制日：2026-10-31。
+Record ID: P09-COM-01; scenario time: 2026-10-01 09:00 UTC (simulated, not an actual communication time). Principal: simulated Policy Research Office; issuing role: editorial lead; receiving role: environmental policy researcher. Author preparation date: 2026-10-31.
 
-用途是决定简报可发布的表述及补证行动，不是政策效果评价、机构绩效排名或企业行为证明。编辑有权改变模拟简报用途，无权修改Defra事实或宣布官方统计发布。质量、份额、变化分别使用吨、百分比、百分点。
+The purpose is to decide the publishable statements in the brief and the evidence-gathering actions; it is not a policy effectiveness evaluation, an institutional performance ranking, or proof of corporate behavior. The editor has the authority to change the purpose of the simulated brief but not to modify Defra facts or announce an official statistics release. Mass, share, and change use tonnes, percent, and percentage points respectively.
 
-真实资料：source_index.json登记的已取得Defra ODS及官方摘录，包括原有Notes。构造内容：本委托、角色、编辑流程、固定标准和筛选规则。真实内部日志、逐单元格修订桥、机构未公开条款均未取得。引用公开来源不等于这些模拟角色真实存在。补证行动只写入交接报告，不发送给任何外部人员。
+Real materials: the obtained Defra ODS and official excerpts registered in source_index.json, including the original Notes. Constructed content: this commission, the roles, the editorial workflow, the fixed standard, and the screening rules. Real internal logs, cell-by-cell revision bridges, and unpublished institutional terms were not obtained. Citing public sources does not mean these simulated roles really exist. Evidence-gathering actions are only written into the handover report and are not sent to any external person.
 
-内部候选编制/评测限既有登记范围；整包训练和再分发权限仍pending。官方资产保留原署名与OGL例外，不将构造文件冒充官方证据。
+Internal candidate preparation/evaluation is limited to the existing registered scope; full-package training and redistribution permissions are still pending. Official assets retain their original attribution and OGL exceptions; do not pass off constructed files as official evidence.

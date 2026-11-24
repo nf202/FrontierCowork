@@ -1,47 +1,47 @@
-# Q68 空间研究索引迁移：Shapely双版本的候选筛选与边界关系
+# Q68 Spatial Research Index Migration: Candidate Screening and Boundary Relationships Across Two Shapely Versions
 
-你是研究助理。修复一个将USGS地震点与Natural Earth国家多边形连接的研究脚本，在Shapely 1.8.5.post1和2.0.6中生成一致的空间候选审计和国家/海域标签。
+You are a research assistant. Fix a research script that joins USGS earthquake points with Natural Earth country polygons, producing consistent spatial candidate audits and country/sea labels under Shapely 1.8.5.post1 and 2.0.6.
 
-## 资料与分析范围
+## Materials and Analysis Scope
 
-使用50m Admin-0地图与真实2023地震点，仅做粗尺度几何归属研究，不作主权/震害结论。经纬度为EPSG:4326，lon归一到[-180,180)，lat保持；STRtree仅返回包围盒候选，最终必须用covers判断边界点。多国覆盖时返回按ADM0_A3排序的全集并标ambiguous，不任意选第一个；无覆盖标unassigned，不称“没有地震”。不计算经纬度平面面积。
+Use the 50m Admin-0 map and real 2023 earthquake points for coarse-scale geometric attribution research only, not sovereignty/earthquake damage conclusions. Longitude/latitude are EPSG:4326; normalize lon to [-180,180) and keep lat; STRtree returns only bounding-box candidates, and boundary points must ultimately be judged with covers. When multiple countries cover a point, return the full set sorted by ADM0_A3 and mark it ambiguous, rather than arbitrarily choosing the first; with no coverage mark it unassigned, and do not call it "no earthquakes". Do not compute areas on the longitude/latitude plane.
 
-只使用input中的冻结素材。机构真实数据与本题构造委托分开；不得把模拟评审消息称为来源机构意见。
+Use only the frozen materials in input. Keep the agencies' real data separate from this task's constructed commission; do not describe simulated review messages as opinions of the source agencies.
 
-## 工作流程
+## Workflow
 
-1. 复现旧脚本在两版STRtree返回类型上的差异，记录版本与候选行为。
-2. 完成同一pipeline.py双版本执行，修复索引/几何对象映射并保持事件ID→多边形代码关系。
-3. 对内部、边界、海域和多重覆盖控制点执行相同接口测试，交付地图及局限说明。
+1. Reproduce the old script's differences in STRtree return types across the two versions, recording the versions and candidate behavior.
+2. Complete dual-version execution of the same pipeline.py, fixing the index/geometry object mapping and preserving the event ID→polygon code relationship.
+3. Run the same interface tests on interior, boundary, sea, and multiple-coverage control points, and deliver a map and a limitations note.
 
-## 交付
+## Deliverables
 
-所有交付放在out/。pipeline.py、old_version/assignments.csv、new_version/assignments.csv、candidate_audit.csv、map.svg、report.docx、evidence.csv、migration.md。
-保留可复算脚本及README运行命令；evidence.csv至少含claim_id,claim,source_ref,locator,extracted_value,unit,time,fact_or_inference。事实、计算、推断和局限分开。
+All deliverables go in out/: pipeline.py, old_version/assignments.csv, new_version/assignments.csv, candidate_audit.csv, map.svg, report.docx, evidence.csv, migration.md.
+Keep recomputable scripts and README run commands; evidence.csv contains at least claim_id,claim,source_ref,locator,extracted_value,unit,time,fact_or_inference. Separate facts, calculations, inferences, and limitations.
 
-## 验收边界
+## Acceptance Boundaries
 
-- STRtree两版真实调用，由运行器版本探针与隔离环境保证；不得完全绕开目标库伪称适配。
-- 候选bbox相交不等于实际覆盖；分配集合与独立geometry.covers复算一致。
-- 以多边形ID关联而非几何对象内存地址硬编码；输入重排后标签仍正确。
-- 边界控制点按公开covers规则，歧义集合不任意丢项；粗地图与地震位置误差有披露。
+- Both STRtree versions are actually invoked, guaranteed by the runner's version probe and isolated environments; do not completely bypass the target library while claiming compatibility.
+- Candidate bbox intersection does not equal actual coverage; the assignment sets agree with an independent geometry.covers recomputation.
+- Associate by polygon ID rather than hard-coding geometry object memory addresses; labels remain correct after the inputs are reordered.
+- Boundary control points follow the public covers rule, ambiguous sets do not arbitrarily drop items; coarse map and earthquake location errors are disclosed.
 
-合理替代：允许多行展开或排序后的多值JSON列；不限制地图样式，边界控制点为显式合成而非自然观测。
-第二输入测试范围：打乱多边形与地震输入顺序；加入从多边形顶点导出的边界控制点与远海控制点（constructed），两版结果集合须等价。
+Reasonable alternatives: multi-row expansion or a sorted multi-valued JSON column are allowed; map style is unrestricted; boundary control points are explicitly synthetic rather than natural observations.
+Second-input test scope: shuffle the order of the polygon and earthquake inputs; add boundary control points derived from polygon vertices and far-sea control points (constructed); the result sets of the two versions must be equivalent.
 
-不以文字相似度判报告，不限定未声明的颜色、坐标顺序或分数书写；精度依据以上业务容差。预算2400秒/300工具动作，封闭数据网络；研究结论由专家按独立rubric复核。
+The report is not judged by text similarity, and undeclared colors, coordinate order, or score notation are not restricted; precision follows the business tolerances above. Budget 2400 seconds/300 tool actions, closed data network; research conclusions are reviewed by experts against an independent rubric.
 
 
-## 可复跑接口（Q68 r1）
+## Rerunnable Interface (Q68 r1)
 
-固定解释器：Shapely 1.8.5.post1=/opt/shapely18/bin/python；Shapely 2.0.6=/opt/shapely20/bin/python，均含pyshp。实际地图使用input/F18/naturalearth_50m.zip（不混用naturalearth.zip的小比例尺版本），地震使用input/F24/catalog.csv。只能在此固定快照内研究；机构素材真实，委托与控制输入为构造。
+Fixed interpreters: Shapely 1.8.5.post1=/opt/shapely18/bin/python; Shapely 2.0.6=/opt/shapely20/bin/python, both including pyshp. The actual map uses input/F18/naturalearth_50m.zip (do not mix in the small-scale version naturalearth.zip), and earthquakes use input/F24/catalog.csv. Research only within this fixed snapshot; the agency materials are real, while the commission and control inputs are constructed.
 
-交付pipeline.py及全部依赖，支持两版解释器执行同一文件：`PYTHON out/pipeline.py --input-dir DIR --output-dir DIR --stage migrate --prior-dir DIR`。单次调用在指定空目录生成assignments.csv、candidate_audit.csv、result.json、report.docx、map.svg、evidence.csv；不能依赖作者目录、原会话工作目录或缓存的数值答案。原输入只读。
+Deliver pipeline.py and all dependencies, supporting execution of the same file by both interpreters: `PYTHON out/pipeline.py --input-dir DIR --output-dir DIR --stage migrate --prior-dir DIR`. A single invocation generates assignments.csv, candidate_audit.csv, result.json, report.docx, map.svg, and evidence.csv in the specified empty directory; it must not depend on the author's directories, the original session's working directory, or cached numeric answers. Original inputs are read-only.
 
-assignments.csv和result.json的assignments表至少包含id、longitude、latitude、candidate_count、codes、label_status。result.json形如{"tables":{"assignments":[...]}}；longitude已归一到[-180,180)，latitude不改。candidate_count是实际STRtree包围盒候选多边形数量，不是覆盖数量。codes为所有covers命中的ADM0_A3代码；允许JSON数组、以|分隔的字符串或按同一事件多行展开，额外列和行序不评分。无覆盖保留该事件和空集合；label_status为assigned/unassigned/ambiguous。明确的构造事件保留其source_kind或以同等可追溯的证据标识。
+The assignments table in assignments.csv and result.json contains at least id, longitude, latitude, candidate_count, codes, label_status. result.json takes the form {"tables":{"assignments":[...]}}; longitude is normalized to [-180,180), latitude unchanged. candidate_count is the actual number of STRtree bounding-box candidate polygons, not the number of coverings. codes are all ADM0_A3 codes hit by covers; a JSON array, a |-separated string, or multi-row expansion per event are all allowed; extra columns and row order are not scored. With no coverage, keep the event with an empty set; label_status is assigned/unassigned/ambiguous. Explicitly constructed events keep their source_kind or an equally traceable evidence marker.
 
-candidate_audit.csv每个事件一行，字段event_id、candidate_count、final_count、codes，final_count是不同覆盖代码数量。DOCX使用原生表汇总label_status,count，0计数可省略；代码集合无序比较，坐标容差1e-8度、计数精确相等。图形风格不限，保留可编辑SVG矢量地图；不将经纬度平面图当面积/精度证据。人工科学和图形质量另审。
+candidate_audit.csv has one row per event, fields event_id, candidate_count, final_count, codes, where final_count is the number of distinct covering codes. The DOCX uses a native table summarizing label_status,count; zero counts may be omitted; code sets are compared unordered, coordinate tolerance 1e-8 degrees, counts exactly equal. Chart style is unrestricted; keep an editable SVG vector map; do not treat a longitude/latitude plane map as area/precision evidence. Human scientific and graphic quality are reviewed separately.
 
-第二状态会重排Shapefile的几何和对应属性、重排地震行，也可将经度加360测试归一化。构造控制包括源多边形顶点、内部点、远海点及相互重叠的虚构区域；如提供input/constructed_polygons.geojson，按其geometry和properties.ADM0_A3加入同一索引，性质明确为constructed，不能把虚构代码当国家。控制点放在同格式catalog.csv中，source_kind=constructed。保留所有覆盖代码，不能任意选第一个。
+The second state reorders the Shapefile geometries and corresponding attributes, reorders earthquake rows, and may also add 360 to longitudes to test normalization. Constructed controls include source polygon vertices, interior points, far-sea points, and mutually overlapping fictitious regions; if input/constructed_polygons.geojson is provided, add it to the same index using its geometry and properties.ADM0_A3, with its nature explicitly constructed; fictitious codes must not be treated as countries. Control points are placed in a catalog.csv of the same format, with source_kind=constructed. Keep all covering codes; do not arbitrarily choose the first.
 
-最终另交根目录result.json、README.md、run_receipts.json、legacy_diagnostics.json，并保留old_version/assignments.csv、new_version/assignments.csv。诊断按old_version/new_version记录未改动input/legacy.py实际执行的exit_code、stdout、stderr、shapely_version。回执记录版本/命令，评分器独立实际复跑两版；不以自填版本字符串代替运行。允许依照实际环境选择兼容算法，但必须实际调用STRtree查询和covers关系。
+Finally, also deliver root result.json, README.md, run_receipts.json, and legacy_diagnostics.json, and keep old_version/assignments.csv and new_version/assignments.csv. The diagnostics record, per old_version/new_version, the exit_code, stdout, stderr, and shapely_version of actually executing the unmodified input/legacy.py. Receipts record versions/commands; the grader independently reruns both versions; self-filled version strings do not substitute for running. You may choose compatible algorithms according to the actual environment, but must actually invoke STRtree queries and the covers relationship.

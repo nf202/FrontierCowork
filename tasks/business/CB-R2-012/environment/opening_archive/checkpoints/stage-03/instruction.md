@@ -1,6 +1,6 @@
 Fixed view 3, disclosed at opening. Use its supplied policy and source population.
 
-# CB-R2-012 — 新建40/24小时独立假设运力比较
+# CB-R2-012 — New build: 40/24-hour independent-assumption capacity comparison
 
 This is one complete commission, with all three fixed views and their source
 materials available at opening in /opt/coworkbench/fixed-opening/. Checkpoints

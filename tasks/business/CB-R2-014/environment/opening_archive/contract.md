@@ -22,7 +22,7 @@ supporting evidence, remains separate and conditional on your actual request. No
 reply or answer is prefilled. All other source/policy/event material is already
 readable. Public inputs provide facts and scenario assumptions, not grader answers.
 
-批发渠道混合比较纠偏. Continue /workspace/input/analysis.xlsx in real LibreOffice Calc. Read source.csv, projection.json, schema.json and policy.json. Public source data are real; this internal commission, initial errors, policy and employee notes are constructed. Annual category expenditure observations in published monetary units, not quantities, demand, profit or named companies. source_row is a locator, not a known company ID. Large observations are not automatically errors.
+Wholesale channel mixed-comparison correction. Continue /workspace/input/analysis.xlsx in real LibreOffice Calc. Read source.csv, projection.json, schema.json and policy.json. Public source data are real; this internal commission, initial errors, policy and employee notes are constructed. Annual category expenditure observations in published monetary units, not quantities, demand, profit or named companies. source_row is a locator, not a known company ID. Large observations are not automatically errors.
 
 Preserve all 440 observations and six categories. annual_total=sum six categories. For each Channel(1,2) x Region(1,2,3) report n,total,mean,median and small_sample when n<Policy B2. Keep large observations. MEDIAN must be native recalculable, not a copied scalar. Never infer a causal channel effect from mixed or stratified observational averages.
 
@@ -55,7 +55,7 @@ The checkpoint 1 requirements are exactly the opening commission stated above (n
 
 ## Fixed checkpoint 2
 
-执行开题指定的中位数补充视图并披露样本不足，不强推因果；局部更新结论。
+Produce the supplementary median view specified at opening and disclose the insufficient sample size; do not force causal conclusions; update the conclusions locally.
 
 Read persistent input/contract.md and current native state; do not restart earlier work.
 

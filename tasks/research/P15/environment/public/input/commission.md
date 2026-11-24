@@ -1,10 +1,10 @@
-# 委员会研究委托（作者构造，非真实客户工单）
-预算委员会与财务同事拟讨论：BEIS 2016–17 Capital DEL比上年增加约122%，是否可以称为新增投入翻倍。请在现有材料范围内形成可继续编辑的跨年研究簿和独立委员会简报，支持保留、限定或撤回这一表述。
+# Committee Research Commission (constructed by the author; not a real client work order)
+The budget committee and finance colleagues plan to discuss: BEIS 2016–17 Capital DEL increased by about 122% over the previous year—can this be described as new investment doubling? Within the scope of the existing materials, produce a continuably editable cross-year research workbook and a standalone committee brief that support retaining, qualifying, or withdrawing this statement.
 
-以下待审说法均是作者构造的旧稿错误，非政府原文：
-A. 合并已重列，所以122%全是新增服务投入。
-B. 从增量扣去研发分类调整，剩余值就是精确新增投入；再把GIB、BBB、NDA和innovation增加项相加即可解释全部。
-C. 四项职能转出应与MoG合计完全相等，差额可放入教育转出，或者全部说成舍入。
-D. 附录增长率比主表低，直接替换分母就得到唯一可比的真实增长率；更正单可当作已取得更正前年报。
+The following claims under review are all old-draft errors constructed by the author, not original government text:
+A. The merger has been restated, so all of the 122% is new service investment.
+B. Deducting the R&D classification adjustment from the increase, the remainder is precisely the new investment; then adding up the GIB, BBB, NDA, and innovation increases explains all of it.
+C. The four function transfers out should exactly equal the MoG total; the difference can be put into the education transfer out, or all described as rounding.
+D. The appendix growth rate is lower than the main table's, so directly substituting the denominator gives the unique comparable true growth rate; the correction slips can be treated as the obtained pre-correction annual report.
 
-请同时解释为什么预算Capital DEL和会计净费用不是同一指标。结论允许有限肯定或有据的不足以判断，但须明确委员会现在可以说什么、不能说什么、需财务同事补哪些具体明细。
+Also explain why the budget Capital DEL and accounting net expenditure are not the same metric. Conclusions may be limited affirmations or evidenced "insufficient to judge", but must make clear what the committee can say now, what it cannot say, and which specific details finance colleagues need to supply.

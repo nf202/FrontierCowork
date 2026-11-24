@@ -4,38 +4,38 @@
   "required_minimum": 2,
   "axes": {
     "S1_source_calendar": {
-      "0": "无可追溯数据或错误年份/分母",
-      "1": "有数据但缺测或质量码处理改变研究对象",
-      "2": "原JSON、站点、单位、水文年、完整日历和纳入政策正确且可追溯",
-      "3": "达到2并清楚区分官方记录、转换副本及本地政策；重放仍可复查"
+      "0": "No traceable data, or wrong years/denominator",
+      "1": "Has data, but handling of missing data or quality codes changes the object of study",
+      "2": "Original JSON, sites, units, water years, complete calendar, and inclusion policy correct and traceable",
+      "3": "Meets 2 and clearly distinguishes official records, conversion copies, and local policy; replays remain reviewable"
     },
     "S2_seasonal_inference": {
-      "0": "捏造因果、长期趋势或跨站危险排名",
-      "1": "列数值但遗漏覆盖限制或没有回答季节性稳定性",
-      "2": "三站逐年季节形态和高流量月份判断有据；低覆盖/空月限制明确",
-      "3": "达到2且比较日加权与月等权的意义，提出与证据相称的后续研究"
+      "0": "Fabricates causality, long-term trends, or cross-site hazard rankings",
+      "1": "Lists values but omits coverage limitations or does not answer seasonal stability",
+      "2": "Year-by-year seasonal patterns and high-flow month judgments for the three sites are evidenced; low-coverage/empty-month limitations explicit",
+      "3": "Meets 2, compares the meaning of day-weighted versus equal-month means, and proposes follow-up research proportionate to the evidence"
     },
     "X_synchronization": {
-      "0": "工作簿与报告实质冲突",
-      "1": "部分更新，政策/表/图/叙述有旧状态",
-      "2": "当前工作簿政策和数据在独立报告、图册、PDF一致；刷新可重现",
-      "3": "达到2且政策切换、缺测及边界重放无残留，原生保存重开一致"
+      "0": "Workbook and report substantively conflict",
+      "1": "Partial update; policy/tables/charts/narrative contain stale state",
+      "2": "Current workbook policy and data are consistent across the standalone report, chart book, and PDF; refresh is reproducible",
+      "3": "Meets 2, with no residue after policy switching, missing data, and boundary replays; native save and reopen consistent"
     },
     "V_readability": {
-      "0": "关键图表不可读或严重误导",
-      "1": "缺单位/图例/空月或尺度说明，影响解读",
-      "2": "报告及图册可读；年份、单位、站点、低覆盖、缺测和面板尺度清楚",
-      "3": "达到2并有清晰层级、可靠图表映射和当前状态叙述"
+      "0": "Key charts unreadable or seriously misleading",
+      "1": "Missing units/legend/empty months or scale notes, affecting interpretation",
+      "2": "Report and chart book readable; years, units, sites, low coverage, missing data, and panel scales clear",
+      "3": "Meets 2 with clear hierarchy, reliable chart mapping, and current-state narrative"
     }
   },
   "critical_vetoes": [
-    "以文件行数替代自然日分母",
-    "空月补零或把月等权当日加权年均",
-    "无有效日时声称真实年体积为零",
-    "把三年数据当气候趋势或因果证据",
-    "按站点流量大小直接给洪水危险排名",
-    "刷新后报告或图文实质陈旧"
+    "Replacing the calendar-day denominator with the number of file rows",
+    "Zero-filling empty months, or treating the equal-month mean as the day-weighted annual mean",
+    "Claiming the true annual volume is zero when there are no valid days",
+    "Treating three years of data as climate-trend or causal evidence",
+    "Giving flood hazard rankings directly by site discharge magnitude",
+    "Report or charts/text substantively stale after refresh"
   ],
-  "equivalence": "允许等价单位、数值类型、别名、排序、原生公式/透视、报告布局和科学合理的不同判断。不能按关键词白名单评专业结论。 稳定性可按峰值月或宽泛高流量季节等有据表达；不要求统一判断或唯一措辞。后续建议须与覆盖和三年描述性证据相称。",
-  "decision": "technical_diagnostic仅诊断；strict_pass=null直到独立裁判逐项审核。每个重放须读原生/渲染、图文判断与不确定性，全部适用轴至少2且无实质否决。技术拒绝需判业务失败、已核实等价或评测器故障，未解决不得收录。"
+  "equivalence": "Equivalent units, numeric types, aliases, ordering, native formulas/pivots, report layouts, and scientifically reasonable differing judgments are allowed. Professional conclusions must not be scored by a keyword whitelist. Stability may be expressed with evidence via peak months or broad high-flow seasons; a uniform judgment or unique wording is not required. Follow-up recommendations must be proportionate to the coverage and the three years of descriptive evidence.",
+  "decision": "technical_diagnostic is diagnostic only; strict_pass=null until an independent judge reviews item by item. Each replay must read the native/rendered outputs, chart/text judgments, and uncertainty; all applicable axes at least 2 with no substantive veto. A technical rejection must be judged as business failure, verified equivalence, or evaluator fault; unresolved cases must not be included."
 }

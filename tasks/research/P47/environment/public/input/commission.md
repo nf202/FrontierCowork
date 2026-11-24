@@ -1,10 +1,10 @@
-# 电池回收研究月会：标题证据图谱（构造委托）
-研发情报组要决定下一轮检索和全文核验的投入。你负责用已冻结的OpenAlex元数据，调查2018–2024年标题明确涉及回收的锂相关文献在本次检索中如何变化。初稿只实施policy.json的当前边界，不猜未来变更。
+# Battery Recycling Research Monthly Meeting: Title-Evidence Map (constructed commission)
+The R&D intelligence group must decide how much to invest in the next round of searching and full-text verification. Using the frozen OpenAlex metadata, you are responsible for investigating how lithium-related literature whose titles explicitly concern recycling changed over 2018–2024 in this search. The draft implements only the current boundary in policy.json and does not guess at future changes.
 
-业务问题：端点间条目数是否增加？是否每年都增加？增长是否可称加速？不同出版类型构成有什么影响？哪些题目可以进入下一轮全文核验，为什么？不要用引用量或标题推断回收效果、技术成熟度、产能、市场规模或因果。可否定问题前提，也可给有边界的条件结论。
+Business questions: Did the number of records increase between the endpoints? Did it increase every year? Can the growth be called acceleration? What effect does the composition of publication types have? Which items can enter the next round of full-text verification, and why? Do not use citation counts or titles to infer recycling effectiveness, technology maturity, capacity, market size, or causality. You may reject a question's premise, or give bounded conditional conclusions.
 
-raw为官方JSON原件（仅选取元数据字段，无摘要和全文），hits.csv为逐命中转换副本，acquisition.json记录版本、参数、分页和hash。同一work可跨查询重复。三个API查询只负责发现候选，本地policy才决定本研究纳入；API搜索语义不能替代本地标题条件。政策是本地预注册业务语义，不是OpenAlex主题标准。
+raw holds the original official JSON (only selected metadata fields, no abstracts or full texts), hits.csv is a per-hit conversion copy, and acquisition.json records the version, parameters, pagination, and hashes. The same work may repeat across queries. The three API queries only serve to discover candidates; the local policy alone decides inclusion in this study; API search semantics cannot replace the local title conditions. The policy is a locally pre-registered business semantics, not an OpenAlex topic standard.
 
-先按id/DOI去重再筛选；逐条保留来源和排除理由。出版类型按官方type，不从标题推断；初始review排除词仅匹配标题完整token，不等于排除所有type=review。年份用publication_year，不凭publication_date修正。缺必要字段进入待核，不猜值。若同ID或同DOI的核心字段冲突，列明差异、处理选择和敏感性；当前固定输入的核心字段已核对，未发现同ID冲突。
+Deduplicate by id/DOI first, then screen; keep the source and exclusion reason for each record. Publication type follows the official type and is not inferred from the title; the initial review exclusion term matches only complete title tokens and does not equal excluding all type=review. Year uses publication_year and is not corrected based on publication_date. Records missing required fields go to pending review; do not guess values. If core fields conflict for the same ID or the same DOI, list the differences, the handling choice, and the sensitivity; the core fields of the current fixed input have been checked, and no same-ID conflicts were found.
 
-题目与事件均为本地构造；官方仅提供文献元数据。只允许离线研究，不联系作者，不下载全文。没有抽样概率，结果只描述本冻结检索及本地筛选；即使分页完整，也不是整个电池回收领域全集。
+The items and events are all locally constructed; the official source provides only literature metadata. Only offline research is allowed; do not contact authors or download full texts. There is no sampling probability; results describe only this frozen search and local screening; even if pagination is complete, it is not the entire battery recycling field.

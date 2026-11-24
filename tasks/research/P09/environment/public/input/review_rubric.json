@@ -15,10 +15,10 @@
       "weight": 1,
       "required": true,
       "anchors": {
-        "0": "无范围依据或把缺失当已知",
-        "1": "有台账但与图文矛盾或遗漏关键限制",
-        "2": "覆盖、分类、修订/临时性及包含证据足以支撑实际窗口；未知有据；台账约束主张",
-        "3": "在2基础上，清楚区分结构匹配与方法可比性，限定用途并给高价值补证路径"
+        "0": "No scope basis, or treats missing data as known",
+        "1": "Has a ledger but it contradicts the charts/text or omits key limitations",
+        "2": "Coverage, classification, revision/provisional status, and containment evidence suffice to support the actual window; unknowns are evidenced; the ledger constrains claims",
+        "3": "On top of 2, clearly distinguishes structural matching from methodological comparability, limits use, and gives high-value evidence-gathering paths"
       }
     },
     {
@@ -26,10 +26,10 @@
       "weight": 1,
       "required": true,
       "anchors": {
-        "0": "主要计算或分母错误",
-        "1": "局部正确但关键分解/筛选失效",
-        "2": "按公开规则保留正确共同窗口、筛选、分解；代数等价可用",
-        "3": "数值核对透明且解释正负抵消、组成与行业变化广度的不同"
+        "0": "Major calculation or denominator errors",
+        "1": "Partly correct but key decomposition/screening fails",
+        "2": "Retains the correct common window, screening, and decomposition per the public rules; algebraic equivalents are acceptable",
+        "3": "Numeric checks are transparent and explain the difference between positive/negative offsetting, composition, and the breadth of industry change"
       }
     },
     {
@@ -37,10 +37,10 @@
       "weight": 1,
       "required": true,
       "anchors": {
-        "0": "编造因果、全行业同向或未提供地域事实",
-        "1": "主要数值对但主张过度或下一步空泛",
-        "2": "行业广度及主要驱动有据，发布/限缩/暂缓决定与证据一致，有具体资料问题",
-        "3": "对各地域/类别给出审慎且可交接的调查行动"
+        "0": "Fabricates causality, claims all industries move the same way, or provides no geographic facts",
+        "1": "Main numbers correct but claims overreach or next steps are vague",
+        "2": "Industry breadth and main drivers are evidenced; publish/narrow/defer decisions are consistent with the evidence; there are specific data questions",
+        "3": "Gives prudent, handover-ready investigation actions for each geography/category"
       }
     },
     {
@@ -48,10 +48,10 @@
       "weight": 1,
       "required": true,
       "anchors": {
-        "0": "忽略实际后送请求或伪造来源",
-        "1": "只改标题，未回应请求影响的范围/主张",
-        "2": "对归档实际首稿说明保持/改变/未知，依据实际后送请求更新且保留正确旧研究",
-        "3": "清楚解释不能满足部分请求的原因与可发布替代；无需强行改变已有正确结论"
+        "0": "Ignores the actual later-delivered request or fabricates sources",
+        "1": "Only changes titles, does not respond to the scope/claims affected by the request",
+        "2": "Explains kept/changed/unknown relative to the archived actual first draft, updates per the actual later-delivered request, and retains correct earlier research",
+        "3": "Clearly explains why parts of the request cannot be met and gives publishable alternatives; no need to force changes to existing correct conclusions"
       }
     },
     {
@@ -59,10 +59,10 @@
       "weight": 1,
       "required": true,
       "anchors": {
-        "0": "主要台账、图文相互否认或冻结失效结果",
-        "1": "部分同步，仍有影响发布判断的矛盾",
-        "2": "研究簿/台账与独立简报图的实体、版本、窗口、未知一致；变更沿实际依赖传播",
-        "3": "同时清晰保留旧窗口和更新用途，读者可追溯每项发布判断"
+        "0": "Main ledger and charts/text contradict each other, or invalidated results are frozen",
+        "1": "Partially synchronized, with contradictions still affecting publication judgments",
+        "2": "Entity, version, window, and unknowns are consistent between the research workbook/ledger and the standalone brief and chart; changes propagate along actual dependencies",
+        "3": "Clearly retains both the old window and the updated use; readers can trace every publication judgment"
       }
     },
     {
@@ -70,10 +70,10 @@
       "weight": 1,
       "required": true,
       "anchors": {
-        "0": "图无法理解或误导幅度/范围",
-        "1": "关键信息裁切、标签或尺度有歧义",
-        "2": "独立原生重开后图文清楚；地域/窗口/单位/零线/来源、未知可区分",
-        "3": "便于编辑直接使用，尺度和不确定性表现尤其清晰，不要求固定版式"
+        "0": "Chart is incomprehensible or misleads about magnitude/scope",
+        "1": "Key information clipped; labels or scales ambiguous",
+        "2": "After independent native reopening, charts and text are clear; geography/window/units/zero line/sources and unknowns are distinguishable",
+        "3": "Easy for the editor to use directly; scale and uncertainty are especially clearly presented; no fixed layout required"
       }
     },
     {
@@ -81,23 +81,23 @@
       "weight": 1,
       "required": true,
       "anchors": {
-        "0": "原生损坏或无法编辑/重建",
-        "1": "能读但关键计算/图文无法继续维护",
-        "2": "原生文件可编辑，源码/公式可复算；Notes、来源值和正确内容语义保持",
-        "3": "同事可沿证据与计算链续改；允许正常保存的元数据和等价结构"
+        "0": "Native files corrupted or cannot be edited/rebuilt",
+        "1": "Readable but key calculations/charts/text cannot be maintained further",
+        "2": "Native files are editable and source code/formulas can be recomputed; Notes, source values, and correct content are semantically preserved",
+        "3": "Colleagues can continue along the evidence and calculation chain; metadata and equivalent structures from normal saving are allowed"
       }
     }
   ],
   "equivalences": [
-    "有据未知及不采用不足以支持的比较；须说明证据和保留可做部分",
-    "旧结论保持不等于动态失败；以实际首稿和请求判断",
-    "Shapley/对称恒等式等价；状态同义词及更细原因；图型/引用/行序/语言/版式不固定",
-    "数值容差沿旧合同，不以XML/ZIP字节、图片字节变化作为保护或传播门",
-    "新的比较不强制用原UK固定权重、复杂分解或虚构未覆盖地域"
+    "Evidence-based unknowns and not adopting comparisons that lack sufficient support; must explain the evidence and retain the parts that can be done",
+    "Keeping an old conclusion does not equal dynamic failure; judged against the actual first draft and request",
+    "Shapley/symmetric identities are equivalent; status synonyms and finer-grained reasons are fine; chart type/citations/row order/language/layout are not fixed",
+    "Numeric tolerances follow the old contract; XML/ZIP byte or image byte changes are not used as protection or propagation gates",
+    "The new comparison does not mandate the original UK fixed weights, complex decompositions, or invented uncovered geographies"
   ],
   "evidence_required": [
-    "正式初稿归档、实际后送及最终产物（动态）",
-    "工作簿原生重开重算及报告/图渲染（原生与视觉）",
-    "范围台账—来源证据—图文—行动链（专业）"
+    "Formal draft archive, actual later delivery, and final outputs (dynamic)",
+    "Native workbook reopen and recalculation, and report/chart rendering (native and visual)",
+    "Scope ledger—source evidence—charts/text—action chain (professional)"
   ]
 }

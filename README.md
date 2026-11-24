@@ -33,4 +33,4 @@ Note the following before running:
 
 ## Release notes
 
-This release is identical to the packages used in our evaluation except for infrastructure configuration: internal registry addresses, gateway addresses, and local paths were replaced by placeholders, and the hashes recorded in provenance manifests were updated accordingly. No instruction, input material, verifier logic, or reference solution was changed.
+This release is identical to the packages used in our evaluation except for infrastructure configuration: internal registry addresses, gateway addresses, and local paths were replaced by placeholders, and the hashes recorded in provenance manifests were updated accordingly. No requirement, input material, verifier logic, or reference solution was changed.

@@ -1,5 +1,5 @@
-# P18 公共执行规则
+# P18 Public Execution Rules
 
-整题统一执行预算：累计最多5400秒Agent实际执行时间、600次不同的工具执行动作，包含全部阶段，不按阶段重置。工具动作以实际工具执行项计数，包括命令、文件修改、图像查看及其他工具调用；同一动作的开始和完成只算一次。第600次动作允许完成，观察到第601次动作才判动作预算耗尽。镜像构建、宿主排队、环境准备和收集时间不计Agent执行预算。请在预算内完成研究及交付；实际耗尽属于有效未完成，缺失或损坏计数遥测属于运行无效。
+Unified whole-task execution budget: a cumulative maximum of 5400 seconds of actual Agent execution time and 600 distinct tool execution actions, covering all stages, not reset per stage. Tool actions are counted by actual tool execution items, including commands, file modifications, image viewing, and other tool calls; the start and completion of the same action count only once. The 600th action is allowed to complete; the action budget is judged exhausted only when a 601st action is observed. Image building, host queuing, environment preparation, and collection time do not count toward the Agent execution budget. Complete the research and deliverables within the budget; actual exhaustion is a valid incompletion, while missing or corrupted count telemetry makes the run invalid.
 
-只使用已投递的公共材料；网络关闭，受信运行器仅放行模型推理连接。题目为单阶段；验收副本的政策/数据重放不属于后续业务事件。提交到 /work/out；见 prompt.md 和 rubric.json。
+Use only the public materials that have been delivered; the network is closed, and the trusted runner only allows model inference connections. The task is single-stage; policy/data replays on acceptance copies are not subsequent business events. Submit to /work/out; see prompt.md and rubric.json.

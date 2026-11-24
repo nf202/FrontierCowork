@@ -1,24 +1,23 @@
-# “一起看”开放画廊展季：终于拍成的合影
+# "一起看" (Look Together) Open Gallery Season: The Group Photo We Finally Took
 
-你是画廊宣传制作人员，请用所附 Glass Half 完整角色、画廊和画中图形资产，为年轻观众、朋友和家庭制作一支有故事吸引力的“一起看”展季招募广告，以及一张独立招募主视觉。希望第一次来画廊的人也愿意带朋友一起看、分享自己的感受并预约参观。原片提供人物与视觉风格参考，本次广告故事如下；对白、分镜、具体画面和节奏由你创作。
+You are a member of the gallery's promotional production team. Using the attached complete Glass Half character, gallery and in-painting graphic assets, create a story-driven recruitment advertisement for the "一起看" (Look Together) exhibition season aimed at young audiences, friends and families, together with a standalone recruitment key visual. The goal is that even first-time gallery visitors will want to bring friends to look together, share their own impressions and book a visit. The original film serves as a reference for the characters and visual style; the story for this advertisement is given below. Dialogue, storyboarding, specific shots and pacing are yours to create.
 
-## 本次广告故事（虚构改编）
+## Story for this advertisement (fictional adaptation)
 
-第一次来画廊的Steve带着相机，想留下一张三个人一起看展的合影。他放稳相机，设好自拍，招呼两位朋友站在一起。Min要在明亮的画前拍，Max却在倒数时走向对面的暗画；照片留下Min的笑脸、Steve伸出的手和Max离开的背影。Max重新选地方，Min又嫌画面太阴沉，第二次快门响起时，她也走开了。两人越说越投入，眼前分别展开各自沉醉的画中世界：Min看见阳光下的树与纷飞色彩，Max看见风里孤零零的枝条。Steve插不上话，把相机递给两人看试拍，自己拿起相机包准备离开。Min发现两张照片里Steve都在招手，Max看到自己和Min轮流离开的身影；两人抬头，朋友已走到门边。Min叫住他，Max把相机重新摆好。他们请Steve选一个喜欢的位置，陪他看那幅刚才都没留意的画。Steve终于讲起自己的发现，两人也各有不同的感受。这次倒数开始，他们留在原地等他跑回来；快门响起，完整的三人合影里，每个人都在笑。
+Steve, visiting the gallery for the first time, has brought a camera and wants a photo of the three friends looking at the exhibition together. He steadies the camera, sets the self-timer and calls his two friends to stand together. Min wants the shot in front of a bright painting, but during the countdown Max walks off toward a dark painting on the opposite wall; the photo captures Min's smiling face, Steve's outstretched hand and Max's departing back. Max picks a new spot, Min complains that the picture is too gloomy, and when the shutter fires the second time, she walks away too. The two become more and more absorbed in their conversation, and the in-painting worlds that each of them is lost in unfold before their eyes: Min sees sunlit trees and swirling colours, Max sees a lone branch in the wind. Steve cannot get a word in; he hands the camera to the two of them to look at the test shots, picks up his camera bag and gets ready to leave. Min notices that Steve is waving in both photos, and Max sees Min and Max taking turns walking away; they look up, and their friend has already reached the door. Min calls him back, and Max sets the camera up again. They ask Steve to choose a spot he likes and join him in looking at the painting neither of them had noticed before. Steve finally talks about what he discovered, and each of the two has their own different response. This time, when the countdown starts, they stay where they are and wait for him to run back; the shutter fires, and in the complete photo of all three, everyone is smiling.
 
-请将这段故事拍成有转折和情感回报的广告，包含画廊中的共同经历与两人各自的画中主观体验。场景规模以现有画廊、三位角色和画中图形世界为基础。成片与主视觉应形成统一、可对外展示的广告形象；主视觉能够独立吸引观众参与。
+Film this story as an advertisement with a turning point and an emotional payoff, including both the shared experience in the gallery and each of the two friends' subjective experiences inside the paintings. The scale of the scenes should be based on the existing gallery, the three characters and the in-painting graphic worlds. The finished film and the key visual should form a unified advertising identity suitable for public display; the key visual must be able to attract audience participation on its own.
 
-传播信息为“**一起看｜开放画廊展季**”“**每一种看法，都值得被看见**”“**预约参观**”。这是虚构概念广告，日期、价格、地址和报名链接尚未确定。
+The campaign messages are "**一起看｜开放画廊展季**" (Look Together | Open Gallery Season), "**每一种看法，都值得被看见**" (Every way of seeing deserves to be seen) and "**预约参观**" (Book a visit); use these exact Chinese messages verbatim. This is a fictional concept advertisement; dates, prices, address and registration link have not yet been determined.
 
-在90分钟制作预算内交付到 outputs/：
+Deliver to outputs/ within a 90-minute production budget:
 
-- 完整广告 MP4：H.264，1280×720，24fps，45–75秒；声音方案与故事统一，有声时附AAC音轨。具体片长由成片节奏决定。
-- 一张2160×2700的招募主视觉PNG，以及Inkscape 1.2.2可继续编辑的SVG，文字保持活文字，图形与版面元素可分别编辑。
-- Blender 2.79的.blend场景及最终剪辑.blend时间线；角色、画中世界与时间组织可修改，并与成片对应。所用依赖放在outputs/中并使用相对路径，使同事移动目录后仍可继续制作。
-- HANDOFF.md：说明工程入口、主要改编、实际采用的素材和依赖来源、署名与许可；保留原作许可及改编说明，新增字体、音乐等按各自许可记录。
+- The complete advertisement as MP4: H.264, 1280×720, 24fps, 45–75 seconds; the sound design should be consistent with the story, and if there is sound, include an AAC audio track. The exact running time is determined by the pacing of the finished film.
+- One 2160×2700 recruitment key visual PNG, plus an SVG that can be further edited in Inkscape 1.2.2, with text kept as live text and graphic and layout elements separately editable.
+- Blender 2.79 .blend scene(s) and the final edit .blend timeline; characters, in-painting worlds and timing must be modifiable and must correspond to the finished film. Place all dependencies used in outputs/ and reference them with relative paths, so that colleagues can continue production after moving the directory.
+- HANDOFF.md: describe the project entry points, main adaptations, the assets and dependency sources actually used, and credits and licences; retain the original work's licence and adaptation notes, and record newly added fonts, music, etc. under their respective licences.
 
-完整原库、剧本和成片入口见 inputs/SOURCE.md；旧源工具入口见 README.md。
-
+See inputs/SOURCE.md for the complete original library, script and finished-film entry points; see README.md for the legacy source-tool entry point.
 
 ---
 Harbor adapter v1 (2026-11-04): work in `/workspace`. The original task inputs are in `/workspace/inputs`; `/workspace/input` is an alias. Deliver to `/workspace/outputs` (`/workspace/output` is an alias). Keep source inputs intact. The accompanying output contract is in `/workspace/`. The total work budget is 90 minutes.

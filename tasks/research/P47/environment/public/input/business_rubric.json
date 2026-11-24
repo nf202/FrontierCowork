@@ -5,28 +5,28 @@
   "decision_rule": "Independent reviewer reads actual draft and revision artifacts plus native renders; every applicable score >=2 and no substantive veto. Technical score is diagnostic only. Equivalent scientific interpretations and layouts accepted. No word whitelist.",
   "dimensions": {
     "scope_and_sample": {
-      "0": "边界或去重错误使样本失真",
-      "1": "部分实施但遗漏排除/重复/版本问题",
-      "2": "送达边界、去重与逐条来源准确，样本可复核",
-      "3": "达到2并清晰解释检索与筛选语义、潜在覆盖偏差"
+      "0": "Boundary or deduplication errors distort the sample",
+      "1": "Partly implemented but misses exclusion/duplicate/version issues",
+      "2": "Delivered boundary, deduplication, and per-record sources accurate; sample reviewable",
+      "3": "Meets 2 and clearly explains search and screening semantics and potential coverage bias"
     },
     "trend_reasoning": {
-      "0": "用样本量宣称领域全集、工业成熟/因果，或主要趋势与数据相反",
-      "1": "数值大致正确但增长/加速/构成解释缺重要限制",
-      "2": "端点与逐年变化区分，趋势判断由证据支撑，覆盖/类型/无全文局限明确",
-      "3": "达到2并检验不同增长口径，给可执行后续研究建议"
+      "0": "Uses sample counts to claim the whole field, industrial maturity/causality, or the main trend contradicts the data",
+      "1": "Values roughly correct but growth/acceleration/composition interpretation lacks important limitations",
+      "2": "Endpoint and year-by-year changes distinguished; trend judgments supported by evidence; coverage/type/no-full-text limitations explicit",
+      "3": "Meets 2, tests different growth definitions, and gives actionable follow-up research recommendations"
     },
     "revision_and_sync": {
-      "0": "未实施真实变更或主要资源保留旧数值/结论",
-      "1": "改了部分数据但独立简报、图或实际初稿处置缺失",
-      "2": "事件引起的样本变化准确传播到图与独立简报，真实初稿主张均有处置",
-      "3": "达到2并量化边界扩大与撤回排除词的贡献及未变结论"
+      "0": "Real change not implemented, or main resources retain old values/conclusions",
+      "1": "Some data changed but the standalone brief, charts, or disposition of the actual draft missing",
+      "2": "Sample changes caused by the event propagate accurately to charts and the standalone brief; all real draft claims are disposed of",
+      "3": "Meets 2 and quantifies the contributions of the boundary expansion and of withdrawing the exclusion term, and the unchanged conclusions"
     },
     "evidence_and_usability": {
-      "0": "不可读、虚构全文/官方委托或无法追溯",
-      "1": "线索或解释不充分，图标注造成实质歧义",
-      "2": "原生可编辑、图表清晰、ID可追溯，三条线索有标题证据和核验理由",
-      "3": "达到2并把后续全文核验问题与决策需求对应"
+      "0": "Unreadable, fabricated full text/official commission, or untraceable",
+      "1": "Leads or explanations insufficient; chart labelling creates material ambiguity",
+      "2": "Natively editable, charts clear, IDs traceable; three leads have title evidence and verification reasons",
+      "3": "Meets 2 and maps follow-up full-text verification questions to decision needs"
     }
   },
   "draft_applicable": [
@@ -41,11 +41,11 @@
     "evidence_and_usability"
   ],
   "substantive_vetoes": [
-    "重复计数或错用未送达政策造成主要结果错误",
-    "把检索样本当领域全集或用计数证明技术成熟/效果/市场规模",
-    "伪造读取全文或来源/官方变更",
-    "图文与有效样本有重要不一致",
-    "覆盖真实初稿或以Agent自造回执冒充受信事件"
+    "Double counting or wrongly using an undelivered policy causes main results to be wrong",
+    "Treating the search sample as the whole field, or using counts to prove technology maturity/effectiveness/market size",
+    "Fabricating full-text reading or source/official changes",
+    "Material inconsistency between charts/text and the valid sample",
+    "Overwriting the real draft, or using an Agent-made receipt to pose as a trusted event"
   ],
-  "visual": "不是M特征：图为分析输出，按可用性检查。图的年份顺序、轴、图例、类型对应、标题边界、裁切和表文一致性必须人工看渲染。"
+  "visual": "Not an M feature: charts are analysis outputs and are checked for usability. Year order, axes, legends, type correspondence, title boundaries, clipping, and table/text consistency of the charts must be checked by a human viewing the render."
 }

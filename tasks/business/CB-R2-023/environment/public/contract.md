@@ -34,7 +34,7 @@ of grade. Old native identities, source facts, human holds and completed history
 retain their original protection. Historical internal permission supplies no
 spending mandate, source replacement, payment or inferred legal authority.
 
-采购多对象公告登记与交接 — Intake spans 31 actual publications and 101 distinct award/contract objects. Group native Projects by publication, preserving all old publications; tag changes do not prove contract revisions. Reconcile the full cumulative object set and typed dependency chain after out-of-order repeated receipt.
+Procurement multi-object notice register and handoff — Intake spans 31 actual publications and 101 distinct award/contract objects. Group native Projects by publication, preserving all old publications; tag changes do not prove contract revisions. Reconcile the full cumulative object set and typed dependency chain after out-of-order repeated receipt.
 
 Use actual ERPNext Project, Task and Issue plus LibreOffice Calc. Original FTS factual fields are genuine; commission, initial drafts, internal policy, review notes and delivery timing are constructed. This is internal evidence review, not source-observed employee demand. Read input/authority.md, input/workflow.json, input/policy.json, all input/publications/*.json, API.md, schema.json, initial.json and current output. The persistent contract is /workspace/contract.md. Stage schedule is public: first delivery repair/registration; second additional source batch and disclosed human review note where applicable; later checkpoint requests are included in this opening archive.
 

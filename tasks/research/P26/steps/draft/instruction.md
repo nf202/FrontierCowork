@@ -1,19 +1,19 @@
-# 当前委托：行业趋势初稿
+# Current Commission: Industry Trend Draft
 
-# 季末用工研究｜共同工作规则
+# Quarter-End Staffing Research | Common Working Rules
 
-你为一家零售与配送客户服务机构做全国行业研究。这是本地构造的内部委托，不是 BLS 的建议。只使用已投递的冻结资料；不要把全国岗位水平直接换算成客户招聘人数。真实客户订单、生产率、工时和离职信息未提供，结论须说明适用边界。
+You are doing national industry research for a client services organization in retail and distribution. This is a locally constructed internal commission, not a BLS recommendation. Use only the delivered frozen materials; do not convert national job levels directly into client hiring numbers. Real client orders, productivity, hours, and turnover information are not provided; conclusions must state their boundaries of applicability.
 
-交付放在 `/work/out`：`industry_mapping.csv`（行业、官方行定位、父子关系、纳入/排除理由）；`employment.xlsx`（可编辑来源数值、可追溯公式、带月份/口径/单位的原生图）；独立的 `research_note.md`（供业务负责人直接阅读的研究说明，含关键数字、证据定位、建议和限制）。图表及计算的布局可自选，等价名称、单位和合理分析方法均可。新增辅助文件允许。行业映射也可以内嵌簿内，但请在 CSV 中给出定位索引。
+Put deliverables in `/work/out`: `industry_mapping.csv` (industry, official row locator, parent-child relationship, reason for inclusion/exclusion); `employment.xlsx` (editable source values, traceable formulas, native charts with month/basis/unit); and a standalone `research_note.md` (a research note for the business lead to read directly, containing key figures, evidence locators, recommendations, and limitations). The layout of charts and calculations is your choice; equivalent names, units, and reasonable analysis methods are all acceptable. Additional helper files are allowed. The industry mapping may also be embedded in the workbook, but please give a locator index in the CSV.
 
-工作簿应可继续修改来源数值并用 Calc 重算，报告引用同版研究结果。保存前用 LibreOffice 实际打开、重算并回看图表；不要以手填缓存或改扩展名代替原生文件。文件可自命名工作表，但应在研究说明标注关键数字的工作表/单元格定位，便于接手人更新。保留足够公式使行业合计和月度变化可跟随输入编辑。
+The workbook should allow source values to continue to be modified and recalculated with Calc, and the report cites the research results of the same version. Before saving, actually open, recalculate, and review the charts in LibreOffice; do not substitute hand-filled caches or renamed extensions for native files. You may name worksheets yourself, but the research note should mark the worksheet/cell locators of key figures so that the successor can update them. Retain enough formulas that industry totals and monthly changes follow input edits.
 
-验收按公开 `input/business_rubric.md`：统计口径与范围、研究建议、跨资源一致性、可用性每项 0–3，均须至少 2，实质错误有否决作用；技术检查只报告 technical_diagnostic，不能代替专业判断。没有固定措辞白名单，不以与参考文本相似度评分。输入图像不是判断依据，本题不宣称 M。
+Acceptance follows the public `input/business_rubric.md`: statistical basis and scope, research recommendations, cross-resource consistency, and usability, each 0–3, all at least 2, with substantive errors having veto effect; technical checks only report technical_diagnostic and cannot replace professional judgment. There is no fixed wording whitelist, and scoring is not based on similarity to a reference text. Input images are not a basis for judgment; this task does not claim M.
 
-整题统一执行预算：累计最多5400秒Agent实际执行时间、600次不同的工具执行动作，包含全部阶段，不按阶段重置。工具动作以实际工具执行项计数，包括命令、文件修改、图像查看及其他工具调用；同一动作的开始和完成只算一次。第600次动作允许完成，观察到第601次动作才判动作预算耗尽。镜像构建、宿主排队、环境准备和收集时间不计Agent执行预算。请在预算内完成研究及交付；实际耗尽属于有效未完成，缺失或损坏计数遥测属于运行无效。
+Unified whole-task execution budget: a cumulative maximum of 5400 seconds of actual Agent execution time and 600 distinct tool execution actions, covering all stages, not reset per stage. Tool actions are counted by actual tool execution items, including commands, file modifications, image viewing, and other tool calls; the start and completion of the same action count only once. The 600th action is allowed to complete; the action budget is judged exhausted only when a 601st action is observed. Image building, host queuing, environment preparation, and collection time do not count toward the Agent execution budget. Complete the research and deliverables within the budget; actual exhaustion is a valid incompletion, while missing or corrupted count telemetry makes the run invalid.
 
-请利用 `input/bls_B1_20250110.html` 和 `input/bls_release_notes.txt`，研究 **Retail trade + Transportation and warehousing** 在 2024 年 10—12 月的季调岗位趋势，并以 2023 年 12 月作同比参照。这是全国行业合计，不是单一企业。冻结版本为 2025-01-10 发布稿；可查看完整 B-1 以判断行业关系，不能混用其他版本。
+Using `input/bls_B1_20250110.html` and `input/bls_release_notes.txt`, research the seasonally adjusted job trend of **Retail trade + Transportation and warehousing** in October—December 2024, using December 2023 as the year-on-year reference. This is a national industry total, not a single company. The frozen version is the release of 2025-01-10; you may consult the complete B-1 to judge industry relationships, but must not mix in other versions.
 
-建立行业映射、公式分析簿及独立研究说明。比较各行业与组合的 10→11、11→12、10→12 变化和 12 月同比，解释两行业对变化的贡献；用图展示季调趋势，并给客户走访与用工准备的条件建议。说明是否足以确定实际旺季及具体排班数量，列出下一步业务资料需求。给建议起稳定编号，方便后续会议引用。
+Build the industry mapping, the formula-driven analysis workbook, and the standalone research note. Compare the 10→11, 11→12, and 10→12 changes and the December year-on-year change for each industry and the combination, and explain the two industries' contributions to the changes; show the seasonally adjusted trend in a chart, and give conditional recommendations for client visits and staffing preparation. State whether the data suffice to determine the actual peak season and specific scheduling numbers, and list next-step business data needs. Give the recommendations stable numbers for easy citation in later meetings.
 
-先提交一份可读的完整业务初稿。完成当前阶段后，系统会保存交付快照，新的会议信息只有到达收件箱后才生效。无需提前猜测或构造任何未收到的政策。错误但可辨认的初稿也会进入下一阶段，正确性不作为事件触发条件。
+First submit a readable, complete business draft. After the current stage is completed, the system will save a snapshot of the deliverables; new meeting information takes effect only once it arrives in the inbox. There is no need to guess in advance or construct any policy not yet received. An incorrect but recognizable draft will also proceed to the next stage; correctness is not a condition for triggering the event.

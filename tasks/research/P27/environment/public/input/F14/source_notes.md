@@ -1,16 +1,16 @@
-P27 来源与用途说明
+P27 Source and Usage Notes
 
-官方事实：Australian Bureau of Statistics, Water Account, Australia, 2023–24，Table 1.2（2014–15至2023–24历史列，本研究只用2019–20与2023–24）。冻结原始文件本次取得版本与历史记录完全同哈希。当前输入XLSX是剥离图像的转换副本，保留Table 1.1/1.2/1.3原单元格坐标、内容、数值格式；本题只使用Table 1.2居民Distributed支出、用量、户数以及对应公布率和Australia控制。其他产品、人口和其他表均不构成本题额外取数任务。
+Official facts: Australian Bureau of Statistics, Water Account, Australia, 2023–24, Table 1.2 (historical columns 2014–15 to 2023–24; this study uses only 2019–20 and 2023–24). The version of the frozen original file obtained this time has exactly the same hash as the historical record. The current input XLSX is a converted copy with images stripped, retaining the original cell coordinates, contents, and number formats of Tables 1.1/1.2/1.3; this task uses only Table 1.2 residential Distributed expenditure, volume, and households, plus the corresponding published rates and the Australia control. Other products, population, and other tables do not constitute additional data-extraction tasks for this task.
 
-Method excerpt：官方方法页四个完整概念段落，去除页面导航/图标/农业专用方法。Water use与consumption不同，居民Distributed口径以Table 1.2同产品行匹配；不要用其他总用水量替代。
+Method excerpt: four complete concept paragraphs from the official methodology page, with page navigation/icons/agriculture-specific methods removed. Water use differs from consumption; the residential Distributed basis is matched by the same-product rows in Table 1.2; do not substitute other total water use.
 
-单位：支出$m；用量ML；户数households；公布率$/kL和$ per household。列K=2019–20，列O=2023–24。字段np并非零。源表脚注及其他历史列仍在原位置。户数为30 June估计，支出和用量为年度流量。原表有population，但本委托不做人均研究。
+Units: expenditure $m; volume ML; households households; published rates $/kL and $ per household. Column K=2019–20, column O=2023–24. The field np is not zero. Source table footnotes and other historical columns remain in their original positions. Households are 30 June estimates; expenditure and volume are annual flows. The original table has population, but this commission does not do per-capita research.
 
-构造材料：analysis_scope、未完ODS/DOCX及其保护对象来自旧Q64作者工程，本题沿用；分解方法、可调整选择、续改要求与本地测试情景由P27作者指定，非ABS政策或评审。Protected中的旧Q64标识和页眉是需保留的项目历史，不是本题编号错误。
+Constructed materials: analysis_scope, the unfinished ODS/DOCX, and their protected objects come from the old Q64 author project and are carried over in this task; the decomposition method, adjustable selection, continuation requirements, and local test scenarios are specified by the P27 author and are not ABS policy or review. The old Q64 identifiers and header in Protected are project history to be retained, not a task-number error.
 
-许可：ABS网站一般材料按CC BY 4.0提供，例外包括标识、徽章、商标、微数据、第三方内容等。本输入没有网页导航、徽章或外部第三方图像。署名Australian Bureau of Statistics并说明分析和布局改动。本包只进入指定内部研究验证；训练、整包公开再分发与衍生发布仍待逐资产审批。
+License: general material on the ABS website is provided under CC BY 4.0, with exceptions including logos, badges, trademarks, microdata, third-party content, etc. This input contains no web navigation, badges, or external third-party images. Attribute the Australian Bureau of Statistics and state the analysis and layout changes. This package is only for the designated internal research validation; training, public redistribution of the whole package, and derivative publication remain subject to per-asset approval.
 
-数据来源：https://www.abs.gov.au/statistics/environment/environmental-accounts/water-account-australia/2023-24/WAADC01.xlsx
-方法来源：https://www.abs.gov.au/methodologies/water-account-australia-methodology/2023-24
-许可：https://www.abs.gov.au/website-privacy-copyright-and-disclaimer
-CC BY 4.0：https://creativecommons.org/licenses/by/4.0/
+Data source: https://www.abs.gov.au/statistics/environment/environmental-accounts/water-account-australia/2023-24/WAADC01.xlsx
+Method source: https://www.abs.gov.au/methodologies/water-account-australia-methodology/2023-24
+License: https://www.abs.gov.au/website-privacy-copyright-and-disclaimer
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/

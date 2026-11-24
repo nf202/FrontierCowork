@@ -2,7 +2,7 @@
 
 Repair inherited work according to the standing contract.
 
-销售取消与净额结账续作. Continue /workspace/input/analysis.xlsx in real LibreOffice Calc. Read source.csv, projection.json, schema.json and policy.json. Public source data are real; this internal commission, initial errors, policy and employee notes are constructed. These are invoice/cancellation observations in GBP, not cash, stock or profit. Negative values and C-prefixed invoices do not prove a paid refund or identify the original sale. Missing CustomerID stays unknown; no real customer name is inferred.
+Sales cancellations and net settlement continuation. Continue /workspace/input/analysis.xlsx in real LibreOffice Calc. Read source.csv, projection.json, schema.json and policy.json. Public source data are real; this internal commission, initial errors, policy and employee notes are constructed. These are invoice/cancellation observations in GBP, not cash, stock or profit. Negative values and C-prefixed invoices do not prove a paid refund or identify the original sale. Missing CustomerID stays unknown; no real customer name is inferred.
 
 Build a signed sales/cancellation bridge by source month, Country and known/unknown CustomerID. positive_gbp sums nonnegative Quantity*UnitPrice; negative_gbp sums negative amounts; net is their sum. Split known_net/unknown_net without losing unknown records. Mark a group review_cancellation exactly when negative_gbp<0. Totals must conserve all December lines.
 

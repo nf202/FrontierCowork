@@ -1,12 +1,12 @@
-# constructed｜SD-01客户调查资料请求与交付清单
-模拟主体：客户资料协调员；场景时间2024-01-08 18:00 UTC；实际编制2026-10-31，P04业务修订作者。权限：内部评估，不代表BPA真实记录，不提供底层调查或内部授权文件。下列是采购桌的请求状态；“未收到”不证明真实档案不存在。拟交接节点不是承诺日期，不赋予任何顾问已获任命的事实。
+# constructed｜SD-01 Client Survey Information Request and Handover List
+Simulated principal: client information coordinator; scenario time 2024-01-08 18:00 UTC; actual preparation 2026-10-31, P04 business revision author. Authority: internal evaluation; does not represent real BPA records; does not provide underlying surveys or internal authorization documents. The following is the procurement desk's request status; "not received" does not prove the real archive does not exist. Proposed handover points are not committed dates and do not establish that any consultant has been appointed.
 
-|编号/覆盖|采购桌持有情况|拟交接节点及用途|待应答主体/权限|
-|S1 所有涉及建筑的condition资料|只建了请求条目；报告、日期、覆盖与可依赖性均未核实|0—1阶段复核安排前确认目录；需要的成果在相关设计前取得|客户档案管理者确认能否提供、何时授权；专业顾问判断更新需求|
-|S2 CH1/CH2/BP1测绘底图|有模拟目录标题，无图纸文件/测量日期/版本；尺寸与覆盖未验证|阶段2开展设计前；标题不能替代可用图纸|客户资料协调员查权限和交付；建筑专业确认其设计所需精度/范围，未预设容差|
-|S3 HR1/HR2能耗与机电模型|发出模型/服务报告请求，未收到；没有关于真实模型存在与否的证明|0—1阶段识别输入；在依赖模型的分析开始前确认方案|MEPH对专业适用性作答；客户确认能提供的记录，不能由采购桌代验|
-|S4 CH1专业音响输入|没有已签认的声学/剧场/MEPH设计输入；仅有模拟接口占位|阶段2前明确各专业输出、依赖和协调汇总|各专业仅可确认自身输入；谁总体lead待按公告核对|
-|S5 FLD1/FLD2场地调查|访问窗口仅为暂定，未有获批调查简报或采购指令|需求识别之后、依赖调查的设计之前|客户安排访问授权；lead组织需求，采购桌无权承诺采购或费用|
-|S6 全部工作流资料采购|尚无本情景调查采购预算或合同；未有支出承诺|明确需求/采购者/费用承担后才能下单|客户预算与采购负责人确认；A/B/C均未报价第三方调查采购|
+|ID/coverage|Procurement desk holding status|Proposed handover point and purpose|Responding party/authority|
+|S1 Condition information for all buildings involved|Only a request entry created; reports, dates, coverage, and reliability all unverified|Confirm the catalogue before arranging the stage 0—1 review; obtain needed outputs before the relevant design|Client archive manager confirms whether and when it can be provided and authorized; specialist consultants judge update needs|
+|S2 CH1/CH2/BP1 measured survey base drawings|Simulated catalogue titles exist, no drawing files/survey dates/versions; dimensions and coverage unverified|Before stage 2 design begins; titles cannot substitute for usable drawings|Client information coordinator checks permissions and delivery; the architectural discipline confirms the precision/extent its design needs, with no preset tolerance|
+|S3 HR1/HR2 energy and M&E models|Model/services report request issued, not received; no proof of whether real models exist|Identify inputs in stage 0—1; confirm the approach before model-dependent analysis begins|MEPH responds on specialist suitability; client confirms the records it can provide, which the procurement desk cannot verify on its behalf|
+|S4 CH1 specialist acoustic input|No signed-off acoustic/theatre/MEPH design input; only a simulated interface placeholder|Clarify each specialist's outputs, dependencies, and coordination summary before stage 2|Each specialist can confirm only its own inputs; who has overall lead is to be checked against the notices|
+|S5 FLD1/FLD2 site surveys|Access window only provisional; no approved survey brief or procurement instruction|After needs identification, before survey-dependent design|Client arranges access authorization; lead organizes needs; the procurement desk has no authority to commit procurement or fees|
+|S6 Information procurement for all workstreams|No survey procurement budget or contract for this scenario yet; no spending commitment|Order only after needs/procurer/cost bearer are clear|Client budget and procurement leads confirm; none of A/B/C has quoted for third-party survey procurement|
 
-协调员仅可登记请求，不能确认设计适用性或批准阶段开始。请结合现有证据确定下一步责任，不把这份构造清单作为官方是否完成调查的证据；不要求创造缺失的日志、测绘值、模型或采购预算。
+The coordinator can only register requests and cannot confirm design suitability or approve stage starts. Determine next-step responsibilities in light of the available evidence; do not use this constructed list as evidence of whether surveys were officially completed; there is no requirement to create missing logs, survey values, models, or procurement budgets.

@@ -1,6 +1,6 @@
-# 内部委托（作者构造）
-研究负责人准备一次欧盟能源政策案例讨论。先看2018—2024年德、西、法、意的可再生能源总体份额变动，用作调研线索；不作采购或投资承诺。我们需要一份可以接手的指标对照簿和一份管理层能读懂的研究简报。
+# Internal Commission (constructed by the author)
+The research lead is preparing an EU energy policy case discussion. First look at the change in the overall renewable energy share of Germany, Spain, France, and Italy over 2018—2024, as research leads; this is not a procurement or investment commitment. We need an indicator crosswalk workbook that can be taken over and a research brief that management can understand.
 
-冻结 JSON-stat 是 Eurostat nrg_ind_ren 的旧版本，freq=A、unit=PC，资料更新时间在JSON中；不要把它称作今天的最新数据。value 中缺键表示无观测，不是0。status若有应保留；无标志也不等于已证明无方法断点。维度次序以id和size为准。methodology_v2.txt 的原文引文说明2020/2021法律基础变化与指标范围；单位、年度和指标名另见冻结JSON维度。用描述性结果，明确跨法律口径比较的局限。
+The frozen JSON-stat is an old version of Eurostat nrg_ind_ren, freq=A, unit=PC, with the data update time in the JSON; do not call it today's latest data. A missing key in value means no observation, not 0. status, if present, should be retained; the absence of a flag does not prove there is no methodological break. Dimension order follows id and size. The quoted original text in methodology_v2.txt explains the 2020/2021 change in legal basis and the indicator scope; units, years, and indicator names are also in the frozen JSON dimensions. Use descriptive results and make clear the limitations of comparisons across legal definitions.
 
-来源：Eurostat；数据与方法是同一统计系统，不当成两份独立因果证据。数据提取和中文叙述属于研究者转换，Eurostat不对其负责。只读输入不含别人的未完成研究文件。
+Source: Eurostat; the data and the methodology are from the same statistical system and should not be treated as two independent pieces of causal evidence. Data extraction and the narrative descriptions (originally written in Chinese) are the researcher's transformations, for which Eurostat is not responsible. The read-only inputs contain no one else's unfinished research files.

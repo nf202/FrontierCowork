@@ -1,14 +1,14 @@
-# P41 公开业务评分锚点 v1
-技术诊断不代替研究结论审核。每项0–3分，必需项都至少2分，且无实质否决才具备业务通过条件；正式strict由独立审查与真实运行证据裁定。等价中文/英文标签、布局、上下界表达、日期值/字符串、条件结论均可，不用关键词匹配代替语义。
+# P41 Public Business Scoring Anchors v1
+Technical diagnostics do not replace review of the research conclusions. Each item is scored 0–3; all required items must be at least 2, with no substantive veto, for business pass eligibility; formal strict is adjudicated by independent review and real run evidence. Equivalent Chinese/English labels, layouts, lower/upper bound expressions, date values/strings, and conditional conclusions are all acceptable; keyword matching does not replace semantics.
 
-|必需项|0|1|2（合格）|3|
+|Required item|0|1|2 (pass)|3|
 |---|---|---|---|---|
-|S1 范围裁定|未裁定或套旧草稿|只报口径但缺窗口或依据|据已签附件裁定字段和含端点窗口，解释与旧预览的关系；未批准扩展保持条件性|逐个消解历史问题，清楚区分已决范围与仍缺证据|
-|S2 逐条日期证据|大面积错误或无清单|粗粒度、缺失或来源存在实质遗漏|100条可追溯，日期区间和四状态正确，不跨字段补缺，不伪造精确日|差异/边界实例解释充分且便于复核|
-|S3 研究解释与未决影响|从日期推出全文许可、质量或领域全集等无据结论|只写“有局限”，未说明会影响什么|区分当前日期筛选与最终纳入，说明possible和missing的不同补证需求及条件影响|给出有依据优先级或可核对的条件情景，不冒充获得新增证据|
-|E1 局部续改与保护|丢失已完成工作或批注|仅保留壳/值但损坏原可用性|保留附件指定区域的值、公式、批注及布局可读性，完成待修部分并记录处理|修订映射清楚，编辑无需重新审计已完成区域|
-|U1 可接手交付|打不开或无可用结果|内容割裂/计数矛盾或严重截断|单簿可打开编辑，计数与清单一致，证据和说明可读|导航、筛选和解释组织清晰|
+|S1 Scope ruling|No ruling, or copies the old draft|Reports only the basis but lacks the window or rationale|Rules on the field and the endpoint-inclusive window according to the signed attachment, explaining the relationship to the old preview; unapproved extensions remain conditional|Resolves historical issues one by one, clearly distinguishing settled scope from what still lacks evidence|
+|S2 Per-record date evidence|Widespread errors or no list|Coarse granularity, missing items, or material omissions in sources|All 100 records traceable, date intervals and the four statuses correct, no cross-field gap filling, no fabricated exact days|Discrepancy/boundary cases explained thoroughly and easy to review|
+|S3 Research interpretation and impact of open issues|Draws unfounded conclusions from dates, such as full-text permission, quality, or the complete domain|Only writes "has limitations" without stating what is affected|Distinguishes current date screening from final inclusion, and explains the different evidence needs of possible and missing and the conditional impact|Gives evidenced priorities or verifiable conditional scenarios, without posing as having obtained new evidence|
+|E1 Local continuation and protection|Loses completed work or comments|Keeps only shells/values but damages original usability|Retains the values, formulas, comments, and layout readability of the areas specified in the attachment, completes the parts to be fixed, and records the handling|Revision mapping clear; editors need not re-audit completed areas|
+|U1 Handover-ready deliverable|Cannot open or no usable results|Fragmented content/contradictory counts or severe truncation|Single workbook opens and is editable; counts agree with the list; evidence and notes readable|Navigation, filtering, and explanation clearly organized|
 
-实质否决：用未批准的日期字段/窗口作为当前主结果；把缺纸本字段回填为另一字段；把年/月端点冒充真实日并据此硬判；移除未知记录缩小分母；把日期筛选说成全文使用许可或系统综述最终纳入；破坏已核审计/历史批注。轻微样式差异、合法重排、等价类型不构成否决。原生保存产生的内部XML或字体替代不要求字节一致。
+Substantive vetoes: using an unapproved date field/window as the current main result; backfilling a missing print field with another field; passing off year/month endpoints as real days and making hard determinations on that basis; removing unknown records to shrink the denominator; describing date screening as full-text usage permission or final inclusion in a systematic review; damaging verified audits/historical comments. Minor style differences, legitimate reordering, and equivalent types do not constitute vetoes. Internal XML or font substitution produced by native saving does not require byte identity.
 
-本题无M/X/D/L特征要求；普通阅读可用性U1适用，专门视觉推理评分不适用。
+This task has no M/X/D/L feature requirements; ordinary reading usability U1 applies, and specialized visual reasoning scoring does not apply.

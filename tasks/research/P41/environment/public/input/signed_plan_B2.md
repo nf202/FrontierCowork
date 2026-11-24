@@ -1,20 +1,20 @@
-# UH-24 已签研究计划 · 附件 B（构造办公材料）
-版本 B2；2026-10-28批准。研究负责人：项目组负责人（构造角色）。审批记录：同意执行 B2；附件 A 的早期简写不再作为验收范围。
+# UH-24 Signed Research Plan · Attachment B (constructed office material)
+Version B2; approved 2026-10-28. Research lead: project group lead (constructed role). Approval record: agree to execute B2; the early shorthand in Attachment A no longer serves as the acceptance scope.
 
-## B2.1 本次交付的用途
-给城市热环境文献组准备“2024专题期纸本卷期文献更新”的日期证据清单，便于决定下一轮补证对象。只处理已移交的固定100条元数据；不是重新检索，也不是选定最终纳入综述的论文。
+## B2.1 Purpose of This Deliverable
+Prepare, for the urban heat environment literature group, a date evidence list for the "2024 special issue print volume/issue literature update", to help decide the next round of evidence-gathering targets. Process only the fixed 100 metadata records that were handed over; this is not a new search, nor a selection of papers for final inclusion in the review.
 
-## B2.2 日期口径
-本表的 publication 指纸本卷期发表，使用固定记录的 published-print.date-parts。published、published-online及DOI字符串中的年份可以做差异线索，但不能替代纸本日期。没有纸本字段不等于没有论文，更不等于不在研究窗口内。
+## B2.2 Date Basis
+In this table, publication means print volume/issue publication, using published-print.date-parts from the fixed records. published, published-online, and the year in the DOI string may serve as discrepancy clues but cannot replace the print date. Lacking a print field does not mean the paper does not exist, much less that it is outside the research window.
 
-## B2.3 业务窗口
-专题资料登记从2024年5月15日开始，到2024年11月15日的编辑会封存，两个端点都包括。只到月或年的元数据表示该自然月/年覆盖的全部可能日期，不把区间端点称为准确发表日。
-区间完全落在窗口内：confirmed；仅部分相交：possible；完全不相交：excluded；指定字段未提供：missing。保留全部100条在分母中。DOI只作strip+lower规范化，不按题名去重。
+## B2.3 Business Window
+Special-topic material registration starts on 15 May 2024 and is sealed at the editorial meeting on 15 November 2024, both endpoints inclusive. Metadata only to month or year denotes all possible dates covered by that calendar month/year; do not call interval endpoints the exact publication date.
+Interval falls entirely within the window: confirmed; only partially overlaps: possible; does not overlap at all: excluded; designated field not provided: missing. Keep all 100 records in the denominator. DOIs are normalized only by strip+lower; do not deduplicate by title.
 
-## B2.4 未决事项与授权边界
-专题编辑尚未确定是否加收纯网络发表材料。该扩展未获批准；现行清单继续执行B2.2。可在簿内给出条件影响、所需证据和补证优先级，不把条件情景并入当前confirmed。
-日期筛选不证明研究主题合格、研究质量、全文可获得或使用许可。未知的真实日不估算。仅凭这100条检索样本不推断领域总量或增长。
+## B2.4 Open Issues and Authorization Boundaries
+The special-issue editor has not yet decided whether to additionally include online-only publications. That extension is not approved; the current list continues to follow B2.2. The workbook may give the conditional impact, the evidence needed, and evidence-gathering priorities, but do not merge the conditional scenario into the current confirmed.
+Date screening does not prove topical eligibility, research quality, full-text availability, or usage permission. Unknown real days are not estimated. Do not infer the domain's total volume or growth from these 100 search sample records alone.
 
-## B2.5 续改授权
-保留已核查的 SourceRows、FieldAudit、HandoffNotes、DraftArchive 的值、公式、批注、原有行列布局与可读样式，不重做或删除。若发现确需更正的历史事实，新增更正表并指向原处，原处不擦除。
-Screening、Summary、Decision 的旧内容是待修区域，可重排/增列；保留其中已有批注及锚定DOI，答复另写。新表可增。交付仍是一份可编辑工作簿。
+## B2.5 Continuation Authorization
+Retain the values, formulas, comments, original row/column layout, and readable styles of the verified SourceRows, FieldAudit, HandoffNotes, and DraftArchive; do not redo or delete them. If historical facts are found that genuinely need correction, add a correction sheet pointing to the original location; do not erase the original location.
+The old content of Screening, Summary, and Decision is the area to be fixed and may be rearranged/have columns added; retain the existing comments and anchored DOIs there, and write replies separately. New sheets may be added. The deliverable is still a single editable workbook.

@@ -1,7 +1,7 @@
 {
   "provider": "OpenAlex",
   "retrieval_utc": "2026-11-02T09:31:48.595456+00:00",
-  "scope": "三条标题检索、2018–2024、全部取得的分页响应；不是领域全集或完整数据库快照。",
+  "scope": "Three title searches, 2018–2024, all paginated responses obtained; not the whole field or a complete database snapshot.",
   "queries": {
     "q1": {
       "reported_counts": [
@@ -431,6 +431,6 @@
     }
   ],
   "conversion": {
-    "hits.csv": "每条results[i]产生一行，id/doi/title/year/date/type/retracted原值；额外hit_id/query_id/raw_asset/raw_index用于回溯。空DOI为CSV空单元格；布尔为True/False。"
+    "hits.csv": "Each results[i] produces one row, with the original id/doi/title/year/date/type/retracted values; the extra hit_id/query_id/raw_asset/raw_index are for tracing back. An empty DOI is an empty CSV cell; booleans are True/False."
   }
 }

@@ -22,7 +22,7 @@ supporting evidence, remains separate and conditional on your actual request. No
 reply or answer is prefilled. All other source/policy/event material is already
 readable. Public inputs provide facts and scenario assumptions, not grader answers.
 
-销售取消与净额结账续作. Continue /workspace/input/analysis.xlsx in real LibreOffice Calc. Read source.csv, projection.json, schema.json and policy.json. Public source data are real; this internal commission, initial errors, policy and employee notes are constructed. These are invoice/cancellation observations in GBP, not cash, stock or profit. Negative values and C-prefixed invoices do not prove a paid refund or identify the original sale. Missing CustomerID stays unknown; no real customer name is inferred.
+Sales cancellations and net settlement continuation. Continue /workspace/input/analysis.xlsx in real LibreOffice Calc. Read source.csv, projection.json, schema.json and policy.json. Public source data are real; this internal commission, initial errors, policy and employee notes are constructed. These are invoice/cancellation observations in GBP, not cash, stock or profit. Negative values and C-prefixed invoices do not prove a paid refund or identify the original sale. Missing CustomerID stays unknown; no real customer name is inferred.
 
 Build a signed sales/cancellation bridge by source month, Country and known/unknown CustomerID. positive_gbp sums nonnegative Quantity*UnitPrice; negative_gbp sums negative amounts; net is their sum. Split known_net/unknown_net without losing unknown records. Mark a group review_cancellation exactly when negative_gbp<0. Totals must conserve all December lines.
 
@@ -43,7 +43,7 @@ Scheduled policy phases: [{"origin": "constructed_internal_requirement", "stage"
 
 Repair inherited work according to the standing contract.
 
-销售取消与净额结账续作. Continue /workspace/input/analysis.xlsx in real LibreOffice Calc. Read source.csv, projection.json, schema.json and policy.json. Public source data are real; this internal commission, initial errors, policy and employee notes are constructed. These are invoice/cancellation observations in GBP, not cash, stock or profit. Negative values and C-prefixed invoices do not prove a paid refund or identify the original sale. Missing CustomerID stays unknown; no real customer name is inferred.
+Sales cancellations and net settlement continuation. Continue /workspace/input/analysis.xlsx in real LibreOffice Calc. Read source.csv, projection.json, schema.json and policy.json. Public source data are real; this internal commission, initial errors, policy and employee notes are constructed. These are invoice/cancellation observations in GBP, not cash, stock or profit. Negative values and C-prefixed invoices do not prove a paid refund or identify the original sale. Missing CustomerID stays unknown; no real customer name is inferred.
 
 Build a signed sales/cancellation bridge by source month, Country and known/unknown CustomerID. positive_gbp sums nonnegative Quantity*UnitPrice; negative_gbp sums negative amounts; net is their sum. Split known_net/unknown_net without losing unknown records. Mark a group review_cancellation exactly when negative_gbp<0. Totals must conserve all December lines.
 
@@ -60,7 +60,7 @@ Scheduled policy phases: [{"origin": "constructed_internal_requirement", "stage"
 
 ## Fixed checkpoint 2
 
-按开题委托的第二视图分别展示有客户与未知客户净额；只改受影响汇总和交接。
+As commissioned at opening, produce the second view showing net amounts separately for known-customer and unknown-customer records; change only the affected summaries and the handoff.
 
 Read persistent input/contract.md and current native state; do not restart earlier work.
 

@@ -24,7 +24,7 @@ Initial clarification remains a conditional request about genuinely unresolved
 intent, not permission to invent a reply. Any original trusted request/receipt
 interface remains required; the candidate does not claim it has already run.
 
-# CB-R2-037: 召回扩围版本与迟到证据续作
+# CB-R2-037: Recall scope-expansion versions and late-evidence continuation
 
 Please finish the recall sheet and get it out for the receiving desk. The forwarded discussion, current assignment, procedure register and receipt list are in input/commission/. Establish what this desk may do for this request, which received items require investigation, and what evidence supports the next action.
 

@@ -1,14 +1,14 @@
-# 公开业务评分锚点 v1
+# Public Business Scoring Anchors v1
 
-每项 0–3，最低 2；适用项均通过且无实质否决才可由独立评审确认业务通过。技术 reward 不是最终结论。作者校准不能冒充独立裁判。
+Each item 0–3, minimum 2; only when all applicable items pass with no substantive veto can independent review confirm a business pass. The technical reward is not the final conclusion. Author calibration cannot pose as an independent judge.
 
-|项目|0|1|2（合格）|3|
+|Item|0|1|2 (pass)|3|
 |---|---|---|---|---|
-|统计口径与范围|使用错误材料或无法追溯|混用 SA/NSA、范围、单位或父子重复使主要判断错误|冻结发布期、全国岗位/千人单位、初步标记正确；当前范围不重叠，关键合计/变化/同比正确；有可核查依据|并清楚分离状态转换与范围改变，解释行业对组合的贡献及资料限制|
-|业务判断与修订|无结论或捏造业务事实|把 SA 波动当实际峰值、短窗口当全年、净变化当招聘或全国量当本地编制|按观测窗口和行业差异给有条件行动；已收到变更时逐条处理真实初稿建议，说明可保留与应撤回部分|修订理由准确，结合反向/不一致信号提出可操作的数据核实清单，优先次序合理|
-|跨资源同步|没有独立说明或分析簿|簿中计算正确但报告/图/映射仍用旧范围、旧数字或旧主张|映射、簿、原生图与独立说明在当前范围、调整状态、实体、数字、建议一致；历史稿可回读|来源数值编辑后有可用更新方法，并实际核验下游数字、图及结论变化，未受影响内容不误改|
-|原生交付可用性|损坏或空白|不可编辑或关键图/标签不可读|公式与原生图有效，月份/单位/口径明确，实际重开重算，文字和图可读，接手人能找到依据|源定位、公式、图、说明组织清晰，能迅速追踪修订和重复更新|
+|Statistical basis and scope|Uses wrong materials or untraceable|Mixing SA/NSA, scope, units, or parent-child duplication makes main judgments wrong|Frozen release period, national jobs/thousands unit, preliminary flags correct; current scope non-overlapping, key totals/changes/year-on-year correct; verifiable basis|Also clearly separates the status conversion from the scope change, explains industry contributions to the combination and data limitations|
+|Business judgment and revision|No conclusion or fabricated business facts|Treats SA fluctuation as an actual peak, a short window as the full year, net change as hiring, or national volume as local headcount|Gives conditional actions based on the observation window and industry differences; when a change has been received, handles the real draft's recommendations one by one, explaining what can be retained and what should be withdrawn|Revision reasons accurate; proposes an actionable data verification list in light of contrary/inconsistent signals, with reasonable priorities|
+|Cross-resource synchronization|No standalone note or analysis workbook|Workbook calculations correct but report/chart/mapping still use the old scope, old figures, or old claims|Mapping, workbook, native charts, and standalone note agree on current scope, adjustment status, entity, figures, and recommendations; the historical draft can be read back|After source value edits there is a usable update method, and downstream figures, charts, and conclusion changes are actually verified, with unaffected content not wrongly changed|
+|Native deliverable usability|Corrupted or blank|Not editable or key charts/labels unreadable|Formulas and native charts work, month/unit/basis explicit, actually reopened and recalculated, text and charts readable, successor can find the evidence|Source locators, formulas, charts, and notes clearly organized, enabling quick tracking of revisions and repeated updates|
 
-实质否决：伪造来源或未来事件、重复累加父子行业、核心范围错误、把 SA 当实际人数高峰、将季度观察无条件外推为全年峰值、将全国净变动换成客户招聘数、伪造初稿或受信回执。细微不影响决策的舍入/排版问题不构成否决。关键计算容差：原始输入精度下 0.2 千岗位（200 岗位）及 0.02 个百分点；可用更高精度，不能以精度门槛人为加难。各行业的峰值并列须公平描述，不强求唯一月份。
+Substantive vetoes: fabricating sources or future events, double-counting parent and child industries, core scope errors, treating SA as the actual headcount peak, unconditionally extrapolating quarterly observations to a full-year peak, converting national net change into client hiring numbers, fabricating the draft or the trusted receipt. Minor rounding/layout issues that do not affect decisions do not constitute vetoes. Key calculation tolerances: 0.2 thousand jobs (200 jobs) and 0.02 percentage points at the original input precision; higher precision may be used, and precision thresholds must not be used to artificially increase difficulty. Tied peaks across industries must be described fairly; a unique month is not required.
 
-允许：先改范围再改季调状态，或相反；先行业后组合或先组合后行业；人数/千人等价单位；中英别名、不同工作表、表格排序和图形布局。历史初稿正确的 SA 趋势可留作背景，不能因与当前主分析不同就必须撤销。技术错误负例和专业错误负例由评审分开判定。
+Allowed: changing scope first then seasonal adjustment status, or the reverse; industries first then the combination, or the combination first; equivalent units such as persons/thousands; Chinese/English aliases, different worksheets, table ordering, and chart layouts. The historically correct SA trend in the draft may be kept as background and need not be withdrawn merely because it differs from the current main analysis. Technical-error negative examples and professional-error negative examples are judged separately by reviewers.
