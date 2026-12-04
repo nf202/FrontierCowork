@@ -28,8 +28,15 @@ Packages follow the standard Harbor layout and can be run with any Harbor-compat
 Note the following before running:
 
 - **Container images.** Business, engineering, and media tasks use prebuilt runtime images that are referenced by content digest under the placeholder registry `registry.example.com/frontiercowork/`. Replace the registry prefix with the location where you host these images; the digests identify the exact images used in our evaluation.
+  Office, research and communication tasks build their environment from the Dockerfiles in each package and need no prebuilt image.
+  The prebuilt images are published as container images rather than as repository files, so the digests stay unchanged; `REPRODUCTION.md` lists their sizes, the licences that still have to be cleared, and what each domain needs.
 - **Model relay.** Tasks without internet access reach the model through a restricted relay configured in `environment/model-relay/`. The allowlist in `allowed-hosts.json` uses placeholder addresses (`192.0.2.x`) and the evaluation endpoint uses `llm-gateway.example.com`; set them to your own model gateway.
 - **Hidden material.** `tests/`, `solution/`, and `private/` directories contain verifiers, reference solutions, and construction records. Do not expose them to the evaluated agent.
+
+## Reproduction
+
+`REPRODUCTION.md` states what runs directly from this repository, what needs the prebuilt images, and how the four scoring paths work.
+`reproduction/media_review/` contains the independent review procedure and a script that scores a media deliverable with any OpenAI Responses-compatible model; the task-specific rubric, art guidance and assessment contract ship inside each media package.
 
 ## Release notes
 
