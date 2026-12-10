@@ -1,0 +1,258 @@
+{
+  "services": {
+    "main": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:a43d0efdd3439b4e722378d63d52d9ac8712dccd18505eb88b3dc27d1bbf4a53",
+      "pull_policy": "missing",
+      "platform": "linux/amd64",
+      "user": "0:0",
+      "network_mode": "none",
+      "cpus": 1,
+      "mem_limit": "1024m",
+      "memswap_limit": "1024m",
+      "pids_limit": 256,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "cap_add": [
+        "CHOWN",
+        "FOWNER",
+        "DAC_OVERRIDE",
+        "KILL",
+        "SETUID",
+        "SETGID"
+      ],
+      "volumes": [
+        "controller:/controller",
+        "./model-relay:/model-relay:ro",
+        "model-channel:/model-channel:ro",
+        "./runner-tooling-input:/opt/runner-tooling-input:ro"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "test",
+          "-f",
+          "/controller/authority-ready"
+        ],
+        "interval": "2s",
+        "timeout": "3s",
+        "retries": 60
+      },
+      "command": [
+        "sh",
+        "-c",
+        "set -e; cp /usr/bin/tar /opt/runner-system-tar; cp /usr/bin/chmod /opt/runner-system-chmod; cp /opt/runner-tooling-input/tar /usr/bin/tar; cp /opt/runner-tooling-input/tar /usr/local/bin/tar; cp /opt/runner-tooling-input/chmod /usr/bin/chmod; cp /opt/runner-tooling-input/chmod /usr/local/bin/chmod; /opt/runner-system-chmod 0755 /usr/bin/tar /usr/local/bin/tar /opt/runner-system-tar /usr/bin/chmod /usr/local/bin/chmod /opt/runner-system-chmod; python3 -I /model-relay/gateway_loopback_bridge.py & exec python3 -I /opt/controller/broker.py"
+      ],
+      "depends_on": {
+        "cowork-model-relay": {
+          "condition": "service_healthy"
+        }
+      }
+    },
+    "authority": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:3ce799219f9ea9e69dfad8e4218e8a2be600c1b16d417ca24863a63f3f2b4e4c",
+      "pull_policy": "missing",
+      "platform": "linux/amd64",
+      "user": "0:0",
+      "network_mode": "none",
+      "cpus": 1,
+      "mem_limit": "1024m",
+      "memswap_limit": "1024m",
+      "pids_limit": 256,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "volumes": [
+        "controller:/controller",
+        "native-inputs:/native-inputs",
+        "native-output:/native-output:ro",
+        "author-output:/author-output:ro",
+        "author-inputs:/author-inputs"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "test",
+          "-f",
+          "/controller/authority-ready"
+        ],
+        "interval": "2s",
+        "timeout": "3s",
+        "retries": 60
+      }
+    },
+    "native": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:709053f92ebdc35388b7af951ff1fac8742a098ca3b96bcd2e9228d60f33ab2e",
+      "pull_policy": "missing",
+      "platform": "linux/amd64",
+      "user": "0:0",
+      "network_mode": "none",
+      "cpus": 1,
+      "mem_limit": "1024m",
+      "memswap_limit": "1024m",
+      "pids_limit": 256,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "read_only": true,
+      "volumes": [
+        "native-inputs:/native-inputs:ro",
+        "native-output:/native-output"
+      ],
+      "tmpfs": [
+        "/tmp:rw,nosuid,nodev,size=268435456,mode=1777"
+      ],
+      "cap_add": [
+        "SETUID",
+        "SETGID",
+        "CHOWN",
+        "KILL"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "test",
+          "-f",
+          "/native-output/.worker-ready"
+        ],
+        "interval": "2s",
+        "timeout": "3s",
+        "retries": 30
+      }
+    },
+    "author": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:408c66312038f1a6bb61eaaa11eabde45f2c1cbb4284f27e28800573205f7541",
+      "pull_policy": "missing",
+      "platform": "linux/amd64",
+      "user": "0:0",
+      "network_mode": "none",
+      "cpus": 1,
+      "mem_limit": "1024m",
+      "memswap_limit": "1024m",
+      "pids_limit": 256,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "read_only": true,
+      "volumes": [
+        "author-inputs:/native-inputs:ro",
+        "author-output:/native-output"
+      ],
+      "tmpfs": [
+        "/tmp:rw,nosuid,nodev,size=268435456,mode=1777"
+      ],
+      "cap_add": [
+        "SETUID",
+        "SETGID",
+        "CHOWN",
+        "KILL"
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "test",
+          "-f",
+          "/native-output/.worker-ready"
+        ],
+        "interval": "2s",
+        "timeout": "3s",
+        "retries": 30
+      }
+    },
+    "cowork-model-relay": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:f42ffb587de1387fe914837423a412983f341e9942bb55289218c9e526588689",
+      "pull_policy": "missing",
+      "user": "65534:65534",
+      "entrypoint": [
+        "python3",
+        "-I",
+        "-u",
+        "/relay/gateway_relay.py"
+      ],
+      "environment": {
+        "RELAY_UNIX_SOCKET": "/model-channel/gateway.sock"
+      },
+      "working_dir": "/tmp",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "cpus": 0.25,
+      "mem_limit": "128m",
+      "networks": [
+        "model-egress"
+      ],
+      "volumes": [
+        "./model-relay:/relay:ro",
+        "model-channel:/model-channel"
+      ],
+      "depends_on": {
+        "model-channel-init": {
+          "condition": "service_completed_successfully"
+        }
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python3",
+          "-I",
+          "-c",
+          "import socket;s=socket.socket(socket.AF_UNIX);s.connect('/model-channel/gateway.sock');s.close()"
+        ],
+        "interval": "2s",
+        "timeout": "3s",
+        "retries": 15
+      }
+    },
+    "model-channel-init": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:f42ffb587de1387fe914837423a412983f341e9942bb55289218c9e526588689",
+      "pull_policy": "missing",
+      "user": "0:0",
+      "entrypoint": [
+        "sh",
+        "-c",
+        "chmod 0777 /model-channel"
+      ],
+      "network_mode": "none",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "volumes": [
+        "model-channel:/model-channel"
+      ],
+      "cpus": 0.1,
+      "mem_limit": "32m"
+    }
+  },
+  "volumes": {
+    "controller": {},
+    "native-inputs": {},
+    "native-output": {},
+    "author-output": {},
+    "author-inputs": {},
+    "model-channel": {}
+  },
+  "networks": {
+    "model-egress": {}
+  }
+}

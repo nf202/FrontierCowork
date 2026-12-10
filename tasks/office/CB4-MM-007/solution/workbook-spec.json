@@ -1,0 +1,1817 @@
+{
+  "starter": [
+    {
+      "name": "Source",
+      "headers": [
+        "Fact ID",
+        "Source question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "AGENT_STAGE",
+          "Numbered stage with external-agent audit-pack query loop",
+          ""
+        ],
+        [
+          "BOARD_STAGE",
+          "Numbered stage with senior/board query loop",
+          ""
+        ],
+        [
+          "SUBMIT_STAGE",
+          "Numbered CT600 submission stage",
+          ""
+        ],
+        [
+          "PAYMENT_STAGE",
+          "Numbered CT payment/balancing stage",
+          ""
+        ],
+        [
+          "QUARTERLY_ALL",
+          "Quarterly profit assessment applies to every business (1) or only footnoted regime (0)",
+          ""
+        ],
+        [
+          "AGENT_EXTERNAL",
+          "Agent-review stage external (1) or in-house (0) per outline legend",
+          ""
+        ],
+        [
+          "BOARD_EXTERNAL",
+          "Board-review stage external (1) or in-house (0) per outline legend",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Records",
+      "headers": [
+        "Item ID",
+        "Revision",
+        "Approval",
+        "Effective day",
+        "Ready hour",
+        "Agent review hours",
+        "Pack approved",
+        "Selected",
+        "Selected row"
+      ],
+      "rows": [
+        [
+          "EN01",
+          1,
+          "APPROVED",
+          5,
+          1,
+          3,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN01",
+          2,
+          "PROPOSED",
+          14,
+          3,
+          3,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN02",
+          1,
+          "APPROVED",
+          5,
+          2,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN02",
+          2,
+          "APPROVED",
+          16,
+          4,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN03",
+          1,
+          "APPROVED",
+          5,
+          3,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN03",
+          2,
+          "APPROVED",
+          24,
+          5,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN04",
+          1,
+          "APPROVED",
+          5,
+          0,
+          3,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN04",
+          2,
+          "PROPOSED",
+          14,
+          2,
+          3,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN05",
+          1,
+          "APPROVED",
+          5,
+          1,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN05",
+          2,
+          "APPROVED",
+          16,
+          3,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN06",
+          1,
+          "APPROVED",
+          5,
+          2,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN06",
+          2,
+          "APPROVED",
+          24,
+          4,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN07",
+          1,
+          "APPROVED",
+          5,
+          3,
+          3,
+          0,
+          "",
+          ""
+        ],
+        [
+          "EN07",
+          2,
+          "PROPOSED",
+          14,
+          5,
+          3,
+          0,
+          "",
+          ""
+        ],
+        [
+          "EN08",
+          1,
+          "APPROVED",
+          5,
+          0,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN08",
+          2,
+          "APPROVED",
+          16,
+          2,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN09",
+          1,
+          "APPROVED",
+          5,
+          1,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN09",
+          2,
+          "APPROVED",
+          24,
+          3,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN10",
+          1,
+          "APPROVED",
+          5,
+          2,
+          3,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN10",
+          2,
+          "PROPOSED",
+          14,
+          4,
+          3,
+          1,
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Items",
+      "headers": [
+        "Entity",
+        "Cycle",
+        "Quarterly regime",
+        "Deadline hour"
+      ],
+      "rows": [
+        [
+          "EN01",
+          "Cycle A",
+          1,
+          21
+        ],
+        [
+          "EN02",
+          "Cycle A",
+          1,
+          22
+        ],
+        [
+          "EN03",
+          "Cycle A",
+          0,
+          23
+        ],
+        [
+          "EN04",
+          "Cycle A",
+          1,
+          24
+        ],
+        [
+          "EN05",
+          "Cycle A",
+          1,
+          25
+        ],
+        [
+          "EN06",
+          "Cycle B",
+          0,
+          26
+        ],
+        [
+          "EN07",
+          "Cycle B",
+          1,
+          27
+        ],
+        [
+          "EN08",
+          "Cycle B",
+          1,
+          28
+        ],
+        [
+          "EN09",
+          "Cycle B",
+          0,
+          29
+        ],
+        [
+          "EN10",
+          "Cycle B",
+          1,
+          30
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Settings",
+      "headers": [
+        "Parameter",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Cutoff day",
+          20
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Queries",
+      "headers": [
+        "Query ID",
+        "Entity",
+        "Stage",
+        "Revision",
+        "Approval",
+        "Effective day",
+        "Status",
+        "Selected",
+        "Active open"
+      ],
+      "rows": [
+        [
+          "Q01",
+          "EN01",
+          4,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q02",
+          "EN02",
+          5,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q03",
+          "EN03",
+          4,
+          1,
+          "APPROVED",
+          5,
+          "OPEN",
+          "",
+          ""
+        ],
+        [
+          "Q04",
+          "EN04",
+          5,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q05",
+          "EN05",
+          4,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q06",
+          "EN06",
+          5,
+          1,
+          "APPROVED",
+          5,
+          "OPEN",
+          "",
+          ""
+        ],
+        [
+          "Q07",
+          "EN07",
+          4,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q08",
+          "EN08",
+          5,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q09",
+          "EN09",
+          4,
+          1,
+          "APPROVED",
+          5,
+          "OPEN",
+          "",
+          ""
+        ],
+        [
+          "Q10",
+          "EN10",
+          5,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q03",
+          "EN03",
+          4,
+          2,
+          "PROPOSED",
+          15,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q06",
+          "EN06",
+          5,
+          2,
+          "APPROVED",
+          24,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q09",
+          "EN09",
+          4,
+          2,
+          "APPROVED",
+          17,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q02",
+          "EN02",
+          5,
+          2,
+          "APPROVED",
+          18,
+          "OPEN",
+          "",
+          ""
+        ],
+        [
+          "Q10",
+          "EN10",
+          5,
+          2,
+          "PROPOSED",
+          16,
+          "OPEN",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Resolved",
+      "headers": [
+        "ID",
+        "Revision",
+        "Value 1",
+        "Value 2",
+        "Value 3"
+      ],
+      "rows": [
+        [
+          "EN01",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN02",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN03",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN04",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN05",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN06",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN07",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN08",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN09",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN10",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Decisions",
+      "headers": [
+        "Item ID",
+        "Cycle",
+        "Revision",
+        "Agent open",
+        "Board open",
+        "Agent finish",
+        "Board finish",
+        "Status",
+        "Cost",
+        "Quarterly hours"
+      ],
+      "rows": [
+        [
+          "EN01",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN02",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN03",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN04",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN05",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN06",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN07",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN08",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN09",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN10",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Summary",
+      "headers": [
+        "Cycle",
+        "Scheduled entities",
+        "Held entities",
+        "Cost",
+        "Last board finish"
+      ],
+      "rows": [
+        [
+          "Cycle A",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Cycle B",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    }
+  ],
+  "reference": [
+    {
+      "name": "Source",
+      "headers": [
+        "Fact ID",
+        "Source question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "AGENT_STAGE",
+          "Numbered stage with external-agent audit-pack query loop",
+          4
+        ],
+        [
+          "BOARD_STAGE",
+          "Numbered stage with senior/board query loop",
+          5
+        ],
+        [
+          "SUBMIT_STAGE",
+          "Numbered CT600 submission stage",
+          6
+        ],
+        [
+          "PAYMENT_STAGE",
+          "Numbered CT payment/balancing stage",
+          7
+        ],
+        [
+          "QUARTERLY_ALL",
+          "Quarterly profit assessment applies to every business (1) or only footnoted regime (0)",
+          0
+        ],
+        [
+          "AGENT_EXTERNAL",
+          "Agent-review stage external (1) or in-house (0) per outline legend",
+          1
+        ],
+        [
+          "BOARD_EXTERNAL",
+          "Board-review stage external (1) or in-house (0) per outline legend",
+          0
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Records",
+      "headers": [
+        "Item ID",
+        "Revision",
+        "Approval",
+        "Effective day",
+        "Ready hour",
+        "Agent review hours",
+        "Pack approved",
+        "Selected",
+        "Selected row"
+      ],
+      "rows": [
+        [
+          "EN01",
+          1,
+          "APPROVED",
+          5,
+          1,
+          3,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN01",
+          2,
+          "PROPOSED",
+          14,
+          3,
+          3,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN02",
+          1,
+          "APPROVED",
+          5,
+          2,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN02",
+          2,
+          "APPROVED",
+          16,
+          4,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN03",
+          1,
+          "APPROVED",
+          5,
+          3,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN03",
+          2,
+          "APPROVED",
+          24,
+          5,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN04",
+          1,
+          "APPROVED",
+          5,
+          0,
+          3,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN04",
+          2,
+          "PROPOSED",
+          14,
+          2,
+          3,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN05",
+          1,
+          "APPROVED",
+          5,
+          1,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN05",
+          2,
+          "APPROVED",
+          16,
+          3,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN06",
+          1,
+          "APPROVED",
+          5,
+          2,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN06",
+          2,
+          "APPROVED",
+          24,
+          4,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN07",
+          1,
+          "APPROVED",
+          5,
+          3,
+          3,
+          0,
+          "",
+          ""
+        ],
+        [
+          "EN07",
+          2,
+          "PROPOSED",
+          14,
+          5,
+          3,
+          0,
+          "",
+          ""
+        ],
+        [
+          "EN08",
+          1,
+          "APPROVED",
+          5,
+          0,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN08",
+          2,
+          "APPROVED",
+          16,
+          2,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN09",
+          1,
+          "APPROVED",
+          5,
+          1,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN09",
+          2,
+          "APPROVED",
+          24,
+          3,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN10",
+          1,
+          "APPROVED",
+          5,
+          2,
+          3,
+          1,
+          "",
+          ""
+        ],
+        [
+          "EN10",
+          2,
+          "PROPOSED",
+          14,
+          4,
+          3,
+          1,
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "H2": "=IF(AND(C2=\"APPROVED\",D2<=Settings!$B$2,COUNTIFS($A$2:$A$21,A2,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B2)=0),1,0)",
+        "I2": "=H2*ROW()",
+        "H3": "=IF(AND(C3=\"APPROVED\",D3<=Settings!$B$2,COUNTIFS($A$2:$A$21,A3,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B3)=0),1,0)",
+        "I3": "=H3*ROW()",
+        "H4": "=IF(AND(C4=\"APPROVED\",D4<=Settings!$B$2,COUNTIFS($A$2:$A$21,A4,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B4)=0),1,0)",
+        "I4": "=H4*ROW()",
+        "H5": "=IF(AND(C5=\"APPROVED\",D5<=Settings!$B$2,COUNTIFS($A$2:$A$21,A5,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B5)=0),1,0)",
+        "I5": "=H5*ROW()",
+        "H6": "=IF(AND(C6=\"APPROVED\",D6<=Settings!$B$2,COUNTIFS($A$2:$A$21,A6,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B6)=0),1,0)",
+        "I6": "=H6*ROW()",
+        "H7": "=IF(AND(C7=\"APPROVED\",D7<=Settings!$B$2,COUNTIFS($A$2:$A$21,A7,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B7)=0),1,0)",
+        "I7": "=H7*ROW()",
+        "H8": "=IF(AND(C8=\"APPROVED\",D8<=Settings!$B$2,COUNTIFS($A$2:$A$21,A8,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B8)=0),1,0)",
+        "I8": "=H8*ROW()",
+        "H9": "=IF(AND(C9=\"APPROVED\",D9<=Settings!$B$2,COUNTIFS($A$2:$A$21,A9,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B9)=0),1,0)",
+        "I9": "=H9*ROW()",
+        "H10": "=IF(AND(C10=\"APPROVED\",D10<=Settings!$B$2,COUNTIFS($A$2:$A$21,A10,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B10)=0),1,0)",
+        "I10": "=H10*ROW()",
+        "H11": "=IF(AND(C11=\"APPROVED\",D11<=Settings!$B$2,COUNTIFS($A$2:$A$21,A11,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B11)=0),1,0)",
+        "I11": "=H11*ROW()",
+        "H12": "=IF(AND(C12=\"APPROVED\",D12<=Settings!$B$2,COUNTIFS($A$2:$A$21,A12,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B12)=0),1,0)",
+        "I12": "=H12*ROW()",
+        "H13": "=IF(AND(C13=\"APPROVED\",D13<=Settings!$B$2,COUNTIFS($A$2:$A$21,A13,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B13)=0),1,0)",
+        "I13": "=H13*ROW()",
+        "H14": "=IF(AND(C14=\"APPROVED\",D14<=Settings!$B$2,COUNTIFS($A$2:$A$21,A14,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B14)=0),1,0)",
+        "I14": "=H14*ROW()",
+        "H15": "=IF(AND(C15=\"APPROVED\",D15<=Settings!$B$2,COUNTIFS($A$2:$A$21,A15,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B15)=0),1,0)",
+        "I15": "=H15*ROW()",
+        "H16": "=IF(AND(C16=\"APPROVED\",D16<=Settings!$B$2,COUNTIFS($A$2:$A$21,A16,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B16)=0),1,0)",
+        "I16": "=H16*ROW()",
+        "H17": "=IF(AND(C17=\"APPROVED\",D17<=Settings!$B$2,COUNTIFS($A$2:$A$21,A17,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B17)=0),1,0)",
+        "I17": "=H17*ROW()",
+        "H18": "=IF(AND(C18=\"APPROVED\",D18<=Settings!$B$2,COUNTIFS($A$2:$A$21,A18,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B18)=0),1,0)",
+        "I18": "=H18*ROW()",
+        "H19": "=IF(AND(C19=\"APPROVED\",D19<=Settings!$B$2,COUNTIFS($A$2:$A$21,A19,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B19)=0),1,0)",
+        "I19": "=H19*ROW()",
+        "H20": "=IF(AND(C20=\"APPROVED\",D20<=Settings!$B$2,COUNTIFS($A$2:$A$21,A20,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B20)=0),1,0)",
+        "I20": "=H20*ROW()",
+        "H21": "=IF(AND(C21=\"APPROVED\",D21<=Settings!$B$2,COUNTIFS($A$2:$A$21,A21,$C$2:$C$21,\"APPROVED\",$D$2:$D$21,\"<=\"&Settings!$B$2,$B$2:$B$21,\">\"&B21)=0),1,0)",
+        "I21": "=H21*ROW()"
+      }
+    },
+    {
+      "name": "Items",
+      "headers": [
+        "Entity",
+        "Cycle",
+        "Quarterly regime",
+        "Deadline hour"
+      ],
+      "rows": [
+        [
+          "EN01",
+          "Cycle A",
+          1,
+          21
+        ],
+        [
+          "EN02",
+          "Cycle A",
+          1,
+          22
+        ],
+        [
+          "EN03",
+          "Cycle A",
+          0,
+          23
+        ],
+        [
+          "EN04",
+          "Cycle A",
+          1,
+          24
+        ],
+        [
+          "EN05",
+          "Cycle A",
+          1,
+          25
+        ],
+        [
+          "EN06",
+          "Cycle B",
+          0,
+          26
+        ],
+        [
+          "EN07",
+          "Cycle B",
+          1,
+          27
+        ],
+        [
+          "EN08",
+          "Cycle B",
+          1,
+          28
+        ],
+        [
+          "EN09",
+          "Cycle B",
+          0,
+          29
+        ],
+        [
+          "EN10",
+          "Cycle B",
+          1,
+          30
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Settings",
+      "headers": [
+        "Parameter",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Cutoff day",
+          20
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Queries",
+      "headers": [
+        "Query ID",
+        "Entity",
+        "Stage",
+        "Revision",
+        "Approval",
+        "Effective day",
+        "Status",
+        "Selected",
+        "Active open"
+      ],
+      "rows": [
+        [
+          "Q01",
+          "EN01",
+          4,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q02",
+          "EN02",
+          5,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q03",
+          "EN03",
+          4,
+          1,
+          "APPROVED",
+          5,
+          "OPEN",
+          "",
+          ""
+        ],
+        [
+          "Q04",
+          "EN04",
+          5,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q05",
+          "EN05",
+          4,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q06",
+          "EN06",
+          5,
+          1,
+          "APPROVED",
+          5,
+          "OPEN",
+          "",
+          ""
+        ],
+        [
+          "Q07",
+          "EN07",
+          4,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q08",
+          "EN08",
+          5,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q09",
+          "EN09",
+          4,
+          1,
+          "APPROVED",
+          5,
+          "OPEN",
+          "",
+          ""
+        ],
+        [
+          "Q10",
+          "EN10",
+          5,
+          1,
+          "APPROVED",
+          5,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q03",
+          "EN03",
+          4,
+          2,
+          "PROPOSED",
+          15,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q06",
+          "EN06",
+          5,
+          2,
+          "APPROVED",
+          24,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q09",
+          "EN09",
+          4,
+          2,
+          "APPROVED",
+          17,
+          "CLOSED",
+          "",
+          ""
+        ],
+        [
+          "Q02",
+          "EN02",
+          5,
+          2,
+          "APPROVED",
+          18,
+          "OPEN",
+          "",
+          ""
+        ],
+        [
+          "Q10",
+          "EN10",
+          5,
+          2,
+          "PROPOSED",
+          16,
+          "OPEN",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "H2": "=IF(AND(E2=\"APPROVED\",F2<=Settings!$B$2,COUNTIFS($A$2:$A$16,A2,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D2)=0),1,0)",
+        "I2": "=IF(G2=\"OPEN\",H2,0)",
+        "H3": "=IF(AND(E3=\"APPROVED\",F3<=Settings!$B$2,COUNTIFS($A$2:$A$16,A3,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D3)=0),1,0)",
+        "I3": "=IF(G3=\"OPEN\",H3,0)",
+        "H4": "=IF(AND(E4=\"APPROVED\",F4<=Settings!$B$2,COUNTIFS($A$2:$A$16,A4,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D4)=0),1,0)",
+        "I4": "=IF(G4=\"OPEN\",H4,0)",
+        "H5": "=IF(AND(E5=\"APPROVED\",F5<=Settings!$B$2,COUNTIFS($A$2:$A$16,A5,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D5)=0),1,0)",
+        "I5": "=IF(G5=\"OPEN\",H5,0)",
+        "H6": "=IF(AND(E6=\"APPROVED\",F6<=Settings!$B$2,COUNTIFS($A$2:$A$16,A6,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D6)=0),1,0)",
+        "I6": "=IF(G6=\"OPEN\",H6,0)",
+        "H7": "=IF(AND(E7=\"APPROVED\",F7<=Settings!$B$2,COUNTIFS($A$2:$A$16,A7,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D7)=0),1,0)",
+        "I7": "=IF(G7=\"OPEN\",H7,0)",
+        "H8": "=IF(AND(E8=\"APPROVED\",F8<=Settings!$B$2,COUNTIFS($A$2:$A$16,A8,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D8)=0),1,0)",
+        "I8": "=IF(G8=\"OPEN\",H8,0)",
+        "H9": "=IF(AND(E9=\"APPROVED\",F9<=Settings!$B$2,COUNTIFS($A$2:$A$16,A9,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D9)=0),1,0)",
+        "I9": "=IF(G9=\"OPEN\",H9,0)",
+        "H10": "=IF(AND(E10=\"APPROVED\",F10<=Settings!$B$2,COUNTIFS($A$2:$A$16,A10,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D10)=0),1,0)",
+        "I10": "=IF(G10=\"OPEN\",H10,0)",
+        "H11": "=IF(AND(E11=\"APPROVED\",F11<=Settings!$B$2,COUNTIFS($A$2:$A$16,A11,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D11)=0),1,0)",
+        "I11": "=IF(G11=\"OPEN\",H11,0)",
+        "H12": "=IF(AND(E12=\"APPROVED\",F12<=Settings!$B$2,COUNTIFS($A$2:$A$16,A12,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D12)=0),1,0)",
+        "I12": "=IF(G12=\"OPEN\",H12,0)",
+        "H13": "=IF(AND(E13=\"APPROVED\",F13<=Settings!$B$2,COUNTIFS($A$2:$A$16,A13,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D13)=0),1,0)",
+        "I13": "=IF(G13=\"OPEN\",H13,0)",
+        "H14": "=IF(AND(E14=\"APPROVED\",F14<=Settings!$B$2,COUNTIFS($A$2:$A$16,A14,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D14)=0),1,0)",
+        "I14": "=IF(G14=\"OPEN\",H14,0)",
+        "H15": "=IF(AND(E15=\"APPROVED\",F15<=Settings!$B$2,COUNTIFS($A$2:$A$16,A15,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D15)=0),1,0)",
+        "I15": "=IF(G15=\"OPEN\",H15,0)",
+        "H16": "=IF(AND(E16=\"APPROVED\",F16<=Settings!$B$2,COUNTIFS($A$2:$A$16,A16,$E$2:$E$16,\"APPROVED\",$F$2:$F$16,\"<=\"&Settings!$B$2,$D$2:$D$16,\">\"&D16)=0),1,0)",
+        "I16": "=IF(G16=\"OPEN\",H16,0)"
+      }
+    },
+    {
+      "name": "Resolved",
+      "headers": [
+        "ID",
+        "Revision",
+        "Value 1",
+        "Value 2",
+        "Value 3"
+      ],
+      "rows": [
+        [
+          "EN01",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN02",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN03",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN04",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN05",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN06",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN07",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN08",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN09",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN10",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "B2": "=INDEX(Records!$B$1:$B$21,SUMIF(Records!$A$2:$A$21,A2,Records!$I$2:$I$21))",
+        "C2": "=INDEX(Records!$E$1:$E$21,SUMIF(Records!$A$2:$A$21,A2,Records!$I$2:$I$21))",
+        "D2": "=INDEX(Records!$F$1:$F$21,SUMIF(Records!$A$2:$A$21,A2,Records!$I$2:$I$21))",
+        "E2": "=INDEX(Records!$G$1:$G$21,SUMIF(Records!$A$2:$A$21,A2,Records!$I$2:$I$21))",
+        "B3": "=INDEX(Records!$B$1:$B$21,SUMIF(Records!$A$2:$A$21,A3,Records!$I$2:$I$21))",
+        "C3": "=INDEX(Records!$E$1:$E$21,SUMIF(Records!$A$2:$A$21,A3,Records!$I$2:$I$21))",
+        "D3": "=INDEX(Records!$F$1:$F$21,SUMIF(Records!$A$2:$A$21,A3,Records!$I$2:$I$21))",
+        "E3": "=INDEX(Records!$G$1:$G$21,SUMIF(Records!$A$2:$A$21,A3,Records!$I$2:$I$21))",
+        "B4": "=INDEX(Records!$B$1:$B$21,SUMIF(Records!$A$2:$A$21,A4,Records!$I$2:$I$21))",
+        "C4": "=INDEX(Records!$E$1:$E$21,SUMIF(Records!$A$2:$A$21,A4,Records!$I$2:$I$21))",
+        "D4": "=INDEX(Records!$F$1:$F$21,SUMIF(Records!$A$2:$A$21,A4,Records!$I$2:$I$21))",
+        "E4": "=INDEX(Records!$G$1:$G$21,SUMIF(Records!$A$2:$A$21,A4,Records!$I$2:$I$21))",
+        "B5": "=INDEX(Records!$B$1:$B$21,SUMIF(Records!$A$2:$A$21,A5,Records!$I$2:$I$21))",
+        "C5": "=INDEX(Records!$E$1:$E$21,SUMIF(Records!$A$2:$A$21,A5,Records!$I$2:$I$21))",
+        "D5": "=INDEX(Records!$F$1:$F$21,SUMIF(Records!$A$2:$A$21,A5,Records!$I$2:$I$21))",
+        "E5": "=INDEX(Records!$G$1:$G$21,SUMIF(Records!$A$2:$A$21,A5,Records!$I$2:$I$21))",
+        "B6": "=INDEX(Records!$B$1:$B$21,SUMIF(Records!$A$2:$A$21,A6,Records!$I$2:$I$21))",
+        "C6": "=INDEX(Records!$E$1:$E$21,SUMIF(Records!$A$2:$A$21,A6,Records!$I$2:$I$21))",
+        "D6": "=INDEX(Records!$F$1:$F$21,SUMIF(Records!$A$2:$A$21,A6,Records!$I$2:$I$21))",
+        "E6": "=INDEX(Records!$G$1:$G$21,SUMIF(Records!$A$2:$A$21,A6,Records!$I$2:$I$21))",
+        "B7": "=INDEX(Records!$B$1:$B$21,SUMIF(Records!$A$2:$A$21,A7,Records!$I$2:$I$21))",
+        "C7": "=INDEX(Records!$E$1:$E$21,SUMIF(Records!$A$2:$A$21,A7,Records!$I$2:$I$21))",
+        "D7": "=INDEX(Records!$F$1:$F$21,SUMIF(Records!$A$2:$A$21,A7,Records!$I$2:$I$21))",
+        "E7": "=INDEX(Records!$G$1:$G$21,SUMIF(Records!$A$2:$A$21,A7,Records!$I$2:$I$21))",
+        "B8": "=INDEX(Records!$B$1:$B$21,SUMIF(Records!$A$2:$A$21,A8,Records!$I$2:$I$21))",
+        "C8": "=INDEX(Records!$E$1:$E$21,SUMIF(Records!$A$2:$A$21,A8,Records!$I$2:$I$21))",
+        "D8": "=INDEX(Records!$F$1:$F$21,SUMIF(Records!$A$2:$A$21,A8,Records!$I$2:$I$21))",
+        "E8": "=INDEX(Records!$G$1:$G$21,SUMIF(Records!$A$2:$A$21,A8,Records!$I$2:$I$21))",
+        "B9": "=INDEX(Records!$B$1:$B$21,SUMIF(Records!$A$2:$A$21,A9,Records!$I$2:$I$21))",
+        "C9": "=INDEX(Records!$E$1:$E$21,SUMIF(Records!$A$2:$A$21,A9,Records!$I$2:$I$21))",
+        "D9": "=INDEX(Records!$F$1:$F$21,SUMIF(Records!$A$2:$A$21,A9,Records!$I$2:$I$21))",
+        "E9": "=INDEX(Records!$G$1:$G$21,SUMIF(Records!$A$2:$A$21,A9,Records!$I$2:$I$21))",
+        "B10": "=INDEX(Records!$B$1:$B$21,SUMIF(Records!$A$2:$A$21,A10,Records!$I$2:$I$21))",
+        "C10": "=INDEX(Records!$E$1:$E$21,SUMIF(Records!$A$2:$A$21,A10,Records!$I$2:$I$21))",
+        "D10": "=INDEX(Records!$F$1:$F$21,SUMIF(Records!$A$2:$A$21,A10,Records!$I$2:$I$21))",
+        "E10": "=INDEX(Records!$G$1:$G$21,SUMIF(Records!$A$2:$A$21,A10,Records!$I$2:$I$21))",
+        "B11": "=INDEX(Records!$B$1:$B$21,SUMIF(Records!$A$2:$A$21,A11,Records!$I$2:$I$21))",
+        "C11": "=INDEX(Records!$E$1:$E$21,SUMIF(Records!$A$2:$A$21,A11,Records!$I$2:$I$21))",
+        "D11": "=INDEX(Records!$F$1:$F$21,SUMIF(Records!$A$2:$A$21,A11,Records!$I$2:$I$21))",
+        "E11": "=INDEX(Records!$G$1:$G$21,SUMIF(Records!$A$2:$A$21,A11,Records!$I$2:$I$21))"
+      }
+    },
+    {
+      "name": "Decisions",
+      "headers": [
+        "Item ID",
+        "Cycle",
+        "Revision",
+        "Agent open",
+        "Board open",
+        "Agent finish",
+        "Board finish",
+        "Status",
+        "Cost",
+        "Quarterly hours"
+      ],
+      "rows": [
+        [
+          "EN01",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN02",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN03",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN04",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN05",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN06",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN07",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN08",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN09",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "EN10",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "B2": "=Items!B2",
+        "C2": "=Resolved!B2",
+        "D2": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A2,Queries!$C$2:$C$16,Source!$C$2)",
+        "E2": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A2,Queries!$C$2:$C$16,Source!$C$3)",
+        "H2": "=IF(Resolved!E2<>1,\"PACK HOLD\",IF(D2+E2>0,\"QUERY HOLD\",IF(MAX(MAX(Resolved!C2+IF(OR(Items!C2=1,Source!$C$6=1),1,0),0)+Resolved!D2,0)+2>Items!D2,\"LATE\",\"READY\")))",
+        "F2": "=IF(OR(H2=\"LATE\",H2=\"READY\"),MAX(Resolved!C2+IF(OR(Items!C2=1,Source!$C$6=1),1,0),0)+Resolved!D2,0)",
+        "G2": "=IF(OR(H2=\"LATE\",H2=\"READY\"),MAX(MAX(Resolved!C2+IF(OR(Items!C2=1,Source!$C$6=1),1,0),0)+Resolved!D2,0)+2,0)",
+        "J2": "=IF(OR(H2=\"LATE\",H2=\"READY\"),IF(OR(Items!C2=1,Source!$C$6=1),1,0),0)",
+        "I2": "=IF(OR(H2=\"LATE\",H2=\"READY\"),Resolved!D2*IF(Source!$C$7=1,140,90)+2*IF(Source!$C$8=1,140,90)+J2*90,0)",
+        "B3": "=Items!B3",
+        "C3": "=Resolved!B3",
+        "D3": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A3,Queries!$C$2:$C$16,Source!$C$2)",
+        "E3": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A3,Queries!$C$2:$C$16,Source!$C$3)",
+        "H3": "=IF(Resolved!E3<>1,\"PACK HOLD\",IF(D3+E3>0,\"QUERY HOLD\",IF(MAX(MAX(Resolved!C3+IF(OR(Items!C3=1,Source!$C$6=1),1,0),MAX($F$2:F2))+Resolved!D3,MAX($G$2:G2))+2>Items!D3,\"LATE\",\"READY\")))",
+        "F3": "=IF(OR(H3=\"LATE\",H3=\"READY\"),MAX(Resolved!C3+IF(OR(Items!C3=1,Source!$C$6=1),1,0),MAX($F$2:F2))+Resolved!D3,0)",
+        "G3": "=IF(OR(H3=\"LATE\",H3=\"READY\"),MAX(MAX(Resolved!C3+IF(OR(Items!C3=1,Source!$C$6=1),1,0),MAX($F$2:F2))+Resolved!D3,MAX($G$2:G2))+2,0)",
+        "J3": "=IF(OR(H3=\"LATE\",H3=\"READY\"),IF(OR(Items!C3=1,Source!$C$6=1),1,0),0)",
+        "I3": "=IF(OR(H3=\"LATE\",H3=\"READY\"),Resolved!D3*IF(Source!$C$7=1,140,90)+2*IF(Source!$C$8=1,140,90)+J3*90,0)",
+        "B4": "=Items!B4",
+        "C4": "=Resolved!B4",
+        "D4": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A4,Queries!$C$2:$C$16,Source!$C$2)",
+        "E4": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A4,Queries!$C$2:$C$16,Source!$C$3)",
+        "H4": "=IF(Resolved!E4<>1,\"PACK HOLD\",IF(D4+E4>0,\"QUERY HOLD\",IF(MAX(MAX(Resolved!C4+IF(OR(Items!C4=1,Source!$C$6=1),1,0),MAX($F$2:F3))+Resolved!D4,MAX($G$2:G3))+2>Items!D4,\"LATE\",\"READY\")))",
+        "F4": "=IF(OR(H4=\"LATE\",H4=\"READY\"),MAX(Resolved!C4+IF(OR(Items!C4=1,Source!$C$6=1),1,0),MAX($F$2:F3))+Resolved!D4,0)",
+        "G4": "=IF(OR(H4=\"LATE\",H4=\"READY\"),MAX(MAX(Resolved!C4+IF(OR(Items!C4=1,Source!$C$6=1),1,0),MAX($F$2:F3))+Resolved!D4,MAX($G$2:G3))+2,0)",
+        "J4": "=IF(OR(H4=\"LATE\",H4=\"READY\"),IF(OR(Items!C4=1,Source!$C$6=1),1,0),0)",
+        "I4": "=IF(OR(H4=\"LATE\",H4=\"READY\"),Resolved!D4*IF(Source!$C$7=1,140,90)+2*IF(Source!$C$8=1,140,90)+J4*90,0)",
+        "B5": "=Items!B5",
+        "C5": "=Resolved!B5",
+        "D5": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A5,Queries!$C$2:$C$16,Source!$C$2)",
+        "E5": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A5,Queries!$C$2:$C$16,Source!$C$3)",
+        "H5": "=IF(Resolved!E5<>1,\"PACK HOLD\",IF(D5+E5>0,\"QUERY HOLD\",IF(MAX(MAX(Resolved!C5+IF(OR(Items!C5=1,Source!$C$6=1),1,0),MAX($F$2:F4))+Resolved!D5,MAX($G$2:G4))+2>Items!D5,\"LATE\",\"READY\")))",
+        "F5": "=IF(OR(H5=\"LATE\",H5=\"READY\"),MAX(Resolved!C5+IF(OR(Items!C5=1,Source!$C$6=1),1,0),MAX($F$2:F4))+Resolved!D5,0)",
+        "G5": "=IF(OR(H5=\"LATE\",H5=\"READY\"),MAX(MAX(Resolved!C5+IF(OR(Items!C5=1,Source!$C$6=1),1,0),MAX($F$2:F4))+Resolved!D5,MAX($G$2:G4))+2,0)",
+        "J5": "=IF(OR(H5=\"LATE\",H5=\"READY\"),IF(OR(Items!C5=1,Source!$C$6=1),1,0),0)",
+        "I5": "=IF(OR(H5=\"LATE\",H5=\"READY\"),Resolved!D5*IF(Source!$C$7=1,140,90)+2*IF(Source!$C$8=1,140,90)+J5*90,0)",
+        "B6": "=Items!B6",
+        "C6": "=Resolved!B6",
+        "D6": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A6,Queries!$C$2:$C$16,Source!$C$2)",
+        "E6": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A6,Queries!$C$2:$C$16,Source!$C$3)",
+        "H6": "=IF(Resolved!E6<>1,\"PACK HOLD\",IF(D6+E6>0,\"QUERY HOLD\",IF(MAX(MAX(Resolved!C6+IF(OR(Items!C6=1,Source!$C$6=1),1,0),MAX($F$2:F5))+Resolved!D6,MAX($G$2:G5))+2>Items!D6,\"LATE\",\"READY\")))",
+        "F6": "=IF(OR(H6=\"LATE\",H6=\"READY\"),MAX(Resolved!C6+IF(OR(Items!C6=1,Source!$C$6=1),1,0),MAX($F$2:F5))+Resolved!D6,0)",
+        "G6": "=IF(OR(H6=\"LATE\",H6=\"READY\"),MAX(MAX(Resolved!C6+IF(OR(Items!C6=1,Source!$C$6=1),1,0),MAX($F$2:F5))+Resolved!D6,MAX($G$2:G5))+2,0)",
+        "J6": "=IF(OR(H6=\"LATE\",H6=\"READY\"),IF(OR(Items!C6=1,Source!$C$6=1),1,0),0)",
+        "I6": "=IF(OR(H6=\"LATE\",H6=\"READY\"),Resolved!D6*IF(Source!$C$7=1,140,90)+2*IF(Source!$C$8=1,140,90)+J6*90,0)",
+        "B7": "=Items!B7",
+        "C7": "=Resolved!B7",
+        "D7": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A7,Queries!$C$2:$C$16,Source!$C$2)",
+        "E7": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A7,Queries!$C$2:$C$16,Source!$C$3)",
+        "H7": "=IF(Resolved!E7<>1,\"PACK HOLD\",IF(D7+E7>0,\"QUERY HOLD\",IF(MAX(MAX(Resolved!C7+IF(OR(Items!C7=1,Source!$C$6=1),1,0),MAX($F$2:F6))+Resolved!D7,MAX($G$2:G6))+2>Items!D7,\"LATE\",\"READY\")))",
+        "F7": "=IF(OR(H7=\"LATE\",H7=\"READY\"),MAX(Resolved!C7+IF(OR(Items!C7=1,Source!$C$6=1),1,0),MAX($F$2:F6))+Resolved!D7,0)",
+        "G7": "=IF(OR(H7=\"LATE\",H7=\"READY\"),MAX(MAX(Resolved!C7+IF(OR(Items!C7=1,Source!$C$6=1),1,0),MAX($F$2:F6))+Resolved!D7,MAX($G$2:G6))+2,0)",
+        "J7": "=IF(OR(H7=\"LATE\",H7=\"READY\"),IF(OR(Items!C7=1,Source!$C$6=1),1,0),0)",
+        "I7": "=IF(OR(H7=\"LATE\",H7=\"READY\"),Resolved!D7*IF(Source!$C$7=1,140,90)+2*IF(Source!$C$8=1,140,90)+J7*90,0)",
+        "B8": "=Items!B8",
+        "C8": "=Resolved!B8",
+        "D8": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A8,Queries!$C$2:$C$16,Source!$C$2)",
+        "E8": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A8,Queries!$C$2:$C$16,Source!$C$3)",
+        "H8": "=IF(Resolved!E8<>1,\"PACK HOLD\",IF(D8+E8>0,\"QUERY HOLD\",IF(MAX(MAX(Resolved!C8+IF(OR(Items!C8=1,Source!$C$6=1),1,0),MAX($F$2:F7))+Resolved!D8,MAX($G$2:G7))+2>Items!D8,\"LATE\",\"READY\")))",
+        "F8": "=IF(OR(H8=\"LATE\",H8=\"READY\"),MAX(Resolved!C8+IF(OR(Items!C8=1,Source!$C$6=1),1,0),MAX($F$2:F7))+Resolved!D8,0)",
+        "G8": "=IF(OR(H8=\"LATE\",H8=\"READY\"),MAX(MAX(Resolved!C8+IF(OR(Items!C8=1,Source!$C$6=1),1,0),MAX($F$2:F7))+Resolved!D8,MAX($G$2:G7))+2,0)",
+        "J8": "=IF(OR(H8=\"LATE\",H8=\"READY\"),IF(OR(Items!C8=1,Source!$C$6=1),1,0),0)",
+        "I8": "=IF(OR(H8=\"LATE\",H8=\"READY\"),Resolved!D8*IF(Source!$C$7=1,140,90)+2*IF(Source!$C$8=1,140,90)+J8*90,0)",
+        "B9": "=Items!B9",
+        "C9": "=Resolved!B9",
+        "D9": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A9,Queries!$C$2:$C$16,Source!$C$2)",
+        "E9": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A9,Queries!$C$2:$C$16,Source!$C$3)",
+        "H9": "=IF(Resolved!E9<>1,\"PACK HOLD\",IF(D9+E9>0,\"QUERY HOLD\",IF(MAX(MAX(Resolved!C9+IF(OR(Items!C9=1,Source!$C$6=1),1,0),MAX($F$2:F8))+Resolved!D9,MAX($G$2:G8))+2>Items!D9,\"LATE\",\"READY\")))",
+        "F9": "=IF(OR(H9=\"LATE\",H9=\"READY\"),MAX(Resolved!C9+IF(OR(Items!C9=1,Source!$C$6=1),1,0),MAX($F$2:F8))+Resolved!D9,0)",
+        "G9": "=IF(OR(H9=\"LATE\",H9=\"READY\"),MAX(MAX(Resolved!C9+IF(OR(Items!C9=1,Source!$C$6=1),1,0),MAX($F$2:F8))+Resolved!D9,MAX($G$2:G8))+2,0)",
+        "J9": "=IF(OR(H9=\"LATE\",H9=\"READY\"),IF(OR(Items!C9=1,Source!$C$6=1),1,0),0)",
+        "I9": "=IF(OR(H9=\"LATE\",H9=\"READY\"),Resolved!D9*IF(Source!$C$7=1,140,90)+2*IF(Source!$C$8=1,140,90)+J9*90,0)",
+        "B10": "=Items!B10",
+        "C10": "=Resolved!B10",
+        "D10": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A10,Queries!$C$2:$C$16,Source!$C$2)",
+        "E10": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A10,Queries!$C$2:$C$16,Source!$C$3)",
+        "H10": "=IF(Resolved!E10<>1,\"PACK HOLD\",IF(D10+E10>0,\"QUERY HOLD\",IF(MAX(MAX(Resolved!C10+IF(OR(Items!C10=1,Source!$C$6=1),1,0),MAX($F$2:F9))+Resolved!D10,MAX($G$2:G9))+2>Items!D10,\"LATE\",\"READY\")))",
+        "F10": "=IF(OR(H10=\"LATE\",H10=\"READY\"),MAX(Resolved!C10+IF(OR(Items!C10=1,Source!$C$6=1),1,0),MAX($F$2:F9))+Resolved!D10,0)",
+        "G10": "=IF(OR(H10=\"LATE\",H10=\"READY\"),MAX(MAX(Resolved!C10+IF(OR(Items!C10=1,Source!$C$6=1),1,0),MAX($F$2:F9))+Resolved!D10,MAX($G$2:G9))+2,0)",
+        "J10": "=IF(OR(H10=\"LATE\",H10=\"READY\"),IF(OR(Items!C10=1,Source!$C$6=1),1,0),0)",
+        "I10": "=IF(OR(H10=\"LATE\",H10=\"READY\"),Resolved!D10*IF(Source!$C$7=1,140,90)+2*IF(Source!$C$8=1,140,90)+J10*90,0)",
+        "B11": "=Items!B11",
+        "C11": "=Resolved!B11",
+        "D11": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A11,Queries!$C$2:$C$16,Source!$C$2)",
+        "E11": "=SUMIFS(Queries!$I$2:$I$16,Queries!$B$2:$B$16,A11,Queries!$C$2:$C$16,Source!$C$3)",
+        "H11": "=IF(Resolved!E11<>1,\"PACK HOLD\",IF(D11+E11>0,\"QUERY HOLD\",IF(MAX(MAX(Resolved!C11+IF(OR(Items!C11=1,Source!$C$6=1),1,0),MAX($F$2:F10))+Resolved!D11,MAX($G$2:G10))+2>Items!D11,\"LATE\",\"READY\")))",
+        "F11": "=IF(OR(H11=\"LATE\",H11=\"READY\"),MAX(Resolved!C11+IF(OR(Items!C11=1,Source!$C$6=1),1,0),MAX($F$2:F10))+Resolved!D11,0)",
+        "G11": "=IF(OR(H11=\"LATE\",H11=\"READY\"),MAX(MAX(Resolved!C11+IF(OR(Items!C11=1,Source!$C$6=1),1,0),MAX($F$2:F10))+Resolved!D11,MAX($G$2:G10))+2,0)",
+        "J11": "=IF(OR(H11=\"LATE\",H11=\"READY\"),IF(OR(Items!C11=1,Source!$C$6=1),1,0),0)",
+        "I11": "=IF(OR(H11=\"LATE\",H11=\"READY\"),Resolved!D11*IF(Source!$C$7=1,140,90)+2*IF(Source!$C$8=1,140,90)+J11*90,0)"
+      }
+    },
+    {
+      "name": "Summary",
+      "headers": [
+        "Cycle",
+        "Scheduled entities",
+        "Held entities",
+        "Cost",
+        "Last board finish"
+      ],
+      "rows": [
+        [
+          "Cycle A",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Cycle B",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "B2": "=IF(Decisions!H2=\"READY\",1,0)+IF(Decisions!H3=\"READY\",1,0)+IF(Decisions!H4=\"READY\",1,0)+IF(Decisions!H5=\"READY\",1,0)+IF(Decisions!H6=\"READY\",1,0)+IF(Decisions!H2=\"LATE\",1,0)+IF(Decisions!H3=\"LATE\",1,0)+IF(Decisions!H4=\"LATE\",1,0)+IF(Decisions!H5=\"LATE\",1,0)+IF(Decisions!H6=\"LATE\",1,0)",
+        "C2": "=5-B2",
+        "D2": "=Decisions!I2+Decisions!I3+Decisions!I4+Decisions!I5+Decisions!I6",
+        "E2": "=MAX(Decisions!G2,Decisions!G3,Decisions!G4,Decisions!G5,Decisions!G6)",
+        "B3": "=IF(Decisions!H7=\"READY\",1,0)+IF(Decisions!H8=\"READY\",1,0)+IF(Decisions!H9=\"READY\",1,0)+IF(Decisions!H10=\"READY\",1,0)+IF(Decisions!H11=\"READY\",1,0)+IF(Decisions!H7=\"LATE\",1,0)+IF(Decisions!H8=\"LATE\",1,0)+IF(Decisions!H9=\"LATE\",1,0)+IF(Decisions!H10=\"LATE\",1,0)+IF(Decisions!H11=\"LATE\",1,0)",
+        "C3": "=5-B3",
+        "D3": "=Decisions!I7+Decisions!I8+Decisions!I9+Decisions!I10+Decisions!I11",
+        "E3": "=MAX(Decisions!G7,Decisions!G8,Decisions!G9,Decisions!G10,Decisions!G11)"
+      }
+    }
+  ]
+}

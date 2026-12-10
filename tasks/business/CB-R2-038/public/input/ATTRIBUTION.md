@@ -1,0 +1,1 @@
+Food Standards Agency recall summaries,2019April–September. Contains public sector information licensed under OGLv3. Source URLs and file hashes in source_record.json. Only five reviewed facts plus declared metadata reproduced; no linked pages/logos/third-party attachments included. Internal requests, draft, notes, QA decisions and timing are constructed.

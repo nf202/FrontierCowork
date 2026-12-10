@@ -1,0 +1,33 @@
+{
+  "task_id": "uhbench_repeat_event_revision",
+  "scale": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "maximum": 15,
+  "exactly_one_factual": true,
+  "dimensions": [
+    {
+      "name": "F — Geometry and source reliability",
+      "factual": true
+    },
+    {
+      "name": "D — Construction and deployment resolution",
+      "factual": false
+    },
+    {
+      "name": "R — Workshop and staff understanding",
+      "factual": false
+    },
+    {
+      "name": "V — Visual expression and whole/detail finish",
+      "factual": false
+    },
+    {
+      "name": "N — Native continuation and handoff",
+      "factual": false
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+The internal review team now commissions the evidence→impact→handoff lifecycle for received notices. Resolve ownership and approvals from current materials, and continue native work rather than overwrite it.
+Persistent public contract: /workspace/contract.md. Read received events and maintained native/output state.

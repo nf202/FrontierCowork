@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "task_id": "CB-R2-038",
+  "scenario": "recall_relation_repair",
+  "posting_date": "2019-06-28",
+  "company": "Recall Relationship Sandbox",
+  "currency": "GBP",
+  "permissions": [
+    "Project",
+    "Issue",
+    "Task",
+    "ToDo"
+  ],
+  "initial_records": [
+    {
+      "key": "user_backup",
+      "doctype": "User",
+      "fields": {
+        "email": "b38-backup@cowork.invalid",
+        "first_name": "B38 Backup Coordinator",
+        "enabled": 1,
+        "user_type": "System User",
+        "send_welcome_email": 0
+      }
+    },
+    {
+      "key": "user_dispatcher",
+      "doctype": "User",
+      "fields": {
+        "email": "b38-dispatcher@cowork.invalid",
+        "first_name": "B38 Handoff Coordinator",
+        "enabled": 1,
+        "user_type": "System User",
+        "send_welcome_email": 0
+      }
+    },
+    {
+      "key": "user_reviewer",
+      "doctype": "User",
+      "fields": {
+        "email": "b38-reviewer@cowork.invalid",
+        "first_name": "B38 Impact Reviewer",
+        "enabled": 1,
+        "user_type": "System User",
+        "send_welcome_email": 0
+      }
+    },
+    {
+      "key": "user_analyst",
+      "doctype": "User",
+      "fields": {
+        "email": "b38-analyst@cowork.invalid",
+        "first_name": "B38 Evidence Analyst",
+        "enabled": 1,
+        "user_type": "System User",
+        "send_welcome_email": 0
+      }
+    },
+    {
+      "key": "project_fsa-prin-30-2019",
+      "doctype": "Project",
+      "fields": {
+        "project_name": "Recall dossier fsa-prin-30-2019",
+        "company": "$company",
+        "status": "Open",
+        "is_active": "Yes",
+        "percent_complete_method": "Manual",
+        "notes": "Constructed reviewer seed for fsa-prin-30-2019; retain native identity and note."
+      }
+    },
+    {
+      "key": "project_fsa-prin-31-2019",
+      "doctype": "Project",
+      "fields": {
+        "project_name": "Recall dossier fsa-prin-31-2019",
+        "company": "$company",
+        "status": "Open",
+        "is_active": "Yes",
+        "percent_complete_method": "Manual",
+        "notes": "Constructed reviewer seed for fsa-prin-31-2019; retain native identity and note."
+      }
+    },
+    {
+      "key": "issue_fsa-prin-30-2019",
+      "doctype": "Issue",
+      "fields": {
+        "subject": "Review notice fsa-prin-30-2019",
+        "company": "$company",
+        "project": "$ref:project_fsa-prin-30-2019",
+        "status": "Open",
+        "description": "Constructed initial evidence review fsa-prin-30-2019; family link in inherited draft may be wrong. Preserve this note."
+      }
+    },
+    {
+      "key": "issue_fsa-prin-31-2019",
+      "doctype": "Issue",
+      "fields": {
+        "subject": "Review notice fsa-prin-31-2019",
+        "company": "$company",
+        "project": "$ref:project_fsa-prin-30-2019",
+        "status": "Open",
+        "description": "Constructed initial evidence review fsa-prin-31-2019; family link in inherited draft may be wrong. Preserve this note."
+      }
+    }
+  ],
+  "sources": [],
+  "constructed": [
+    "commission",
+    "native initial draft and wrong links",
+    "human notes/hold",
+    "internal evidence eligibility withdrawal",
+    "workbook draft",
+    "delivery order",
+    "internal work lifecycle and approvals",
+    "fictitious operator directory",
+    "human completion receipts",
+    "separate directory intervention"
+  ]
+}

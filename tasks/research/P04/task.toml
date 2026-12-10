@@ -1,0 +1,41 @@
+schema_version = "1.4"
+artifacts = ["/work/out", "/work/collected"]
+multi_step_reward_strategy = "final"
+[task]
+name = "research50/p04-stage-protocol-revision-v1"
+version = "1.0.0-stage-protocol-candidate"
+[metadata]
+author_revision = "stage_protocol_revision_v1"
+stage_protocol = "r2_standard_harbor_step_setup_adapter"
+business_stage_contract_status = "retained_inactive_until_business_stage_host_hook"
+stage_adapter = "protocol/r2_standard_harbor_adapter.json"
+stage_contract = "execution_contract.json"
+legacy_setup_enabled = false
+primary_scene = "research"
+split = "candidate"
+reward_scope = "technical_diagnostic_only"
+integration_status = "pending_independent_runtime_admission"
+root_action_budget = 600
+root_time_budget_sec = 5400
+[agent]
+timeout_sec = 5400.0
+user = "research"
+[environment]
+build_timeout_sec = 600.0
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+workdir = "/work"
+[verifier]
+timeout_sec = 900.0
+environment_mode = "separate"
+[verifier.environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+workdir = "/work"
+[[steps]]
+name = "draft"
+[[steps]]
+name = "revision"

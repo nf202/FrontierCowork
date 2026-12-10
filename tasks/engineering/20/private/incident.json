@@ -1,0 +1,26 @@
+{
+  "clock_origin": "August28T15:30:00",
+  "events": [
+    {
+      "effective_s": 1800,
+      "event_id": "bridge-inspection",
+      "predecessor": "aligned_checkpoint",
+      "road_edge": "J11_J21",
+      "status": "closed"
+    },
+    {
+      "effective_s": 2700,
+      "event_id": "clinic-relocation",
+      "predecessor": "bridge-inspection",
+      "shelter_people": 8
+    },
+    {
+      "cooling_cap_kw": 1.9,
+      "effective_s": 3600,
+      "event_id": "feeder-derating",
+      "predecessor": "clinic-relocation"
+    }
+  ],
+  "origin": "Original Riverbend incident values, CC0-1.0",
+  "schema": "riverbend-response.incident/v1"
+}

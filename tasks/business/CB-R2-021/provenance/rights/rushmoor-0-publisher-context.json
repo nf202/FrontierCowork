@@ -1,0 +1,44 @@
+{
+  "source_metadata_file": "spending-over-250.raw.json",
+  "metadata_sha256": "8e4ac076e88ca3230de19f9af84482e50d6bc9a6a20ad059500f88c01d049241",
+  "notes_pointer": "/result/results/10/notes",
+  "publisher_notes_verbatim": "Spend by Rushmoor Borough Council over £250, as specified in the Transparency Code 2014 \r\n\r\nNB: Before October 2014 Rushmoor published spend above £500,\r\nThese datasets can be found here: http://data.gov.uk/dataset/rushmoor-500-spend \r\n\r\nAll transactions include non-recoverable VAT. \r\n\r\nWhere we made the payment to an individual or it is commercially sensitive, we have removed the names of suppliers and replaced them with either \"Redacted personal data\" or \"Redacted commercially sensitive\". \r\n\r\nThe Data currently follows our own schema - future releases will be migrated to the LGA recommended schema when possible. ",
+  "license_id": "uk-ogl",
+  "license_url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "sources": [
+    {
+      "source_id": "SRC-01",
+      "published_month": "2026-05",
+      "file": "raw/rushmoor-250-spend/RushmoorSpend250_2026-05.csv",
+      "sha256": "2790571c8a774f15d9ec6944216e3a2a68849c6cf9735ac34dd0d39f9a792bd4",
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-05.csv",
+      "encoding": "utf-8-sig",
+      "attribution": "Rushmoor Borough Council; contains public sector information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "source_id": "SRC-02",
+      "published_month": "2026-06",
+      "file": "raw/rushmoor-250-spend/RushmoorSpend250_2026-06.csv",
+      "sha256": "d9f1d7624f6e82c58950249d529a73e0e194c81ff1bdc85022930668205ab574",
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-06.csv",
+      "encoding": "utf-8-sig",
+      "attribution": "Rushmoor Borough Council; contains public sector information licensed under the Open Government Licence v3.0."
+    },
+    {
+      "source_id": "SRC-03",
+      "published_month": "2026-07",
+      "file": "raw/rushmoor-250-spend/RushmoorSpend250_2026-07.csv",
+      "sha256": "b93b44b7c799aaf60d6e4b0fe393bc5a282cdd60498f9988642602c8d5a6757b",
+      "url": "https://data.rushmoor.gov.uk/Datasets/Open/Spend/RushmoorSpend250_2026-07.csv",
+      "encoding": "cp1252",
+      "attribution": "Rushmoor Borough Council; contains public sector information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "interpretation_limits": [
+    "Published spending rows are not supplied invoice attachments.",
+    "Transaction numbers can span multiple allocation rows and months.",
+    "Negative amounts are retained without inferring refund/reversal meaning.",
+    "Amounts include non-recoverable VAT; no net-of-tax reconstruction.",
+    "Supplier aliases preserve within-corpus source-ID equality only; names and IDs are omitted, not a claim of complete anonymisation."
+  ]
+}

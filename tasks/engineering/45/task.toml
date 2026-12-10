@@ -1,0 +1,41 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace", destination = "workspace"}, {source = "/run/native-author", destination = "native-author", service = "author"}, {source = "/run/native-verifier", destination = "native-verifier", service = "cold"}]
+[task]
+name = "cowork/freecad-45-isolated-native"
+version = "20261116-gui-transport-v3-audit-r2-20261119"
+[metadata]
+display_id = "45"
+historical_model_score_inherited = false
+[agent]
+user = "60000:60000"
+timeout_sec = 2400
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:324acbdb99cb0cde87e5a1acc6c07e7d101060346176264c3ef80196edb344e5"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+workdir = "/workspace"
+[environment.healthcheck]
+command = "test -f /controller/authority-ready"
+timeout_sec = 5
+start_period_sec = 10
+interval_sec = 2
+retries = 70
+[verifier]
+environment_mode = "separate"
+user = "0:0"
+timeout_sec = 600
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:9ffc21b715c8723fc21150766ba24b18ad9a6f9a8b5d6442512c8f9762adcbea"
+network_mode = "no-network"
+os = "linux"
+cpus = 1
+memory_mb = 2048
+storage_mb = 4096
+workdir = "/tmp"
+[[verifier.collect]]
+command = "python3 -I /opt/controller/collect.py"
+service = "main"
+user = "0:0"
+timeout_sec = 1200

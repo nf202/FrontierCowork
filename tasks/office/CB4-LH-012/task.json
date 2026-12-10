@@ -1,0 +1,104 @@
+{
+  "id": "CB4-LH-012",
+  "language": "en",
+  "title": "Approve service phases and reconcile grant financing",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "authored_request",
+    "real_user_request": false
+  },
+  "source_group_id": "us-omb-cfr-2025",
+  "features": {
+    "multi_source_reconciliation": {
+      "claim_status": "candidate",
+      "mechanism": "Conflicting approved/draft/future quotes for same phases and cumulative historical subaward evidence."
+    },
+    "cross_artifact_consistency": {
+      "claim_status": "candidate",
+      "mechanism": "Workbook decisions and cash/facility table agree with native Word approval tables."
+    },
+    "long_horizon": {
+      "claim_status": "not_established",
+      "reason": "Dependent cost, commitment, advance and facility workflow; not yet independently judged long-horizon."
+    },
+    "multimodal_precision": {
+      "claim_status": "not_covered"
+    }
+  },
+  "rights": {
+    "internal_evaluation": "subject to source provenance conditions",
+    "redistribution": "pending independent rights review",
+    "training": "pending"
+  },
+  "assets": [
+    {
+      "path": "environment/input/PROVENANCE.md",
+      "sha256": "3fed9da297d240816a5af418a07f93ab32b2f21016b7b377ca398aecb072f83e",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/case.json",
+      "sha256": "74c0f7a8cdef93eb0d503fcf9588da4d57ae87f68c1dc81b8b5a20cfc9e91b5f",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/contract.md",
+      "sha256": "c05f8a1837033f60ac42f73d364f0615fc129f426245b4d7c0a08e8daacc7571",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/CB2-BD-005-cfr-definitions.xml",
+      "sha256": "69100974f0cdfe18a6c44997df7fdda45fce6e0769ec0c842e9b085df5268637",
+      "origin_url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xml/CFR-2025-title2-vol1-sec200-1.xml",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_rule",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/CB2-BD-005-cfr-section.xml",
+      "sha256": "8e74ad39c3f68306e40c1d63e5b08eed94b6a8ac506a3d284c575ed469d1f1b3",
+      "origin_url": "https://www.govinfo.gov/content/pkg/CFR-2025-title2-vol1/xml/CFR-2025-title2-vol1-sec200-414.xml",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_rule",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/PROVENANCE.md",
+      "sha256": "0376f3ecac455739239dc5199c7c0ed349c4b4f3bb7b03c903be2d9b9fb0b327",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter-descriptor.json",
+      "sha256": "573009eff23667b709ccc27a6eab464876d0deefc7d370ca5259eac85d02bd98",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "0d97d7f2c391a53af7096c3e1a994059c305cdada26a2a8b7c9b59d7d569dc7d",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    }
+  ],
+  "validation": {
+    "model_score": null,
+    "native_controls": "pending"
+  },
+  "readiness": "candidate_pending_validation"
+}

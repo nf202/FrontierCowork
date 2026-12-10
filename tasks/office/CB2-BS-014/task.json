@@ -1,0 +1,157 @@
+{
+  "id": "CB2-BS-014",
+  "title": "Compare historical water-company leakage and weighted household use across observed and dry-year scenarios",
+  "author_id": "office_sources_v2",
+  "source_group_id": "ea-annual-review-historic-v1.2-20251117",
+  "primary_type": "spreadsheet",
+  "status": "revised_candidate_pending_validation",
+  "language": "en",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "authored_request",
+    "real_client_request": false,
+    "real_audit": false,
+    "evidence_refs": [
+      "instruction.md",
+      "environment/input/SOURCE_NOTICE.md"
+    ],
+    "adaptations": [
+      "Analyst commission, report contract, consolidation policy, statuses, summary coverage, formulas and audit probes authored for this task. Original public historical values are evidence; probes are not claims of government data errors."
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/input/SOURCE_NOTICE.md",
+      "sha256": "42b79b6174230ff575f9e1b17412f45f8a0d4f2a42dfc565ec4b81abe8105137",
+      "kind": "authored_protocol_or_attribution",
+      "rights_ref": "environment/input/SOURCE_NOTICE.md",
+      "origin_url": "https://environment.data.gov.uk/dataset/a62ae1b3-7549-4d1a-b977-74cbff53184c",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/original.xlsx",
+      "sha256": "7c7c4de12c0c20581e369a70ecca33c0e5be9729ce169daa2a2ed59dece667cd",
+      "kind": "public_source",
+      "rights_ref": "environment/input/SOURCE_NOTICE.md",
+      "origin_url": "https://environment.data.gov.uk/dataset/a62ae1b3-7549-4d1a-b977-74cbff53184c",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/protocol.json",
+      "sha256": "ab5759584c58fe1b8d47c0e62121133acb93e676dd529161b2e962b64b34534d",
+      "kind": "authored_protocol_or_attribution",
+      "rights_ref": "environment/input/SOURCE_NOTICE.md",
+      "origin_url": "https://environment.data.gov.uk/dataset/a62ae1b3-7549-4d1a-b977-74cbff53184c",
+      "is_benchmark_task": false
+    }
+  ],
+  "delivery": [
+    {
+      "path": "/workspace/output/report.xlsx"
+    }
+  ],
+  "features": {
+    "long_horizon": {
+      "applicability": "not_applicable",
+      "business_reason": "This is an offline, single-workbook analyst comparison without multi-app, multi-session or collaborator interaction.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "cross_app": {
+      "applicability": "not_applicable",
+      "business_reason": "This is an offline, single-workbook analyst comparison without multi-app, multi-session or collaborator interaction.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "editability": {
+      "applicability": "applicable",
+      "business_reason": "Native formulas recompute under live changes to numeric inputs, scenario selection, keys and missingness.",
+      "claim_status": "needs_revalidation",
+      "evidence_scope": "26 persisted native states per valid control.",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-014/author-evidence/native-author-check.json"
+      ],
+      "historical_claim_status": "verified"
+    },
+    "professional_judgment": {
+      "applicability": "applicable",
+      "business_reason": "Consolidate Bournemouth before ratios; distinguish observed trends from dry-year adjustments; expose coverage.",
+      "claim_status": "proposed",
+      "evidence_scope": "Numeric rules tested; explanatory prose requires human review.",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-014/author-evidence/native-author-check.json"
+      ]
+    },
+    "dynamic_collaboration": {
+      "applicability": "not_applicable",
+      "business_reason": "This is an offline, single-workbook analyst comparison without multi-app, multi-session or collaborator interaction.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "cross_session_proactive": {
+      "applicability": "not_applicable",
+      "business_reason": "This is an offline, single-workbook analyst comparison without multi-app, multi-session or collaborator interaction.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "version_adaptation": {
+      "applicability": "applicable",
+      "business_reason": "Select two historical baselines with different metric row layouts and a company consolidation boundary.",
+      "claim_status": "proposed",
+      "evidence_scope": "Source-key and supported permutation probes; not a claim about Excel version migration.",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-014/author-evidence/native-author-check.json"
+      ]
+    },
+    "multimodal_precision": {
+      "applicability": "applicable",
+      "business_reason": "Read Me and Components instructions occur in DrawingML text rather than cells.",
+      "claim_status": "proposed",
+      "evidence_scope": "Extracted original drawing text and compared retained text after native saves; no image perception or spatial fidelity claim.",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-014/author-evidence/native-author-check.json"
+      ]
+    }
+  },
+  "rights": {
+    "internal_evaluation": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-014/author-evidence/primary-source-review.json",
+        "environment/input/SOURCE_NOTICE.md"
+      ]
+    },
+    "modification": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-014/author-evidence/primary-source-review.json",
+        "environment/input/SOURCE_NOTICE.md"
+      ]
+    },
+    "training": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-014/author-evidence/primary-source-review.json",
+        "environment/input/SOURCE_NOTICE.md"
+      ]
+    },
+    "redistribution": {
+      "status": "allowed_with_conditions",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-014/author-evidence/primary-source-review.json",
+        "environment/input/SOURCE_NOTICE.md"
+      ]
+    }
+  },
+  "protocol_revision": "office100-protocol-repair-20261012-v1",
+  "readiness": "requires_new_version_validation",
+  "validation": {
+    "historical_evidence": "../../historical-metadata/CB2-BS-014",
+    "historical_model_scores_apply_to_this_revision": false,
+    "new_model_score": null,
+    "unavailable_historical_evidence": [
+      "../../historical-metadata/CB2-BS-014/author-evidence/native-author-check.json",
+      "../../historical-metadata/CB2-BS-014/author-evidence/primary-source-review.json"
+    ]
+  }
+}

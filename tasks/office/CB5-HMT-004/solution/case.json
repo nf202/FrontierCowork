@@ -1,0 +1,571 @@
+{
+  "id": "CB5-HMT-004",
+  "authorship": "Fictional delivery close and prospective work orders on the real public Treasury Financial Annex. No actual government project or commission.",
+  "close_month": 12,
+  "horizon_months": 60,
+  "selected_option": "O2",
+  "packages": [
+    [
+      "P01",
+      "Endpoint equipment",
+      5,
+      100,
+      2000,
+      10,
+      13,
+      10,
+      []
+    ],
+    [
+      "P02",
+      "Software deployment",
+      6,
+      80,
+      1500,
+      20,
+      14,
+      11,
+      [
+        "P01"
+      ]
+    ],
+    [
+      "P03",
+      "Network equipment",
+      5,
+      40,
+      800,
+      10,
+      15,
+      10,
+      [
+        "P01"
+      ]
+    ],
+    [
+      "P04",
+      "Training sessions",
+      16,
+      12,
+      2000,
+      2,
+      18,
+      12,
+      [
+        "P02",
+        "P03"
+      ]
+    ],
+    [
+      "P05",
+      "Migration delivery",
+      12,
+      20,
+      1000,
+      3,
+      20,
+      11,
+      [
+        "P04"
+      ]
+    ],
+    [
+      "P06",
+      "Assurance review",
+      17,
+      6,
+      2500,
+      2,
+      24,
+      12,
+      [
+        "P05"
+      ]
+    ]
+  ],
+  "package_headers": [
+    "Package ID",
+    "Description",
+    "Annex category row",
+    "Baseline quantity",
+    "Baseline unit GBP",
+    "Monthly capacity",
+    "Supplier available month",
+    "Last accepted completion month",
+    "Future predecessor IDs"
+  ],
+  "postings": [
+    [
+      "T01",
+      "P01",
+      8,
+      "ACCEPTED",
+      1,
+      30,
+      63000
+    ],
+    [
+      "T02",
+      "P01",
+      9,
+      "ACCEPTED",
+      1,
+      -5,
+      -10500
+    ],
+    [
+      "T03",
+      "P01",
+      10,
+      "ACCEPTED",
+      1,
+      10,
+      20500
+    ],
+    [
+      "T04",
+      "P01",
+      11,
+      "ACCEPTED",
+      0,
+      10,
+      21000
+    ],
+    [
+      "T05",
+      "P02",
+      10,
+      "ACCEPTED",
+      1,
+      20,
+      31000
+    ],
+    [
+      "T06",
+      "P02",
+      11,
+      "ACCEPTED",
+      1,
+      0,
+      -1000
+    ],
+    [
+      "T07",
+      "P02",
+      12,
+      "DRAFT",
+      1,
+      5,
+      7750
+    ],
+    [
+      "T08",
+      "P03",
+      10,
+      "ACCEPTED",
+      1,
+      10,
+      9000
+    ],
+    [
+      "T09",
+      "P03",
+      11,
+      "REJECTED",
+      1,
+      5,
+      4500
+    ],
+    [
+      "T10",
+      "P04",
+      12,
+      "ACCEPTED",
+      1,
+      3,
+      6300
+    ],
+    [
+      "T11",
+      "P04",
+      13,
+      "ACCEPTED",
+      1,
+      2,
+      4200
+    ],
+    [
+      "T12",
+      "P05",
+      11,
+      "ACCEPTED",
+      1,
+      4,
+      4200
+    ],
+    [
+      "T13",
+      "P06",
+      12,
+      "ACCEPTED",
+      1,
+      1,
+      2700
+    ]
+  ],
+  "posting_headers": [
+    "Posting ID",
+    "Package ID",
+    "Posted month",
+    "Status",
+    "Signed flag",
+    "Quantity",
+    "Posted GBP"
+  ],
+  "changes": [
+    [
+      "C01",
+      "P01",
+      1,
+      "APPROVED",
+      12,
+      90,
+      2100
+    ],
+    [
+      "C02",
+      "P01",
+      2,
+      "DRAFT",
+      12,
+      110,
+      1900
+    ],
+    [
+      "C03",
+      "P02",
+      1,
+      "APPROVED",
+      12,
+      80,
+      1550
+    ],
+    [
+      "C04",
+      "P03",
+      1,
+      "APPROVED",
+      12,
+      45,
+      850
+    ],
+    [
+      "C05",
+      "P04",
+      1,
+      "APPROVED",
+      12,
+      12,
+      2100
+    ],
+    [
+      "C06",
+      "P05",
+      1,
+      "APPROVED",
+      12,
+      18,
+      1100
+    ],
+    [
+      "C07",
+      "P05",
+      2,
+      "APPROVED",
+      14,
+      24,
+      1050
+    ],
+    [
+      "C08",
+      "P06",
+      1,
+      "APPROVED",
+      12,
+      6,
+      2600
+    ]
+  ],
+  "change_headers": [
+    "Change ID",
+    "Package ID",
+    "Revision",
+    "Status",
+    "Approved month",
+    "Whole-scope quantity",
+    "Prospective unit GBP"
+  ],
+  "support_monthly_gbp": 2500,
+  "revenue_monthly_gbp": 6200,
+  "revenue_ramp_months": 3,
+  "enabling_packages": [
+    "P04",
+    "P05",
+    "P06"
+  ],
+  "closed_recurring": [
+    [
+      12,
+      12000
+    ],
+    [
+      14,
+      3000
+    ],
+    [
+      15,
+      1500
+    ],
+    [
+      24,
+      5000
+    ]
+  ],
+  "approved_cost_envelope_gbp": 500000,
+  "probes": [
+    {
+      "id": "supplier-delay",
+      "table": "packages",
+      "row_id": "P02",
+      "column_name": "Supplier available month",
+      "value": 55,
+      "sheet": "Packages",
+      "cell": "G3"
+    },
+    {
+      "id": "scope-reduction",
+      "table": "changes",
+      "row_id": "C01",
+      "column_name": "Whole-scope quantity",
+      "value": 30,
+      "sheet": "Changes",
+      "cell": "F2"
+    }
+  ],
+  "baseline_other_options": {
+    "O1": [
+      [
+        5,
+        80000,
+        40000,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        35000,
+        10000,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        5000,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        12,
+        15000,
+        18000,
+        22000,
+        22000,
+        22000
+      ],
+      [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        3000,
+        4000,
+        4000,
+        4000,
+        4000
+      ],
+      [
+        15,
+        1500,
+        2000,
+        2000,
+        2000,
+        2000
+      ],
+      [
+        16,
+        6000,
+        7000,
+        2500,
+        2500,
+        2500
+      ],
+      [
+        17,
+        2000,
+        2500,
+        2500,
+        2500,
+        2500
+      ],
+      [
+        24,
+        4000,
+        18000,
+        30000,
+        36000,
+        36000
+      ],
+      [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "O3": [
+      [
+        5,
+        104000,
+        52000,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        45500,
+        13000,
+        0,
+        0,
+        0
+      ],
+      [
+        7,
+        6500,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        12,
+        19500,
+        23400,
+        28600,
+        28600,
+        28600
+      ],
+      [
+        13,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        14,
+        3900,
+        5200,
+        5200,
+        5200,
+        5200
+      ],
+      [
+        15,
+        1950,
+        2600,
+        2600,
+        2600,
+        2600
+      ],
+      [
+        16,
+        7800,
+        9100,
+        3250,
+        3250,
+        3250
+      ],
+      [
+        17,
+        2600,
+        3250,
+        3250,
+        3250,
+        3250
+      ],
+      [
+        24,
+        5200,
+        23400,
+        39000,
+        46800,
+        46800
+      ],
+      [
+        25,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "summary_headers": [
+    "Metric",
+    "Value"
+  ],
+  "summary_keys": [
+    "Actual closed cost",
+    "Future cost within horizon",
+    "Beyond-horizon work commitment",
+    "Total committed cost including horizon support",
+    "Cost envelope variance",
+    "Service launch month",
+    "Five-year earned revenue"
+  ],
+  "schedule_headers": [
+    "Package ID",
+    "Closed quantity",
+    "Closed cost GBP",
+    "Authorized quantity",
+    "Prospective unit GBP",
+    "Remaining quantity",
+    "Excess quantity",
+    "Future start month",
+    "Future end month",
+    "Duration months",
+    "Dependency completion month",
+    "Future cost within horizon",
+    "Future cost after horizon",
+    "Total package cost",
+    "Future cost Y1",
+    "Future cost Y2",
+    "Future cost Y3",
+    "Future cost Y4",
+    "Future cost Y5"
+  ]
+}

@@ -1,0 +1,5 @@
+services:
+  main:
+    pids_limit: 128
+    security_opt:
+      - no-new-privileges:true

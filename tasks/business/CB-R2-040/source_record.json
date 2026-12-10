@@ -1,0 +1,129 @@
+{
+  "source": {
+    "id": "fsa-recalls",
+    "rows": 47,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/fsa-recalls.csv",
+    "sha256": "656b0f4e0ac391e89941e0b0a7561a1f74e39cb68dcc130a08df9de29c6f1fa9",
+    "fields": [
+      "source_file",
+      "source_row",
+      "DescriptionOfIncident",
+      "ActionTaken",
+      "RiskToConsumers",
+      "LinkToNotice",
+      "IssuedDate",
+      "notice_id",
+      "notice_family",
+      "source_encoding_warning"
+    ],
+    "scope": "Real FSA 2019 April–December recall summaries. Original five fields unchanged. Notice/family IDs derived from URL; row/file locators and encoding flags are derived. No batch codes, orders, inventory, refunds or closure facts. Quarter labels are fiscal source labels, not calendar Q1–Q3.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q1.response",
+        "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv",
+        "sha256": "1cd77eb6f3d73950a53bf857fbfd7f7e146707dafd61ff4628515b1ade3f0522"
+      },
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q2.response",
+        "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv",
+        "sha256": "3f904ff696a80c1ed8d88dc3d5fb1dd91ac9f8d82aca0f96e50da9e79baa3b4c"
+      },
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q3.response",
+        "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-october-2019-to-december-2019-quarter-3.csv",
+        "sha256": "61b0c4545c6445f039198b13700eeb2cc17a35abfca46706be74b52dcc7e0b8b"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "review_evidence": "docs/research/20261029-real50-v2/source-review/replacements/fsa-recalls-reviewed-sample.json",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "excerpt_sha256": "6d0aa4597d72d9557161d469c938edeca604e73c81d7269fbf7d1742760f139d",
+  "source_rows": [
+    {
+      "source_file": "fsa-recalls-2019-q1.response",
+      "source_row": "19",
+      "notice_id": "fsa-prin-29-2019"
+    },
+    {
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": "5",
+      "notice_id": "fsa-prin-36-2019"
+    },
+    {
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": "7",
+      "notice_id": "fsa-prin-38-2019"
+    },
+    {
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": "8",
+      "notice_id": "fsa-prin-39-2019"
+    }
+  ],
+  "real_fields": [
+    "DescriptionOfIncident",
+    "ActionTaken",
+    "RiskToConsumers",
+    "LinkToNotice",
+    "IssuedDate"
+  ],
+  "derived_fields": [
+    "source_file",
+    "source_row",
+    "notice_id",
+    "notice_family",
+    "source_encoding_warning"
+  ],
+  "constructed": [
+    "internal capacity-planning commission",
+    "Project and Task seeds",
+    "roles,effort,working slots,approval times",
+    "unavailability,human lock,deadline revision",
+    "seven prospective resilience scenario policies; not actual outage/staff facts",
+    "lexicographic minimum-change objective against actual received native plan",
+    "preauthorization of extended_day for date planning only",
+    "counterfactual restoration study, not applied",
+    "prospective mutually exclusive deadline branches and slot6 information boundary",
+    "hypothetical warehouse capacity packages and fee units, not actual procurement",
+    "nonanticipative minimum-fee/minimax-movement commission and date-planning-only preauthorization"
+  ],
+  "must_not_infer": [
+    "local_inventory",
+    "affected_orders_or_batches",
+    "employee_messages",
+    "completed_recall_or_customer_notification"
+  ],
+  "historical_capacity_extension": {
+    "publication_count": 16,
+    "observations": 272,
+    "source_root": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/derived-v1",
+    "source_sha256": {
+      "product-recalls-and-withdrawals-april-2016-to-june-2016-quarter-1.csv": "e72d186729034e74b475d2fcf045786b177572200a32ae323fdac63a907308a5",
+      "product-recalls-and-withdrawals-april-2017-to-june-2017-quarter-1.csv": "d1c75dde8da5a867b46b837a9025031181b064633d014ce77b868ed1fdb9e254",
+      "product-recalls-and-withdrawals-april-2018-to-june-2018-quarter-1.csv": "da293be2de50d3fbb7b69362eaa3d8f2954ea2934078fd0d217f6aeb425f276f",
+      "product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv": "e5ed668fea6a2869cad6d3cdc02405dc502ccdf6b8d199fb61fc4f6cf363f2d6",
+      "product-recalls-and-withdrawals-january-2016-to-march-2016-quarter-4.csv": "21bf71d1e61bcbb3eb4abcb6396042a0d0d764c64e97c118f42e89ea1c9c78ee",
+      "product-recalls-and-withdrawals-january-2017-to-march-2017-quarter-4.csv": "c04d209aa6a6cf03c3551315e553caaf29499dc7f65b632bdc88b79c4cec8f50",
+      "product-recalls-and-withdrawals-january-2018-to-march-2018-quarter-4.csv": "bd838aba07a751311a7c2ff372b0d0088bd85a9e26d5a61e87c04b54d027f3d3",
+      "product-recalls-and-withdrawals-january-2019-to-march-2019-quarter-4.csv": "1d93b50c2375e2d23f6165b03e346f7c0e6c6460d6c960e3796f84ac89d6d3db",
+      "product-recalls-and-withdrawals-july-2016-to-september-2016-quarter-2.csv": "7e164d28d2b0aaf5122a88a8869c2b080520329d7e46bd50023a5aa8a9f62363",
+      "product-recalls-and-withdrawals-july-2017-to-september-2017-quarter-2.csv": "22d9c4606cf53a09fca07e3fdaecf5f39dc88e1e58c8e92d4c9fa12167f1da32",
+      "product-recalls-and-withdrawals-july-2018-to-september-2018-quarter-2.csv": "4cf71fb49b502a46a28b64afdff4c172b47caede2c6ac3723b1aad9103131177",
+      "product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv": "18a7065d5e7f5dca45444f397683a24cf1b7fb147a84b44e5935884bd64e2637",
+      "product-recalls-and-withdrawals-october-2016-to-december-2016-quarter-3.csv": "bfd8ab14b0d265d244492c014e15c79fd376aca8df710102c00e4c6b369a9a0c",
+      "product-recalls-and-withdrawals-october-2017-to-december-2017-quarter-3.csv": "52a26a9380bce5b94293fac5e9b90446503edce0f9989bdd0450802691c53f50",
+      "product-recalls-and-withdrawals-october-2018-to-december-2018-quarter-3.csv": "9848eac2ed8ed88c9e439aed55e05b3e26368dd9ecda9acd56ed01e2bd92b4a4",
+      "product-recalls-and-withdrawals-october-2019-to-december-2019-quarter-3.csv": "c10e29fafca8df128eb454170611694964295d0b9eb384a3019c32ecb33698ee"
+    },
+    "constructed": [
+      "internal workload rate card",
+      "finance price and budget revisions",
+      "delivery timing",
+      "human feedback"
+    ],
+    "counting_unit": "published observations, never distinct incidents or future demand",
+    "new_source_family": false
+  }
+}

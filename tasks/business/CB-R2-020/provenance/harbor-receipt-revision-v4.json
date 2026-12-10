@@ -1,0 +1,15 @@
+{
+  "observed_problem": "Harbor separate verifier uploads only declared artifacts; v3 did not declare the final input receipt, though actual receipt delivered=true.",
+  "fix": "Declare only authority_delivery.json in stage6 artifact set. Missing/malformed receipt is infrastructure verification_error; actual delivered=false remains collaboration gate failure.",
+  "unchanged": "Source, author, setup/controller and numeric/scoping logic. v3 native18/control43 evidence stays scoped to its version.",
+  "changed_preexisting_files": [
+    "task.json",
+    "task.toml",
+    "steps/stage-06/tests/docker-compose.yaml",
+    "steps/stage-06/tests/Dockerfile",
+    "steps/stage-06/tests/evaluate.py",
+    "steps/stage-06/tests/context.sha256",
+    "steps/stage-06/tests/verifier-payload/db035e0fe76f19bef265e66b401641448fe9814b9d58ed133c07b26c115b6e1c.tar"
+  ],
+  "model_calls": 0
+}

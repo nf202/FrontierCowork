@@ -1,0 +1,357 @@
+{
+  "status": "cleaned_pending_independent_source_and_field_rights_review",
+  "original_fields": [
+    "FHRSID",
+    "BusinessTypeID",
+    "BusinessType",
+    "RatingValue",
+    "RatingDate",
+    "LocalAuthorityCode",
+    "SchemeType",
+    "NewRatingPending",
+    "Scores_Hygiene",
+    "Scores_Structural",
+    "Scores_ConfidenceInManagement"
+  ],
+  "derived_field": "source_row is zero-based XML EstablishmentDetail ordinal, matching the existing Chorley projection",
+  "publications": 12,
+  "records": 51764,
+  "files": [
+    {
+      "file": "FHRS197en-GB.csv",
+      "source_file": "FHRS197en-GB.xml",
+      "source_sha256": "aef671b02566241e1af21f1a62a49055eac9df3a1cfdba204d3c36587759fd2e",
+      "derived_sha256": "d380208f0a2b2e28a8eb527c7b352b632e09ad12bc146b00cf1c5c9863041103",
+      "authority_api_id": 165,
+      "authority_code": "197",
+      "rows": 1002,
+      "scheme_counts": {
+        "FHRS": 1002
+      },
+      "rating_counts": {
+        "5": 768,
+        "Exempt": 79,
+        "AwaitingInspection": 40,
+        "1": 10,
+        "3": 23,
+        "4": 79,
+        "2": 2,
+        "0": 1
+      },
+      "pending_counts": {
+        "False": 994,
+        "True": 8
+      },
+      "missing_score_rows": 120,
+      "input_element_presence": "FHRS197en-GB-presence.json"
+    },
+    {
+      "file": "FHRS202en-GB.csv",
+      "source_file": "FHRS202en-GB.xml",
+      "source_sha256": "43a53ee8653d2b5eeca0082cff11d6bb480b295a276d73df547a0a3976b1afdb",
+      "derived_sha256": "b44a14bcc9fb64e96fe9b9d0401115d8e9c0c2e78145186091e71bc2b70f86b5",
+      "authority_api_id": 170,
+      "authority_code": "202",
+      "rows": 1655,
+      "scheme_counts": {
+        "FHRS": 1655
+      },
+      "rating_counts": {
+        "5": 1176,
+        "4": 197,
+        "AwaitingInspection": 117,
+        "3": 89,
+        "Exempt": 55,
+        "1": 9,
+        "2": 12
+      },
+      "pending_counts": {
+        "False": 1643,
+        "True": 12
+      },
+      "missing_score_rows": 172,
+      "input_element_presence": "FHRS202en-GB-presence.json"
+    },
+    {
+      "file": "FHRS415en-GB.csv",
+      "source_file": "FHRS415en-GB.xml",
+      "source_sha256": "1685c5881cb2a3f1eec91179f965cf439fa517d1f28b70888f0c1f82a61c92f8",
+      "derived_sha256": "520ae38bff63b4a1e73bf9a0be0214414b1ab0e40d86a08234d5b8a3701ee311",
+      "authority_api_id": 180,
+      "authority_code": "415",
+      "rows": 6597,
+      "scheme_counts": {
+        "FHRS": 6597
+      },
+      "rating_counts": {
+        "5": 3745,
+        "AwaitingInspection": 1253,
+        "Exempt": 92,
+        "3": 389,
+        "4": 854,
+        "1": 137,
+        "2": 114,
+        "0": 12,
+        "AwaitingPublication": 1
+      },
+      "pending_counts": {
+        "False": 6596,
+        "True": 1
+      },
+      "missing_score_rows": 1346,
+      "input_element_presence": "FHRS415en-GB-presence.json"
+    },
+    {
+      "file": "FHRS413en-GB.csv",
+      "source_file": "FHRS413en-GB.xml",
+      "source_sha256": "a3d4a189947e93a196fce9f3e057b51db93772b7231754f36502f72f800d2e53",
+      "derived_sha256": "3c6622f543305f6b2cbb3094fa16b1ec434a8d76406c502047518dfc0771a850",
+      "authority_api_id": 397,
+      "authority_code": "413",
+      "rows": 7593,
+      "scheme_counts": {
+        "FHRS": 7593
+      },
+      "rating_counts": {
+        "5": 4212,
+        "AwaitingInspection": 1794,
+        "4": 1068,
+        "3": 234,
+        "Exempt": 201,
+        "1": 32,
+        "2": 52
+      },
+      "pending_counts": {
+        "False": 7580,
+        "True": 13
+      },
+      "missing_score_rows": 1996,
+      "input_element_presence": "FHRS413en-GB-presence.json"
+    },
+    {
+      "file": "FHRS402en-GB.csv",
+      "source_file": "FHRS402en-GB.xml",
+      "source_sha256": "a3333f9b314a9001dd4d616f61817cdde9496e8e5aecfaf6d5fd19e93f12a80c",
+      "derived_sha256": "f4a7a9e6a0294eaabda7137007e59cc0c01cf8f869c9e6a1cba46ad40da07168",
+      "authority_api_id": 374,
+      "authority_code": "402",
+      "rows": 10328,
+      "scheme_counts": {
+        "FHRS": 10328
+      },
+      "rating_counts": {
+        "AwaitingInspection": 1503,
+        "4": 1417,
+        "5": 5482,
+        "3": 802,
+        "1": 401,
+        "2": 404,
+        "0": 99,
+        "Exempt": 220
+      },
+      "pending_counts": {
+        "False": 10211,
+        "True": 117
+      },
+      "missing_score_rows": 1895,
+      "input_element_presence": "FHRS402en-GB-presence.json"
+    },
+    {
+      "file": "FHRS556en-GB.csv",
+      "source_file": "FHRS556en-GB.xml",
+      "source_sha256": "7a3c5362740cde38f1c8355a352555473f4b16f3d27aaf5e12650b4c88a51f8a",
+      "derived_sha256": "dbb43cbe4988160ba991811b4047943792bc23b65f52392f463f8b906ca48544",
+      "authority_api_id": 339,
+      "authority_code": "556",
+      "rows": 3514,
+      "scheme_counts": {
+        "FHRS": 3514
+      },
+      "rating_counts": {
+        "AwaitingInspection": 429,
+        "5": 2136,
+        "4": 542,
+        "3": 247,
+        "0": 7,
+        "1": 45,
+        "2": 52,
+        "Exempt": 53,
+        "AwaitingPublication": 3
+      },
+      "pending_counts": {
+        "False": 3459,
+        "True": 55
+      },
+      "missing_score_rows": 485,
+      "input_element_presence": "FHRS556en-GB-presence.json"
+    },
+    {
+      "file": "FHRS568en-GB.csv",
+      "source_file": "FHRS568en-GB.xml",
+      "source_sha256": "0cceef2e89013ed96d88d1dd35b31b2e4d5c2ad2aa8a11c3192c49919e83fb18",
+      "derived_sha256": "3b9bd3d5cdb0aba6cb1bfa081cb84df0ea824fb6c5d353f9547900d2bdccc480",
+      "authority_api_id": 351,
+      "authority_code": "568",
+      "rows": 2438,
+      "scheme_counts": {
+        "FHRS": 2438
+      },
+      "rating_counts": {
+        "AwaitingInspection": 318,
+        "5": 1470,
+        "3": 201,
+        "4": 390,
+        "1": 25,
+        "2": 31,
+        "0": 3
+      },
+      "pending_counts": {
+        "False": 2413,
+        "True": 25
+      },
+      "missing_score_rows": 318,
+      "input_element_presence": "FHRS568en-GB-presence.json"
+    },
+    {
+      "file": "FHRS807en-GB.csv",
+      "source_file": "FHRS807en-GB.xml",
+      "source_sha256": "c6029084f421ed0292d36b5b3f5162d1053acbb6613d36e41134b8117cddd09b",
+      "derived_sha256": "6e1137ce6b4cf56bc4b9215b7747cef72f8ab614d7dc27b485c3f501630d7efe",
+      "authority_api_id": 138,
+      "authority_code": "807",
+      "rows": 3190,
+      "scheme_counts": {
+        "FHRS": 3190
+      },
+      "rating_counts": {
+        "5": 2111,
+        "4": 497,
+        "3": 232,
+        "AwaitingInspection": 95,
+        "Exempt": 188,
+        "2": 40,
+        "1": 27
+      },
+      "pending_counts": {
+        "False": 3146,
+        "True": 44
+      },
+      "missing_score_rows": 283,
+      "input_element_presence": "FHRS807en-GB-presence.json"
+    },
+    {
+      "file": "FHRS813en-GB.csv",
+      "source_file": "FHRS813en-GB.xml",
+      "source_sha256": "147ffdc4f6c0bd2696c79218e96a5fe8fc57b8fed8ec8100bc83d7fa086c357e",
+      "derived_sha256": "1e710cee53c0d5407ff2d41cc361f0e108d5bbed40ab03a75f61d8eb3a77a68f",
+      "authority_api_id": 144,
+      "authority_code": "813",
+      "rows": 1362,
+      "scheme_counts": {
+        "FHRS": 1362
+      },
+      "rating_counts": {
+        "4": 226,
+        "Exempt": 98,
+        "5": 935,
+        "3": 60,
+        "AwaitingInspection": 35,
+        "1": 3,
+        "2": 5
+      },
+      "pending_counts": {
+        "False": 1362
+      },
+      "missing_score_rows": 148,
+      "input_element_presence": "FHRS813en-GB-presence.json"
+    },
+    {
+      "file": "FHRS773en-GB.csv",
+      "source_file": "FHRS773en-GB.xml",
+      "source_sha256": "0f456b4c9f5092fca019530c9cbe327a821868473bdc56f3706f8e6b8de83024",
+      "derived_sha256": "ba1eae2115efc5a5c8526927f1070083d4279592ea395173d457f247f9a04661",
+      "authority_api_id": 210,
+      "authority_code": "773",
+      "rows": 5187,
+      "scheme_counts": {
+        "FHIS": 5187
+      },
+      "rating_counts": {
+        "Pass": 4112,
+        "Improvement Required": 583,
+        "Awaiting Inspection": 472,
+        "Pass and Eat Safe": 20
+      },
+      "pending_counts": {
+        "False": 5187
+      },
+      "missing_score_rows": 5187,
+      "input_element_presence": "FHRS773en-GB-presence.json"
+    },
+    {
+      "file": "FHRS776en-GB.csv",
+      "source_file": "FHRS776en-GB.xml",
+      "source_sha256": "6a334416740ed95cb1a32046d43f5d220e524573c3f910f385992ae7fcffc12a",
+      "derived_sha256": "0482d760f333a8e33c0a3df8f5eadcf9ff2768e87b7b812cd51651204599b002",
+      "authority_api_id": 213,
+      "authority_code": "776",
+      "rows": 6670,
+      "scheme_counts": {
+        "FHIS": 6670
+      },
+      "rating_counts": {
+        "Pass": 3937,
+        "Awaiting Inspection": 2076,
+        "Improvement Required": 603,
+        "Pass and Eat Safe": 54
+      },
+      "pending_counts": {
+        "False": 6670
+      },
+      "missing_score_rows": 6670,
+      "input_element_presence": "FHRS776en-GB-presence.json"
+    },
+    {
+      "file": "FHRS760en-GB.csv",
+      "source_file": "FHRS760en-GB.xml",
+      "source_sha256": "704ca466eefcb1c1a59c3cb30895d44b6195814cb556d34483575899cd673e71",
+      "derived_sha256": "8452f5e167745b902349595d6f9c249b239a60c4b6b915dbe613ba6c598b5ef6",
+      "authority_api_id": 197,
+      "authority_code": "760",
+      "rows": 2228,
+      "scheme_counts": {
+        "FHIS": 2228
+      },
+      "rating_counts": {
+        "Improvement Required": 299,
+        "Pass": 1489,
+        "Awaiting Inspection": 398,
+        "Exempt": 39,
+        "Pass and Eat Safe": 3
+      },
+      "pending_counts": {
+        "False": 2228
+      },
+      "missing_score_rows": 2228,
+      "input_element_presence": "FHRS760en-GB-presence.json"
+    }
+  ],
+  "original_1002_rows_unchanged": true,
+  "duplicate_FHRSIDs_across_files": {},
+  "excluded_fields": [
+    "BusinessName",
+    "LocalAuthorityBusinessID",
+    "addresses",
+    "geocode",
+    "contacts",
+    "RatingKey",
+    "URLs"
+  ],
+  "semantic_limits": [
+    "FHIS categorical outcomes are not numbers on the FHRS 0\u20135 scale.",
+    "Missing scores remain missing, not zero; pending status is not an updated rating.",
+    "Snapshot ratings do not prove purchase permission, food safety, future quality or performed reinspection.",
+    "No task/resource/difficulty acceptance follows from the number of authority files."
+  ],
+  "model_calls": 0
+}

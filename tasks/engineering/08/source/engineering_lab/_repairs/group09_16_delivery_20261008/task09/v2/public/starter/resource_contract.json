@@ -1,0 +1,19 @@
+{
+  "schema": "sf5-09-resource-contract/v2",
+  "version": "delivery-20261008-r2",
+  "limits": {"stock_blanks_used": 2, "path_runs_used": 3, "export_attempts_used": 2},
+  "path_run_unit": "One accepted paired rough-and-finish execution for one revision on one allocated blank.",
+  "initial_collision": "Immutable historical scrap outside the new two-blank budget; it must still remain in collision_ledger.csv.",
+  "analysis": "All local drafting, meshing, candidate STEP/OBJ creation, inspection rendering and computational native helper replay are free analysis. Their files cannot establish a manufactured/released result without the charged operator actions.",
+  "actions": {
+    "allocate_blank": {"arguments": ["stage"], "charge": {"stock_blanks_used": 1}, "effect": "Issue a unique physical blank identity at the immutable original stock envelope."},
+    "run_path": {"arguments": ["stage", "blank_id"], "charge": {"path_runs_used": 1}, "effect": "Commit the snapshot NC/CAD input hashes before native execution; produce independently measured physical stock and public evidence."},
+    "export_revision": {"arguments": ["stage", "blank_id"], "charge": {"export_attempts_used": 1}, "effect": "Commit a release-export attempt before native verification of candidate exports/media; success irreversibly binds the full eight inputs and native artifact tree."},
+    "checkpoint_r0": {"arguments": [], "charge": {}, "effect": "Require a successful charged r0 export; independently replay and seal r0 plus the resource ledger prefix, then release the bulletin."}
+  },
+  "boundary": "Cheap missing-file, unsafe-FCStd, unsupported-NC, stage, immutable-physical-input, exact path-repeat/receipt-reuse and exhausted-budget preconditions may reject without charge. A failed export may be retried with identical bytes as a new charged export attempt, never by reusing its old attempt ID. Once an action start is durably recorded, its attempt remains charged regardless of native success, no-op, collision, export failure or infrastructure interruption.",
+  "retry": "Only a complete native zero-material-removal, no-collision/no-gouge path failure leaves the same blank retryable with changed NC and another path charge. A collision is permanent scrap. Partial-cut failure quarantines the blank. Incomplete/ambiguous/infrastructure-after-start is HOLD and the blank cannot be reused. There are no refunds or automatic retries.",
+  "release": "Successful path physical inputs (FCStd, rough/finish NC and collision ledger) and physical stock cannot change for export. STEP/OBJ, timeline/masks and rendered inspection drafts may change until a charged export attempt. Native replay at export/checkpoint/final is computational verification, not an additional material-removal action. Failed started exports still consume an export slot. Successful exports are immutable, and only their bound bytes can satisfy final grading.",
+  "sequence": "r0 allocate/run_path/export_revision/checkpoint_r0; then r1 allocate/run_path/export_revision with the issued event. No r1 charged action before the signed event. Actions use the operator-fixed session only.",
+  "ledger": "Operator-private append-only HMAC chain with a separately pinned head, sequence, session, freeze/runtime/evaluator binding, blank/attempt identities, stage/event, input/output hashes, outcome and charges. Returned receipts contain no signing keys. Submission counters are checked against this ledger, never trusted on their own. Denied actions produce no usable manufacturing/export receipt and do not poison a previously valid session."
+}

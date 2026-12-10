@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "task_id": "CB-R2-021",
+  "scenario": "rushmoor_journal",
+  "posting_date": "2026-07-31",
+  "company": "Business Evidence Sandbox",
+  "currency": "GBP",
+  "sources": [
+    {
+      "path": "input/all.csv",
+      "sha256": "03331c881ad7628da1d25c9b776b0c292a5859b8f4e221fab759370e6dc43506"
+    }
+  ],
+  "source_csv": "input/all.csv",
+  "permissions": [
+    "Journal Entry",
+    "Supplier"
+  ],
+  "initial_records": [],
+  "constructed": [
+    "sandbox entities",
+    "analytical drafts, not Council original ledger"
+  ]
+}

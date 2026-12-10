@@ -1,0 +1,90 @@
+{
+  "source_type": "constructed_request",
+  "source_role": [
+    "constructed_request",
+    "native_public_material",
+    "method_evidence"
+  ],
+  "material_transform_note": "Real frozen USGS event catalog copied into an author-created initial database and native Calc/Writer handoff project; editor notes, revision batches and office commission are constructed, not real USGS revision history.",
+  "material_authenticity": "real_observations_or_official_statistics; projections described in provenance",
+  "request_authenticity": "constructed_request",
+  "rights": {
+    "view": {
+      "status": "allowed",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    },
+    "download": {
+      "status": "allowed",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    },
+    "internal_eval": {
+      "status": "allowed",
+      "evidence_date": "2026-10-09",
+      "scope": "当前指定冻结资产的内部方法验证；逐组证据、用途和限制见provenance/internal_eval_rights.json；正式分发/训练仍待逐资产及软件NOTICE审查"
+    },
+    "training": {
+      "status": "pending",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    },
+    "derivative_release": {
+      "status": "pending",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    },
+    "redistribution": {
+      "status": "pending",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    },
+    "personal_data": {
+      "status": "denied",
+      "evidence_date": "2026-10-09",
+      "scope": "逐素材证据见共享provenance；用途映射未最终批准；不允许额外采集个人资料"
+    }
+  },
+  "input_hashes": {
+    "F24/catalog.csv": "0a761f4a375ec5bef66bd147ef114fae0aec1a8d8857bc2037105ec46f110a3a",
+    "F24/source_notes.md": "686ac9a1289acf873d1edbca1a1e40d53fea07ec15aeab0be831cfc9b258cd1f",
+    "batches.json": "22acdf75472e47101b9e356646053198c251a4bafd658741c2536250a2e33df2",
+    "legacy.py": "1e64e3264c6e67c1354fea6a88f3e74ae41d289a5677d099dc1f3394e767a4ee",
+    "project/analysis.ods": "da0e2832ea10786b8437374c78d5c7c2dcd2b42bac4d41978269da25627a7c63",
+    "project/catalog.sqlite": "a9f15850cec129d8e8f95ac5792da2467c8e71d8ad5da8c0c0a33b92bbfcf9aa",
+    "project/protected.json": "aa282159a629c4648f100856749fc2630af530256567dd87b0f78c24a8f02284",
+    "project/report.docx": "c6413955f053a57f14e9dc50e4abe23fce9b5505ca4c5c80b2251b2c2fc0995c"
+  },
+  "task_id": "Q62",
+  "source_groups": [
+    "F24"
+  ],
+  "release_permissions": {
+    "training": "pending",
+    "redistribution": "pending",
+    "derivative_release": "pending"
+  },
+  "local_source_and_license_files": [
+    "provenance/F24/materials_snapshot/catalog.csv",
+    "provenance/F24/materials_snapshot/source_notes.md",
+    "provenance/F24/materials_snapshot/study_brief.json",
+    "provenance/F24/original_materials/pandas_2_0_changes.html",
+    "provenance/F24/original_materials/pandas_license.txt",
+    "provenance/F24/original_materials/registry.json",
+    "provenance/F24/original_materials/usgs_2023.csv",
+    "provenance/F24/original_materials/usgs_copyright.html",
+    "provenance/F24/original_materials/usgs_csv.html",
+    "provenance/F24/original_materials/usgs_data_policy.html",
+    "provenance/F24/original_materials/usgs_service.html",
+    "provenance/F24/rights_current/official_license.html"
+  ],
+  "source_catalog": [
+    {
+      "name": "USGS地震目录",
+      "provider": "USGS",
+      "license": "USGS版权与署名政策；第三方材料除外",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    }
+  ]
+}

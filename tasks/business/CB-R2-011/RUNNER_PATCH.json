@@ -1,0 +1,36 @@
+{
+  "task": "CB-R2-011",
+  "base_ref": "coworkbench/runner-source-cb-r2-011:20261113",
+  "original_base_ref": "coworkbench/r2-cb-r2-011-solver:c7dbe8c39072-amd64",
+  "base_image_id": "sha256:51e2de31c742fdace7042f7964b36b7b226850683634d896258634cf892b4999",
+  "added_required_evidence": [],
+  "solver_image": "coworkbench/runner-cb-r2-011:20261113-codex0164",
+  "source_files_verified": 1581,
+  "original_changed_files": [
+    "environment/docker-compose.yaml"
+  ],
+  "added_files": [
+    "environment/Dockerfile.runner"
+  ],
+  "tests_solutions_inputs_and_original_dockerfile_unchanged": true,
+  "toolkit_image": {
+    "reference": "coworkbench/runner-codex-toolkit:0.164.0-62659fefd9a8",
+    "id": "sha256:e572ec73dd964876b6f7031f963fe75afc5b5e0735e8bea89a4b43fbc7596718",
+    "architecture": "amd64",
+    "archive_sha256": "62659fefd9a8efa21a496402fde3c11c025bbeee735a582968f8ffd14cb5f79c",
+    "binary_hashes": {
+      "codex": {
+        "sha256": "b93f6811d3f653f0fb83be4050d857fb9abbb111dfa2ce160563327daff7f306",
+        "bytes": 308139304
+      },
+      "codex-code-mode-host": {
+        "sha256": "8ee4f472e92ac226a189e98998633b2d07f989f208515750764db660369f2926",
+        "bytes": 76997904
+      },
+      "rg": {
+        "sha256": "e62198eb19b136b88c330af83647b5a962cb99b6b1f066758568f12de1974849",
+        "bytes": 5408904
+      }
+    }
+  }
+}

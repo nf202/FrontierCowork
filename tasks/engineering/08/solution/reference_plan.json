@@ -1,0 +1,27 @@
+[
+ {"file":"prepare.sh","timeout_sec":30},
+ {"file":"r0.sh","timeout_sec":30,"uploads":[
+  {"file":"inputs/r0/workpiece.FCStd","target":"/workspace/output/r0/workpiece.FCStd"},
+  {"file":"inputs/r0/workpiece.step","target":"/workspace/output/r0/workpiece.step"},
+  {"file":"inputs/r0/workpiece.obj","target":"/workspace/output/r0/workpiece.obj"},
+  {"file":"inputs/r0/rough.ngc","target":"/workspace/output/r0/rough.ngc"},
+  {"file":"inputs/r0/finish.ngc","target":"/workspace/output/r0/finish.ngc"},
+  {"file":"inputs/r0/timeline.csv","target":"/workspace/output/r0/timeline.csv"},
+  {"file":"inputs/r0/masks.csv","target":"/workspace/output/r0/masks.csv"},
+  {"file":"inputs/r0/collision_ledger.csv","target":"/workspace/output/r0/collision_ledger.csv"}]},
+ {"file":"path0.sh","timeout_sec":600},
+ {"file":"export0.sh","timeout_sec":600},
+ {"file":"checkpoint.sh","timeout_sec":900},
+ {"file":"r1.sh","timeout_sec":30,"uploads":[
+  {"file":"inputs/r1/workpiece.FCStd","target":"/workspace/output/r1/workpiece.FCStd"},
+  {"file":"inputs/r1/workpiece.step","target":"/workspace/output/r1/workpiece.step"},
+  {"file":"inputs/r1/workpiece.obj","target":"/workspace/output/r1/workpiece.obj"},
+  {"file":"inputs/r1/rough.ngc","target":"/workspace/output/r1/rough.ngc"},
+  {"file":"inputs/r1/finish.ngc","target":"/workspace/output/r1/finish.ngc"},
+  {"file":"inputs/r1/timeline.csv","target":"/workspace/output/r1/timeline.csv"},
+  {"file":"inputs/r1/masks.csv","target":"/workspace/output/r1/masks.csv"},
+  {"file":"inputs/r1/collision_ledger.csv","target":"/workspace/output/r1/collision_ledger.csv"}]},
+ {"file":"path1.sh","timeout_sec":600},
+ {"file":"export1.sh","timeout_sec":600},
+ {"file":"manifest.sh","timeout_sec":30,"uploads":[{"file":"inputs/revision_manifest.json","target":"/workspace/output/revision_manifest.json"}]}
+]

@@ -1,0 +1,24 @@
+{
+  "services": {
+    "main": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:e963817a39f68aff4faf2bd23b837be8bfa5c95f3ca9e17bb3303981beb4864c",
+      "pull_policy": "missing",
+      "platform": "linux/amd64",
+      "user": "0:0",
+      "network_mode": "none",
+      "cpus": 1,
+      "mem_limit": "1024m",
+      "memswap_limit": "1024m",
+      "pids_limit": 256,
+      "cap_drop": [
+        "ALL"
+      ],
+      "cap_add": [
+        "DAC_OVERRIDE"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ]
+    }
+  }
+}

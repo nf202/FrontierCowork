@@ -1,0 +1,97 @@
+{
+  "id": "CB5-NIST-001",
+  "title": "Reconstruct a configuration-change process and reconcile revision-specific review evidence",
+  "language": "en",
+  "source_group_id": "NIST-SP800-128-SecCM",
+  "environment_track": "file_api",
+  "readiness": "engineering_candidate_not_measured",
+  "request": {
+    "kind": "authored_historical_simulation",
+    "real_user_request": false
+  },
+  "features": {
+    "cross_application_consistency": true,
+    "multi_source_reconciliation": true,
+    "long_horizon": false,
+    "multimodal_precision": true
+  },
+  "assets": [
+    {
+      "path": "environment/input/RV_C04.eml",
+      "sha256": "13815bf31740bd5897a171145bc2e32ca950bdb2e3336819dea825252b2fe597",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/RV_C05_DRAFT.eml",
+      "sha256": "ee4ca895a06e14596ee9b5e7b9625da48b496ed186cde4f85175cf0706fc31aa",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/RV_C08_LATE.eml",
+      "sha256": "67e0d509eac807c32aa2ac93e707def9bc9b963c23ac991280f379a6675ca796",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/RV_C11_DRAFT.eml",
+      "sha256": "8baef2471e897d8ba86b8c04b2f29c7f6955b720f8a9f0601d1cc41450b924b0",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/SOURCE_ATTRIBUTION.md",
+      "sha256": "f05805403654c7848f257d2fbf16db077e818bb8a3c00b5af74d7131cd81456e",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/change-register.xlsx",
+      "sha256": "1f3848c26a3dbaa1fc96b0c391184252f4167db4e479e0f400a259bdec65218d",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/delivery-contract.md",
+      "sha256": "748cab4d1ea600f971cb8d278ea324945148610398ae2f396f5961bdba503dc9",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/nist-sp800-128-p90.png",
+      "sha256": "c1e0c4459deb3b011f04ba7b91c58af323a4cfc8d4a42bd531a289d2ef59847a",
+      "kind": "public_derivative",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/nist-sp800-128.pdf",
+      "sha256": "bbf7a9f12a9e1a9ed6e63cd70120085f98ef6a771efb379beef5b5391c5dd4bb",
+      "kind": "public_original",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/public-contract.json",
+      "sha256": "3596bb2e2717f8adff8b288990bed6f7efecf75045565a41b692ac7901e15496",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/review-evidence.xlsx",
+      "sha256": "7f4ddc56ff1063bb002535fa30588c8fc97bd7bbf34bdaf699892c6364663a56",
+      "kind": "author_generated",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    },
+    {
+      "path": "environment/input/source-context.txt",
+      "sha256": "c5b4d5eadd500103897de20e2ef5459e2fcca324ac0413164c7a7b8f41bc80ea",
+      "kind": "public_derivative",
+      "rights_ref": "environment/input/SOURCE_ATTRIBUTION.md"
+    }
+  ],
+  "rights": {
+    "source": "NIST publication not subject to US copyright; attribution supplied, no endorsement",
+    "case": "authored simulation",
+    "software": "Linux LibreOffice; no Windows/GUI interaction claim"
+  }
+}

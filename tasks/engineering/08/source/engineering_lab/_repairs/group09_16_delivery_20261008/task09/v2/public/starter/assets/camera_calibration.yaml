@@ -1,0 +1,11 @@
+image_size: [1280, 720]
+fps: 30
+duration_s: 3.2
+frame_origin: top_left
+machine_frame: machine_A
+camera_matrix:
+  - [910.0, 0.0, 640.0]
+  - [0.0, 910.0, 360.0]
+  - [0.0, 0.0, 1.0]
+distortion: [0.01, -0.02, 0.0, 0.0, 0.0]
+mask_policy: "track P1 only while visible=1; exclude clamp coordinates"

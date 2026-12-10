@@ -1,0 +1,3 @@
+# Reconcile attendance outreach delivery and fund the final month
+
+Prepare an aggregate service delivery and budget pack. Use official absence statistics to size and order cohorts, retain the original month 1 plan, apply approved attendance corrections, recompute month 2 allocations and actual delivery, then prioritise the final month with follow-up obligations first. Read `/workspace/input/contract.md`, `case.json`, original source notices and starter. Deliver `/workspace/output/programme.xlsx` and `/workspace/output/approval.docx`. This is fictional aggregate office planning with real published contextual data, not an individual-pupil decision.

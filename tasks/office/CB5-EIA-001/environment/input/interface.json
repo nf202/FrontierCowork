@@ -1,0 +1,127 @@
+{
+  "editions": [
+    {
+      "id": "APR",
+      "archive_release": "April2023",
+      "filename": "electricity-2022-april-archive.pdf"
+    },
+    {
+      "id": "OCT",
+      "archive_release": "October2023",
+      "filename": "electricity-2022-october-archive.pdf"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "COAL",
+      "source_label": "Coal"
+    },
+    {
+      "id": "GAS",
+      "source_label": "Natural gas"
+    },
+    {
+      "id": "PETROLEUM",
+      "source_label": "Petroleum"
+    },
+    {
+      "id": "OTHER_GASES",
+      "source_label": "Other gases"
+    },
+    {
+      "id": "FOSSIL",
+      "source_label": "Fossil fuels"
+    },
+    {
+      "id": "NUCLEAR",
+      "source_label": "Nuclear electric power"
+    },
+    {
+      "id": "RENEWABLE",
+      "source_label": "Renewable energy"
+    },
+    {
+      "id": "OTHER",
+      "source_label": "Other"
+    },
+    {
+      "id": "INPUT",
+      "source_label": "Energy consumed to generate electricity"
+    },
+    {
+      "id": "CONVERSION",
+      "source_label": "Conversion losses"
+    },
+    {
+      "id": "GROSS",
+      "source_label": "Gross generation of electricity"
+    },
+    {
+      "id": "PLANT",
+      "source_label": "Plant use"
+    },
+    {
+      "id": "NET",
+      "source_label": "Net generation of electricity"
+    },
+    {
+      "id": "IMPORTS",
+      "source_label": "Net imports of electricity"
+    },
+    {
+      "id": "TD",
+      "source_label": "Transmission and distribution losses and unaccounted for"
+    },
+    {
+      "id": "END_USE",
+      "source_label": "End use"
+    },
+    {
+      "id": "RESIDENTIAL",
+      "source_label": "Residential"
+    },
+    {
+      "id": "COMMERCIAL",
+      "source_label": "Commercial"
+    },
+    {
+      "id": "INDUSTRIAL",
+      "source_label": "Industrial"
+    },
+    {
+      "id": "TRANSPORT",
+      "source_label": "Transportation"
+    },
+    {
+      "id": "DIRECT",
+      "source_label": "Direct use"
+    }
+  ],
+  "balance_boundaries": [
+    {
+      "id": "FOSSIL_COMPONENTS",
+      "name": "Fossil-fuel component subtotal"
+    },
+    {
+      "id": "GENERATION_INPUT",
+      "name": "Generation input composition"
+    },
+    {
+      "id": "CONVERSION_SPLIT",
+      "name": "Conversion and gross-generation split"
+    },
+    {
+      "id": "GROSS_TO_NET",
+      "name": "Gross to net generation"
+    },
+    {
+      "id": "SUPPLY_TO_END_USE",
+      "name": "Net supply to end use"
+    },
+    {
+      "id": "END_USE_COMPONENTS",
+      "name": "End-use component subtotal"
+    }
+  ],
+  "note": "This roster supplies stable reporting keys and source label meanings, not node quantities, graph edges or balance term sets. Read the actual diagrams."
+}

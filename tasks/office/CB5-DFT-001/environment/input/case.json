@@ -1,0 +1,161 @@
+{
+  "task_id": "CB5-DFT-001",
+  "authorship": "Fictional procurement and funding records on actual public DfT Greener Bus model. Not actual operator quotes, DfT grant award, or real project appraisal.",
+  "cutoff": "2026-01-25",
+  "records": [
+    [
+      "Q-DS1",
+      "Diesel single",
+      1,
+      "APPROVED",
+      "2026-01-10",
+      230000
+    ],
+    [
+      "Q-DS2",
+      "Diesel single",
+      2,
+      "DRAFT",
+      "2026-01-20",
+      220000
+    ],
+    [
+      "Q-DD1",
+      "Diesel double",
+      1,
+      "APPROVED",
+      "2026-01-10",
+      280000
+    ],
+    [
+      "Q-DD2",
+      "Diesel double",
+      2,
+      "APPROVED",
+      "2026-03-01",
+      260000
+    ],
+    [
+      "Q-ES1",
+      "Electric single",
+      1,
+      "APPROVED",
+      "2026-01-05",
+      440000
+    ],
+    [
+      "Q-ES2",
+      "Electric single",
+      2,
+      "APPROVED",
+      "2026-01-18",
+      450000
+    ],
+    [
+      "Q-ES3",
+      "Electric single",
+      3,
+      "WITHDRAWN",
+      "2026-01-20",
+      430000
+    ],
+    [
+      "Q-ED1",
+      "Electric double",
+      1,
+      "APPROVED",
+      "2026-01-10",
+      525000
+    ],
+    [
+      "Q-ED2",
+      "Electric double",
+      2,
+      "DRAFT",
+      "2026-01-21",
+      515000
+    ],
+    [
+      "A-B261",
+      "Bus grant 2026",
+      1,
+      "APPROVED",
+      "2026-01-05",
+      3600000
+    ],
+    [
+      "A-B262",
+      "Bus grant 2026",
+      2,
+      "APPROVED",
+      "2026-01-19",
+      3500000
+    ],
+    [
+      "A-B263",
+      "Bus grant 2026",
+      3,
+      "DRAFT",
+      "2026-01-22",
+      3800000
+    ],
+    [
+      "A-B271",
+      "Bus grant 2027",
+      1,
+      "APPROVED",
+      "2026-01-12",
+      1500000
+    ],
+    [
+      "A-I261",
+      "Infrastructure grant 2026",
+      1,
+      "APPROVED",
+      "2026-01-15",
+      600000
+    ]
+  ],
+  "record_headers": [
+    "Record ID",
+    "Field",
+    "Revision",
+    "Status",
+    "Effective date",
+    "Nominal GBP"
+  ],
+  "deliveries": {
+    "2026": {
+      "single": 10,
+      "double": 4,
+      "local_public_bus": 400000
+    },
+    "2027": {
+      "single": 5,
+      "double": 1,
+      "local_public_bus": 200000
+    }
+  },
+  "infrastructure": {
+    "year": 2026,
+    "cost": 1200000,
+    "local_public": 100000
+  },
+  "annual_km": 42000,
+  "life": 17,
+  "probes": [
+    {
+      "id": "manufacturer-price",
+      "sheet": "I- Bus Costs",
+      "cell": "H17",
+      "value": 470000
+    },
+    {
+      "id": "grant-amendment",
+      "sheet": "I- User Proforma",
+      "cell": "AD31",
+      "value": 3200000
+    }
+  ],
+  "public_model_role": "Official preserved calculation engine is the disclosed normative calculator, not an independently rewritten economic oracle."
+}

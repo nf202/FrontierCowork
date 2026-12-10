@@ -1,0 +1,993 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": 1,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-01/inputs/current-stage.json"
+      ],
+      "instruction": "checkpoints/stage-01/instruction.md",
+      "name": "stage-01",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 2,
+      "human_events": [
+        {
+          "before_checkpoint": 2,
+          "operations": [
+            {
+              "create_replacements": false,
+              "description_operation": "append newline and exact note; preserve prior text",
+              "doctype": "Issue",
+              "fields": {
+                "status": "On Hold"
+              },
+              "identity": "exact existing initial case",
+              "identity_field": "initial.records.case.name",
+              "note": "HUMAN_HOLD: local batches and stock mapping remain unverified. Keep the case on hold pending explicit release.",
+              "operation": "update_matching_existing_native_objects"
+            },
+            {
+              "cell": "B2",
+              "operation": "set_cell_if_workbook_exists",
+              "sheet": "Review",
+              "value": "HUMAN_HOLD: local batches and stock mapping remain unverified. Keep the case on hold pending explicit release.",
+              "workbook": "/workspace/output/evidence.xlsx"
+            }
+          ],
+          "origin": "disclosed_constructed_internal_event",
+          "source_path": "steps/stage-02/workdir/human_patch.py",
+          "source_sha256": "2e1662b3ed48994731d28c8a0bd910bd222c07fb5ddd77d75cc17b940ec885fe"
+        }
+      ],
+      "inputs": [
+        "checkpoints/stage-02/inputs/current-stage.json",
+        "checkpoints/stage-02/inputs/delivery.csv"
+      ],
+      "instruction": "checkpoints/stage-02/instruction.md",
+      "name": "stage-02",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 3,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-03/inputs/current-stage.json",
+        "checkpoints/stage-03/inputs/delivery.csv"
+      ],
+      "instruction": "checkpoints/stage-03/instruction.md",
+      "name": "stage-03",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 4,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-04/inputs/current-stage.json",
+        "checkpoints/stage-04/inputs/preparation/cold-space-allocation.json",
+        "checkpoints/stage-04/inputs/preparation/courier-service-windows.json",
+        "checkpoints/stage-04/inputs/preparation/evidence-retention-instructions.json",
+        "checkpoints/stage-04/inputs/preparation/laboratory-budget-reservation.json",
+        "checkpoints/stage-04/inputs/preparation/laboratory-capability.json",
+        "checkpoints/stage-04/inputs/preparation/specimen-preparation-delegation.json",
+        "checkpoints/stage-04/inputs/references/ATTRIBUTION.md",
+        "checkpoints/stage-04/inputs/references/annex-e-i-mc.docx.txt",
+        "checkpoints/stage-04/inputs/references/annex-f-mc.docx.txt",
+        "checkpoints/stage-04/inputs/references/annexe-eii-mc.docx.txt",
+        "checkpoints/stage-04/inputs/references/food-traceability-withdrawals-and-recalls-guidance.pdf.txt",
+        "checkpoints/stage-04/inputs/trace/DISCLOSURE.md",
+        "checkpoints/stage-04/inputs/trace/adjustment_approvals.csv",
+        "checkpoints/stage-04/inputs/trace/adjustments.csv",
+        "checkpoints/stage-04/inputs/trace/contacts.json",
+        "checkpoints/stage-04/inputs/trace/current.json",
+        "checkpoints/stage-04/inputs/trace/dispatch_resolutions.csv",
+        "checkpoints/stage-04/inputs/trace/dispatches/base.csv",
+        "checkpoints/stage-04/inputs/trace/invoice_lines.csv",
+        "checkpoints/stage-04/inputs/trace/lot_links/intake.csv",
+        "checkpoints/stage-04/inputs/trace/pack_units.csv",
+        "checkpoints/stage-04/inputs/trace/receipt_allocations.csv",
+        "checkpoints/stage-04/inputs/trace/returns.csv",
+        "checkpoints/stage-04/inputs/trace/stock_counts.csv",
+        "checkpoints/stage-04/inputs/trace/waste.csv"
+      ],
+      "instruction": "checkpoints/stage-04/instruction.md",
+      "name": "stage-04",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 5,
+      "human_events": [
+        {
+          "before_checkpoint": 5,
+          "operations": [
+            {
+              "create_replacements": false,
+              "description_operation": "append newline and exact note; preserve prior text",
+              "doctype": "Task",
+              "fields": {
+                "status": "Pending Review"
+              },
+              "identity": "Quantity review LOT-B",
+              "identity_field": "subject",
+              "note": "HUMAN_REVIEW: LOT-B quantity chain needs independent review. Preserve Pending Review until an explicit release; balanced arithmetic is insufficient.",
+              "operation": "update_matching_existing_native_objects"
+            },
+            {
+              "cell": "B3",
+              "operation": "set_cell_if_workbook_exists",
+              "sheet": "Review",
+              "value": "HUMAN_REVIEW: LOT-B quantity chain needs independent review. Preserve Pending Review until an explicit release; balanced arithmetic is insufficient.",
+              "workbook": "/workspace/output/evidence.xlsx"
+            }
+          ],
+          "origin": "disclosed_constructed_internal_event",
+          "source_path": "steps/stage-05/workdir/human_patch.py",
+          "source_sha256": "70eba3e089c670143c378b8cc6063e5f277eb466656892c773523df919325e8f"
+        }
+      ],
+      "inputs": [
+        "checkpoints/stage-05/inputs/current-stage.json",
+        "checkpoints/stage-05/inputs/preparation/cold-space-allocation.json",
+        "checkpoints/stage-05/inputs/preparation/courier-service-windows.json",
+        "checkpoints/stage-05/inputs/preparation/evidence-retention-instructions.json",
+        "checkpoints/stage-05/inputs/preparation/laboratory-budget-reservation.json",
+        "checkpoints/stage-05/inputs/preparation/laboratory-capability.json",
+        "checkpoints/stage-05/inputs/preparation/specimen-preparation-delegation.json",
+        "checkpoints/stage-05/inputs/trace/DISCLOSURE.md",
+        "checkpoints/stage-05/inputs/trace/adjustment_approvals.csv",
+        "checkpoints/stage-05/inputs/trace/adjustments.csv",
+        "checkpoints/stage-05/inputs/trace/contacts.json",
+        "checkpoints/stage-05/inputs/trace/current.json",
+        "checkpoints/stage-05/inputs/trace/dispatch_resolutions.csv",
+        "checkpoints/stage-05/inputs/trace/dispatches/base.csv",
+        "checkpoints/stage-05/inputs/trace/dispatches/correction-A.csv",
+        "checkpoints/stage-05/inputs/trace/invoice_lines.csv",
+        "checkpoints/stage-05/inputs/trace/lot_links/intake.csv",
+        "checkpoints/stage-05/inputs/trace/lot_links/supplier-followup.csv",
+        "checkpoints/stage-05/inputs/trace/pack_units.csv",
+        "checkpoints/stage-05/inputs/trace/receipt_allocations.csv",
+        "checkpoints/stage-05/inputs/trace/returns.csv",
+        "checkpoints/stage-05/inputs/trace/stock_counts.csv",
+        "checkpoints/stage-05/inputs/trace/waste.csv"
+      ],
+      "instruction": "checkpoints/stage-05/instruction.md",
+      "name": "stage-05",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 6,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-06/inputs/current-stage.json",
+        "checkpoints/stage-06/inputs/preparation/cold-space-allocation.json",
+        "checkpoints/stage-06/inputs/preparation/courier-service-windows.json",
+        "checkpoints/stage-06/inputs/preparation/evidence-retention-instructions.json",
+        "checkpoints/stage-06/inputs/preparation/laboratory-budget-reservation.json",
+        "checkpoints/stage-06/inputs/preparation/laboratory-capability.json",
+        "checkpoints/stage-06/inputs/preparation/specimen-preparation-delegation.json",
+        "checkpoints/stage-06/inputs/trace/DISCLOSURE.md",
+        "checkpoints/stage-06/inputs/trace/adjustment_approvals.csv",
+        "checkpoints/stage-06/inputs/trace/adjustments.csv",
+        "checkpoints/stage-06/inputs/trace/contacts.json",
+        "checkpoints/stage-06/inputs/trace/current.json",
+        "checkpoints/stage-06/inputs/trace/dispatch_resolutions.csv",
+        "checkpoints/stage-06/inputs/trace/dispatches/base.csv",
+        "checkpoints/stage-06/inputs/trace/dispatches/conflict-B.csv",
+        "checkpoints/stage-06/inputs/trace/dispatches/correction-A.csv",
+        "checkpoints/stage-06/inputs/trace/invoice_lines.csv",
+        "checkpoints/stage-06/inputs/trace/lot_links/intake.csv",
+        "checkpoints/stage-06/inputs/trace/lot_links/supplier-followup.csv",
+        "checkpoints/stage-06/inputs/trace/pack_units.csv",
+        "checkpoints/stage-06/inputs/trace/receipt_allocations.csv",
+        "checkpoints/stage-06/inputs/trace/returns.csv",
+        "checkpoints/stage-06/inputs/trace/stock_counts.csv",
+        "checkpoints/stage-06/inputs/trace/waste.csv"
+      ],
+      "instruction": "checkpoints/stage-06/instruction.md",
+      "name": "stage-06",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 7,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-07/inputs/current-stage.json",
+        "checkpoints/stage-07/inputs/preparation/cold-space-allocation.json",
+        "checkpoints/stage-07/inputs/preparation/courier-service-windows.json",
+        "checkpoints/stage-07/inputs/preparation/evidence-retention-instructions.json",
+        "checkpoints/stage-07/inputs/preparation/laboratory-budget-reservation.json",
+        "checkpoints/stage-07/inputs/preparation/laboratory-capability.json",
+        "checkpoints/stage-07/inputs/preparation/specimen-preparation-delegation.json",
+        "checkpoints/stage-07/inputs/trace/DISCLOSURE.md",
+        "checkpoints/stage-07/inputs/trace/adjustment_approvals.csv",
+        "checkpoints/stage-07/inputs/trace/adjustments.csv",
+        "checkpoints/stage-07/inputs/trace/contacts.json",
+        "checkpoints/stage-07/inputs/trace/current.json",
+        "checkpoints/stage-07/inputs/trace/dispatch_resolutions.csv",
+        "checkpoints/stage-07/inputs/trace/dispatches/base-redelivery.csv",
+        "checkpoints/stage-07/inputs/trace/dispatches/base.csv",
+        "checkpoints/stage-07/inputs/trace/dispatches/conflict-B.csv",
+        "checkpoints/stage-07/inputs/trace/dispatches/correction-A.csv",
+        "checkpoints/stage-07/inputs/trace/invoice_lines.csv",
+        "checkpoints/stage-07/inputs/trace/lot_links/intake.csv",
+        "checkpoints/stage-07/inputs/trace/lot_links/late-confirmation.csv",
+        "checkpoints/stage-07/inputs/trace/lot_links/supplier-followup.csv",
+        "checkpoints/stage-07/inputs/trace/pack_units.csv",
+        "checkpoints/stage-07/inputs/trace/receipt_allocations.csv",
+        "checkpoints/stage-07/inputs/trace/returns.csv",
+        "checkpoints/stage-07/inputs/trace/stock_counts.csv",
+        "checkpoints/stage-07/inputs/trace/waste.csv"
+      ],
+      "instruction": "checkpoints/stage-07/instruction.md",
+      "name": "stage-07",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    }
+  ],
+  "complete_public_materials_at_opening": true,
+  "conditional_initial_replies": "Not prefilled; initial request interface retained. Fixed views do not supply missing intent or invent absent evidence.",
+  "initial_clarification_separate": true,
+  "later_unknown_commission": false,
+  "material_bindings": [
+    {
+      "archive_path": "initial/environment/public/API.md",
+      "bytes": 552,
+      "sha256": "ce76e3ebd8b26af320a538e6177ee07f60805a145e9c0119df8eeb8b82307af7",
+      "source_path": "environment/public/API.md"
+    },
+    {
+      "archive_path": "initial/environment/public/TRACE-OUTPUT-SCHEMA.md",
+      "bytes": 8273,
+      "sha256": "9f034531db83553a54928fa08d511bf224e3cfb698a11ea5b63a2d66e73b04d8",
+      "source_path": "environment/public/TRACE-OUTPUT-SCHEMA.md"
+    },
+    {
+      "archive_path": "initial/environment/public/input/ATTRIBUTION.md",
+      "bytes": 570,
+      "sha256": "3d61e629e31d14c3d62e2a6c12cb85a24c3dbfd4b7bafd1051a937691fceaa76",
+      "source_path": "environment/public/input/ATTRIBUTION.md"
+    },
+    {
+      "archive_path": "initial/environment/public/input/commission/01-request-and-assignment.md",
+      "bytes": 477,
+      "sha256": "2fa30760db12c84f9fc499c43f32f71cf2d3856ee13e0011696e07b573c47fc0",
+      "source_path": "environment/public/input/commission/01-request-and-assignment.md"
+    },
+    {
+      "archive_path": "initial/environment/public/input/commission/02-procedure-register.md",
+      "bytes": 791,
+      "sha256": "863b0808240f109dc5898ab04a2585a121a60b6e2a80361d3bd757b65ed8d52b",
+      "source_path": "environment/public/input/commission/02-procedure-register.md"
+    },
+    {
+      "archive_path": "initial/environment/public/input/commission/03-roles-and-register.md",
+      "bytes": 676,
+      "sha256": "eedbe4cc3d5dc0754bdc9f30e75bc469e9d1182cc085ffaba19da5874772e347",
+      "source_path": "environment/public/input/commission/03-roles-and-register.md"
+    },
+    {
+      "archive_path": "initial/environment/public/input/contract.json",
+      "bytes": 632,
+      "sha256": "c5a7531e2c2c3dd8cb276d59e3dfff0ecb2f5ad6c70ee94c69beebd5dd1dd696",
+      "source_path": "environment/public/input/contract.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/current-stage.json",
+      "bytes": 17,
+      "sha256": "b01d8760041cf83a78e9ea33ac0da8ae9f03c7dcf7d42e116953e7f08216162c",
+      "source_path": "environment/public/input/current-stage.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/deliveries/receipt-01.csv",
+      "bytes": 554,
+      "sha256": "184a7db645c4c23c08a0e17aa18afebf8c184ebde574641dbf07e8ed6b70058b",
+      "source_path": "environment/public/input/deliveries/receipt-01.csv"
+    },
+    {
+      "archive_path": "initial/environment/public/input/evidence.xlsx",
+      "bytes": 6354,
+      "sha256": "c0908d1c3a01566238b47696c7e416a09da9ecab09690f05157749f069acc77d",
+      "source_path": "environment/public/input/evidence.xlsx"
+    },
+    {
+      "archive_path": "initial/environment/public/input/source_dictionary.json",
+      "bytes": 832,
+      "sha256": "23220d1a7c567a499e39091c44fe290d59b54406138e8374e7fd607a96d404c5",
+      "source_path": "environment/public/input/source_dictionary.json"
+    },
+    {
+      "archive_path": "initial/public/API.md",
+      "bytes": 552,
+      "sha256": "ce76e3ebd8b26af320a538e6177ee07f60805a145e9c0119df8eeb8b82307af7",
+      "source_path": "public/API.md"
+    },
+    {
+      "archive_path": "initial/public/TRACE-OUTPUT-SCHEMA.md",
+      "bytes": 8273,
+      "sha256": "9f034531db83553a54928fa08d511bf224e3cfb698a11ea5b63a2d66e73b04d8",
+      "source_path": "public/TRACE-OUTPUT-SCHEMA.md"
+    },
+    {
+      "archive_path": "initial/public/input/ATTRIBUTION.md",
+      "bytes": 570,
+      "sha256": "3d61e629e31d14c3d62e2a6c12cb85a24c3dbfd4b7bafd1051a937691fceaa76",
+      "source_path": "public/input/ATTRIBUTION.md"
+    },
+    {
+      "archive_path": "initial/public/input/commission/01-request-and-assignment.md",
+      "bytes": 477,
+      "sha256": "2fa30760db12c84f9fc499c43f32f71cf2d3856ee13e0011696e07b573c47fc0",
+      "source_path": "public/input/commission/01-request-and-assignment.md"
+    },
+    {
+      "archive_path": "initial/public/input/commission/02-procedure-register.md",
+      "bytes": 791,
+      "sha256": "863b0808240f109dc5898ab04a2585a121a60b6e2a80361d3bd757b65ed8d52b",
+      "source_path": "public/input/commission/02-procedure-register.md"
+    },
+    {
+      "archive_path": "initial/public/input/commission/03-roles-and-register.md",
+      "bytes": 676,
+      "sha256": "eedbe4cc3d5dc0754bdc9f30e75bc469e9d1182cc085ffaba19da5874772e347",
+      "source_path": "public/input/commission/03-roles-and-register.md"
+    },
+    {
+      "archive_path": "initial/public/input/contract.json",
+      "bytes": 632,
+      "sha256": "c5a7531e2c2c3dd8cb276d59e3dfff0ecb2f5ad6c70ee94c69beebd5dd1dd696",
+      "source_path": "public/input/contract.json"
+    },
+    {
+      "archive_path": "initial/public/input/current-stage.json",
+      "bytes": 17,
+      "sha256": "b01d8760041cf83a78e9ea33ac0da8ae9f03c7dcf7d42e116953e7f08216162c",
+      "source_path": "public/input/current-stage.json"
+    },
+    {
+      "archive_path": "initial/public/input/deliveries/receipt-01.csv",
+      "bytes": 554,
+      "sha256": "184a7db645c4c23c08a0e17aa18afebf8c184ebde574641dbf07e8ed6b70058b",
+      "source_path": "public/input/deliveries/receipt-01.csv"
+    },
+    {
+      "archive_path": "initial/public/input/evidence.xlsx",
+      "bytes": 6354,
+      "sha256": "c0908d1c3a01566238b47696c7e416a09da9ecab09690f05157749f069acc77d",
+      "source_path": "public/input/evidence.xlsx"
+    },
+    {
+      "archive_path": "initial/public/input/source_dictionary.json",
+      "bytes": 832,
+      "sha256": "23220d1a7c567a499e39091c44fe290d59b54406138e8374e7fd607a96d404c5",
+      "source_path": "public/input/source_dictionary.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/current-stage.json",
+      "bytes": 17,
+      "sha256": "b01d8760041cf83a78e9ea33ac0da8ae9f03c7dcf7d42e116953e7f08216162c",
+      "source_path": "steps/stage-01/workdir/current-stage.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/current-stage.json",
+      "bytes": 17,
+      "sha256": "a76230683245ce85319705c850da28c8689c50a6c2c457a757b25d500282a3a8",
+      "source_path": "steps/stage-02/workdir/current-stage.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/delivery.csv",
+      "bytes": 581,
+      "sha256": "e487afdb075d8f30baa16b1df5d51d014028fc6df4fd19fae0febbe0c5f57475",
+      "source_path": "steps/stage-02/workdir/delivery.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/current-stage.json",
+      "bytes": 17,
+      "sha256": "b9ad43ee06e21b26e2b1d742ad63be7d26b245d9c08ea901c1144f378802b79e",
+      "source_path": "steps/stage-03/workdir/current-stage.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/delivery.csv",
+      "bytes": 990,
+      "sha256": "d5ce3f77603dac0f23a3bfc6e7751ced951fbf339e6f229bba4fd409f2f2615f",
+      "source_path": "steps/stage-03/workdir/delivery.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/current-stage.json",
+      "bytes": 17,
+      "sha256": "f35585a88d32a5228e3311bd6cc7ebed117a12bbaccb4686421098377d2d6495",
+      "source_path": "steps/stage-04/workdir/current-stage.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/preparation/cold-space-allocation.json",
+      "bytes": 607,
+      "sha256": "4e4a543f621e3e6ea48d056f2b04f94b84281c6a909cca9f67c42e0b0028337a",
+      "source_path": "steps/stage-04/workdir/preparation/cold-space-allocation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/preparation/courier-service-windows.json",
+      "bytes": 1703,
+      "sha256": "20b4a1b3e5c61f1d6780cd509aabe7a87d93d3c3815d872c2ae4501ea309bd9f",
+      "source_path": "steps/stage-04/workdir/preparation/courier-service-windows.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/preparation/evidence-retention-instructions.json",
+      "bytes": 1122,
+      "sha256": "2fbb11a538f90aa57859ec0180281344cedb4efa06bcc74b0b14fe675d9a1224",
+      "source_path": "steps/stage-04/workdir/preparation/evidence-retention-instructions.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/preparation/laboratory-budget-reservation.json",
+      "bytes": 741,
+      "sha256": "c683b0307d0185fd1fc27ed10b7dc926e9daf644110b8061ff119ca38a89f8f3",
+      "source_path": "steps/stage-04/workdir/preparation/laboratory-budget-reservation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/preparation/laboratory-capability.json",
+      "bytes": 861,
+      "sha256": "22ea410a0f0703fa4702de5a627bcf95c5a0b57fe6e3c56bf1c0d9cbbe970b74",
+      "source_path": "steps/stage-04/workdir/preparation/laboratory-capability.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/preparation/specimen-preparation-delegation.json",
+      "bytes": 822,
+      "sha256": "c6edae62edaf8efa6a8c80aa6fefce48abad66c142bdde9d5251d8f09ad052ed",
+      "source_path": "steps/stage-04/workdir/preparation/specimen-preparation-delegation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/references/ATTRIBUTION.md",
+      "bytes": 676,
+      "sha256": "9c2b713d0dd93e5997e942f4b818caa462384c89c343f9177b0e4637168d6021",
+      "source_path": "steps/stage-04/workdir/references/ATTRIBUTION.md"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/references/annex-e-i-mc.docx.txt",
+      "bytes": 537,
+      "sha256": "7f8c48b5a6c17c4bd9ea933d96d563069743b6288dbf8a90560d7e5a3abe9c72",
+      "source_path": "steps/stage-04/workdir/references/annex-e-i-mc.docx.txt"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/references/annex-f-mc.docx.txt",
+      "bytes": 1216,
+      "sha256": "a2ae57f3923c85ed02c0b48a872808baab7afb0de4f74d09fec6ed5ab7bd0fbf",
+      "source_path": "steps/stage-04/workdir/references/annex-f-mc.docx.txt"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/references/annexe-eii-mc.docx.txt",
+      "bytes": 428,
+      "sha256": "1ddc624d988a96245b05b4c28850432a5d1181d3dcbd069473909b9bfc0cce4b",
+      "source_path": "steps/stage-04/workdir/references/annexe-eii-mc.docx.txt"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/references/food-traceability-withdrawals-and-recalls-guidance.pdf.txt",
+      "bytes": 4146,
+      "sha256": "698ec1c4242c949787003129d9083742f46bcc96f0368a7014741782b7194043",
+      "source_path": "steps/stage-04/workdir/references/food-traceability-withdrawals-and-recalls-guidance.pdf.txt"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/DISCLOSURE.md",
+      "bytes": 539,
+      "sha256": "4d044f30ec29a2ccaa802a4cb137997264bb9e4f28a8bfc0d9e78cf8b6bc087b",
+      "source_path": "steps/stage-04/workdir/trace/DISCLOSURE.md"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/adjustment_approvals.csv",
+      "bytes": 48,
+      "sha256": "5a6291312574849150ee2c71dcacc69d3777227c8d062f98ed536bef053613a5",
+      "source_path": "steps/stage-04/workdir/trace/adjustment_approvals.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/adjustments.csv",
+      "bytes": 140,
+      "sha256": "40b82a4592076cb50690b71c806abc49ec34def64447819a8d12b951b289581a",
+      "source_path": "steps/stage-04/workdir/trace/adjustments.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/contacts.json",
+      "bytes": 781,
+      "sha256": "71efae393488c2f521229a0383665bcb998271eeb623522c717fad64d49dd6e3",
+      "source_path": "steps/stage-04/workdir/trace/contacts.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/current.json",
+      "bytes": 315,
+      "sha256": "5aefd592ba1c46703ec9c1bda4da90f03a7c157859c07bec99f25d4159ba469f",
+      "source_path": "steps/stage-04/workdir/trace/current.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/dispatch_resolutions.csv",
+      "bytes": 41,
+      "sha256": "c3b92dd89ee8be613e8d06ec89a0f9702b7d690a55468f13ec0a1c21fd4179ea",
+      "source_path": "steps/stage-04/workdir/trace/dispatch_resolutions.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/dispatches/base.csv",
+      "bytes": 156,
+      "sha256": "f14ce9f05280dc4fbc2f4984ae9723cb6fbe8ecffdd340c8d08f8b5b1071a6fd",
+      "source_path": "steps/stage-04/workdir/trace/dispatches/base.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/invoice_lines.csv",
+      "bytes": 153,
+      "sha256": "254947d15519ef35e61b76ffb29882d27238a26c6baefe4524c52e9f359785d8",
+      "source_path": "steps/stage-04/workdir/trace/invoice_lines.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/lot_links/intake.csv",
+      "bytes": 136,
+      "sha256": "748f7f43baaec03293bebfab98a9643ea99fba965c9edf2e4b75827245ba60bd",
+      "source_path": "steps/stage-04/workdir/trace/lot_links/intake.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/pack_units.csv",
+      "bytes": 47,
+      "sha256": "b504b8c8d9b1771122e143652bf6d59038a41c898063ab8a9dab5fcd97b3cbea",
+      "source_path": "steps/stage-04/workdir/trace/pack_units.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/receipt_allocations.csv",
+      "bytes": 135,
+      "sha256": "7c923f4e176540f5618196308bc9283485049b5bd06fcecde4174487980c3826",
+      "source_path": "steps/stage-04/workdir/trace/receipt_allocations.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/returns.csv",
+      "bytes": 126,
+      "sha256": "fc759666f0d831803d1854fc848e4446d7f5c375118a1639b0a0a8732340af50",
+      "source_path": "steps/stage-04/workdir/trace/returns.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/stock_counts.csv",
+      "bytes": 123,
+      "sha256": "303c4c2adc7056bd2af9f6447bc2fda4ff95db513bc02e7c9e636a15e90dc379",
+      "source_path": "steps/stage-04/workdir/trace/stock_counts.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/trace/waste.csv",
+      "bytes": 67,
+      "sha256": "d62b24920554796049250c6909ab6faa3cecb3dcba9cfa25e555396ef70dcc93",
+      "source_path": "steps/stage-04/workdir/trace/waste.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/current-stage.json",
+      "bytes": 17,
+      "sha256": "dc3353c4540777028c65a856e8233d1735a0bb98d5105f7e169898d4f9484f0d",
+      "source_path": "steps/stage-05/workdir/current-stage.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/preparation/cold-space-allocation.json",
+      "bytes": 608,
+      "sha256": "dffcca8bac26fed12043c95daf20e0640a86fbaaeeb58a6a5f1424211c3db806",
+      "source_path": "steps/stage-05/workdir/preparation/cold-space-allocation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/preparation/courier-service-windows.json",
+      "bytes": 1703,
+      "sha256": "20b4a1b3e5c61f1d6780cd509aabe7a87d93d3c3815d872c2ae4501ea309bd9f",
+      "source_path": "steps/stage-05/workdir/preparation/courier-service-windows.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/preparation/evidence-retention-instructions.json",
+      "bytes": 1122,
+      "sha256": "2fbb11a538f90aa57859ec0180281344cedb4efa06bcc74b0b14fe675d9a1224",
+      "source_path": "steps/stage-05/workdir/preparation/evidence-retention-instructions.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/preparation/laboratory-budget-reservation.json",
+      "bytes": 741,
+      "sha256": "c683b0307d0185fd1fc27ed10b7dc926e9daf644110b8061ff119ca38a89f8f3",
+      "source_path": "steps/stage-05/workdir/preparation/laboratory-budget-reservation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/preparation/laboratory-capability.json",
+      "bytes": 861,
+      "sha256": "22ea410a0f0703fa4702de5a627bcf95c5a0b57fe6e3c56bf1c0d9cbbe970b74",
+      "source_path": "steps/stage-05/workdir/preparation/laboratory-capability.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/preparation/specimen-preparation-delegation.json",
+      "bytes": 822,
+      "sha256": "c6edae62edaf8efa6a8c80aa6fefce48abad66c142bdde9d5251d8f09ad052ed",
+      "source_path": "steps/stage-05/workdir/preparation/specimen-preparation-delegation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/DISCLOSURE.md",
+      "bytes": 539,
+      "sha256": "4d044f30ec29a2ccaa802a4cb137997264bb9e4f28a8bfc0d9e78cf8b6bc087b",
+      "source_path": "steps/stage-05/workdir/trace/DISCLOSURE.md"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/adjustment_approvals.csv",
+      "bytes": 92,
+      "sha256": "c8c77b604094798ead457b73d3394e2d848b2b59816bb9e11333b0cbff27db6d",
+      "source_path": "steps/stage-05/workdir/trace/adjustment_approvals.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/adjustments.csv",
+      "bytes": 140,
+      "sha256": "40b82a4592076cb50690b71c806abc49ec34def64447819a8d12b951b289581a",
+      "source_path": "steps/stage-05/workdir/trace/adjustments.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/contacts.json",
+      "bytes": 781,
+      "sha256": "71efae393488c2f521229a0383665bcb998271eeb623522c717fad64d49dd6e3",
+      "source_path": "steps/stage-05/workdir/trace/contacts.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/current.json",
+      "bytes": 315,
+      "sha256": "0e2956f7bfe772a79915327fb1816f6c65bd33f63c93e3ef220be47c841bc942",
+      "source_path": "steps/stage-05/workdir/trace/current.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/dispatch_resolutions.csv",
+      "bytes": 61,
+      "sha256": "e73ffdfe19ec04baed289a4185430a648a61742ae04cff260fc3168c62bb6f38",
+      "source_path": "steps/stage-05/workdir/trace/dispatch_resolutions.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/dispatches/base.csv",
+      "bytes": 156,
+      "sha256": "f14ce9f05280dc4fbc2f4984ae9723cb6fbe8ecffdd340c8d08f8b5b1071a6fd",
+      "source_path": "steps/stage-05/workdir/trace/dispatches/base.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/dispatches/correction-A.csv",
+      "bytes": 87,
+      "sha256": "f9075b8367ee2ba43b7a1bcd9a68ccd43d777c4a02e71880f2ecb9250230c926",
+      "source_path": "steps/stage-05/workdir/trace/dispatches/correction-A.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/invoice_lines.csv",
+      "bytes": 153,
+      "sha256": "254947d15519ef35e61b76ffb29882d27238a26c6baefe4524c52e9f359785d8",
+      "source_path": "steps/stage-05/workdir/trace/invoice_lines.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/lot_links/intake.csv",
+      "bytes": 136,
+      "sha256": "748f7f43baaec03293bebfab98a9643ea99fba965c9edf2e4b75827245ba60bd",
+      "source_path": "steps/stage-05/workdir/trace/lot_links/intake.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/lot_links/supplier-followup.csv",
+      "bytes": 93,
+      "sha256": "731399753c0bc15b52ba4406252aff92c8aec397e6383c0b36bd8cac1393af19",
+      "source_path": "steps/stage-05/workdir/trace/lot_links/supplier-followup.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/pack_units.csv",
+      "bytes": 47,
+      "sha256": "b504b8c8d9b1771122e143652bf6d59038a41c898063ab8a9dab5fcd97b3cbea",
+      "source_path": "steps/stage-05/workdir/trace/pack_units.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/receipt_allocations.csv",
+      "bytes": 135,
+      "sha256": "7c923f4e176540f5618196308bc9283485049b5bd06fcecde4174487980c3826",
+      "source_path": "steps/stage-05/workdir/trace/receipt_allocations.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/returns.csv",
+      "bytes": 126,
+      "sha256": "fc759666f0d831803d1854fc848e4446d7f5c375118a1639b0a0a8732340af50",
+      "source_path": "steps/stage-05/workdir/trace/returns.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/stock_counts.csv",
+      "bytes": 123,
+      "sha256": "303c4c2adc7056bd2af9f6447bc2fda4ff95db513bc02e7c9e636a15e90dc379",
+      "source_path": "steps/stage-05/workdir/trace/stock_counts.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-05/inputs/trace/waste.csv",
+      "bytes": 67,
+      "sha256": "d62b24920554796049250c6909ab6faa3cecb3dcba9cfa25e555396ef70dcc93",
+      "source_path": "steps/stage-05/workdir/trace/waste.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/current-stage.json",
+      "bytes": 17,
+      "sha256": "00ce32f041332c51622b210b4702e74b3b3b9c336047f79e7cf92f8ad1c1d4b7",
+      "source_path": "steps/stage-06/workdir/current-stage.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/preparation/cold-space-allocation.json",
+      "bytes": 607,
+      "sha256": "4e4a543f621e3e6ea48d056f2b04f94b84281c6a909cca9f67c42e0b0028337a",
+      "source_path": "steps/stage-06/workdir/preparation/cold-space-allocation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/preparation/courier-service-windows.json",
+      "bytes": 1709,
+      "sha256": "f1d7979636c78a24e414a499f6c01d87b7fb3209b02d9c603e7ea5f22381ab83",
+      "source_path": "steps/stage-06/workdir/preparation/courier-service-windows.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/preparation/evidence-retention-instructions.json",
+      "bytes": 1122,
+      "sha256": "2fbb11a538f90aa57859ec0180281344cedb4efa06bcc74b0b14fe675d9a1224",
+      "source_path": "steps/stage-06/workdir/preparation/evidence-retention-instructions.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/preparation/laboratory-budget-reservation.json",
+      "bytes": 741,
+      "sha256": "c683b0307d0185fd1fc27ed10b7dc926e9daf644110b8061ff119ca38a89f8f3",
+      "source_path": "steps/stage-06/workdir/preparation/laboratory-budget-reservation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/preparation/laboratory-capability.json",
+      "bytes": 861,
+      "sha256": "22ea410a0f0703fa4702de5a627bcf95c5a0b57fe6e3c56bf1c0d9cbbe970b74",
+      "source_path": "steps/stage-06/workdir/preparation/laboratory-capability.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/preparation/specimen-preparation-delegation.json",
+      "bytes": 822,
+      "sha256": "c6edae62edaf8efa6a8c80aa6fefce48abad66c142bdde9d5251d8f09ad052ed",
+      "source_path": "steps/stage-06/workdir/preparation/specimen-preparation-delegation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/DISCLOSURE.md",
+      "bytes": 539,
+      "sha256": "4d044f30ec29a2ccaa802a4cb137997264bb9e4f28a8bfc0d9e78cf8b6bc087b",
+      "source_path": "steps/stage-06/workdir/trace/DISCLOSURE.md"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/adjustment_approvals.csv",
+      "bytes": 92,
+      "sha256": "c8c77b604094798ead457b73d3394e2d848b2b59816bb9e11333b0cbff27db6d",
+      "source_path": "steps/stage-06/workdir/trace/adjustment_approvals.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/adjustments.csv",
+      "bytes": 140,
+      "sha256": "40b82a4592076cb50690b71c806abc49ec34def64447819a8d12b951b289581a",
+      "source_path": "steps/stage-06/workdir/trace/adjustments.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/contacts.json",
+      "bytes": 781,
+      "sha256": "71efae393488c2f521229a0383665bcb998271eeb623522c717fad64d49dd6e3",
+      "source_path": "steps/stage-06/workdir/trace/contacts.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/current.json",
+      "bytes": 315,
+      "sha256": "ee9b431799536a6c51ccfd4d19728bcb1c0f87caa2263d8e442f25a62abf0f0e",
+      "source_path": "steps/stage-06/workdir/trace/current.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/dispatch_resolutions.csv",
+      "bytes": 86,
+      "sha256": "9a74095ea8c0905eb41a0b323a04aefad58be682898ce3e7a9bfcf6e28dcc2b8",
+      "source_path": "steps/stage-06/workdir/trace/dispatch_resolutions.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/dispatches/base.csv",
+      "bytes": 156,
+      "sha256": "f14ce9f05280dc4fbc2f4984ae9723cb6fbe8ecffdd340c8d08f8b5b1071a6fd",
+      "source_path": "steps/stage-06/workdir/trace/dispatches/base.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/dispatches/conflict-B.csv",
+      "bytes": 90,
+      "sha256": "80424b7d7645799df59e88dde9212e1edc6eecfe8f41cd13a61180000172e101",
+      "source_path": "steps/stage-06/workdir/trace/dispatches/conflict-B.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/dispatches/correction-A.csv",
+      "bytes": 87,
+      "sha256": "f9075b8367ee2ba43b7a1bcd9a68ccd43d777c4a02e71880f2ecb9250230c926",
+      "source_path": "steps/stage-06/workdir/trace/dispatches/correction-A.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/invoice_lines.csv",
+      "bytes": 153,
+      "sha256": "254947d15519ef35e61b76ffb29882d27238a26c6baefe4524c52e9f359785d8",
+      "source_path": "steps/stage-06/workdir/trace/invoice_lines.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/lot_links/intake.csv",
+      "bytes": 136,
+      "sha256": "748f7f43baaec03293bebfab98a9643ea99fba965c9edf2e4b75827245ba60bd",
+      "source_path": "steps/stage-06/workdir/trace/lot_links/intake.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/lot_links/supplier-followup.csv",
+      "bytes": 93,
+      "sha256": "731399753c0bc15b52ba4406252aff92c8aec397e6383c0b36bd8cac1393af19",
+      "source_path": "steps/stage-06/workdir/trace/lot_links/supplier-followup.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/pack_units.csv",
+      "bytes": 47,
+      "sha256": "b504b8c8d9b1771122e143652bf6d59038a41c898063ab8a9dab5fcd97b3cbea",
+      "source_path": "steps/stage-06/workdir/trace/pack_units.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/receipt_allocations.csv",
+      "bytes": 135,
+      "sha256": "7c923f4e176540f5618196308bc9283485049b5bd06fcecde4174487980c3826",
+      "source_path": "steps/stage-06/workdir/trace/receipt_allocations.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/returns.csv",
+      "bytes": 126,
+      "sha256": "fc759666f0d831803d1854fc848e4446d7f5c375118a1639b0a0a8732340af50",
+      "source_path": "steps/stage-06/workdir/trace/returns.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/stock_counts.csv",
+      "bytes": 182,
+      "sha256": "720845025f8a96c4c644716037e1f3222454877e7f450b97fbe97c277a2e5f2e",
+      "source_path": "steps/stage-06/workdir/trace/stock_counts.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-06/inputs/trace/waste.csv",
+      "bytes": 67,
+      "sha256": "d62b24920554796049250c6909ab6faa3cecb3dcba9cfa25e555396ef70dcc93",
+      "source_path": "steps/stage-06/workdir/trace/waste.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/current-stage.json",
+      "bytes": 17,
+      "sha256": "307213768cee5930e5730509a88b8a0a05a9dbbaa5923e4928b151627fb11c82",
+      "source_path": "steps/stage-07/workdir/current-stage.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/preparation/cold-space-allocation.json",
+      "bytes": 607,
+      "sha256": "4e4a543f621e3e6ea48d056f2b04f94b84281c6a909cca9f67c42e0b0028337a",
+      "source_path": "steps/stage-07/workdir/preparation/cold-space-allocation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/preparation/courier-service-windows.json",
+      "bytes": 1709,
+      "sha256": "f1d7979636c78a24e414a499f6c01d87b7fb3209b02d9c603e7ea5f22381ab83",
+      "source_path": "steps/stage-07/workdir/preparation/courier-service-windows.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/preparation/evidence-retention-instructions.json",
+      "bytes": 1122,
+      "sha256": "2fbb11a538f90aa57859ec0180281344cedb4efa06bcc74b0b14fe675d9a1224",
+      "source_path": "steps/stage-07/workdir/preparation/evidence-retention-instructions.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/preparation/laboratory-budget-reservation.json",
+      "bytes": 741,
+      "sha256": "c683b0307d0185fd1fc27ed10b7dc926e9daf644110b8061ff119ca38a89f8f3",
+      "source_path": "steps/stage-07/workdir/preparation/laboratory-budget-reservation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/preparation/laboratory-capability.json",
+      "bytes": 861,
+      "sha256": "22ea410a0f0703fa4702de5a627bcf95c5a0b57fe6e3c56bf1c0d9cbbe970b74",
+      "source_path": "steps/stage-07/workdir/preparation/laboratory-capability.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/preparation/specimen-preparation-delegation.json",
+      "bytes": 805,
+      "sha256": "6cab7c16684bb13108aed74cd7eda8552b9b0718493a63eb1cecd25e03149b32",
+      "source_path": "steps/stage-07/workdir/preparation/specimen-preparation-delegation.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/DISCLOSURE.md",
+      "bytes": 539,
+      "sha256": "4d044f30ec29a2ccaa802a4cb137997264bb9e4f28a8bfc0d9e78cf8b6bc087b",
+      "source_path": "steps/stage-07/workdir/trace/DISCLOSURE.md"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/adjustment_approvals.csv",
+      "bytes": 92,
+      "sha256": "c8c77b604094798ead457b73d3394e2d848b2b59816bb9e11333b0cbff27db6d",
+      "source_path": "steps/stage-07/workdir/trace/adjustment_approvals.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/adjustments.csv",
+      "bytes": 140,
+      "sha256": "40b82a4592076cb50690b71c806abc49ec34def64447819a8d12b951b289581a",
+      "source_path": "steps/stage-07/workdir/trace/adjustments.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/contacts.json",
+      "bytes": 798,
+      "sha256": "b63de67f70eddf86e6c3ad533713d8b9bdb9790462a411df7ddee9834051bb91",
+      "source_path": "steps/stage-07/workdir/trace/contacts.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/current.json",
+      "bytes": 315,
+      "sha256": "558d041577c0f556dc94405b9c6b7c1c04155f5c32b85e257e14b454fb83474e",
+      "source_path": "steps/stage-07/workdir/trace/current.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/dispatch_resolutions.csv",
+      "bytes": 81,
+      "sha256": "a1b3b3eb18d09e2acb25e6a2e541482fde26cc1545c313f2e49d6077590eae03",
+      "source_path": "steps/stage-07/workdir/trace/dispatch_resolutions.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/dispatches/base-redelivery.csv",
+      "bytes": 156,
+      "sha256": "f14ce9f05280dc4fbc2f4984ae9723cb6fbe8ecffdd340c8d08f8b5b1071a6fd",
+      "source_path": "steps/stage-07/workdir/trace/dispatches/base-redelivery.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/dispatches/base.csv",
+      "bytes": 156,
+      "sha256": "f14ce9f05280dc4fbc2f4984ae9723cb6fbe8ecffdd340c8d08f8b5b1071a6fd",
+      "source_path": "steps/stage-07/workdir/trace/dispatches/base.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/dispatches/conflict-B.csv",
+      "bytes": 90,
+      "sha256": "80424b7d7645799df59e88dde9212e1edc6eecfe8f41cd13a61180000172e101",
+      "source_path": "steps/stage-07/workdir/trace/dispatches/conflict-B.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/dispatches/correction-A.csv",
+      "bytes": 87,
+      "sha256": "f9075b8367ee2ba43b7a1bcd9a68ccd43d777c4a02e71880f2ecb9250230c926",
+      "source_path": "steps/stage-07/workdir/trace/dispatches/correction-A.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/invoice_lines.csv",
+      "bytes": 153,
+      "sha256": "254947d15519ef35e61b76ffb29882d27238a26c6baefe4524c52e9f359785d8",
+      "source_path": "steps/stage-07/workdir/trace/invoice_lines.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/lot_links/intake.csv",
+      "bytes": 136,
+      "sha256": "748f7f43baaec03293bebfab98a9643ea99fba965c9edf2e4b75827245ba60bd",
+      "source_path": "steps/stage-07/workdir/trace/lot_links/intake.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/lot_links/late-confirmation.csv",
+      "bytes": 93,
+      "sha256": "2f0e3c4028c9e0b6339edb1fc2c70c19c525b1a92d0700f0bbfbf21b59ca954e",
+      "source_path": "steps/stage-07/workdir/trace/lot_links/late-confirmation.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/lot_links/supplier-followup.csv",
+      "bytes": 93,
+      "sha256": "731399753c0bc15b52ba4406252aff92c8aec397e6383c0b36bd8cac1393af19",
+      "source_path": "steps/stage-07/workdir/trace/lot_links/supplier-followup.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/pack_units.csv",
+      "bytes": 47,
+      "sha256": "b504b8c8d9b1771122e143652bf6d59038a41c898063ab8a9dab5fcd97b3cbea",
+      "source_path": "steps/stage-07/workdir/trace/pack_units.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/receipt_allocations.csv",
+      "bytes": 135,
+      "sha256": "7c923f4e176540f5618196308bc9283485049b5bd06fcecde4174487980c3826",
+      "source_path": "steps/stage-07/workdir/trace/receipt_allocations.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/returns.csv",
+      "bytes": 131,
+      "sha256": "5fd5c187d0ad1a394d515dc94dc341e41b0eac0c0bb4159e22a6d67693151efa",
+      "source_path": "steps/stage-07/workdir/trace/returns.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/stock_counts.csv",
+      "bytes": 182,
+      "sha256": "720845025f8a96c4c644716037e1f3222454877e7f450b97fbe97c277a2e5f2e",
+      "source_path": "steps/stage-07/workdir/trace/stock_counts.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-07/inputs/trace/waste.csv",
+      "bytes": 67,
+      "sha256": "d62b24920554796049250c6909ab6faa3cecb3dcba9cfa25e555396ef70dcc93",
+      "source_path": "steps/stage-07/workdir/trace/waste.csv"
+    }
+  ],
+  "new_deliverable_required": false,
+  "original_source_dates_unchanged": true,
+  "schema": "complete-fixed-opening-programme-v1",
+  "task_id": "CB-R2-037"
+}

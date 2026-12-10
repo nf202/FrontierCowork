@@ -1,0 +1,15 @@
+{
+  "ledger_sha256": "90214bf244828b0f75e6bf181c774ea65cc59b1105a70176c2bd56508e534060",
+  "answer": {
+    "decision": "C033-COMMITMENT-SCOPE-01",
+    "status_included": {
+      "committed": 1,
+      "conditional": 0,
+      "released": 0
+    },
+    "effective_boundary": "inclusive",
+    "release_boundary": "exclusive",
+    "floor_musd": 0,
+    "explanation": "Only legally committed sandbox reservations reduce available cash. Conditional reservations await authorization and released items no longer reserve funds. These are constructed scenario commitments, not observed Treasury liabilities."
+  }
+}

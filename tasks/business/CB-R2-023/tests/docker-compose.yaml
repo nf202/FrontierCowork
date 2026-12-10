@@ -1,0 +1,12 @@
+{
+  "services": {
+    "main": {
+      "cpus": 2,
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:f972836c0cb4886fcf34d92c99f3b9f3a08f596c9ddb56545801738e387c9c54",
+      "mem_limit": "4g",
+      "network_mode": "none",
+      "pids_limit": 1024,
+      "pull_policy": "missing"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "original_source": {
+    "id": "retail",
+    "rows": 541909,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/retail.csv",
+    "sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+    "fields": [
+      "source_row",
+      "InvoiceNo",
+      "StockCode",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "CustomerID",
+      "Country"
+    ],
+    "scope": "Real observed invoice/cancellation rows; not payment/stock/cost records. Missing IDs and negative rows preserved. Product descriptions excluded as unnecessary free text.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/uci-retail.csv",
+        "url": "https://archive.ics.uci.edu/static/public/352/data.csv",
+        "sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "subset": "12 explicit published CustomerID values,2011 January-November; not representative,not complete retailer/account calendar years",
+  "derived": [
+    "original source_row retained",
+    "signed_gbp=Quantity*UnitPrice",
+    "per-customer aggregates and source fingerprints"
+  ],
+  "limitations": "Cancellation observations do not prove cash refunds,matching originals,inventory,customer identities or costs."
+}

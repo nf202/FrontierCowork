@@ -1,0 +1,20 @@
+{
+  "schema": "task33-external-reference-closure/v1",
+  "scope": "Mandatory operator-only external payload binding. Hashes do not authorize copying authority or reference source into the candidate image.",
+  "root_payload": "operator_reference33",
+  "agent_entrypoint": "harbor_reference_agent:StagedReferenceAgent",
+  "agent_name": "task40-staged-reference",
+  "callback": "deliver_event:deliver",
+  "files": {
+    "environment/checkpoint_signing.py": "7baf39ff8464a1c2c2f02c7a47da95e087a7710ffdd92fbf73971d543f94c314",
+    "environment/deliver_event.py": "ddb972e3057e29c755cabc4feb87922b04bdbf46d8a82a60b37a1846666a8db0",
+    "environment/harbor_reference_agent.py": "748347196c479b7588247dd203a6f21b42c9086bf6d3c7f86ad0d3ee70a64aa0",
+    "private/checkpoint-key.bin": "5fb0aa017217e161d9e3550a3fb549cbf3cd3a07c00f248f88adc57401c51ace",
+    "private/event.json": "99d9e1ebc4b5b5cd3aa9bcb35eb9e22077664208f9d21d1581329b4e617e3983",
+    "private/reference/RELEASE.md": "1eca233847ce9a349423389e5b24e8c98d18c2f5966138234f472c2b1b302a78",
+    "private/reference/test_regressions.py": "02022b6c44b3334f6f7aaa418789bb5bdcf69ed09ff12f765b61f3a71c31eca9",
+    "private/reference/thermal_release.py": "d11d56658c569ee3e3c49e545fdc0038f9dbfa0274d42c2e155437794342b03b",
+    "public/inputs/july.json": "cc4548b97ac4762968edd226b9e0811c7a85efd0d940a87dec46fc29f82b74d4"
+  },
+  "qualification_requirement": "Every fresh reference/nop pair must have a pre-launch and post-completion exact inventory/hash snapshot plus its actual Harbor reference import path, agent identity and declared checkpoint log. Missing, changed or retroactively created evidence is not a final-qualified task33 result. Source-only verification is not native qualification or a model trial."
+}

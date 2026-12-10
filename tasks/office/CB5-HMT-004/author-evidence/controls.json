@@ -1,0 +1,88 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "narrative_table_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "typical_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "broken_dependency",
+      "expected_pass": false
+    },
+    {
+      "name": "omitted_branch",
+      "expected_pass": false
+    },
+    {
+      "name": "unsigned_accepted",
+      "expected_pass": false
+    },
+    {
+      "name": "history_erased",
+      "expected_pass": false
+    },
+    {
+      "name": "outside_omitted",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_variance",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_audit",
+      "expected_pass": false
+    },
+    {
+      "name": "bad_raw",
+      "expected_pass": false
+    },
+    {
+      "name": "stale_word",
+      "expected_pass": false
+    },
+    {
+      "name": "lost_instructions",
+      "expected_pass": false
+    },
+    {
+      "name": "missing_artifact",
+      "expected_pass": false
+    },
+    {
+      "name": "representation_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "wrong_unit",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_year_index",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_year1_amount",
+      "expected_pass": false
+    },
+    {
+      "name": "changed_original_amount",
+      "expected_pass": false
+    }
+  ]
+}

@@ -1,0 +1,652 @@
+{
+  "sheets": [
+    {
+      "name": "Summary",
+      "rows": [
+        [
+          "Metric",
+          "Value"
+        ],
+        [
+          "Allocated crew days",
+          null
+        ],
+        [
+          "Verified saving Ml per day",
+          null
+        ],
+        [
+          "Future saving Ml per day",
+          null
+        ],
+        [
+          "Future repair cost",
+          null
+        ],
+        [
+          "Unreleased retention",
+          null
+        ],
+        [
+          "Total eventual commitment",
+          null
+        ],
+        [
+          "Forecast cash after future work",
+          null
+        ],
+        [
+          "Budget status",
+          null
+        ]
+      ],
+      "formulas": {
+        "B2": "=SUMPRODUCT(Projects!I2:I13,Projects!M2:M13)",
+        "B3": "=SUM(Projects!O2:O13)",
+        "B4": "=SUM(Projects!P2:P13)",
+        "B5": "=SUM(Projects!N2:N13)",
+        "B6": "=SUM(Projects!Q2:Q13)",
+        "B7": "=SUM(Projects!R2:R13)",
+        "B8": "=Inputs!B6-B5",
+        "B9": "=IF(B7<=Inputs!B5,\"OK\",\"OVER\")"
+      }
+    },
+    {
+      "name": "Inputs",
+      "rows": [
+        [
+          "Parameter",
+          "Value"
+        ],
+        [
+          "Crew days remaining",
+          7
+        ],
+        [
+          "Future repair multiplier",
+          1
+        ],
+        [
+          "Retention fraction",
+          0.2
+        ],
+        [
+          "Programme budget",
+          250000
+        ],
+        [
+          "Opening cash after historical payments",
+          190000
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Facts",
+      "rows": [
+        [
+          "Company",
+          "2013/14 aligned leakage",
+          "2024/25 observed leakage",
+          "2024/25 observed input",
+          "2024/25 dry-year leakage",
+          "Observed leakage ratio",
+          "Observed historical change"
+        ],
+        [
+          "South West Water Ltd",
+          104.74,
+          107.76,
+          633.8299999999999,
+          107.76,
+          null,
+          null
+        ],
+        [
+          "Bristol Water",
+          43.65,
+          36.714710895298026,
+          274.654710895298,
+          36.714710895298026,
+          null,
+          null
+        ],
+        [
+          "Cambridge Water",
+          12.71,
+          10.87,
+          85.44,
+          11.402629999999998,
+          null,
+          null
+        ],
+        [
+          "Essex & Suffolk Water",
+          58.39,
+          54.74898612499237,
+          462.44266378274216,
+          54.74898612499237,
+          null,
+          null
+        ]
+      ],
+      "formulas": {
+        "F2": "=C2/D2",
+        "G2": "=C2-B2",
+        "F3": "=C3/D3",
+        "G3": "=C3-B3",
+        "F4": "=C4/D4",
+        "G4": "=C4-B4",
+        "F5": "=C5/D5",
+        "G5": "=C5-B5"
+      }
+    },
+    {
+      "name": "Projects",
+      "rows": [
+        [
+          "Project",
+          "Company",
+          "Survey record",
+          "Survey status",
+          "Repair record",
+          "Repair status",
+          "Survey cost",
+          "Repair price",
+          "Crew days",
+          "Forecast saving",
+          "Paid repair",
+          "Ready",
+          "Allocated",
+          "Future cost",
+          "Verified saving",
+          "Forecast saving selected",
+          "Unreleased retention",
+          "Total eventual commitment"
+        ],
+        [
+          "P01",
+          "South West Water Ltd",
+          "P01-S1",
+          "accepted",
+          "P01-R1",
+          "accepted",
+          2000,
+          18000,
+          1,
+          0.32328,
+          14400.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P02",
+          "South West Water Ltd",
+          "P02-S1",
+          "accepted",
+          "P02-R2",
+          "reopened",
+          2200,
+          20500,
+          2,
+          0.43104,
+          16400.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P03",
+          "South West Water Ltd",
+          "P03-S1",
+          "accepted",
+          "",
+          "none",
+          2400,
+          23000,
+          1,
+          0.5388,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P04",
+          "Bristol Water",
+          "P04-S1",
+          "pending",
+          "",
+          "none",
+          2000,
+          25500,
+          2,
+          0.110144,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P05",
+          "Bristol Water",
+          "P05-S1",
+          "accepted",
+          "P05-R1",
+          "accepted",
+          2200,
+          18000,
+          1,
+          0.146859,
+          14400.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P06",
+          "Bristol Water",
+          "P06-S1",
+          "accepted",
+          "",
+          "none",
+          2400,
+          20500,
+          2,
+          0.183574,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P07",
+          "Cambridge Water",
+          "P07-S1",
+          "accepted",
+          "P07-R2",
+          "reopened",
+          2000,
+          23000,
+          1,
+          0.03261,
+          18400.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P08",
+          "Cambridge Water",
+          "P08-S1",
+          "accepted",
+          "",
+          "none",
+          2200,
+          25500,
+          2,
+          0.04348,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P09",
+          "Cambridge Water",
+          "P09-S1",
+          "pending",
+          "",
+          "none",
+          2400,
+          18000,
+          1,
+          0.05435,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P10",
+          "Essex & Suffolk Water",
+          "P10-S1",
+          "accepted",
+          "",
+          "none",
+          2000,
+          20500,
+          2,
+          0.164247,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P11",
+          "Essex & Suffolk Water",
+          "P11-S1",
+          "accepted",
+          "P11-R1",
+          "accepted",
+          2200,
+          23000,
+          1,
+          0.218996,
+          18400.0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "P12",
+          "Essex & Suffolk Water",
+          "P12-S1",
+          "accepted",
+          "",
+          "none",
+          2400,
+          25500,
+          2,
+          0.273745,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {
+        "L2": "=IF(AND(D2=\"accepted\",F2<>\"accepted\"),1,0)",
+        "M2": "=IF(AND(L2=1,I2<=Inputs!$B$2-0),1,0)",
+        "N2": "=IF(M2=1,H2*Inputs!$B$3*IF(F2=\"reopened\",0.4,1),0)",
+        "O2": "=IF(F2=\"accepted\",J2,0)",
+        "P2": "=M2*J2",
+        "Q2": "=IF(OR(F2=\"accepted\",F2=\"reopened\"),H2*Inputs!$B$4,0)",
+        "R2": "=G2+K2+Q2+N2",
+        "L3": "=IF(AND(D3=\"accepted\",F3<>\"accepted\"),1,0)",
+        "M3": "=IF(AND(L3=1,I3<=Inputs!$B$2-SUMPRODUCT(I$2:I2,M$2:M2)),1,0)",
+        "N3": "=IF(M3=1,H3*Inputs!$B$3*IF(F3=\"reopened\",0.4,1),0)",
+        "O3": "=IF(F3=\"accepted\",J3,0)",
+        "P3": "=M3*J3",
+        "Q3": "=IF(OR(F3=\"accepted\",F3=\"reopened\"),H3*Inputs!$B$4,0)",
+        "R3": "=G3+K3+Q3+N3",
+        "L4": "=IF(AND(D4=\"accepted\",F4<>\"accepted\"),1,0)",
+        "M4": "=IF(AND(L4=1,I4<=Inputs!$B$2-SUMPRODUCT(I$2:I3,M$2:M3)),1,0)",
+        "N4": "=IF(M4=1,H4*Inputs!$B$3*IF(F4=\"reopened\",0.4,1),0)",
+        "O4": "=IF(F4=\"accepted\",J4,0)",
+        "P4": "=M4*J4",
+        "Q4": "=IF(OR(F4=\"accepted\",F4=\"reopened\"),H4*Inputs!$B$4,0)",
+        "R4": "=G4+K4+Q4+N4",
+        "L5": "=IF(AND(D5=\"accepted\",F5<>\"accepted\"),1,0)",
+        "M5": "=IF(AND(L5=1,I5<=Inputs!$B$2-SUMPRODUCT(I$2:I4,M$2:M4)),1,0)",
+        "N5": "=IF(M5=1,H5*Inputs!$B$3*IF(F5=\"reopened\",0.4,1),0)",
+        "O5": "=IF(F5=\"accepted\",J5,0)",
+        "P5": "=M5*J5",
+        "Q5": "=IF(OR(F5=\"accepted\",F5=\"reopened\"),H5*Inputs!$B$4,0)",
+        "R5": "=G5+K5+Q5+N5",
+        "L6": "=IF(AND(D6=\"accepted\",F6<>\"accepted\"),1,0)",
+        "M6": "=IF(AND(L6=1,I6<=Inputs!$B$2-SUMPRODUCT(I$2:I5,M$2:M5)),1,0)",
+        "N6": "=IF(M6=1,H6*Inputs!$B$3*IF(F6=\"reopened\",0.4,1),0)",
+        "O6": "=IF(F6=\"accepted\",J6,0)",
+        "P6": "=M6*J6",
+        "Q6": "=IF(OR(F6=\"accepted\",F6=\"reopened\"),H6*Inputs!$B$4,0)",
+        "R6": "=G6+K6+Q6+N6",
+        "L7": "=IF(AND(D7=\"accepted\",F7<>\"accepted\"),1,0)",
+        "M7": "=IF(AND(L7=1,I7<=Inputs!$B$2-SUMPRODUCT(I$2:I6,M$2:M6)),1,0)",
+        "N7": "=IF(M7=1,H7*Inputs!$B$3*IF(F7=\"reopened\",0.4,1),0)",
+        "O7": "=IF(F7=\"accepted\",J7,0)",
+        "P7": "=M7*J7",
+        "Q7": "=IF(OR(F7=\"accepted\",F7=\"reopened\"),H7*Inputs!$B$4,0)",
+        "R7": "=G7+K7+Q7+N7",
+        "L8": "=IF(AND(D8=\"accepted\",F8<>\"accepted\"),1,0)",
+        "M8": "=IF(AND(L8=1,I8<=Inputs!$B$2-SUMPRODUCT(I$2:I7,M$2:M7)),1,0)",
+        "N8": "=IF(M8=1,H8*Inputs!$B$3*IF(F8=\"reopened\",0.4,1),0)",
+        "O8": "=IF(F8=\"accepted\",J8,0)",
+        "P8": "=M8*J8",
+        "Q8": "=IF(OR(F8=\"accepted\",F8=\"reopened\"),H8*Inputs!$B$4,0)",
+        "R8": "=G8+K8+Q8+N8",
+        "L9": "=IF(AND(D9=\"accepted\",F9<>\"accepted\"),1,0)",
+        "M9": "=IF(AND(L9=1,I9<=Inputs!$B$2-SUMPRODUCT(I$2:I8,M$2:M8)),1,0)",
+        "N9": "=IF(M9=1,H9*Inputs!$B$3*IF(F9=\"reopened\",0.4,1),0)",
+        "O9": "=IF(F9=\"accepted\",J9,0)",
+        "P9": "=M9*J9",
+        "Q9": "=IF(OR(F9=\"accepted\",F9=\"reopened\"),H9*Inputs!$B$4,0)",
+        "R9": "=G9+K9+Q9+N9",
+        "L10": "=IF(AND(D10=\"accepted\",F10<>\"accepted\"),1,0)",
+        "M10": "=IF(AND(L10=1,I10<=Inputs!$B$2-SUMPRODUCT(I$2:I9,M$2:M9)),1,0)",
+        "N10": "=IF(M10=1,H10*Inputs!$B$3*IF(F10=\"reopened\",0.4,1),0)",
+        "O10": "=IF(F10=\"accepted\",J10,0)",
+        "P10": "=M10*J10",
+        "Q10": "=IF(OR(F10=\"accepted\",F10=\"reopened\"),H10*Inputs!$B$4,0)",
+        "R10": "=G10+K10+Q10+N10",
+        "L11": "=IF(AND(D11=\"accepted\",F11<>\"accepted\"),1,0)",
+        "M11": "=IF(AND(L11=1,I11<=Inputs!$B$2-SUMPRODUCT(I$2:I10,M$2:M10)),1,0)",
+        "N11": "=IF(M11=1,H11*Inputs!$B$3*IF(F11=\"reopened\",0.4,1),0)",
+        "O11": "=IF(F11=\"accepted\",J11,0)",
+        "P11": "=M11*J11",
+        "Q11": "=IF(OR(F11=\"accepted\",F11=\"reopened\"),H11*Inputs!$B$4,0)",
+        "R11": "=G11+K11+Q11+N11",
+        "L12": "=IF(AND(D12=\"accepted\",F12<>\"accepted\"),1,0)",
+        "M12": "=IF(AND(L12=1,I12<=Inputs!$B$2-SUMPRODUCT(I$2:I11,M$2:M11)),1,0)",
+        "N12": "=IF(M12=1,H12*Inputs!$B$3*IF(F12=\"reopened\",0.4,1),0)",
+        "O12": "=IF(F12=\"accepted\",J12,0)",
+        "P12": "=M12*J12",
+        "Q12": "=IF(OR(F12=\"accepted\",F12=\"reopened\"),H12*Inputs!$B$4,0)",
+        "R12": "=G12+K12+Q12+N12",
+        "L13": "=IF(AND(D13=\"accepted\",F13<>\"accepted\"),1,0)",
+        "M13": "=IF(AND(L13=1,I13<=Inputs!$B$2-SUMPRODUCT(I$2:I12,M$2:M12)),1,0)",
+        "N13": "=IF(M13=1,H13*Inputs!$B$3*IF(F13=\"reopened\",0.4,1),0)",
+        "O13": "=IF(F13=\"accepted\",J13,0)",
+        "P13": "=M13*J13",
+        "Q13": "=IF(OR(F13=\"accepted\",F13=\"reopened\"),H13*Inputs!$B$4,0)",
+        "R13": "=G13+K13+Q13+N13"
+      }
+    },
+    {
+      "name": "Company",
+      "rows": [
+        [
+          "Company",
+          "Verified saving",
+          "Future saving",
+          "Post-pilot leakage",
+          "Share of observed leakage"
+        ],
+        [
+          "South West Water Ltd",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Bristol Water",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Cambridge Water",
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "Essex & Suffolk Water",
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {
+        "B2": "=SUMIF(Projects!B2:B13,A2,Projects!O2:O13)",
+        "C2": "=SUMIF(Projects!B2:B13,A2,Projects!P2:P13)",
+        "D2": "=Facts!C2-B2-C2",
+        "E2": "=(B2+C2)/Facts!C2",
+        "B3": "=SUMIF(Projects!B2:B13,A3,Projects!O2:O13)",
+        "C3": "=SUMIF(Projects!B2:B13,A3,Projects!P2:P13)",
+        "D3": "=Facts!C3-B3-C3",
+        "E3": "=(B3+C3)/Facts!C3",
+        "B4": "=SUMIF(Projects!B2:B13,A4,Projects!O2:O13)",
+        "C4": "=SUMIF(Projects!B2:B13,A4,Projects!P2:P13)",
+        "D4": "=Facts!C4-B4-C4",
+        "E4": "=(B4+C4)/Facts!C4",
+        "B5": "=SUMIF(Projects!B2:B13,A5,Projects!O2:O13)",
+        "C5": "=SUMIF(Projects!B2:B13,A5,Projects!P2:P13)",
+        "D5": "=Facts!C5-B5-C5",
+        "E5": "=(B5+C5)/Facts!C5"
+      }
+    },
+    {
+      "name": "Audit",
+      "rows": [
+        [
+          "Evidence",
+          "Disposition"
+        ],
+        [
+          "P01-S1",
+          "accepted"
+        ],
+        [
+          "P01-R1",
+          "accepted"
+        ],
+        [
+          "P01-R2",
+          "draft"
+        ],
+        [
+          "P02-S1",
+          "accepted"
+        ],
+        [
+          "P02-R1",
+          "superseded"
+        ],
+        [
+          "P02-R2",
+          "accepted"
+        ],
+        [
+          "P03-S1",
+          "accepted"
+        ],
+        [
+          "P04-S1",
+          "accepted"
+        ],
+        [
+          "P04-S2",
+          "future"
+        ],
+        [
+          "P05-S1",
+          "accepted"
+        ],
+        [
+          "P05-R1",
+          "accepted"
+        ],
+        [
+          "P05-R2",
+          "draft"
+        ],
+        [
+          "P06-S1",
+          "accepted"
+        ],
+        [
+          "P07-S1",
+          "accepted"
+        ],
+        [
+          "P07-R1",
+          "superseded"
+        ],
+        [
+          "P07-R2",
+          "accepted"
+        ],
+        [
+          "P08-S1",
+          "accepted"
+        ],
+        [
+          "P09-S1",
+          "accepted"
+        ],
+        [
+          "P10-S1",
+          "accepted"
+        ],
+        [
+          "P11-S1",
+          "accepted"
+        ],
+        [
+          "P11-R1",
+          "accepted"
+        ],
+        [
+          "P12-S1",
+          "accepted"
+        ]
+      ],
+      "formulas": {}
+    }
+  ]
+}

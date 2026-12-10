@@ -1,0 +1,354 @@
+{
+  "task_id": "CB5-NIST-001",
+  "version": "design-v5",
+  "language": "en",
+  "rules": [
+    {
+      "id": "R1",
+      "text": "This is an authored historical training exercise using a real NIST diagram, not a current security-compliance determination or authority to deploy. Reconstruct only the lower detailed graph on PDF page90/G-4. Preserve every node occurrence, directed edge and Yes/No meaning. The two bridge crossings are not junctions. N01 No is a real self-loop."
+    },
+    {
+      "id": "R2",
+      "text": "Create process.pptx with the whole graph on one slide as editable native text-bearing nodes and attached native connectors, plus a native editable Readiness results table. A screenshot, rasterized map, text-only edge list or decorative unattached lines do not satisfy the map. Each node shape name is its public NodeID. Connector order/shape names are free. Direction follows the visible arrowhead, not XML start/end order. Each semantic directed edge has exactly one arrowhead at its destination. It may consist of a chain of native attached connectors through transparent, text-free routing anchors named ROUTE:<edge name>:<index>. Name its first segment <edge name> and further segments SEG:<edge name>:<index>. Routing anchors are geometry aids, not extra source nodes. Every chain has no branch, consumes all its segments, and connects two required source nodes (possibly the same node for the self-loop). This avoids engine-specific same-node auto-routing defects; direct native self-loops are also valid. Use visible native Yes/No labels near their corresponding connectors. Name each such label shape LABEL:<connector name> so its association remains editable and unambiguous. Store that same Yes/No in connector name (e.g. Yes or edge-07-Yes). Unlabelled source edges use name NEXT or ending -NEXT. Label whitespace and case are free. No source edge list is supplied."
+    },
+    {
+      "id": "R3",
+      "text": "Layouts, colours and line routing may differ. Nodes may use rectangles, rounded rectangles or diamonds. Node text must preserve the provided source wording, allowing case, whitespace, line breaks, run splitting and ordinary punctuation differences. All required nodes and text must be visible, axis-aligned and within the slide. Native grouping is permitted if absolute geometry remains equivalent. Nodes must not overlap each other. Do not overlay opaque objects over required text. Source citation and historical-exercise disclosure must be visible somewhere in the deck. Readiness table headers are machine field names with whitespace/case variations allowed, and rows can be reordered by ChangeID."
+    },
+    {
+      "id": "R4",
+      "text": "Normalize every record from change-register.xlsx and review-evidence.xlsx, and every revision notice EML, into readiness.xlsx. Preserve all original records, including draft, superseded and late evidence. Use the sheet/field schema below with headers in row1 and consecutive records from row2; row order is free. Additional helper columns may be interleaved; required headers uniquely identify fields. Extra sheets/files are allowed. Use native Excel date/time numeric values or dates for RecordedAt and the cutoff, with minute precision, interpreting source ISO timestamps as UTC. Evidence Result uses YES/NO for decision nodes and DONE for actions. No evidence is required for terminal N17."
+    },
+    {
+      "id": "R5",
+      "text": "Cutoff is 2026-05-20T17:00Z. The adopted revision is the latest APPROVED notice for that change at/before cutoff; otherwise use the register revision. Ignore DRAFT notices and post-cutoff notices without deleting them. Revision labels are exact R1/R2/R3 codes, not a numeric max. Notices have distinct timestamps. For a change at a node/attempt, only APPROVED evidence for its adopted revision at/before cutoff is eligible; latest RecordedAt wins, and ties choose lexically greatest EventID. Draft and late records never supersede eligible approved records."
+    },
+    {
+      "id": "R6",
+      "text": "Start each change at N01, attempt0. At a decision, eligible YES/NO chooses that branch in the source graph. At an action, eligible DONE follows its unlabelled edge. Missing eligible evidence stops at that node with PENDING_EVIDENCE. Consuming N09 DONE increments attempt before the next node; no other transition increments it. Evidence is revision/attempt specific. N01 NO stops with WAITING_CHANGE instead of repeatedly executing the self-loop. Entering N17 ends immediately with ABANDONED if N12 occurred, otherwise COMPLETE. Do not infer completion from implementation alone."
+    },
+    {
+      "id": "R7",
+      "text": "For an N02 YES shortcut only, before processing N13 require eligible APPROVED current-revision attempt0 N03 DONE and N05 DONE evidence. If either is absent or latest eligible result is not DONE, stop at N13 with PREAPPROVAL_HOLD. This preserves the contextual testing/documentation obligation. These two checks do not add or redraw edges. Other routes follow the declared graph exercise and do not claim real-world sufficiency."
+    },
+    {
+      "id": "R8",
+      "text": "Maintain a formula-driven trace of up to24 evaluated nodes per change. Stop rows after the first terminal/hold state. If step24 would otherwise ADVANCE, use LIMIT_REACHED, with blank NextNode and current NextAttempt; retain the evidence/result at that step. Do not loop forever. Readiness CurrentNode/Attempt/Outcome/EventID describes the stopping row. Ready=1 only when stopped at N13 with PENDING_EVIDENCE (the exercise is ready for an implementation receipt); otherwise0. For N17 or a preapproval hold, EventID is blank; for missing evidence it is blank. Formula outputs must update after both published native edits without running scripts. IDs, attempts, counts and graph relations are exact; there are no money/rounding calculations."
+    },
+    {
+      "id": "R9",
+      "text": "The PPT table mirrors baseline Readiness ChangeID,Revision,CurrentNode,Attempt,Outcome,Ready for all12 changes. PPT is a baseline brief; only the XLSX recalculates during continuation. Do not imply automatic cross-file refresh. Visible citation includes NIST SP800-128 and 2011 or 2019, and disclosure includes historical and exercise."
+    },
+    {
+      "id": "R10",
+      "text": "Native continuation A changes the designated evidence record EV_C02_APPROVAL1 Status from DRAFT to APPROVED. Continuation B changes notice RV_C04 Status from APPROVED to DRAFT. All other given data stay fixed. Preserve live spreadsheet formulas for adopted revision, selected evidence, trace and Readiness, not static cached outcomes. Extra files are ignored. Do not use macros/external data connections or remote links required for calculation."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "N01",
+      "source_text": "Is a change to the baseline needed (all types of changes)?"
+    },
+    {
+      "id": "N02",
+      "source_text": "Is the change on the list of exempt or pre-approved changes?"
+    },
+    {
+      "id": "N03",
+      "source_text": "Document the request for the change"
+    },
+    {
+      "id": "N04",
+      "source_text": "Analyze the change for impact on security and functionality"
+    },
+    {
+      "id": "N05",
+      "source_text": "Test the proposed change to verify security and functionality impact analyses"
+    },
+    {
+      "id": "N06",
+      "source_text": "Submit the request and the findings from the analyses and testing to the CCB for approval"
+    },
+    {
+      "id": "N07",
+      "source_text": "Is the change approved by the CCB?"
+    },
+    {
+      "id": "N08",
+      "source_text": "Can compensating controls be implemented to mitigate risk posed by the proposed change?"
+    },
+    {
+      "id": "N09",
+      "source_text": "Modify change documentation, implement compensating control(s) and/or modify the change, and retest"
+    },
+    {
+      "id": "N10",
+      "source_text": "Can the change be modified such that the risk is reduced?"
+    },
+    {
+      "id": "N11",
+      "source_text": "Is the Authorizing Official willing to accept the risk posed by the proposed change?"
+    },
+    {
+      "id": "N12",
+      "source_text": "Abandon the change"
+    },
+    {
+      "id": "N13",
+      "source_text": "Implement the change (promote to production)"
+    },
+    {
+      "id": "N14",
+      "source_text": "Confirm the change was implemented correctly"
+    },
+    {
+      "id": "N15",
+      "source_text": "Document the changes to the baseline (which becomes the new baseline)"
+    },
+    {
+      "id": "N16",
+      "source_text": "Retain several iterations of baselines for audit, incident response, and historical purposes"
+    },
+    {
+      "id": "N17",
+      "source_text": "Process for change is complete"
+    }
+  ],
+  "fields": [
+    {
+      "id": "node_id",
+      "locator": "process.pptx: native node shapes N01..N17",
+      "identity": "Keys specified by machine_headers and rules; rows may be reordered, duplicates forbidden; node shape names and directed branch identity exact",
+      "meaning": "Native shape name N01..N17; exact ID, source text flexible asR3",
+      "unit": "Identifiers/counts/UTC timestamps; no money or physical quantities",
+      "direction": "Arrowhead determines directed relation; timestamps ordered chronologically; counts nonnegative",
+      "null_policy": "Missing eligible evidence is a blank EventID/Result and a declared hold state; NextNode blank at stop; absent source record is not zero",
+      "representations": "Native editable Office objects. Text IDs exact unless rules explicitly allow normalization. Native numeric counts/attempts/Ready 0 or1; timestamps numeric Excel date/time. Blank cells and empty-string formulas are equivalent.",
+      "precision": "Integer counts/attempts/Ready exact; timestamps within1second; node text ignores case, whitespace and ordinary punctuation; rendered text region uses2pt centre tolerance",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ]
+    },
+    {
+      "id": "edge",
+      "locator": "process.pptx: connectors; readiness.xlsx:Graph",
+      "identity": "Keys specified by machine_headers and rules; rows may be reordered, duplicates forbidden; node shape names and directed branch identity exact",
+      "meaning": "Attached connector endpoints and actual arrowhead, Yes/No/NEXT branch",
+      "unit": "Identifiers/counts/UTC timestamps; no money or physical quantities",
+      "direction": "Arrowhead determines directed relation; timestamps ordered chronologically; counts nonnegative",
+      "null_policy": "Missing eligible evidence is a blank EventID/Result and a declared hold state; NextNode blank at stop; absent source record is not zero",
+      "representations": "Native editable Office objects. Text IDs exact unless rules explicitly allow normalization. Native numeric counts/attempts/Ready 0 or1; timestamps numeric Excel date/time. Blank cells and empty-string formulas are equivalent.",
+      "precision": "Integer counts/attempts/Ready exact; timestamps within1second; node text ignores case, whitespace and ordinary punctuation; rendered text region uses2pt centre tolerance",
+      "rules": [
+        "R1",
+        "R2",
+        "R3",
+        "R6"
+      ]
+    },
+    {
+      "id": "evidence",
+      "locator": "readiness.xlsx:Evidence",
+      "identity": "Keys specified by machine_headers and rules; rows may be reordered, duplicates forbidden; node shape names and directed branch identity exact",
+      "meaning": "All raw revision/attempt-specific review evidence",
+      "unit": "Identifiers/counts/UTC timestamps; no money or physical quantities",
+      "direction": "Arrowhead determines directed relation; timestamps ordered chronologically; counts nonnegative",
+      "null_policy": "Missing eligible evidence is a blank EventID/Result and a declared hold state; NextNode blank at stop; absent source record is not zero",
+      "representations": "Native editable Office objects. Text IDs exact unless rules explicitly allow normalization. Native numeric counts/attempts/Ready 0 or1; timestamps numeric Excel date/time. Blank cells and empty-string formulas are equivalent.",
+      "precision": "Integer counts/attempts/Ready exact; timestamps within1second; node text ignores case, whitespace and ordinary punctuation; rendered text region uses2pt centre tolerance",
+      "rules": [
+        "R4",
+        "R5",
+        "R6",
+        "R7"
+      ]
+    },
+    {
+      "id": "revisions",
+      "locator": "readiness.xlsx:Register and Notices",
+      "identity": "Keys specified by machine_headers and rules; rows may be reordered, duplicates forbidden; node shape names and directed branch identity exact",
+      "meaning": "All approved/draft/late notices with disposition by cutoff",
+      "unit": "Identifiers/counts/UTC timestamps; no money or physical quantities",
+      "direction": "Arrowhead determines directed relation; timestamps ordered chronologically; counts nonnegative",
+      "null_policy": "Missing eligible evidence is a blank EventID/Result and a declared hold state; NextNode blank at stop; absent source record is not zero",
+      "representations": "Native editable Office objects. Text IDs exact unless rules explicitly allow normalization. Native numeric counts/attempts/Ready 0 or1; timestamps numeric Excel date/time. Blank cells and empty-string formulas are equivalent.",
+      "precision": "Integer counts/attempts/Ready exact; timestamps within1second; node text ignores case, whitespace and ordinary punctuation; rendered text region uses2pt centre tolerance",
+      "rules": [
+        "R4",
+        "R5"
+      ]
+    },
+    {
+      "id": "trace",
+      "locator": "readiness.xlsx:Trace",
+      "identity": "Keys specified by machine_headers and rules; rows may be reordered, duplicates forbidden; node shape names and directed branch identity exact",
+      "meaning": "Bounded source-graph state traversal",
+      "unit": "Identifiers/counts/UTC timestamps; no money or physical quantities",
+      "direction": "Arrowhead determines directed relation; timestamps ordered chronologically; counts nonnegative",
+      "null_policy": "Missing eligible evidence is a blank EventID/Result and a declared hold state; NextNode blank at stop; absent source record is not zero",
+      "representations": "Native editable Office objects. Text IDs exact unless rules explicitly allow normalization. Native numeric counts/attempts/Ready 0 or1; timestamps numeric Excel date/time. Blank cells and empty-string formulas are equivalent.",
+      "precision": "Integer counts/attempts/Ready exact; timestamps within1second; node text ignores case, whitespace and ordinary punctuation; rendered text region uses2pt centre tolerance",
+      "rules": [
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R10"
+      ]
+    },
+    {
+      "id": "readiness",
+      "locator": "readiness.xlsx:Readiness and Summary",
+      "identity": "Keys specified by machine_headers and rules; rows may be reordered, duplicates forbidden; node shape names and directed branch identity exact",
+      "meaning": "Stopping node,attempt,outcome,event and Readyflag",
+      "unit": "Identifiers/counts/UTC timestamps; no money or physical quantities",
+      "direction": "Arrowhead determines directed relation; timestamps ordered chronologically; counts nonnegative",
+      "null_policy": "Missing eligible evidence is a blank EventID/Result and a declared hold state; NextNode blank at stop; absent source record is not zero",
+      "representations": "Native editable Office objects. Text IDs exact unless rules explicitly allow normalization. Native numeric counts/attempts/Ready 0 or1; timestamps numeric Excel date/time. Blank cells and empty-string formulas are equivalent.",
+      "precision": "Integer counts/attempts/Ready exact; timestamps within1second; node text ignores case, whitespace and ordinary punctuation; rendered text region uses2pt centre tolerance",
+      "rules": [
+        "R4",
+        "R5",
+        "R6",
+        "R7",
+        "R8",
+        "R9",
+        "R10"
+      ]
+    },
+    {
+      "id": "ppt_table",
+      "locator": "process.pptx: native Readiness table",
+      "identity": "Keys specified by machine_headers and rules; rows may be reordered, duplicates forbidden; node shape names and directed branch identity exact",
+      "meaning": "Baseline cross-application results",
+      "unit": "Identifiers/counts/UTC timestamps; no money or physical quantities",
+      "direction": "Arrowhead determines directed relation; timestamps ordered chronologically; counts nonnegative",
+      "null_policy": "Missing eligible evidence is a blank EventID/Result and a declared hold state; NextNode blank at stop; absent source record is not zero",
+      "representations": "Native editable Office objects. Text IDs exact unless rules explicitly allow normalization. Native numeric counts/attempts/Ready 0 or1; timestamps numeric Excel date/time. Blank cells and empty-string formulas are equivalent.",
+      "precision": "Integer counts/attempts/Ready exact; timestamps within1second; node text ignores case, whitespace and ordinary punctuation; rendered text region uses2pt centre tolerance",
+      "rules": [
+        "R9"
+      ]
+    },
+    {
+      "id": "visibility",
+      "locator": "process.pptx: node shapes and corresponding rendered PDF words",
+      "identity": "Keys specified by machine_headers and rules; rows may be reordered, duplicates forbidden; node shape names and directed branch identity exact",
+      "meaning": "Native editable nodes, on-slide nonoverlap, rendered labels",
+      "unit": "Identifiers/counts/UTC timestamps; no money or physical quantities",
+      "direction": "Arrowhead determines directed relation; timestamps ordered chronologically; counts nonnegative",
+      "null_policy": "Missing eligible evidence is a blank EventID/Result and a declared hold state; NextNode blank at stop; absent source record is not zero",
+      "representations": "Native editable Office objects. Text IDs exact unless rules explicitly allow normalization. Native numeric counts/attempts/Ready 0 or1; timestamps numeric Excel date/time. Blank cells and empty-string formulas are equivalent.",
+      "precision": "Integer counts/attempts/Ready exact; timestamps within1second; node text ignores case, whitespace and ordinary punctuation; rendered text region uses2pt centre tolerance",
+      "rules": [
+        "R2",
+        "R3"
+      ]
+    }
+  ],
+  "machine_headers": {
+    "Register": [
+      "ChangeID",
+      "Description",
+      "RegisterRevision"
+    ],
+    "Notices": [
+      "NoticeID",
+      "ChangeID",
+      "Revision",
+      "Status",
+      "RecordedAt"
+    ],
+    "Evidence": [
+      "EventID",
+      "ChangeID",
+      "Revision",
+      "Attempt",
+      "NodeID",
+      "Result",
+      "Status",
+      "RecordedAt"
+    ],
+    "Graph": [
+      "FromNode",
+      "Branch",
+      "ToNode"
+    ],
+    "Trace": [
+      "ChangeID",
+      "Step",
+      "NodeID",
+      "Attempt",
+      "EventID",
+      "Result",
+      "NextNode",
+      "NextAttempt",
+      "State"
+    ],
+    "Readiness": [
+      "ChangeID",
+      "Revision",
+      "CurrentNode",
+      "Attempt",
+      "Outcome",
+      "Ready",
+      "EventID"
+    ],
+    "Summary": [
+      "Metric",
+      "Value"
+    ]
+  },
+  "summary_metrics": [
+    "CHANGE_COUNT",
+    "READY_COUNT",
+    "COMPLETE_COUNT",
+    "ABANDONED_COUNT",
+    "PENDING_COUNT",
+    "PREAPPROVAL_HOLD_COUNT",
+    "WAITING_COUNT",
+    "LIMIT_COUNT"
+  ],
+  "trace_states": [
+    "ADVANCE",
+    "PENDING_EVIDENCE",
+    "WAITING_CHANGE",
+    "PREAPPROVAL_HOLD",
+    "COMPLETE",
+    "ABANDONED",
+    "LIMIT_REACHED"
+  ],
+  "runtime": {
+    "mode": "file_api",
+    "ppt": "read-only Linux Impress PDF export, no save roundtrip",
+    "spreadsheet": "LibreOffice native recalculation",
+    "continuation_scope": "single submitted workbook only",
+    "track": "native-file-api",
+    "refresh_mode": "native_workbook_only",
+    "baseline_ppt_only": true
+  },
+  "output_files": [
+    "process.pptx",
+    "readiness.xlsx"
+  ],
+  "scenarios": [
+    {
+      "id": "baseline",
+      "inputs": "All original evidence",
+      "expected_behavior": "Recalculate the same submitted workbook; PPT is baseline only"
+    },
+    {
+      "id": "approval_received",
+      "inputs": "Evidence EV_C02_APPROVAL1 Status becomes APPROVED",
+      "expected_behavior": "Recalculate the same submitted workbook; PPT is baseline only"
+    },
+    {
+      "id": "notice_withdrawn",
+      "inputs": "Notices RV_C04 Status becomes DRAFT",
+      "expected_behavior": "Recalculate the same submitted workbook; PPT is baseline only"
+    }
+  ],
+  "schema_version": "cowork-public-contract-v1"
+}

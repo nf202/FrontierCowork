@@ -1,0 +1,74 @@
+{
+  "id": "MAP-GOV-2026",
+  "origin": "constructed_internal_delegation_handbook",
+  "rules": [
+    "A relation confirmation requires an approved record signed within its referenced delegation interval, for an allowed action/cost centre, and effective at request as_of.",
+    "Authority is checked at signing; effective dates are checked at the request business date. Receipt order is not precedence.",
+    "A confirmation applies only to an exact observed cost_centre/service_area pair. Wildcards do not establish observed relations.",
+    "A valid withdraw revokes only its target record; it does not revoke every later independently authorized confirmation of the same relation.",
+    "Keep unresolved relations in full evidence; create analytical native drafts only for currently confirmed relations. Preserve prior native identities and reviewer work."
+  ],
+  "delegations": [
+    {
+      "id": "D-CONTROL",
+      "signer": "controller",
+      "from": "2026-01-01",
+      "until": "2026-12-31",
+      "actions": [
+        "confirm_relation",
+        "withdraw"
+      ],
+      "cost_centres": [
+        "*"
+      ]
+    },
+    {
+      "id": "D-PLAN",
+      "signer": "planning-delegate",
+      "from": "2026-01-01",
+      "until": "2026-07-31",
+      "actions": [
+        "confirm_relation"
+      ],
+      "cost_centres": [
+        "1415"
+      ]
+    },
+    {
+      "id": "D-CUSTOMER",
+      "signer": "customer-delegate",
+      "from": "2026-01-01",
+      "until": "2026-12-31",
+      "actions": [
+        "confirm_relation"
+      ],
+      "cost_centres": [
+        "3805"
+      ]
+    },
+    {
+      "id": "D-ANALYST",
+      "signer": "analyst",
+      "from": "2026-01-01",
+      "until": "2026-12-31",
+      "actions": [
+        "prepare_proposal"
+      ],
+      "cost_centres": [
+        "*"
+      ]
+    },
+    {
+      "id": "D-PLAN-NEW",
+      "signer": "new-planning-delegate",
+      "from": "2026-08-01",
+      "until": "2026-12-31",
+      "actions": [
+        "confirm_relation"
+      ],
+      "cost_centres": [
+        "1415"
+      ]
+    }
+  ]
+}

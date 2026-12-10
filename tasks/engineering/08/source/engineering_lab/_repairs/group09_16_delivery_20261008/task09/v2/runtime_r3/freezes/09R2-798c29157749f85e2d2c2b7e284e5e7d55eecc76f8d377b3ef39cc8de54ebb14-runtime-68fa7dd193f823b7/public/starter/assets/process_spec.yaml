@@ -1,0 +1,11 @@
+process: adaptive_cnc_rough_finish
+material: 7075-T6
+datum_frame: machine_A
+rough_stock_allowance_mm: 0.35
+finish_allowance_mm: 0.08
+surface_tolerance_mm: 0.10
+default_pocket_depth_mm: 5.00
+spindle_rpm: 9000
+coolant: flood
+max_cutting_feed_mm_min: 850
+release_requires: [native_stock, collision_check, media_probe, hash_manifest]

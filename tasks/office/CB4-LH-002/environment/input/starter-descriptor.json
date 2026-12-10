@@ -1,0 +1,777 @@
+{
+  "sheets": [
+    {
+      "name": "Summary",
+      "rows": [
+        [
+          "Metric",
+          "Value"
+        ],
+        [
+          "Target new contacts",
+          null
+        ],
+        [
+          "Confirmed unique contacts",
+          null
+        ],
+        [
+          "Month 3 new contacts",
+          null
+        ],
+        [
+          "Month 3 follow-up obligations",
+          null
+        ],
+        [
+          "Unserved after month 3",
+          null
+        ],
+        [
+          "Three-month expense",
+          null
+        ],
+        [
+          "Budget remaining",
+          null
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Inputs",
+      "rows": [
+        [
+          "Parameter",
+          "Value"
+        ],
+        [
+          "Target fraction",
+          0.2
+        ],
+        [
+          "Follow-up fraction",
+          0.5
+        ],
+        [
+          "Hours per new contact",
+          2
+        ],
+        [
+          "Hours per follow-up",
+          1
+        ],
+        [
+          "Historical hourly cost",
+          35
+        ],
+        [
+          "Month 3 hourly cost",
+          35
+        ],
+        [
+          "Travel per new contact",
+          8
+        ],
+        [
+          "Travel per follow-up",
+          4
+        ],
+        [
+          "Budget",
+          27000
+        ],
+        [
+          "Month 1 hours",
+          240
+        ],
+        [
+          "Month 2 hours",
+          240
+        ],
+        [
+          "Month 3 hours",
+          220
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Facts",
+      "rows": [
+        [
+          "Cohort",
+          "Authority",
+          "Phase",
+          "Annual enrolments",
+          "Annual PA",
+          "Annual severe",
+          "National enrolments",
+          "National PA",
+          "Autumn enrolments",
+          "Autumn PA",
+          "Priority excess",
+          "Target new contacts"
+        ],
+        [
+          "CAM-S",
+          "Camden",
+          "State-funded secondary",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "ISL-P",
+          "Islington",
+          "State-funded primary",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WES-P",
+          "Westminster",
+          "State-funded primary",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "CAM-P",
+          "Camden",
+          "State-funded primary",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "ISL-S",
+          "Islington",
+          "State-funded secondary",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAR-P",
+          "Haringey",
+          "State-funded primary",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAC-P",
+          "Hackney",
+          "State-funded primary",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WES-S",
+          "Westminster",
+          "State-funded secondary",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAR-S",
+          "Haringey",
+          "State-funded secondary",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAC-S",
+          "Hackney",
+          "State-funded secondary",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Evidence",
+      "rows": [
+        [
+          "Cohort month",
+          "Accepted record",
+          "New attended",
+          "Follow-up completed"
+        ],
+        [
+          "CAM-S-M1",
+          null,
+          null,
+          null
+        ],
+        [
+          "ISL-P-M1",
+          null,
+          null,
+          null
+        ],
+        [
+          "WES-P-M1",
+          null,
+          null,
+          null
+        ],
+        [
+          "CAM-P-M1",
+          null,
+          null,
+          null
+        ],
+        [
+          "ISL-S-M1",
+          null,
+          null,
+          null
+        ],
+        [
+          "HAR-P-M1",
+          null,
+          null,
+          null
+        ],
+        [
+          "HAC-P-M1",
+          null,
+          null,
+          null
+        ],
+        [
+          "WES-S-M1",
+          null,
+          null,
+          null
+        ],
+        [
+          "HAR-S-M1",
+          null,
+          null,
+          null
+        ],
+        [
+          "HAC-S-M1",
+          null,
+          null,
+          null
+        ],
+        [
+          "CAM-S-M2",
+          null,
+          null,
+          null
+        ],
+        [
+          "ISL-P-M2",
+          null,
+          null,
+          null
+        ],
+        [
+          "WES-P-M2",
+          null,
+          null,
+          null
+        ],
+        [
+          "CAM-P-M2",
+          null,
+          null,
+          null
+        ],
+        [
+          "ISL-S-M2",
+          null,
+          null,
+          null
+        ],
+        [
+          "HAR-P-M2",
+          null,
+          null,
+          null
+        ],
+        [
+          "HAC-P-M2",
+          null,
+          null,
+          null
+        ],
+        [
+          "WES-S-M2",
+          null,
+          null,
+          null
+        ],
+        [
+          "HAR-S-M2",
+          null,
+          null,
+          null
+        ],
+        [
+          "HAC-S-M2",
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Workflow",
+      "rows": [
+        [
+          "Cohort",
+          "Target",
+          "Month 1 plan",
+          "Month 1 new actual",
+          "Month 2 follow-up due",
+          "Month 2 plan",
+          "Month 2 new actual",
+          "Month 2 follow-up actual",
+          "Month 3 follow-up due",
+          "Month 3 new plan",
+          "Unserved after month 3"
+        ],
+        [
+          "CAM-S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "ISL-P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WES-P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "CAM-P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "ISL-S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAR-P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAC-P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WES-S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAR-S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAC-S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Months",
+      "rows": [
+        [
+          "Month",
+          "New contacts",
+          "Follow-ups",
+          "Staff hours",
+          "Staff expense",
+          "Travel",
+          "Total expense",
+          "Remaining budget",
+          "Capacity status"
+        ],
+        [
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Audit",
+      "rows": [
+        [
+          "Evidence",
+          "Disposition"
+        ],
+        [
+          "CAM-S-M1-v1",
+          "unreviewed"
+        ],
+        [
+          "CAM-S-M1-v2",
+          "unreviewed"
+        ],
+        [
+          "ISL-P-M1-v1",
+          "unreviewed"
+        ],
+        [
+          "ISL-P-M1-v2",
+          "unreviewed"
+        ],
+        [
+          "ISL-P-M1-v3",
+          "unreviewed"
+        ],
+        [
+          "WES-P-M1-v1",
+          "unreviewed"
+        ],
+        [
+          "WES-P-M1-v2",
+          "unreviewed"
+        ],
+        [
+          "CAM-P-M1-v1",
+          "unreviewed"
+        ],
+        [
+          "CAM-P-M1-v2",
+          "unreviewed"
+        ],
+        [
+          "ISL-S-M1-v1",
+          "unreviewed"
+        ],
+        [
+          "ISL-S-M1-v2",
+          "unreviewed"
+        ],
+        [
+          "ISL-S-M1-v3",
+          "unreviewed"
+        ],
+        [
+          "HAR-P-M1-v1",
+          "unreviewed"
+        ],
+        [
+          "HAR-P-M1-v2",
+          "unreviewed"
+        ],
+        [
+          "HAC-P-M1-v1",
+          "unreviewed"
+        ],
+        [
+          "HAC-P-M1-v2",
+          "unreviewed"
+        ],
+        [
+          "WES-S-M1-v1",
+          "unreviewed"
+        ],
+        [
+          "WES-S-M1-v2",
+          "unreviewed"
+        ],
+        [
+          "HAR-S-M1-v1",
+          "unreviewed"
+        ],
+        [
+          "HAR-S-M1-v2",
+          "unreviewed"
+        ],
+        [
+          "HAC-S-M1-v1",
+          "unreviewed"
+        ],
+        [
+          "HAC-S-M1-v2",
+          "unreviewed"
+        ],
+        [
+          "CAM-S-M2-v1",
+          "unreviewed"
+        ],
+        [
+          "CAM-S-M2-v2",
+          "unreviewed"
+        ],
+        [
+          "ISL-P-M2-v1",
+          "unreviewed"
+        ],
+        [
+          "ISL-P-M2-v2",
+          "unreviewed"
+        ],
+        [
+          "ISL-P-M2-v3",
+          "unreviewed"
+        ],
+        [
+          "WES-P-M2-v1",
+          "unreviewed"
+        ],
+        [
+          "WES-P-M2-v2",
+          "unreviewed"
+        ],
+        [
+          "CAM-P-M2-v1",
+          "unreviewed"
+        ],
+        [
+          "CAM-P-M2-v2",
+          "unreviewed"
+        ],
+        [
+          "ISL-S-M2-v1",
+          "unreviewed"
+        ],
+        [
+          "ISL-S-M2-v2",
+          "unreviewed"
+        ],
+        [
+          "ISL-S-M2-v3",
+          "unreviewed"
+        ],
+        [
+          "HAR-P-M2-v1",
+          "unreviewed"
+        ],
+        [
+          "HAR-P-M2-v2",
+          "unreviewed"
+        ],
+        [
+          "HAC-P-M2-v1",
+          "unreviewed"
+        ],
+        [
+          "HAC-P-M2-v2",
+          "unreviewed"
+        ],
+        [
+          "WES-S-M2-v1",
+          "unreviewed"
+        ],
+        [
+          "WES-S-M2-v2",
+          "unreviewed"
+        ],
+        [
+          "HAR-S-M2-v1",
+          "unreviewed"
+        ],
+        [
+          "HAR-S-M2-v2",
+          "unreviewed"
+        ],
+        [
+          "HAC-S-M2-v1",
+          "unreviewed"
+        ],
+        [
+          "HAC-S-M2-v2",
+          "unreviewed"
+        ]
+      ],
+      "formulas": {}
+    }
+  ]
+}

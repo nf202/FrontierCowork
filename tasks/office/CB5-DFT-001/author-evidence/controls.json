@@ -1,0 +1,100 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "narrative_table_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "extra_file_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "interleaved_helper_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "function_case_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "typical_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "broken_dependency",
+      "expected_pass": false
+    },
+    {
+      "name": "omitted_branch",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_model",
+      "expected_pass": false
+    },
+    {
+      "name": "stale_word",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_sector",
+      "expected_pass": false
+    },
+    {
+      "name": "missing_artifact",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_audit",
+      "expected_pass": false
+    },
+    {
+      "name": "changed_quoted_literal",
+      "expected_pass": false
+    },
+    {
+      "name": "changed_original_order",
+      "expected_pass": false
+    },
+    {
+      "name": "interleaved_audit_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "duplicate_audit_header",
+      "expected_pass": false
+    },
+    {
+      "name": "missing_audit_header",
+      "expected_pass": false
+    },
+    {
+      "name": "interleaved_wrong_disposition",
+      "expected_pass": false
+    },
+    {
+      "name": "no_phantom_year_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "last_year_nonzero",
+      "expected_pass": false
+    },
+    {
+      "name": "last_year_blank",
+      "expected_pass": false
+    }
+  ]
+}

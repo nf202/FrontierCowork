@@ -1,0 +1,28 @@
+{
+  "dataset": "vw6y-z8j6",
+  "publisher": "San Francisco 311 / DataSF",
+  "license": "ODC PDDL 1.0",
+  "retrieved": "2026-11-02",
+  "selected_rows": 286,
+  "request_window": [
+    "2024-01-01",
+    "2024-02-01"
+  ],
+  "scope": "two neighborhoods/four categories; request calendar_date window",
+  "assets": [
+    {
+      "path": "official/field_dictionary.json",
+      "sha256": "ad107a656988742ac9c3e80c2fb87218025e4b6a82a71f1b8c5564d55c635354"
+    },
+    {
+      "path": "official/requests_2024jan.csv",
+      "sha256": "7881568f905fe7b092d4a3adbf50304313a3c6f5ed01c84e7c50341071020f55"
+    },
+    {
+      "path": "official/source_notes.md",
+      "sha256": "5ca721938989daff5b0e956d7b00e565871297e8706343532cd5fce5f9a694ea"
+    }
+  ],
+  "modifications": "12 selected fields, local cohort selection and factual schema interpretation; no city policy assertion",
+  "metadata_exceptions": "two initial metadata full bodies not retained; projections/capturehash retained; 1171-byte exact raw license prefix is not full body; complete PDDL terms retained in source evidence"
+}

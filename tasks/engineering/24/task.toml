@@ -1,0 +1,39 @@
+schema_version = "1.4"
+[task]
+name = "cowork/cooling-manifold-rework-24"
+version = "20261012-original-r1"
+description = "Release a native cooling, coating-metrology and editable mechanical fixture package through an engineering revision."
+[metadata]
+task_id = "replacement24"
+display_id = "24"
+source_id = "30"
+category = "engineering"
+gui_required = false
+historical_score_inherited = false
+authored_original_inputs = true
+[agent]
+timeout_sec = 3600
+user = "60000:60000"
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:bef34fcc7fd05b7ca046c15d24f963723cb279fca45eb306433641e849bd373d"
+os = "linux"
+cpus = 2
+memory_mb = 3072
+storage_mb = 2048
+workdir = "/workspace"
+network_mode = "no-network"
+[verifier]
+timeout_sec = 600
+environment_mode = "separate"
+user = "0:0"
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:a5c337cb90a8678a775107709a8a7de4ed31b19eed9ecfb50813bc314ff3e42e"
+os = "linux"
+cpus = 2
+memory_mb = 3072
+storage_mb = 2048
+workdir = "/tmp"
+network_mode = "no-network"
+[[artifacts]]
+source = "/workspace/submission"
+destination = "submission"

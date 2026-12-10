@@ -1,0 +1,117 @@
+{
+  "result.json": {
+    "tables": {
+      "rates": [
+        "region",
+        "year",
+        "expenditure_m",
+        "volume_ml",
+        "households",
+        "fee_per_kl",
+        "expenditure_per_household"
+      ],
+      "aggregate": [
+        "year",
+        "expenditure_m",
+        "volume_ml",
+        "households",
+        "fee_per_kl",
+        "expenditure_per_household"
+      ],
+      "cost_bridge": [
+        "region",
+        "is_included",
+        "expenditure_start_m",
+        "expenditure_end_m",
+        "volume_start_ml",
+        "volume_end_ml",
+        "fee_start_per_kl",
+        "fee_end_per_kl",
+        "fee_effect_m",
+        "volume_effect_m",
+        "total_change_m"
+      ]
+    }
+  },
+  "published_control": "Preserve official state/Australia published ratios and totals separately in workbook/report; not required in result.json.",
+  "CSV": "rates.csv and cost_bridge.csv use corresponding field names.",
+  "evidence.csv": [
+    "claim_id",
+    "claim",
+    "source_ref",
+    "locator",
+    "extracted_value",
+    "unit",
+    "time",
+    "fact_or_inference"
+  ],
+  "bindings.json": {
+    "workbook_sheet": "Summary",
+    "header_row": 1,
+    "columns": {
+      "region": "A",
+      "year": "B",
+      "expenditure_m": "C",
+      "volume_ml": "D",
+      "households": "E",
+      "fee_per_kl": "F",
+      "expenditure_per_household": "G"
+    },
+    "table": "rates",
+    "docx_table_index": 0,
+    "source_sheet": "Source",
+    "source_header_row": 1,
+    "source_columns": {
+      "region": "A",
+      "year": "B",
+      "expenditure_m": "C",
+      "volume_ml": "D",
+      "households": "E"
+    },
+    "extension_tables": {
+      "selection": {
+        "sheet": "Selection",
+        "header_row": 1,
+        "columns": {
+          "region": "A",
+          "included": "B"
+        }
+      },
+      "cost_bridge": {
+        "sheet": "CostBridge",
+        "header_row": 1,
+        "columns": {
+          "region": "A",
+          "is_included": "B",
+          "expenditure_start_m": "C",
+          "expenditure_end_m": "D",
+          "volume_start_ml": "E",
+          "volume_end_ml": "F",
+          "fee_start_per_kl": "G",
+          "fee_end_per_kl": "H",
+          "fee_effect_m": "I",
+          "volume_effect_m": "J",
+          "total_change_m": "K"
+        },
+        "docx_table_index": 1
+      }
+    },
+    "aggregate": {
+      "sheet": "Aggregate",
+      "header_row": 1,
+      "columns": {
+        "year": "A",
+        "expenditure_m": "B",
+        "volume_ml": "C",
+        "households": "D",
+        "fee_per_kl": "E",
+        "expenditure_per_household": "F"
+      }
+    },
+    "chart_data_sheet": "optional helper name",
+    "chart_name": "ResearchChart"
+  },
+  "report_tables": "Native table identified by bindings: rates includes region/year and both derived rates; bridge includes region/is_included/both contributions/total_change_m. May include other columns. Header names may be mapped by docx_columns in the table binding. Layout/order free. r2: docx_columns may be written as {display header: field}, {field: display header} or {field: 0-based column index}.",
+  "notes": "JSON order immaterial; aliases and numeric strings accepted. Bindings are examples; populate actual layout.",
+  "aggregate_scope": "r2: result.json/CSV/ODS 'aggregate' is the national weighted total of ALL EIGHT states/territories per year (sum E, sum V, sum households, then ratios); it does not change with Selection. Selection totals belong only to cost_bridge region 'selected_total'. The published 'Australia' control column is kept separately and is not added to the eight-state total."
+}

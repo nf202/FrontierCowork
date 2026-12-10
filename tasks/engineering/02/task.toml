@@ -1,0 +1,42 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace/output", destination = "output", exclude = ["__pycache__", "*.pyc"]}]
+[task]
+name = "cowork/02-ev-depot-am-operations"
+version = "reconstructed-20261029-r3-audit-r2-20261119"
+description = "Native SUMO/EnergyPlus depot operations, observed reservations, two controllers and append-only late maintenance recovery"
+[metadata]
+display_id = "02"
+primary_scene = "engineering"
+source_kind = "synthetic_anchored"
+revision_kind = "authorized-reconstruction-no-inherited-score"
+grader_revision = "20261030-r4-finite-physical-data"
+scientific_solver_source_unchanged = true
+original_scientific_result_inherited_by_harbor = false
+model_blind_result = "pending"
+[agent]
+timeout_sec = 3600
+user = "65534:65534"
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:2fefa1777f62d1077f77288f9fe0929ccf77a3c5986899c551c209455c306875"
+os = "linux"
+cpus = 1
+memory_mb = 1536
+storage_mb = 3072
+build_timeout_sec = 180
+workdir = "/workspace"
+network_mode = "no-network"
+[environment.healthcheck]
+command = "energyplus --version && sumo --version && test -f /public/starter/tools/run_baseline.py"
+timeout_sec = 25
+[verifier]
+timeout_sec = 1800
+environment_mode = "separate"
+user = "0:0"
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:e08b2c58aa4d18f38c9a1e3e3a276afdbae7e7c4d4a53f98ea67dd2826d6c8da"
+os = "linux"
+cpus = 1
+memory_mb = 1536
+storage_mb = 3072
+workdir = "/workspace"
+network_mode = "no-network"

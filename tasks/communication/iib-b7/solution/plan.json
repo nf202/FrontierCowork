@@ -1,0 +1,2149 @@
+[
+  [
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M4",
+          "status": "进行中",
+          "owner_role": "参与",
+          "next_deadline": "2000-10-26"
+        },
+        "evidence": [
+          "m0220",
+          "m0221"
+        ]
+      },
+      "result_id": "g001"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M2",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0224",
+          "m0225",
+          "m0229",
+          "m0230",
+          "m0232",
+          "m0233",
+          "m0248"
+        ]
+      },
+      "result_id": "g002"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M8",
+          "status": "等待",
+          "owner_role": "参与",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0224",
+          "m0248"
+        ]
+      },
+      "result_id": "g003"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0225",
+          "committed_by": "Mitch Robinson",
+          "kind": "本人交办",
+          "committed_to": [
+            "Ross Newlin"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0225",
+          "m0248"
+        ]
+      },
+      "result_id": "g004"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0225",
+          "committed_by": "Ross Newlin",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0225",
+          "m0233"
+        ]
+      },
+      "result_id": "g005"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0226",
+          "committed_by": "Pete McCormick",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0226",
+          "m0232"
+        ]
+      },
+      "result_id": "g006"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0227",
+          "committed_by": "Chris Norris",
+          "kind": "本人交办",
+          "committed_to": [
+            "Jeffrey Keenan"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0227",
+          "m0233"
+        ]
+      },
+      "result_id": "g007"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0227",
+          "committed_by": "Jeffrey Keenan",
+          "kind": "本人交办",
+          "committed_to": [
+            "Chris Norris"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0227"
+        ]
+      },
+      "result_id": "g008"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0228",
+          "committed_by": "Fred Mitro",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M2",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0234"
+        },
+        "evidence": [
+          "m0228",
+          "m0234"
+        ]
+      },
+      "result_id": "g009"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M6",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": "2000-10-26"
+        },
+        "evidence": [
+          "m0231",
+          "m0235",
+          "m0238",
+          "m0239",
+          "m0241",
+          "m0242",
+          "m0247",
+          "m0250",
+          "m0251",
+          "m0252"
+        ]
+      },
+      "result_id": "g010"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0231",
+          "committed_by": "Michael P Cazaubon",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Benjamin Rogers"
+          ],
+          "matter": "M6",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0247"
+        },
+        "evidence": [
+          "m0231",
+          "m0247"
+        ]
+      },
+      "result_id": "g011"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0244",
+          "committed_by": "Gus Eghneim",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M2",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0248"
+        },
+        "evidence": [
+          "m0244",
+          "m0248"
+        ]
+      },
+      "result_id": "g012"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M3",
+          "status": "等待",
+          "owner_role": "参与",
+          "next_deadline": "2000-11-30"
+        },
+        "evidence": [
+          "m0246",
+          "m0253",
+          "m0257"
+        ]
+      },
+      "result_id": "g013"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0247",
+          "committed_by": "Ross Newlin",
+          "kind": "本人交办",
+          "committed_to": [
+            "Fred Mitro"
+          ],
+          "matter": "M6",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0247",
+          "m0250"
+        ]
+      },
+      "result_id": "g014"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0247",
+          "committed_by": "Fred Mitro",
+          "kind": "本人交办",
+          "committed_to": [
+            "Ross Newlin"
+          ],
+          "matter": "M6",
+          "due_date": null,
+          "status": "已转交",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0247",
+          "m0251"
+        ]
+      },
+      "result_id": "g015"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0248",
+          "committed_by": "Gus Eghneim",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Don Miller",
+            "Benjamin Rogers",
+            "Dave Kellermeyer",
+            "Pete McCormick",
+            "Merle Churchill",
+            "Chris Norris",
+            "Ross Newlin",
+            "Mitch Robinson"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0248",
+          "m0253"
+        ]
+      },
+      "result_id": "g016"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0249",
+          "committed_by": "Mitch Robinson",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M6",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0249",
+          "m0250"
+        ]
+      },
+      "result_id": "g017"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M7",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0254",
+          "m0255",
+          "m0256",
+          "m0261"
+        ]
+      },
+      "result_id": "g018"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0254",
+          "committed_by": "Don Miller",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson",
+            "Ross Newlin",
+            "Chris Norris",
+            "Jeffrey Keenan"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0254"
+        ]
+      },
+      "result_id": "g019"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0254",
+          "committed_by": "Mitch Robinson",
+          "kind": "本人交办",
+          "committed_to": [
+            "Don Miller",
+            "Ross Newlin",
+            "Chris Norris",
+            "Jeffrey Keenan"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0254",
+          "m0256"
+        ]
+      },
+      "result_id": "g020"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0254",
+          "committed_by": "Ross Newlin",
+          "kind": "本人交办",
+          "committed_to": [
+            "Don Miller",
+            "Mitch Robinson",
+            "Chris Norris",
+            "Jeffrey Keenan"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0254"
+        ]
+      },
+      "result_id": "g021"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0254",
+          "committed_by": "Chris Norris",
+          "kind": "本人交办",
+          "committed_to": [
+            "Don Miller",
+            "Mitch Robinson",
+            "Ross Newlin",
+            "Jeffrey Keenan"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0254"
+        ]
+      },
+      "result_id": "g022"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0254",
+          "committed_by": "Jeffrey Keenan",
+          "kind": "本人交办",
+          "committed_to": [
+            "Don Miller",
+            "Mitch Robinson",
+            "Ross Newlin",
+            "Chris Norris"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0254"
+        ]
+      },
+      "result_id": "g023"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0257",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Susan Flanagan"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0257"
+        ]
+      },
+      "result_id": "g024"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M9",
+          "status": "进行中",
+          "owner_role": "仅知悉",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0259"
+        ]
+      },
+      "result_id": "g025"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0261",
+          "committed_by": "Patrick Maloy",
+          "kind": "本人交办",
+          "committed_to": [
+            "Matthew F Gockerman",
+            "Warren Schick"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0261"
+        ]
+      },
+      "result_id": "g026"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0261",
+          "committed_by": "Matthew F Gockerman",
+          "kind": "本人交办",
+          "committed_to": [
+            "Patrick Maloy",
+            "Warren Schick"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0261"
+        ]
+      },
+      "result_id": "g027"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0261",
+          "committed_by": "Warren Schick",
+          "kind": "本人交办",
+          "committed_to": [
+            "Patrick Maloy",
+            "Matthew F Gockerman"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0261"
+        ]
+      },
+      "result_id": "g028"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0221",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Dana Smith"
+          ],
+          "matter": "M4",
+          "due_date": "2000-10-26",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0221"
+        ]
+      },
+      "result_id": "g029"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 1."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g002",
+        "changes": {
+          "next_deadline": "2000-10-25"
+        },
+        "evidence": [
+          "m0224",
+          "m0225",
+          "m0229",
+          "m0230",
+          "m0232",
+          "m0233",
+          "m0248",
+          "m0268",
+          "m0270",
+          "m0272",
+          "m0274",
+          "m0276",
+          "m0285",
+          "m0294",
+          "m0298",
+          "m0301"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g003",
+        "changes": {
+          "owner_role": "主导",
+          "next_deadline": "2000-10-25"
+        },
+        "evidence": [
+          "m0224",
+          "m0248",
+          "m0272",
+          "m0274",
+          "m0276",
+          "m0285",
+          "m0294",
+          "m0298",
+          "m0301"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g013",
+        "changes": {
+          "owner_role": "主导",
+          "next_deadline": "2000-10-26"
+        },
+        "evidence": [
+          "m0246",
+          "m0253",
+          "m0257",
+          "m0273",
+          "m0278",
+          "m0279",
+          "m0280",
+          "m0281",
+          "m0286",
+          "m0287",
+          "m0291",
+          "m0296"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g025",
+        "changes": {
+          "status": "等待"
+        },
+        "evidence": [
+          "m0259",
+          "m0287"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0264",
+          "committed_by": "Jim Homco",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Benjamin Rogers"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0275"
+        },
+        "evidence": [
+          "m0264",
+          "m0275"
+        ]
+      },
+      "result_id": "g030"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0268",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Jane Kravcik Murphy"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0268"
+        ]
+      },
+      "result_id": "g031"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0269",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Fabian Lipp"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0269"
+        ]
+      },
+      "result_id": "g032"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0272",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Jane Kravcik Murphy"
+          ],
+          "matter": "M2",
+          "due_date": "2000-10-25",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0272"
+        ]
+      },
+      "result_id": "g033"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0274",
+          "committed_by": "Dave Kellermeyer",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0274"
+        ]
+      },
+      "result_id": "g034"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0279",
+          "committed_by": "Jim Homco",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M3",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0286"
+        },
+        "evidence": [
+          "m0279",
+          "m0286"
+        ]
+      },
+      "result_id": "g035"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0281",
+          "committed_by": "Richard Broussard",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M3",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0287"
+        },
+        "evidence": [
+          "m0281",
+          "m0287"
+        ]
+      },
+      "result_id": "g036"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0287",
+          "committed_by": "Richard Broussard",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Benjamin Rogers"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0287"
+        ]
+      },
+      "result_id": "g037"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0296",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Susan Flanagan",
+            "Donna Mullinax"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0296"
+        ]
+      },
+      "result_id": "g038"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M1",
+          "status": "进行中",
+          "owner_role": "参与",
+          "next_deadline": "2000-11-02"
+        },
+        "evidence": [
+          "m0299"
+        ]
+      },
+      "result_id": "g039"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 2."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g001",
+        "changes": {
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0220",
+          "m0221",
+          "m0302",
+          "m0304",
+          "m0309",
+          "m0324",
+          "m0337",
+          "m0341"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g002",
+        "changes": {
+          "next_deadline": "2000-11-30"
+        },
+        "evidence": [
+          "m0224",
+          "m0225",
+          "m0229",
+          "m0230",
+          "m0232",
+          "m0233",
+          "m0248",
+          "m0268",
+          "m0270",
+          "m0272",
+          "m0274",
+          "m0276",
+          "m0285",
+          "m0294",
+          "m0298",
+          "m0301",
+          "m0317",
+          "m0320",
+          "m0321"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g003",
+        "changes": {
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0224",
+          "m0248",
+          "m0272",
+          "m0274",
+          "m0276",
+          "m0285",
+          "m0294",
+          "m0298",
+          "m0301",
+          "m0321"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g010",
+        "changes": {
+          "next_deadline": "2000-10-31"
+        },
+        "evidence": [
+          "m0231",
+          "m0235",
+          "m0238",
+          "m0239",
+          "m0241",
+          "m0242",
+          "m0247",
+          "m0250",
+          "m0251",
+          "m0252",
+          "m0267",
+          "m0289",
+          "m0293",
+          "m0342"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g013",
+        "changes": {
+          "next_deadline": "2000-10-30"
+        },
+        "evidence": [
+          "m0246",
+          "m0253",
+          "m0257",
+          "m0273",
+          "m0278",
+          "m0279",
+          "m0280",
+          "m0281",
+          "m0286",
+          "m0287",
+          "m0291",
+          "m0296",
+          "m0342"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g033",
+        "changes": {
+          "status": "逾期未兑现"
+        },
+        "evidence": [
+          "m0272",
+          "m0321"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g039",
+        "changes": {
+          "status": "等待"
+        },
+        "evidence": [
+          "m0299",
+          "m0303",
+          "m0313"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0304",
+          "committed_by": "Mitch Robinson",
+          "kind": "本人交办",
+          "committed_to": [
+            "Jeffrey Keenan",
+            "Chris Norris",
+            "Ross Newlin",
+            "Dave Kellermeyer"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "已取消",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0304",
+          "m0309"
+        ]
+      },
+      "result_id": "g040"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0304",
+          "committed_by": "Jeffrey Keenan",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson",
+            "Chris Norris",
+            "Ross Newlin",
+            "Dave Kellermeyer"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "已取消",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0304",
+          "m0309"
+        ]
+      },
+      "result_id": "g041"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0304",
+          "committed_by": "Chris Norris",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson",
+            "Jeffrey Keenan",
+            "Ross Newlin",
+            "Dave Kellermeyer"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "已取消",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0304",
+          "m0309"
+        ]
+      },
+      "result_id": "g042"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0304",
+          "committed_by": "Ross Newlin",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson",
+            "Jeffrey Keenan",
+            "Chris Norris",
+            "Dave Kellermeyer"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "已取消",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0304",
+          "m0309"
+        ]
+      },
+      "result_id": "g043"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0304",
+          "committed_by": "Dave Kellermeyer",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson",
+            "Jeffrey Keenan",
+            "Chris Norris",
+            "Ross Newlin"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "已取消",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0304",
+          "m0309"
+        ]
+      },
+      "result_id": "g044"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0305",
+          "committed_by": "Mitch Robinson",
+          "kind": "本人交办",
+          "committed_to": [
+            "Jeffrey Keenan",
+            "Chris Norris",
+            "Ross Newlin",
+            "Dave Kellermeyer",
+            "Pete McCormick"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0305"
+        ]
+      },
+      "result_id": "g045"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0305",
+          "committed_by": "Jeffrey Keenan",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson",
+            "Chris Norris",
+            "Ross Newlin",
+            "Dave Kellermeyer",
+            "Pete McCormick"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0305"
+        ]
+      },
+      "result_id": "g046"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0305",
+          "committed_by": "Chris Norris",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson",
+            "Jeffrey Keenan",
+            "Ross Newlin",
+            "Dave Kellermeyer",
+            "Pete McCormick"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0305"
+        ]
+      },
+      "result_id": "g047"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0305",
+          "committed_by": "Ross Newlin",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson",
+            "Jeffrey Keenan",
+            "Chris Norris",
+            "Dave Kellermeyer",
+            "Pete McCormick"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0305"
+        ]
+      },
+      "result_id": "g048"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0305",
+          "committed_by": "Dave Kellermeyer",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson",
+            "Jeffrey Keenan",
+            "Chris Norris",
+            "Ross Newlin",
+            "Pete McCormick"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0305"
+        ]
+      },
+      "result_id": "g049"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0305",
+          "committed_by": "Pete McCormick",
+          "kind": "本人交办",
+          "committed_to": [
+            "Mitch Robinson",
+            "Jeffrey Keenan",
+            "Chris Norris",
+            "Ross Newlin",
+            "Dave Kellermeyer"
+          ],
+          "matter": "M2",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0317"
+        },
+        "evidence": [
+          "m0305",
+          "m0317"
+        ]
+      },
+      "result_id": "g050"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0308",
+          "committed_by": "Gus Eghneim",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M2",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0316"
+        },
+        "evidence": [
+          "m0308",
+          "m0316"
+        ]
+      },
+      "result_id": "g051"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0328",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Don Miller"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0328"
+        ]
+      },
+      "result_id": "g052"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M5",
+          "status": "等待",
+          "owner_role": "仅知悉",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0330"
+        ]
+      },
+      "result_id": "g053"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0336",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Fabian Lipp"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0336"
+        ]
+      },
+      "result_id": "g054"
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g029",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0324"
+        },
+        "evidence": [
+          "m0221",
+          "m0324"
+        ]
+      }
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 3."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g001",
+        "changes": {
+          "next_deadline": "2000-10-31"
+        },
+        "evidence": [
+          "m0220",
+          "m0221",
+          "m0302",
+          "m0304",
+          "m0309",
+          "m0324",
+          "m0337",
+          "m0341",
+          "m0343",
+          "m0345",
+          "m0349",
+          "m0353",
+          "m0357",
+          "m0365",
+          "m0367",
+          "m0374",
+          "m0375",
+          "m0379",
+          "m0382"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g002",
+        "changes": {
+          "next_deadline": "2000-10-31"
+        },
+        "evidence": [
+          "m0224",
+          "m0225",
+          "m0229",
+          "m0230",
+          "m0232",
+          "m0233",
+          "m0248",
+          "m0268",
+          "m0270",
+          "m0272",
+          "m0274",
+          "m0276",
+          "m0285",
+          "m0294",
+          "m0298",
+          "m0301",
+          "m0317",
+          "m0320",
+          "m0321",
+          "m0356",
+          "m0358",
+          "m0359",
+          "m0360",
+          "m0361",
+          "m0362",
+          "m0368",
+          "m0372",
+          "m0373",
+          "m0381"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g013",
+        "changes": {
+          "next_deadline": "2000-11-30"
+        },
+        "evidence": [
+          "m0246",
+          "m0253",
+          "m0257",
+          "m0273",
+          "m0278",
+          "m0279",
+          "m0280",
+          "m0281",
+          "m0286",
+          "m0287",
+          "m0291",
+          "m0296",
+          "m0342",
+          "m0344",
+          "m0346",
+          "m0347",
+          "m0348",
+          "m0353"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g039",
+        "changes": {
+          "owner_role": "主导"
+        },
+        "evidence": [
+          "m0299",
+          "m0303",
+          "m0313",
+          "m0351",
+          "m0366",
+          "m0370",
+          "m0376"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0345",
+          "committed_by": "Stuart Zisman",
+          "kind": "本人交办",
+          "committed_to": [
+            "Jeffrey Keenan"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0345",
+          "m0349"
+        ]
+      },
+      "result_id": "g055"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0345",
+          "committed_by": "Jeffrey Keenan",
+          "kind": "本人交办",
+          "committed_to": [
+            "Stuart Zisman"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0345",
+          "m0353"
+        ]
+      },
+      "result_id": "g056"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0353",
+          "committed_by": "Jeffrey Keenan",
+          "kind": "本人交办",
+          "committed_to": [
+            "Dave Kellermeyer",
+            "Gus Eghneim"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0353"
+        ]
+      },
+      "result_id": "g057"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0353",
+          "committed_by": "Dave Kellermeyer",
+          "kind": "本人交办",
+          "committed_to": [
+            "Jeffrey Keenan",
+            "Gus Eghneim"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0353"
+        ]
+      },
+      "result_id": "g058"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0353",
+          "committed_by": "Gus Eghneim",
+          "kind": "本人交办",
+          "committed_to": [
+            "Jeffrey Keenan",
+            "Dave Kellermeyer"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0353"
+        ]
+      },
+      "result_id": "g059"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0357",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "John Daigh"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0357"
+        ]
+      },
+      "result_id": "g060"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0361",
+          "committed_by": "Ron Coker",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M8",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0360",
+          "m0361"
+        ]
+      },
+      "result_id": "g061"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0360",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Jane Kravcik Murphy"
+          ],
+          "matter": "M8",
+          "due_date": "2000-10-30",
+          "status": "逾期未兑现",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0360"
+        ]
+      },
+      "result_id": "g062"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0366",
+          "committed_by": "Jinsung Myung",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0370"
+        },
+        "evidence": [
+          "m0366",
+          "m0370"
+        ]
+      },
+      "result_id": "g063"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0368",
+          "committed_by": "Fred Mitro",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0368",
+          "m0381"
+        ]
+      },
+      "result_id": "g064"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0373",
+          "committed_by": "Dave Kellermeyer",
+          "kind": "本人交办",
+          "committed_to": [
+            "Gus Eghneim"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0373"
+        ]
+      },
+      "result_id": "g065"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0373",
+          "committed_by": "Gus Eghneim",
+          "kind": "本人交办",
+          "committed_to": [
+            "Dave Kellermeyer"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0373"
+        ]
+      },
+      "result_id": "g066"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 4."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g001",
+        "changes": {
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0220",
+          "m0221",
+          "m0302",
+          "m0304",
+          "m0309",
+          "m0324",
+          "m0337",
+          "m0341",
+          "m0343",
+          "m0345",
+          "m0349",
+          "m0353",
+          "m0357",
+          "m0365",
+          "m0367",
+          "m0374",
+          "m0375",
+          "m0379",
+          "m0382",
+          "m0389",
+          "m0394",
+          "m0395"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g002",
+        "changes": {
+          "next_deadline": "2000-11-30"
+        },
+        "evidence": [
+          "m0224",
+          "m0225",
+          "m0229",
+          "m0230",
+          "m0232",
+          "m0233",
+          "m0248",
+          "m0268",
+          "m0270",
+          "m0272",
+          "m0274",
+          "m0276",
+          "m0285",
+          "m0294",
+          "m0298",
+          "m0301",
+          "m0317",
+          "m0320",
+          "m0321",
+          "m0356",
+          "m0358",
+          "m0359",
+          "m0360",
+          "m0361",
+          "m0362",
+          "m0368",
+          "m0372",
+          "m0373",
+          "m0381",
+          "m0385",
+          "m0388",
+          "m0391",
+          "m0399",
+          "m0413",
+          "m0416",
+          "m0417",
+          "m0418",
+          "m0419"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g010",
+        "changes": {
+          "next_deadline": "2000-11-30"
+        },
+        "evidence": [
+          "m0231",
+          "m0235",
+          "m0238",
+          "m0239",
+          "m0241",
+          "m0242",
+          "m0247",
+          "m0250",
+          "m0251",
+          "m0252",
+          "m0267",
+          "m0289",
+          "m0293",
+          "m0342",
+          "m0396",
+          "m0397"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g053",
+        "changes": {
+          "owner_role": "主导",
+          "next_deadline": "2000-11-03"
+        },
+        "evidence": [
+          "m0330",
+          "m0350",
+          "m0363",
+          "m0400",
+          "m0401",
+          "m0409"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g061",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0404"
+        },
+        "evidence": [
+          "m0360",
+          "m0361",
+          "m0404"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0390",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Amy H. Wright"
+          ],
+          "matter": "M3",
+          "due_date": "2000-10-31",
+          "status": "逾期未兑现",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0390"
+        ]
+      },
+      "result_id": "g067"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0423",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Amy H. Wright",
+            "Susan Flanagan",
+            "Scott Miller"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0423"
+        ]
+      },
+      "result_id": "g068"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0425",
+          "committed_by": "Susan Flanagan",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0425"
+        ]
+      },
+      "result_id": "g069"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0401",
+          "committed_by": "Benjamin Rogers",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Don Miller"
+          ],
+          "matter": "M5",
+          "due_date": "2000-11-03",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0401"
+        ]
+      },
+      "result_id": "g070"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 5."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ]
+]

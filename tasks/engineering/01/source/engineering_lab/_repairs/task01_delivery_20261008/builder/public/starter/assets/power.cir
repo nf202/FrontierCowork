@@ -1,0 +1,12 @@
+* CC0 synthetic smoke netlist; no expected answer is encoded
+.param VIN=5
+V1 in 0 {VIN}
+Rload out 0 0.625
+Cout out 0 100u
+Rwire in out 0.2
+* Explicit tstart/tmax keeps the transient syntax portable across the pinned
+* ngspice 39 and the Linux reference image.  `startup` is not a valid token in
+* this ngspice build and made the pristine starter fail before any ECO work.
+.tran 1u 1m 0 1u
+.print tran v(in) v(out)
+.end

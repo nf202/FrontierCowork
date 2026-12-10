@@ -1,0 +1,517 @@
+{
+  "task_id": "CB-R2-016",
+  "original_manifest_sha256": "50dca7c444c28b7ef8e6173f377e1dca84be3b8e91f6f9de501f53e09ff2c20e",
+  "current_construction_review_sha256": "657b295f873cc54f05f25ead6236cb550b5a63d2220eec35239dd9a3d53d5852",
+  "review_scope": "Original signed bytes remain the construction basis. Publication changes below require their own acceptance; historical reviews are retained without rewriting.",
+  "transformations": [],
+  "source_pointer_files": [],
+  "public_runtime_files_unchanged": 235,
+  "public_runtime_paths_amended": 0,
+  "amendment_files_added": [],
+  "original_source_path_semantics": "Historical source paths identify internal acquisition snapshots; consult the source pointer files for originals omitted from this publication copy.",
+  "model_or_final_feature_acceptance": false,
+  "composition_candidate": {
+    "schema": "historical27-composition-v1",
+    "base_v6_archive_sha256": "e3a90f8760244c5c5fb59db667b3e19cdc100a054ee9cb1dd124602e7c40e155",
+    "prior_v6_task_manifest_sha256": "321165121c1a80f1c662d4e2075ed5f3f3d7c0135eeb461e34f3c5da809b65d2",
+    "changes": [
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-01/tests/docker-compose.yaml",
+        "before_sha256": "68f4d15d615c7f253f8dc1772161364db71c6550f25c31189e5c622bdeccd814",
+        "after_sha256": "ba2f4676239a3b3cf143ed39a5be2a626b1dcd28c833fa2a017bd01cded79de7",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "new_transport_packaging"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-01/tests/verifier-payload/6109d69dba1afdf0f5c02b1c20446e525891b8ee2a618ecc712c311e0155e2cd.tar",
+        "before_sha256": "332aa66cf6a4a91cd3e65900a693c3fe128fb717cb87587d861c209ff4749979",
+        "after_sha256": "20e0425874a68ee3e67817646a4fe1e0eb3eef9c14220cca5ea822b15b51525f",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-02/tests/docker-compose.yaml",
+        "before_sha256": "6e90172e68c4d0b4b94c774d447ceca1828dbf21b8dc4a7be6a6e508f0857cf3",
+        "after_sha256": "936cc6458d1732ecb0716894032a15a09c4fd2c69ad46c7c5f723e2159a4c0a3",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "new_transport_packaging"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-02/tests/verifier-payload/e75e5482c545f2af8b58e5f851f644d6ebb0f8031b4f6d3ce76d0d13aedad6a7.tar",
+        "before_sha256": "77918b93c8509862d0bf0cd7cf98c961638bdd4a518c16417a08bf9b7fecc113",
+        "after_sha256": "edd523f7eb8128f88d9b6641f2f216bc37ec8853546aff86b1b1b16584417301",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-03/tests/docker-compose.yaml",
+        "before_sha256": "3208a5011dfd210dba4a8050c5091cdd277a57ecdc42041a989f6deac683131c",
+        "after_sha256": "5af474ea4b89a5dc673d585e417c7397266ebe02368dce7fa375f94673123b8c",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "new_transport_packaging"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-03/tests/verifier-payload/79783c15cd0673bf8bd03b9826834af5fac54d424112209d19a5cdbbfa3e73c8.tar",
+        "before_sha256": "0e6fa1b21591e651665c0e31d17a5d05315ad07de60de2554bccdb1f825d8b32",
+        "after_sha256": "34995ebb40edc84297fd5c2e15c9352c1cbe3c35202cdac56f5935112c88ff4b",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-04/tests/verifier-payload/a98b7f82872d8a67d907a0b38bae3f384bb09c1794ef2020f8f31d8ce960a64e.tar",
+        "before_sha256": "e06b6e75409a3dd457b095f84e574fce0384dc300edbf2127178dc6daae79ca4",
+        "after_sha256": null,
+        "before_mode": 420,
+        "after_mode": null,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-04/tests/Dockerfile",
+        "before_sha256": "8fde36accca44738c1c2c17b6daa498cb3c9c3770d54e38b37223fdac7525548",
+        "after_sha256": "c8226ce28f6139c9b0f18e8477e243d7b445b5b7cc4305115fc3f1792f3e9293",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-04/tests/context.sha256",
+        "before_sha256": "a98b7f82872d8a67d907a0b38bae3f384bb09c1794ef2020f8f31d8ce960a64e",
+        "after_sha256": "4c75f1891e7c04733e08d125bf70fc662d51df888f88febcdcd158879eebd0b2",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-04/tests/docker-compose.yaml",
+        "before_sha256": "a658d34b21ebbf987948988e6c3d5b93e7712518d22ad008290599ce85fb25c6",
+        "after_sha256": "7581d21e11e6b78f5e7136fb86c2a5bd49bdeafeb56a445dd415c928ab6f575d",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "new_transport_packaging"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-04/tests/evaluate.py",
+        "before_sha256": "86562ec10d975719a1c6701d8765a2275e0b3ac7514f922cd0ca8187a564c43c",
+        "after_sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-04/tests/review_rows.py",
+        "before_sha256": null,
+        "after_sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-04/tests/verifier-payload/4c75f1891e7c04733e08d125bf70fc662d51df888f88febcdcd158879eebd0b2.tar",
+        "before_sha256": null,
+        "after_sha256": "c8cad0fd789e3a814485635a4220b875ac12b23d5f5cc368ed0ac3cef726b50c",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-05/tests/verifier-payload/50f195a5d8d5c927262a66560704d8fc8e8f37dc0ed2d5e1acca381b50027fbc.tar",
+        "before_sha256": "2f784f21619d0f3a882d854cce2c0dedf4c951d4ce37a88be816f1fdc51658ce",
+        "after_sha256": null,
+        "before_mode": 420,
+        "after_mode": null,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-05/tests/Dockerfile",
+        "before_sha256": "7cd35e61e3e6e21f2df13ca1e3678cd544e3a07e34c2ad1a81ec307a0d35b505",
+        "after_sha256": "215ed0642cfcaf27d8d5bade3f755588a9297cc11c4a4983eca6e37d1e818ebe",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-05/tests/context.sha256",
+        "before_sha256": "50f195a5d8d5c927262a66560704d8fc8e8f37dc0ed2d5e1acca381b50027fbc",
+        "after_sha256": "7eaf2f694ebf6b2763292530328dfacdf4565761640008ec966b07f1dc10939f",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-05/tests/docker-compose.yaml",
+        "before_sha256": "4239e72cd97e1ed92bc6846631ebd41b5edede7b517e8fd1ddf8c10d5e19c672",
+        "after_sha256": "36052196a592bb134448d20a9dcc36fc8303eeb0a74a4d14470fe38d62061535",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "new_transport_packaging"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-05/tests/evaluate.py",
+        "before_sha256": "86562ec10d975719a1c6701d8765a2275e0b3ac7514f922cd0ca8187a564c43c",
+        "after_sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-05/tests/review_rows.py",
+        "before_sha256": null,
+        "after_sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-05/tests/verifier-payload/7eaf2f694ebf6b2763292530328dfacdf4565761640008ec966b07f1dc10939f.tar",
+        "before_sha256": null,
+        "after_sha256": "0b04097f62fb8da0746656bd91d03e2204065f6c062c569e15eac28cca433253",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-06/tests/verifier-payload/4dbd4f47efff0db7fa0ee8dca45919d1a46b7fe5a0940a89409db375acf94fc2.tar",
+        "before_sha256": "064dab9ec60d87862834e0efd68a07f628e25dfb29c31606fa3ce4553bfd306f",
+        "after_sha256": null,
+        "before_mode": 420,
+        "after_mode": null,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-06/tests/Dockerfile",
+        "before_sha256": "ee42e4f581e2cf67ac7f0841b4358e68ffbba3761dd7c6526095b80bc19ebe3a",
+        "after_sha256": "efbc8d82a493eea1a50702be4dda5e009cb7aef382a239d16599e64c0006e60c",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-06/tests/context.sha256",
+        "before_sha256": "4dbd4f47efff0db7fa0ee8dca45919d1a46b7fe5a0940a89409db375acf94fc2",
+        "after_sha256": "deb75cf01d717e1cf1a0fba8ebe651e803b2d4f6735a5d98a155a3aa45c26f29",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-06/tests/docker-compose.yaml",
+        "before_sha256": "a992690505af88a145e964357a1db1b3d986467eb8fe3ddca5fb264249d8c64e",
+        "after_sha256": "3ee5c8a6554412b87608dfd7c21d4d621dd24c0c4be4e3afb45caad7c9c908d2",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "new_transport_packaging"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-06/tests/evaluate.py",
+        "before_sha256": "86562ec10d975719a1c6701d8765a2275e0b3ac7514f922cd0ca8187a564c43c",
+        "after_sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-06/tests/review_rows.py",
+        "before_sha256": null,
+        "after_sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-06/tests/verifier-payload/deb75cf01d717e1cf1a0fba8ebe651e803b2d4f6735a5d98a155a3aa45c26f29.tar",
+        "before_sha256": null,
+        "after_sha256": "1d6fe7838287c8c69f7df5bec60a5b31aae0ac48d9832aa314fa1149a18c3dfc",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-07/tests/verifier-payload/3275795775e1b0df33648093cb33c16c96ade009813cc9156265df81cf25d6d8.tar",
+        "before_sha256": "91d9a9e10864b2d75e76a706ba296d8503d4efbc2280b38765d611618f11e2f3",
+        "after_sha256": null,
+        "before_mode": 420,
+        "after_mode": null,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-07/tests/Dockerfile",
+        "before_sha256": "35113cf7fbec7dd205a5d4f3e570494146c1ff8311a8abd0c24a3f33af83821e",
+        "after_sha256": "a4a81a9c2afa6664dbf272c651d4231b25703807e5f8e286f715e35a3b289073",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-07/tests/context.sha256",
+        "before_sha256": "3275795775e1b0df33648093cb33c16c96ade009813cc9156265df81cf25d6d8",
+        "after_sha256": "0af1abd1d1c62b6fbc7f12e5908f4d41f9f494f8bb18cc19a892134f9bed9432",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-07/tests/docker-compose.yaml",
+        "before_sha256": "8562be57bfd64a44230ae6f655225a4099aef852bdffc4986fb0709379ae2b72",
+        "after_sha256": "1efbcb37437ff90eb30ddb831db37d91d855d5643bf213a793784d6167c59c99",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "new_transport_packaging"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-07/tests/evaluate.py",
+        "before_sha256": "86562ec10d975719a1c6701d8765a2275e0b3ac7514f922cd0ca8187a564c43c",
+        "after_sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-07/tests/review_rows.py",
+        "before_sha256": null,
+        "after_sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-07/tests/verifier-payload/0af1abd1d1c62b6fbc7f12e5908f4d41f9f494f8bb18cc19a892134f9bed9432.tar",
+        "before_sha256": null,
+        "after_sha256": "4ef65253583a203f5fa26842d03e332471efd363ea0e64185d1ccf81acb4b2be",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-08/tests/verifier-payload/d91219fa2ca1ad8a918b437f25a4982a05a9cadbcc55378e7f774ed6a14bb39f.tar",
+        "before_sha256": "8fc896a4b440b4254e425640da5e6f68a87ca4d9e80b48e9bbe34ce8914e0540",
+        "after_sha256": null,
+        "before_mode": 420,
+        "after_mode": null,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-08/tests/Dockerfile",
+        "before_sha256": "49fc3ffa8284b5cf68fdf0a42fe5300b2af879c28c0651f60bcf294187df27f2",
+        "after_sha256": "13cca870af586d6be6a3640bc0c88e0a8be1d56a65a6762270259ebda1008d49",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-08/tests/context.sha256",
+        "before_sha256": "d91219fa2ca1ad8a918b437f25a4982a05a9cadbcc55378e7f774ed6a14bb39f",
+        "after_sha256": "ddc1d1e2fa119eaac8424c70c526cd54d98cde73b6729dace470bda782a831f1",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-08/tests/docker-compose.yaml",
+        "before_sha256": "c2f9d17ccbcf10e01a9fb2906ed4d58ca034fc30cc22dea43776fea7c912087b",
+        "after_sha256": "ed48fb4c77cb1bd4f58c3d637a5014495360252e6b1f600fec37720c68bae5f5",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "new_transport_packaging"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-08/tests/evaluate.py",
+        "before_sha256": "86562ec10d975719a1c6701d8765a2275e0b3ac7514f922cd0ca8187a564c43c",
+        "after_sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-08/tests/review_rows.py",
+        "before_sha256": null,
+        "after_sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-08/tests/verifier-payload/ddc1d1e2fa119eaac8424c70c526cd54d98cde73b6729dace470bda782a831f1.tar",
+        "before_sha256": null,
+        "after_sha256": "c3a572f9c0ed49c2f620fba40214ad23a072e0af25d74b579748860dd667e043",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-09/tests/verifier-payload/ab0d7c1ffd687770cd445a755325029e6b3b67dc99e7914d85cfbcefb8a10f60.tar",
+        "before_sha256": "cd7f13cee36aaeeabfeb5782f79e4d5f856dca7a73bd36aec90972249a2f9ef3",
+        "after_sha256": null,
+        "before_mode": 420,
+        "after_mode": null,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-09/tests/Dockerfile",
+        "before_sha256": "715b6dab7faf6ae2f8189e0da8f7180cd53c4da04b86435e386c2f6dcff947a8",
+        "after_sha256": "6df8299764365e127b30e933af70b16259ae7dcba7dd2a32d431d216a93522d2",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-09/tests/context.sha256",
+        "before_sha256": "ab0d7c1ffd687770cd445a755325029e6b3b67dc99e7914d85cfbcefb8a10f60",
+        "after_sha256": "f8868045426424fdf4656291c2b796c04669276f8230dc9f6ec2561438bafadd",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-09/tests/docker-compose.yaml",
+        "before_sha256": "55e1448d6e93ca7bcfac0c0f5762cd4a935652b114fc052fe91f7d5a0bb8f64b",
+        "after_sha256": "ee08b87158508b4f9e0c2e6c1f1919340c0c7e8f5cbf1ed9d56390ea6952949f",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "new_transport_packaging"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-09/tests/evaluate.py",
+        "before_sha256": "86562ec10d975719a1c6701d8765a2275e0b3ac7514f922cd0ca8187a564c43c",
+        "after_sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-09/tests/review_rows.py",
+        "before_sha256": null,
+        "after_sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-09/tests/verifier-payload/f8868045426424fdf4656291c2b796c04669276f8230dc9f6ec2561438bafadd.tar",
+        "before_sha256": null,
+        "after_sha256": "c13acb82c6f5a5ef4587f3c3a4a1fefbb26145a5160e45f35bea714aecb04f30",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-10/tests/verifier-payload/2557d22d5a1938adc5877bfc68b86689adf745a0d02c5cee381568c40df60446.tar",
+        "before_sha256": "612a7548c752248c398ff2c2154555c8547017a0fb18d11ba376416fb51a4ff7",
+        "after_sha256": null,
+        "before_mode": 420,
+        "after_mode": null,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-10/tests/Dockerfile",
+        "before_sha256": "15db8cfa4e8d2d3f90961851483204075f1e1b9fea03ad2ee2cc9303cfce5581",
+        "after_sha256": "56a054260229ea258e2cf90260a8e95f4c7dc6d2e280dfe9b02e488feedd5f35",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-10/tests/context.sha256",
+        "before_sha256": "2557d22d5a1938adc5877bfc68b86689adf745a0d02c5cee381568c40df60446",
+        "after_sha256": "fcc286abefbcb20ce8ad64c42a69cc93c6c032c6e9c480050d70fe44eee3adce",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-10/tests/docker-compose.yaml",
+        "before_sha256": "b067c86295f4a5a678da7bb1f119ca5f70da2d1e6ed5cf94145f37e3856c0e85",
+        "after_sha256": "a3a2736e4c576ec0dfeb84c1cbf887c2b300762d2c693d4c938dc8ee3e8e9b5e",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "new_transport_packaging"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-10/tests/evaluate.py",
+        "before_sha256": "86562ec10d975719a1c6701d8765a2275e0b3ac7514f922cd0ca8187a564c43c",
+        "after_sha256": "c2a35b9d090e4ccb744fe4e2f0a08a4c5bb71e503383f6b6434186ca44450932",
+        "before_mode": 420,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-10/tests/review_rows.py",
+        "before_sha256": null,
+        "after_sha256": "f01e8b3c40ae45ca8e165e76d89a89b76face7c2f3683d7b7aeae8127159b759",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      },
+      {
+        "task_id": "CB-R2-016",
+        "path": "steps/stage-10/tests/verifier-payload/fcc286abefbcb20ce8ad64c42a69cc93c6c032c6e9c480050d70fe44eee3adce.tar",
+        "before_sha256": null,
+        "after_sha256": "d63f6a2caf0fa6f79917167398812024adbd6d9bacaa4eaa5a8c43f0466764ea",
+        "before_mode": null,
+        "after_mode": 420,
+        "layer": "post_v6_reviewed_overlay"
+      }
+    ],
+    "independent_acceptance": false,
+    "model_run": false
+  }
+}

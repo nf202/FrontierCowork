@@ -1,0 +1,104 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "percent_scale_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "native_title_legend_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "native_chart_title",
+      "expected_pass": false
+    },
+    {
+      "name": "hidden_legend_entries",
+      "expected_pass": false
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "typical_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "broken_dependency",
+      "expected_pass": false
+    },
+    {
+      "name": "omitted_branch",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_review_denominator",
+      "expected_pass": false
+    },
+    {
+      "name": "unreported_zero",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_chart_cache",
+      "expected_pass": false
+    },
+    {
+      "name": "stale_embedded",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_cohort",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_percent_axis",
+      "expected_pass": false
+    },
+    {
+      "name": "deleted_point_label",
+      "expected_pass": false
+    },
+    {
+      "name": "stale_literal_label",
+      "expected_pass": false
+    },
+    {
+      "name": "offcanvas_chart",
+      "expected_pass": false
+    },
+    {
+      "name": "stale_ppt_summary",
+      "expected_pass": false
+    },
+    {
+      "name": "missing_output",
+      "expected_pass": false
+    },
+    {
+      "name": "missing_sheet",
+      "expected_pass": false
+    },
+    {
+      "name": "raw_missing_blank_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "raw_missing_zero",
+      "expected_pass": false
+    },
+    {
+      "name": "summary_missing_blank",
+      "expected_pass": false
+    }
+  ]
+}

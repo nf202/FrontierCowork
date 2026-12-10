@@ -1,0 +1,242 @@
+{
+  "schema": "original-seven-input-six-runtime-source/v1",
+  "manifest_self_excluded": true,
+  "files": {
+    "ADAPTER.md": {
+      "bytes": 1332,
+      "sha256": "5ea235ba4f99b4506220a34af6d681a36bef7505618b2af5cbe47c3fb4668542",
+      "mode": 420
+    },
+    "PUBLIC_SELECTION.md": {
+      "bytes": 193,
+      "sha256": "ebff6c3fd35b530957a9fd46456be0337ea7965fd0c34cbb7d797ac18b3f1246",
+      "mode": 420
+    },
+    "README.md": {
+      "bytes": 5709,
+      "sha256": "bf7f4539d16ce55584c5b72deae8c002575aca97a9391fa02a4f50c5b401d934",
+      "mode": 420
+    },
+    "adapter_status.json": {
+      "bytes": 1237,
+      "sha256": "27c71dbd33daf9f36dae3607847c6865251fc842f12fdc0984ce76a391bad903",
+      "mode": 420
+    },
+    "environment/Dockerfile": {
+      "bytes": 510,
+      "sha256": "b89183d29e9bee1fbf2aaaf35b3ec1f8ca5e9e2f21015519e55deee36af724d5",
+      "mode": 420
+    },
+    "environment/bridge.json": {
+      "bytes": 71,
+      "sha256": "9aadd3855e00927cb67799baf1e638abaf15bb7122bd41243c5cb7cde481eb64",
+      "mode": 420
+    },
+    "environment/public/COMMISSION_R3.md": {
+      "bytes": 5641,
+      "sha256": "9ab219f796166fcddffcfb1c6a3a1a182570dfc515a2cab4d846b9c2b55208f4",
+      "mode": 420
+    },
+    "environment/public/SYNTHETIC_ORIGIN.json": {
+      "bytes": 2848,
+      "sha256": "2ada7ea42d9a4fcd26beafdf8648bc36fea3e074cdb07153cb050e0554886a91",
+      "mode": 420
+    },
+    "environment/public/blind_prompt.md": {
+      "bytes": 1215,
+      "sha256": "dd468547b236b043275f0436cc34efdfc10f5456d001bd3833adfd297db5ff05",
+      "mode": 420
+    },
+    "environment/public/mission_r3.json": {
+      "bytes": 2553,
+      "sha256": "b3e23d2eb6a2697d54bbd839d3f72fb382f96b58b90e3fe7a9ed4441ffb47204",
+      "mode": 420
+    },
+    "environment/public/runtime_manifest.json": {
+      "bytes": 791,
+      "sha256": "a69562884ebe2084268bfe8154099cf907a2051e2025a54e73b78e462200e3d3",
+      "mode": 420
+    },
+    "environment/public/runtime_plan.md": {
+      "bytes": 2823,
+      "sha256": "8e1114a7677d7e344fe8a96b0a6ef60d2dcaf046b7f65e4904040cd11e1fee7e",
+      "mode": 420
+    },
+    "environment/public/starter/README.md": {
+      "bytes": 2644,
+      "sha256": "caf60b79be286cdabe773345ff93b489eb051582b43001082d3a564654b7c57b",
+      "mode": 420
+    },
+    "environment/public/starter/control_seed.csv": {
+      "bytes": 413,
+      "sha256": "7325dbf3fed9c1ddf4fac5154aab125015e19458b2f7876b3474bcef885ac324",
+      "mode": 420
+    },
+    "environment/public/starter/docking_fixture_geometry.yaml": {
+      "bytes": 918,
+      "sha256": "867f2f4232d384f4c21f5a3d91627b9174ad4b7a4c268e06e786a5bc86b1ef46",
+      "mode": 420
+    },
+    "environment/public/starter/ephemeris.csv": {
+      "bytes": 1560,
+      "sha256": "4b46c2c0e84f0b30e4ffc639c4ecb4c6aa88f4c4dc235a6254dc883485dba042",
+      "mode": 420
+    },
+    "environment/public/starter/fixture_spec.yaml": {
+      "bytes": 440,
+      "sha256": "75e7001651e95074061763daeeb0670d608aba10c1b7cfb0ac937e2fe1a63d9e",
+      "mode": 420
+    },
+    "environment/public/starter/input/event_drop/README.md": {
+      "bytes": 295,
+      "sha256": "7746461699a3adaab91f2e22a8b97231df0c4d8ab3785c2d2852a03755898bdf",
+      "mode": 420
+    },
+    "environment/public/starter/mission_review.md": {
+      "bytes": 525,
+      "sha256": "275c982aeb10a2e5b363c669bb01a2cd3eafb9249af2fe8ce1ba573a718d066d",
+      "mode": 420
+    },
+    "environment/public/starter/runtime/engineering_runners.py": {
+      "bytes": 122,
+      "sha256": "7ec53f308c58c4e16fb55fd7a7a471a31d7e8bd00300a92225a4a0f7b89e7da9",
+      "mode": 420
+    },
+    "environment/public/starter/runtime/integrate.py": {
+      "bytes": 2058,
+      "sha256": "ed7fe32900082b0afaaadc012e2210a261b2708cd0c0df734f264d60a0191f91",
+      "mode": 420
+    },
+    "environment/public/starter/runtime/native_freecad_entry.py": {
+      "bytes": 161,
+      "sha256": "ce1130cb85916092368e8b6755ada54f69ce2fae8a5557dd45bddeff0612ebc8",
+      "mode": 420
+    },
+    "environment/public/starter/runtime/native_freecad_runner.py": {
+      "bytes": 1051,
+      "sha256": "096fbdaeb0040c3fff326e6b9482b946c64528e515d41c164867ebf7faedb87c",
+      "mode": 420
+    },
+    "environment/public/starter/runtime/readback_fixture.py": {
+      "bytes": 8132,
+      "sha256": "f2022126ecdf981ee8f1e4c81e519ebeb5532603fac452225c2da621c31a96d3",
+      "mode": 420
+    },
+    "environment/public/starter/runtime/run_pipeline.py": {
+      "bytes": 3170,
+      "sha256": "70fe47fba6d1a8be13b88e8f45cddb8f14905a68649dce88c9b2b7755f296015",
+      "mode": 420
+    },
+    "environment/public/starter/thermal_duty.csv": {
+      "bytes": 433,
+      "sha256": "dcff3dadc47eb2992c10b5a39758540b2e9e9cf9143ed51b82167ee89aa4fe79",
+      "mode": 420
+    },
+    "environment/public/starter/thruster.yaml": {
+      "bytes": 301,
+      "sha256": "739ee4372d2238563a0a1b486c339376770e553b20fa7f1dab6032026915ad5e",
+      "mode": 420
+    },
+    "instruction.md": {
+      "bytes": 2877,
+      "sha256": "09089327182f2b20bf41729fff91a7e763c849aede28c735e7e9b31a407aa3aa",
+      "mode": 420
+    },
+    "operator_host/cad_evaluator.py": {
+      "bytes": 5954,
+      "sha256": "f6ee61bac3cdebcfd91cba0d26a2b7c84043d57b445fd4cde3947b370c129c04",
+      "mode": 420
+    },
+    "operator_host/handler.py": {
+      "bytes": 19575,
+      "sha256": "0377a0e34edc44adbdf96c22aecd3634e6110c9674e1d3f8a9b468aa051ba354",
+      "mode": 420
+    },
+    "operator_host/native_output.py": {
+      "bytes": 5032,
+      "sha256": "e5688b231df9b3fcf1a5c02226e3c6a8aa91fa54dd22f0b3480bb770551bd10b",
+      "mode": 420
+    },
+    "operator_host/orbit_evaluator.py": {
+      "bytes": 7689,
+      "sha256": "f54caac7467c929748c38dd6b76af1608b29b8b8838ffb170afca08862490608",
+      "mode": 420
+    },
+    "operator_host/protected_geometry.py": {
+      "bytes": 2027,
+      "sha256": "b21b120ec195c39c69bf02b3d33b72078e9808341de70da11ad4b0e66ccd72a5",
+      "mode": 420
+    },
+    "solution/baseline.sh": {
+      "bytes": 153,
+      "sha256": "310bcc4829df69ce3ed7c3206358aae9f7f364878d1590343165603bfc717f8c",
+      "mode": 420
+    },
+    "solution/control.py": {
+      "bytes": 1673,
+      "sha256": "c3d62a24e9efa761d1a298ecc61963c6b0a988fba3461b93105f19abaeecd4ea",
+      "mode": 420
+    },
+    "solution/fixture.py": {
+      "bytes": 2280,
+      "sha256": "81062b30e3283c6c1873baa4948164cf04d214854f3191cf7f1b40bfa3e0b61b",
+      "mode": 420
+    },
+    "solution/generate_commission.py": {
+      "bytes": 3061,
+      "sha256": "e206f0e4d238d86923bc11d0058a50a1731e08c01733eff3c2a35e897fe1cca7",
+      "mode": 420
+    },
+    "solution/reference_plan.json": {
+      "bytes": 204,
+      "sha256": "a8b0ad12815bdc77fc4d25cf69a9c5bd2951fe21891fd9dedd0e323d03c9f561",
+      "mode": 420
+    },
+    "solution/solve.sh": {
+      "bytes": 213,
+      "sha256": "1d6ab479d8a03749c10788ffd413f9c77a46bbb61da19dd26e795a0c4aaa2d9b",
+      "mode": 493
+    },
+    "solution/suffix.sh": {
+      "bytes": 147,
+      "sha256": "d84089cbc04b221f7d1894575953ce93e3d78f01e957e721de2f7db911e5b0cf",
+      "mode": 420
+    },
+    "task.toml": {
+      "bytes": 909,
+      "sha256": "61139dff76c4fa326307550aa4efa4d16333dc4985592cd537900e4fbad46790",
+      "mode": 420
+    },
+    "tests/authority_verifier.py": {
+      "bytes": 3472,
+      "sha256": "7272a23ab376570614e3c09c8483d3b42d076492c3586343839feeea9bc09a83",
+      "mode": 420
+    },
+    "tests/source/delayed_event_sources/ops_bulletin_02.json": {
+      "bytes": 361,
+      "sha256": "45d91e45f7ab771b31d9ff8d8a002669e7bbb1ce2e505cd84f363ddb2c6f0ec3",
+      "mode": 292
+    },
+    "tests/source/original_task_documents/blind_prompt.md": {
+      "bytes": 1215,
+      "sha256": "dd468547b236b043275f0436cc34efdfc10f5456d001bd3833adfd297db5ff05",
+      "mode": 420
+    },
+    "tests/source/original_task_documents/runtime_plan.md": {
+      "bytes": 2346,
+      "sha256": "89cb96182bda44e9ee1aa046ae66562781986044d5624345bf9077199f7150f1",
+      "mode": 420
+    },
+    "tests/source/original_task_documents/starter/README.md": {
+      "bytes": 1589,
+      "sha256": "80096bc4b92ebe36e547a45fa7816d271c53eaa1e321ec2090cea36394d990e2",
+      "mode": 420
+    },
+    "tests/test.sh": {
+      "bytes": 55,
+      "sha256": "5d6aa143eb81f88e7e477366ede3c642f53d3230f18720936cded2a156c9f22d",
+      "mode": 493
+    }
+  },
+  "new_runtime_or_model_qualified": false
+}

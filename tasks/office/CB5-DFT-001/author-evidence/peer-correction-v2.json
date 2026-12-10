@@ -1,0 +1,57 @@
+{
+  "version": "pre-model-peer-correction-v2",
+  "old_package_archive": "research/office-hard-expansion-next/dft-fixtures/pre-peer-correction-v1/CB5-DFT-001",
+  "changes": [
+    "Required native output files remain mandatory; unrelated extra files are permitted.",
+    "Original 40 source sheets retain relative order; helper sheets may be interleaved without altering original sheet identities.",
+    "Function names and supported native function prefixes normalize outside quoted literals only. Quoted string/sheet contents and reference ranges remain significant.",
+    "R9 now identifies six required authored live cells and preserved source formulas; other authored tables are judged through baseline and disclosed native continuation.",
+    "R9 explicitly separates nominal funding GBP, 2026-price-base economic PV with original optimism bias, dimensionless BCR and GBP per tonne CO2e."
+  ],
+  "unchanged_business_materials": [
+    "official source workbook",
+    "authored records/case",
+    "independent procurement/funding oracle",
+    "reference workbook values/formulas",
+    "two native scenarios",
+    "known 20 original source heading errors"
+  ],
+  "new_controls": {
+    "scope": "Author mutation assertions only, not native control results",
+    "results": [
+      {
+        "control": "extra_file_valid",
+        "author_generation": "ok",
+        "semantic_mutation_assertion": "passed",
+        "sha256": "cc06a900f71851210328bcad84124952a142641766dccd06e857d3d87fbec82d"
+      },
+      {
+        "control": "interleaved_helper_valid",
+        "author_generation": "ok",
+        "semantic_mutation_assertion": "passed",
+        "sha256": "a89da6ba8ee7b05584d4f49310bfccc4a6c8563277c131a402bd5132b12c51fb"
+      },
+      {
+        "control": "function_case_valid",
+        "author_generation": "ok",
+        "semantic_mutation_assertion": "passed",
+        "sha256": "3f1a416a62570356de9934620993ffb8bb5b07f18db70aa912f1773394aca1f6"
+      },
+      {
+        "control": "changed_quoted_literal",
+        "author_generation": "ok",
+        "semantic_mutation_assertion": "passed",
+        "sha256": "cf79de60d01b85bf947332c26ad40bae6e63a038571c03605ad6860ac18182af"
+      },
+      {
+        "control": "changed_original_order",
+        "author_generation": "ok",
+        "semantic_mutation_assertion": "passed",
+        "sha256": "0ddf8d1d91df537d2ea9cbdd9ebce8b902ae4eec04c43f245546b3c3255436a5"
+      }
+    ]
+  },
+  "closure_scope": "Static conservative dependency closure from 27 graded official outputs: 37319 reachable formula nodes, no unsupported references/dynamic addressing; none of 20 source headings reachable. This proves nondependency in the unchanged graph, not independent economic-methodology validation.",
+  "source_error_closure_sha256": "5f31e8419641291662cc6948d4371861dd4a1bb462aa9df60850544cd57f071c",
+  "formal_native_status": "pending all17 controls on new full package; no model dispatched"
+}

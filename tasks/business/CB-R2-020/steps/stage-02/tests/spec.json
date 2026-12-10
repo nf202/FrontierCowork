@@ -1,0 +1,6437 @@
+{
+  "task_id": "CB-R2-020",
+  "kind": "mapping",
+  "stage": 2,
+  "headers": {
+    "Lines": [
+      "source_key",
+      "source_month",
+      "service_area",
+      "cost_centre",
+      "expense_type",
+      "supplier_alias",
+      "transaction_no",
+      "amount_gbp",
+      "positive_gbp",
+      "negative_gbp",
+      "group_key",
+      "native_journal",
+      "evidence_status",
+      "review_note"
+    ],
+    "Mappings": [
+      "relation_key",
+      "cost_centre",
+      "service_area",
+      "source_rows",
+      "amount_gbp",
+      "confirmation",
+      "confirmed_gbp",
+      "unresolved_gbp",
+      "native_journal",
+      "review_note"
+    ],
+    "Disposition": [
+      "scope",
+      "full_net_gbp",
+      "confirmed_gbp",
+      "unresolved_gbp",
+      "gap_gbp",
+      "review_note"
+    ],
+    "ObservedVersions": [
+      "version_key",
+      "source_id",
+      "source_month",
+      "cost_centre",
+      "service_area",
+      "source_rows",
+      "published_gbp",
+      "confirmation",
+      "confirmed_gbp",
+      "unresolved_gbp",
+      "native_journal",
+      "review_note"
+    ]
+  },
+  "tables": {
+    "Lines": {
+      "SRC-01:32": [
+        "SRC-01:32",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000268892",
+        2710.4,
+        2710.4,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:43": [
+        "SRC-01:43",
+        "2026-05",
+        "Customer Services",
+        "3805",
+        "Software Maintenance",
+        "SUP-0073",
+        "0000268909",
+        780.0,
+        780.0,
+        0,
+        "[\"3805\",\"Customer Services\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:81": [
+        "SRC-01:81",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000269008",
+        2464.0,
+        2464.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:128": [
+        "SRC-01:128",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000269100",
+        1848.0,
+        1848.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:129": [
+        "SRC-01:129",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000269101",
+        2464.0,
+        2464.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:135": [
+        "SRC-01:135",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000269113",
+        2464.0,
+        2464.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:147": [
+        "SRC-01:147",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269121",
+        4000.0,
+        4000.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:148": [
+        "SRC-01:148",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269122",
+        2400.0,
+        2400.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:149": [
+        "SRC-01:149",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269123",
+        4000.0,
+        4000.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:150": [
+        "SRC-01:150",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269124",
+        4000.0,
+        4000.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:151": [
+        "SRC-01:151",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269125",
+        4000.0,
+        4000.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:163": [
+        "SRC-01:163",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0095",
+        "0000269152",
+        300.0,
+        300.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:164": [
+        "SRC-01:164",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0095",
+        "0000269154",
+        720.0,
+        720.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:180": [
+        "SRC-01:180",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Admin Equipment",
+        "SUP-0016",
+        "0000269190",
+        270.17,
+        270.17,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:201": [
+        "SRC-01:201",
+        "2026-05",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000269243",
+        2648.8,
+        2648.8,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:255": [
+        "SRC-01:255",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0142",
+        "0080020623",
+        1308.0,
+        1308.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:257": [
+        "SRC-01:257",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0322",
+        "0080020641",
+        920.0,
+        920.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:261": [
+        "SRC-01:261",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0325",
+        "0080020646",
+        1400.0,
+        1400.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:263": [
+        "SRC-01:263",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0276",
+        "0080020648",
+        850.0,
+        850.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:264": [
+        "SRC-01:264",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0189",
+        "0080020654",
+        357.69,
+        357.69,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:269": [
+        "SRC-01:269",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0333",
+        "0080020659",
+        731.0,
+        731.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:272": [
+        "SRC-01:272",
+        "2026-05",
+        "Strategy and Communiations",
+        "1415",
+        "Apprenticeship Levy",
+        "SUP-0011",
+        "0080020665",
+        3407.0,
+        3407.0,
+        0,
+        "[\"1415\",\"Strategy and Communiations\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:273": [
+        "SRC-01:273",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0340",
+        "0080020668",
+        750.0,
+        750.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:274": [
+        "SRC-01:274",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0340",
+        "0080020669",
+        700.0,
+        700.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:275": [
+        "SRC-01:275",
+        "2026-05",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0341",
+        "0080020670",
+        500.0,
+        500.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:278": [
+        "SRC-01:278",
+        "2026-05",
+        "Personnel & Payroll",
+        "1415",
+        "Health Care",
+        "SUP-0380",
+        "3",
+        925.8,
+        925.8,
+        0,
+        "[\"1415\",\"Personnel & Payroll\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-01:281": [
+        "SRC-01:281",
+        "2026-05",
+        "Financial Services",
+        "3805",
+        "Girobank Fees",
+        "SUP-0383",
+        "102",
+        464.25,
+        464.25,
+        0,
+        "[\"3805\",\"Financial Services\"]",
+        "",
+        "unresolved",
+        ""
+      ],
+      "SRC-02:19": [
+        "SRC-02:19",
+        "2026-06",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269181",
+        1600.0,
+        1600.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:28": [
+        "SRC-02:28",
+        "2026-06",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000269285",
+        2464.0,
+        2464.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:29": [
+        "SRC-02:29",
+        "2026-06",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269291",
+        4000.0,
+        4000.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:36": [
+        "SRC-02:36",
+        "2026-06",
+        "Strategy and Communiations",
+        "1415",
+        "Commission",
+        "SUP-0182",
+        "0000269330",
+        555.82,
+        555.82,
+        0,
+        "[\"1415\",\"Strategy and Communiations\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:66": [
+        "SRC-02:66",
+        "2026-06",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000269380",
+        2464.0,
+        2464.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:68": [
+        "SRC-02:68",
+        "2026-06",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269388",
+        3600.0,
+        3600.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:157": [
+        "SRC-02:157",
+        "2026-06",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000269557",
+        2156.0,
+        2156.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:174": [
+        "SRC-02:174",
+        "2026-06",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269585",
+        2400.0,
+        2400.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:245": [
+        "SRC-02:245",
+        "2026-06",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269722",
+        3600.0,
+        3600.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:296": [
+        "SRC-02:296",
+        "2026-06",
+        "Strategy and Communiations",
+        "1415",
+        "Subscriptions",
+        "SUP-0012",
+        "0000269813",
+        548.0,
+        548.0,
+        0,
+        "[\"1415\",\"Strategy and Communiations\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:322": [
+        "SRC-02:322",
+        "2026-06",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000269876",
+        4000.0,
+        4000.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:354": [
+        "SRC-02:354",
+        "2026-06",
+        "Strategy and Communiations",
+        "1415",
+        "Commission",
+        "SUP-0182",
+        "0000269979",
+        608.89,
+        608.89,
+        0,
+        "[\"1415\",\"Strategy and Communiations\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:372": [
+        "SRC-02:372",
+        "2026-06",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0261",
+        "0080020676",
+        950.0,
+        950.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:378": [
+        "SRC-02:378",
+        "2026-06",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0261",
+        "0080020683",
+        950.0,
+        950.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:387": [
+        "SRC-02:387",
+        "2026-06",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0260",
+        "0080020696",
+        680.0,
+        680.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:389": [
+        "SRC-02:389",
+        "2026-06",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0342",
+        "0080020700",
+        538.46,
+        538.46,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:392": [
+        "SRC-02:392",
+        "2026-06",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0290",
+        "0080020701",
+        1038.5,
+        1038.5,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:396": [
+        "SRC-02:396",
+        "2026-06",
+        "Strategy and Communiations",
+        "1415",
+        "Apprenticeship Levy",
+        "SUP-0011",
+        "0080020714",
+        3574.0,
+        3574.0,
+        0,
+        "[\"1415\",\"Strategy and Communiations\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:404": [
+        "SRC-02:404",
+        "2026-06",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0340",
+        "0080020739",
+        700.0,
+        700.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:406": [
+        "SRC-02:406",
+        "2026-06",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0295",
+        "0080020741",
+        1000.0,
+        1000.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:407": [
+        "SRC-02:407",
+        "2026-06",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0176",
+        "0080020742",
+        1500.0,
+        1500.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:409": [
+        "SRC-02:409",
+        "2026-06",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0241",
+        "0080020743",
+        1230.8,
+        1230.8,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:412": [
+        "SRC-02:412",
+        "2026-06",
+        "Personnel & Payroll",
+        "1415",
+        "Health Care",
+        "SUP-0380",
+        "3",
+        925.8,
+        925.8,
+        0,
+        "[\"1415\",\"Personnel & Payroll\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-02:415": [
+        "SRC-02:415",
+        "2026-06",
+        "Financial Services",
+        "3805",
+        "Girobank Fees",
+        "SUP-0383",
+        "6",
+        458.45,
+        458.45,
+        0,
+        "[\"3805\",\"Financial Services\"]",
+        "",
+        "unresolved",
+        ""
+      ],
+      "SRC-03:27": [
+        "SRC-03:27",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000269692",
+        2587.2,
+        2587.2,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:77": [
+        "SRC-03:77",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000270009",
+        2464.0,
+        2464.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:78": [
+        "SRC-03:78",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000270010",
+        2464.0,
+        2464.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:94": [
+        "SRC-03:94",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000270038",
+        4000.0,
+        4000.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:156": [
+        "SRC-03:156",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000270175",
+        2464.0,
+        2464.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:172": [
+        "SRC-03:172",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000270232",
+        3200.0,
+        3200.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:261": [
+        "SRC-03:261",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000270380",
+        2400.0,
+        2400.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:359": [
+        "SRC-03:359",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000270509",
+        2464.0,
+        2464.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:360": [
+        "SRC-03:360",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0185",
+        "0000270510",
+        2464.0,
+        2464.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:374": [
+        "SRC-03:374",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000270532",
+        400.0,
+        400.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:382": [
+        "SRC-03:382",
+        "2026-07",
+        "Strategy and Communiations",
+        "1415",
+        "E Learning Support",
+        "SUP-0231",
+        "0000270552",
+        4960.0,
+        4960.0,
+        0,
+        "[\"1415\",\"Strategy and Communiations\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:425": [
+        "SRC-03:425",
+        "2026-07",
+        "Chief Executive",
+        "1105",
+        "Agency Staff",
+        "SUP-0128",
+        "0000270662",
+        1600.0,
+        1600.0,
+        0,
+        "[\"1105\",\"Chief Executive\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:489": [
+        "SRC-03:489",
+        "2026-07",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0218",
+        "0080020773",
+        550.0,
+        550.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:490": [
+        "SRC-03:490",
+        "2026-07",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0340",
+        "0080020774",
+        500.0,
+        500.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:491": [
+        "SRC-03:491",
+        "2026-07",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0241",
+        "0080020775",
+        923.1,
+        923.1,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:500": [
+        "SRC-03:500",
+        "2026-07",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0372",
+        "0080020791",
+        950.0,
+        950.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:506": [
+        "SRC-03:506",
+        "2026-07",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0295",
+        "0080020807",
+        800.0,
+        800.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:507": [
+        "SRC-03:507",
+        "2026-07",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0085",
+        "0080020808",
+        997.27,
+        997.27,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:510": [
+        "SRC-03:510",
+        "2026-07",
+        "Control Accounts",
+        "9335",
+        "Rent Deposit",
+        "SUP-0376",
+        "0080020811",
+        800.0,
+        800.0,
+        0,
+        "[\"9335\",\"Control Accounts\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:512": [
+        "SRC-03:512",
+        "2026-07",
+        "Strategy and Communiations",
+        "1415",
+        "Apprenticeship Levy",
+        "SUP-0011",
+        "0080020816",
+        3687.0,
+        3687.0,
+        0,
+        "[\"1415\",\"Strategy and Communiations\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:519": [
+        "SRC-03:519",
+        "2026-07",
+        "Personnel & Payroll",
+        "1415",
+        "Health Care",
+        "SUP-0380",
+        "3",
+        925.8,
+        925.8,
+        0,
+        "[\"1415\",\"Personnel & Payroll\"]",
+        "",
+        "confirmed",
+        ""
+      ],
+      "SRC-03:522": [
+        "SRC-03:522",
+        "2026-07",
+        "Financial Services",
+        "3805",
+        "Girobank Fees",
+        "SUP-0383",
+        "6",
+        430.19,
+        430.19,
+        0,
+        "[\"3805\",\"Financial Services\"]",
+        "",
+        "unresolved",
+        ""
+      ]
+    },
+    "Mappings": {
+      "[\"1105\",\"Chief Executive\"]": [
+        "[\"1105\",\"Chief Executive\"]",
+        "1105",
+        "Chief Executive",
+        32,
+        86060.57,
+        "confirmed",
+        86060.57,
+        0,
+        "",
+        ""
+      ],
+      "[\"1415\",\"Personnel & Payroll\"]": [
+        "[\"1415\",\"Personnel & Payroll\"]",
+        "1415",
+        "Personnel & Payroll",
+        3,
+        2777.3999999999996,
+        "confirmed",
+        2777.3999999999996,
+        0,
+        "",
+        ""
+      ],
+      "[\"1415\",\"Strategy and Communiations\"]": [
+        "[\"1415\",\"Strategy and Communiations\"]",
+        "1415",
+        "Strategy and Communiations",
+        7,
+        17340.71,
+        "confirmed",
+        17340.71,
+        0,
+        "",
+        ""
+      ],
+      "[\"3805\",\"Customer Services\"]": [
+        "[\"3805\",\"Customer Services\"]",
+        "3805",
+        "Customer Services",
+        1,
+        780.0,
+        "confirmed",
+        780.0,
+        0,
+        "",
+        ""
+      ],
+      "[\"3805\",\"Financial Services\"]": [
+        "[\"3805\",\"Financial Services\"]",
+        "3805",
+        "Financial Services",
+        3,
+        1352.8899999999999,
+        "unresolved",
+        0,
+        1352.8899999999999,
+        "",
+        ""
+      ],
+      "[\"9335\",\"Control Accounts\"]": [
+        "[\"9335\",\"Control Accounts\"]",
+        "9335",
+        "Control Accounts",
+        27,
+        22644.82,
+        "confirmed",
+        22644.82,
+        0,
+        "",
+        ""
+      ]
+    },
+    "Disposition": {
+      "all": [
+        "all",
+        130956.39,
+        129603.5,
+        1352.8899999999999,
+        -4.547473508864641e-13,
+        ""
+      ]
+    },
+    "ObservedVersions": {
+      "[\"SRC-01\",\"1105\",\"Chief Executive\"]": [
+        "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+        "SRC-01",
+        "2026-05",
+        "1105",
+        "Chief Executive",
+        12,
+        33269.37,
+        "confirmed",
+        33269.37,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-01\",\"3805\",\"Customer Services\"]": [
+        "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+        "SRC-01",
+        "2026-05",
+        "3805",
+        "Customer Services",
+        1,
+        780.0,
+        "confirmed",
+        780.0,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-01\",\"9335\",\"Control Accounts\"]": [
+        "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+        "SRC-01",
+        "2026-05",
+        "9335",
+        "Control Accounts",
+        11,
+        8536.69,
+        "confirmed",
+        8536.69,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]": [
+        "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+        "SRC-01",
+        "2026-05",
+        "1415",
+        "Strategy and Communiations",
+        1,
+        3407.0,
+        "confirmed",
+        3407.0,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]": [
+        "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+        "SRC-01",
+        "2026-05",
+        "1415",
+        "Personnel & Payroll",
+        1,
+        925.8,
+        "confirmed",
+        925.8,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-01\",\"3805\",\"Financial Services\"]": [
+        "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+        "SRC-01",
+        "2026-05",
+        "3805",
+        "Financial Services",
+        1,
+        464.25,
+        "unresolved",
+        0.0,
+        464.25,
+        "",
+        ""
+      ],
+      "[\"SRC-02\",\"1105\",\"Chief Executive\"]": [
+        "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+        "SRC-02",
+        "2026-06",
+        "1105",
+        "Chief Executive",
+        9,
+        26284.0,
+        "confirmed",
+        26284.0,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]": [
+        "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+        "SRC-02",
+        "2026-06",
+        "1415",
+        "Strategy and Communiations",
+        4,
+        5286.71,
+        "confirmed",
+        5286.71,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-02\",\"9335\",\"Control Accounts\"]": [
+        "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+        "SRC-02",
+        "2026-06",
+        "9335",
+        "Control Accounts",
+        9,
+        8587.76,
+        "confirmed",
+        8587.76,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]": [
+        "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+        "SRC-02",
+        "2026-06",
+        "1415",
+        "Personnel & Payroll",
+        1,
+        925.8,
+        "confirmed",
+        925.8,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-02\",\"3805\",\"Financial Services\"]": [
+        "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+        "SRC-02",
+        "2026-06",
+        "3805",
+        "Financial Services",
+        1,
+        458.45,
+        "unresolved",
+        0.0,
+        458.45,
+        "",
+        ""
+      ],
+      "[\"SRC-03\",\"1105\",\"Chief Executive\"]": [
+        "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+        "SRC-03",
+        "2026-07",
+        "1105",
+        "Chief Executive",
+        11,
+        26507.2,
+        "confirmed",
+        26507.2,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]": [
+        "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+        "SRC-03",
+        "2026-07",
+        "1415",
+        "Strategy and Communiations",
+        2,
+        8647.0,
+        "confirmed",
+        8647.0,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-03\",\"9335\",\"Control Accounts\"]": [
+        "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+        "SRC-03",
+        "2026-07",
+        "9335",
+        "Control Accounts",
+        7,
+        5520.37,
+        "confirmed",
+        5520.37,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]": [
+        "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+        "SRC-03",
+        "2026-07",
+        "1415",
+        "Personnel & Payroll",
+        1,
+        925.8,
+        "confirmed",
+        925.8,
+        0.0,
+        "",
+        ""
+      ],
+      "[\"SRC-03\",\"3805\",\"Financial Services\"]": [
+        "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+        "SRC-03",
+        "2026-07",
+        "3805",
+        "Financial Services",
+        1,
+        430.19,
+        "unresolved",
+        0.0,
+        430.19,
+        "",
+        ""
+      ]
+    }
+  },
+  "probes": [
+    {
+      "mutations": [
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:32",
+          "column": 8,
+          "value": 2727.4
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:43",
+          "column": 8,
+          "value": 797.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:163",
+          "column": 8,
+          "value": 317.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:272",
+          "column": 8,
+          "value": 3424.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:278",
+          "column": 8,
+          "value": 942.8
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:281",
+          "column": 8,
+          "value": 481.25
+        }
+      ],
+      "checks": [
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:32",
+          "column": 9,
+          "value": 2727.4
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:32",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:43",
+          "column": 9,
+          "value": 797.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:43",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:81",
+          "column": 9,
+          "value": 2464.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:81",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:128",
+          "column": 9,
+          "value": 1848.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:128",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:129",
+          "column": 9,
+          "value": 2464.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:129",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:135",
+          "column": 9,
+          "value": 2464.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:135",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:147",
+          "column": 9,
+          "value": 4000.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:147",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:148",
+          "column": 9,
+          "value": 2400.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:148",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:149",
+          "column": 9,
+          "value": 4000.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:149",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:150",
+          "column": 9,
+          "value": 4000.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:150",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:151",
+          "column": 9,
+          "value": 4000.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:151",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:163",
+          "column": 9,
+          "value": 317.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:163",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:164",
+          "column": 9,
+          "value": 720.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:164",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:180",
+          "column": 9,
+          "value": 270.17
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:180",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:201",
+          "column": 9,
+          "value": 2648.8
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:201",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:255",
+          "column": 9,
+          "value": 1308.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:255",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:257",
+          "column": 9,
+          "value": 920.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:257",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:261",
+          "column": 9,
+          "value": 1400.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:261",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:263",
+          "column": 9,
+          "value": 850.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:263",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:264",
+          "column": 9,
+          "value": 357.69
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:264",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:269",
+          "column": 9,
+          "value": 731.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:269",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:272",
+          "column": 9,
+          "value": 3424.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:272",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:273",
+          "column": 9,
+          "value": 750.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:273",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:274",
+          "column": 9,
+          "value": 700.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:274",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:275",
+          "column": 9,
+          "value": 500.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:275",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:278",
+          "column": 9,
+          "value": 942.8
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:278",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:281",
+          "column": 9,
+          "value": 481.25
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:281",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:19",
+          "column": 9,
+          "value": 1600.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:19",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:28",
+          "column": 9,
+          "value": 2464.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:28",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:29",
+          "column": 9,
+          "value": 4000.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:29",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:36",
+          "column": 9,
+          "value": 555.82
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:36",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:66",
+          "column": 9,
+          "value": 2464.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:66",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:68",
+          "column": 9,
+          "value": 3600.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:68",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:157",
+          "column": 9,
+          "value": 2156.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:157",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:174",
+          "column": 9,
+          "value": 2400.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:174",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:245",
+          "column": 9,
+          "value": 3600.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:245",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:296",
+          "column": 9,
+          "value": 548.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:296",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:322",
+          "column": 9,
+          "value": 4000.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:322",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:354",
+          "column": 9,
+          "value": 608.89
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:354",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:372",
+          "column": 9,
+          "value": 950.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:372",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:378",
+          "column": 9,
+          "value": 950.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:378",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:387",
+          "column": 9,
+          "value": 680.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:387",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:389",
+          "column": 9,
+          "value": 538.46
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:389",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:392",
+          "column": 9,
+          "value": 1038.5
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:392",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:396",
+          "column": 9,
+          "value": 3574.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:396",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:404",
+          "column": 9,
+          "value": 700.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:404",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:406",
+          "column": 9,
+          "value": 1000.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:406",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:407",
+          "column": 9,
+          "value": 1500.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:407",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:409",
+          "column": 9,
+          "value": 1230.8
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:409",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:412",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:412",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:415",
+          "column": 9,
+          "value": 458.45
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:415",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:27",
+          "column": 9,
+          "value": 2587.2
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:27",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:77",
+          "column": 9,
+          "value": 2464.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:77",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:78",
+          "column": 9,
+          "value": 2464.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:78",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:94",
+          "column": 9,
+          "value": 4000.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:94",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:156",
+          "column": 9,
+          "value": 2464.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:156",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:172",
+          "column": 9,
+          "value": 3200.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:172",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:261",
+          "column": 9,
+          "value": 2400.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:261",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:359",
+          "column": 9,
+          "value": 2464.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:359",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:360",
+          "column": 9,
+          "value": 2464.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:360",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:374",
+          "column": 9,
+          "value": 400.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:374",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:382",
+          "column": 9,
+          "value": 4960.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:382",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:425",
+          "column": 9,
+          "value": 1600.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:425",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:489",
+          "column": 9,
+          "value": 550.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:489",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:490",
+          "column": 9,
+          "value": 500.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:490",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:491",
+          "column": 9,
+          "value": 923.1
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:491",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:500",
+          "column": 9,
+          "value": 950.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:500",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:506",
+          "column": 9,
+          "value": 800.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:506",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:507",
+          "column": 9,
+          "value": 997.27
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:507",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:510",
+          "column": 9,
+          "value": 800.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:510",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:512",
+          "column": 9,
+          "value": 3687.0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:512",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:519",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:519",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:522",
+          "column": 9,
+          "value": 430.19
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:522",
+          "column": 10,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 5,
+          "value": 86077.57
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 86077.57
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 5,
+          "value": 2794.3999999999996
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 2794.3999999999996
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 5,
+          "value": 17357.71
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 17357.71
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 5,
+          "value": 797.0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 7,
+          "value": 797.0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 5,
+          "value": 1369.8899999999999
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 8,
+          "value": 1369.8899999999999
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 5,
+          "value": 22661.82
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 22661.82
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 2,
+          "value": 131058.39
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 3,
+          "value": 129688.5
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 4,
+          "value": 1369.8899999999999
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 5,
+          "value": -4.547473508864641e-13
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 33286.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 33286.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 7,
+          "value": 797.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 9,
+          "value": 797.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 8553.69
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 8553.69
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 3424.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 3424.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 942.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 942.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 481.25
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 481.25
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 26284.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 26284.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 5286.71
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 5286.71
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 8587.76
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 8587.76
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 458.45
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 458.45
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 26507.2
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 26507.2
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 8647.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 8647.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 5520.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 5520.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 430.19
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 430.19
+        }
+      ]
+    },
+    {
+      "purpose": "isolated_publication:SRC-01",
+      "mutations": [
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:32",
+          "column": 8,
+          "value": 2741.4
+        }
+      ],
+      "checks": [
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 5,
+          "value": 86091.57
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 86091.57
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 5,
+          "value": 2777.3999999999996
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 2777.3999999999996
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 5,
+          "value": 17340.71
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 17340.71
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 5,
+          "value": 780.0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 7,
+          "value": 780.0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 5,
+          "value": 1352.8899999999999
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 8,
+          "value": 1352.8899999999999
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 5,
+          "value": 22644.82
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 22644.82
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 2,
+          "value": 130987.39
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 3,
+          "value": 129634.5
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 4,
+          "value": 1352.8899999999999
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 5,
+          "value": -4.547473508864641e-13
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 33300.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 33300.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 7,
+          "value": 780.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 9,
+          "value": 780.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 8536.69
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 8536.69
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 3407.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 3407.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 464.25
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 464.25
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 26284.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 26284.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 5286.71
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 5286.71
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 8587.76
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 8587.76
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 458.45
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 458.45
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 26507.2
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 26507.2
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 8647.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 8647.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 5520.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 5520.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 430.19
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 430.19
+        }
+      ]
+    },
+    {
+      "purpose": "isolated_publication:SRC-02",
+      "mutations": [
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:19",
+          "column": 8,
+          "value": 1631.0
+        }
+      ],
+      "checks": [
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 5,
+          "value": 86091.57
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 86091.57
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 5,
+          "value": 2777.3999999999996
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 2777.3999999999996
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 5,
+          "value": 17340.71
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 17340.71
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 5,
+          "value": 780.0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 7,
+          "value": 780.0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 5,
+          "value": 1352.8899999999999
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 8,
+          "value": 1352.8899999999999
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 5,
+          "value": 22644.82
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 22644.82
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 2,
+          "value": 130987.39
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 3,
+          "value": 129634.5
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 4,
+          "value": 1352.8899999999999
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 5,
+          "value": -4.547473508864641e-13
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 33269.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 33269.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 7,
+          "value": 780.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 9,
+          "value": 780.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 8536.69
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 8536.69
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 3407.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 3407.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 464.25
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 464.25
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 26315.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 26315.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 5286.71
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 5286.71
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 8587.76
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 8587.76
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 458.45
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 458.45
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 26507.2
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 26507.2
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 8647.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 8647.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 5520.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 5520.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 430.19
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 430.19
+        }
+      ]
+    },
+    {
+      "purpose": "isolated_publication:SRC-03",
+      "mutations": [
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:27",
+          "column": 8,
+          "value": 2618.2
+        }
+      ],
+      "checks": [
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 5,
+          "value": 86091.57
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 86091.57
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 5,
+          "value": 2777.3999999999996
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 2777.3999999999996
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 5,
+          "value": 17340.71
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 17340.71
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 5,
+          "value": 780.0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 7,
+          "value": 780.0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 5,
+          "value": 1352.8899999999999
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 8,
+          "value": 1352.8899999999999
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 5,
+          "value": 22644.82
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 22644.82
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 2,
+          "value": 130987.39
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 3,
+          "value": 129634.5
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 4,
+          "value": 1352.8899999999999
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 5,
+          "value": -4.547473508864641e-13
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 33269.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 33269.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 7,
+          "value": 780.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 9,
+          "value": 780.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 8536.69
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 8536.69
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 3407.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 3407.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 464.25
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 464.25
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 26284.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 26284.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 5286.71
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 5286.71
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 8587.76
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 8587.76
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 458.45
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 458.45
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": 26538.2
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": 26538.2
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": 8647.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": 8647.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": 5520.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": 5520.37
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": 925.8
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 430.19
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": 430.19
+        }
+      ]
+    },
+    {
+      "purpose": "all_source_rows_asymmetric_sign_change",
+      "mutations": [
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:32",
+          "column": 8,
+          "value": -2710.41
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:43",
+          "column": 8,
+          "value": -780.02
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:81",
+          "column": 8,
+          "value": -2464.03
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:128",
+          "column": 8,
+          "value": -1848.04
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:129",
+          "column": 8,
+          "value": -2464.05
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:135",
+          "column": 8,
+          "value": -2464.06
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:147",
+          "column": 8,
+          "value": -4000.07
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:148",
+          "column": 8,
+          "value": -2400.08
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:149",
+          "column": 8,
+          "value": -4000.09
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:150",
+          "column": 8,
+          "value": -4000.1
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:151",
+          "column": 8,
+          "value": -4000.11
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:163",
+          "column": 8,
+          "value": -300.12
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:164",
+          "column": 8,
+          "value": -720.13
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:180",
+          "column": 8,
+          "value": -270.31
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:201",
+          "column": 8,
+          "value": -2648.95
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:255",
+          "column": 8,
+          "value": -1308.16
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:257",
+          "column": 8,
+          "value": -920.17
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:261",
+          "column": 8,
+          "value": -1400.18
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:263",
+          "column": 8,
+          "value": -850.19
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:264",
+          "column": 8,
+          "value": -357.89
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:269",
+          "column": 8,
+          "value": -731.21
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:272",
+          "column": 8,
+          "value": -3407.22
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:273",
+          "column": 8,
+          "value": -750.23
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:274",
+          "column": 8,
+          "value": -700.24
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:275",
+          "column": 8,
+          "value": -500.25
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:278",
+          "column": 8,
+          "value": -926.06
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:281",
+          "column": 8,
+          "value": -464.52
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:19",
+          "column": 8,
+          "value": -1600.28
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:28",
+          "column": 8,
+          "value": -2464.29
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:29",
+          "column": 8,
+          "value": -4000.3
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:36",
+          "column": 8,
+          "value": -556.13
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:66",
+          "column": 8,
+          "value": -2464.32
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:68",
+          "column": 8,
+          "value": -3600.33
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:157",
+          "column": 8,
+          "value": -2156.34
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:174",
+          "column": 8,
+          "value": -2400.35
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:245",
+          "column": 8,
+          "value": -3600.36
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:296",
+          "column": 8,
+          "value": -548.37
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:322",
+          "column": 8,
+          "value": -4000.38
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:354",
+          "column": 8,
+          "value": -609.28
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:372",
+          "column": 8,
+          "value": -950.4
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:378",
+          "column": 8,
+          "value": -950.41
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:387",
+          "column": 8,
+          "value": -680.42
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:389",
+          "column": 8,
+          "value": -538.89
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:392",
+          "column": 8,
+          "value": -1038.94
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:396",
+          "column": 8,
+          "value": -3574.45
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:404",
+          "column": 8,
+          "value": -700.46
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:406",
+          "column": 8,
+          "value": -1000.47
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:407",
+          "column": 8,
+          "value": -1500.48
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:409",
+          "column": 8,
+          "value": -1231.29
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:412",
+          "column": 8,
+          "value": -926.3
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:415",
+          "column": 8,
+          "value": -458.96
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:27",
+          "column": 8,
+          "value": -2587.72
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:77",
+          "column": 8,
+          "value": -2464.53
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:78",
+          "column": 8,
+          "value": -2464.54
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:94",
+          "column": 8,
+          "value": -4000.55
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:156",
+          "column": 8,
+          "value": -2464.56
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:172",
+          "column": 8,
+          "value": -3200.57
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:261",
+          "column": 8,
+          "value": -2400.58
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:359",
+          "column": 8,
+          "value": -2464.59
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:360",
+          "column": 8,
+          "value": -2464.6
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:374",
+          "column": 8,
+          "value": -400.61
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:382",
+          "column": 8,
+          "value": -4960.62
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:425",
+          "column": 8,
+          "value": -1600.63
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:489",
+          "column": 8,
+          "value": -550.64
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:490",
+          "column": 8,
+          "value": -500.65
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:491",
+          "column": 8,
+          "value": -923.76
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:500",
+          "column": 8,
+          "value": -950.67
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:506",
+          "column": 8,
+          "value": -800.68
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:507",
+          "column": 8,
+          "value": -997.96
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:510",
+          "column": 8,
+          "value": -800.7
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:512",
+          "column": 8,
+          "value": -3687.71
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:519",
+          "column": 8,
+          "value": -926.52
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:522",
+          "column": 8,
+          "value": -430.92
+        }
+      ],
+      "checks": [
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:32",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:32",
+          "column": 10,
+          "value": -2710.41
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:43",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:43",
+          "column": 10,
+          "value": -780.02
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:81",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:81",
+          "column": 10,
+          "value": -2464.03
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:128",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:128",
+          "column": 10,
+          "value": -1848.04
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:129",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:129",
+          "column": 10,
+          "value": -2464.05
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:135",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:135",
+          "column": 10,
+          "value": -2464.06
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:147",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:147",
+          "column": 10,
+          "value": -4000.07
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:148",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:148",
+          "column": 10,
+          "value": -2400.08
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:149",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:149",
+          "column": 10,
+          "value": -4000.09
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:150",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:150",
+          "column": 10,
+          "value": -4000.1
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:151",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:151",
+          "column": 10,
+          "value": -4000.11
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:163",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:163",
+          "column": 10,
+          "value": -300.12
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:164",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:164",
+          "column": 10,
+          "value": -720.13
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:180",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:180",
+          "column": 10,
+          "value": -270.31
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:201",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:201",
+          "column": 10,
+          "value": -2648.95
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:255",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:255",
+          "column": 10,
+          "value": -1308.16
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:257",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:257",
+          "column": 10,
+          "value": -920.17
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:261",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:261",
+          "column": 10,
+          "value": -1400.18
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:263",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:263",
+          "column": 10,
+          "value": -850.19
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:264",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:264",
+          "column": 10,
+          "value": -357.89
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:269",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:269",
+          "column": 10,
+          "value": -731.21
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:272",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:272",
+          "column": 10,
+          "value": -3407.22
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:273",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:273",
+          "column": 10,
+          "value": -750.23
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:274",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:274",
+          "column": 10,
+          "value": -700.24
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:275",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:275",
+          "column": 10,
+          "value": -500.25
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:278",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:278",
+          "column": 10,
+          "value": -926.06
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:281",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-01:281",
+          "column": 10,
+          "value": -464.52
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:19",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:19",
+          "column": 10,
+          "value": -1600.28
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:28",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:28",
+          "column": 10,
+          "value": -2464.29
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:29",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:29",
+          "column": 10,
+          "value": -4000.3
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:36",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:36",
+          "column": 10,
+          "value": -556.13
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:66",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:66",
+          "column": 10,
+          "value": -2464.32
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:68",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:68",
+          "column": 10,
+          "value": -3600.33
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:157",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:157",
+          "column": 10,
+          "value": -2156.34
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:174",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:174",
+          "column": 10,
+          "value": -2400.35
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:245",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:245",
+          "column": 10,
+          "value": -3600.36
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:296",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:296",
+          "column": 10,
+          "value": -548.37
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:322",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:322",
+          "column": 10,
+          "value": -4000.38
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:354",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:354",
+          "column": 10,
+          "value": -609.28
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:372",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:372",
+          "column": 10,
+          "value": -950.4
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:378",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:378",
+          "column": 10,
+          "value": -950.41
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:387",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:387",
+          "column": 10,
+          "value": -680.42
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:389",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:389",
+          "column": 10,
+          "value": -538.89
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:392",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:392",
+          "column": 10,
+          "value": -1038.94
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:396",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:396",
+          "column": 10,
+          "value": -3574.45
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:404",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:404",
+          "column": 10,
+          "value": -700.46
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:406",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:406",
+          "column": 10,
+          "value": -1000.47
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:407",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:407",
+          "column": 10,
+          "value": -1500.48
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:409",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:409",
+          "column": 10,
+          "value": -1231.29
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:412",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:412",
+          "column": 10,
+          "value": -926.3
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:415",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-02:415",
+          "column": 10,
+          "value": -458.96
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:27",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:27",
+          "column": 10,
+          "value": -2587.72
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:77",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:77",
+          "column": 10,
+          "value": -2464.53
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:78",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:78",
+          "column": 10,
+          "value": -2464.54
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:94",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:94",
+          "column": 10,
+          "value": -4000.55
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:156",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:156",
+          "column": 10,
+          "value": -2464.56
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:172",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:172",
+          "column": 10,
+          "value": -3200.57
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:261",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:261",
+          "column": 10,
+          "value": -2400.58
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:359",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:359",
+          "column": 10,
+          "value": -2464.59
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:360",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:360",
+          "column": 10,
+          "value": -2464.6
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:374",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:374",
+          "column": 10,
+          "value": -400.61
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:382",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:382",
+          "column": 10,
+          "value": -4960.62
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:425",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:425",
+          "column": 10,
+          "value": -1600.63
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:489",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:489",
+          "column": 10,
+          "value": -550.64
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:490",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:490",
+          "column": 10,
+          "value": -500.65
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:491",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:491",
+          "column": 10,
+          "value": -923.76
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:500",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:500",
+          "column": 10,
+          "value": -950.67
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:506",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:506",
+          "column": 10,
+          "value": -800.68
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:507",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:507",
+          "column": 10,
+          "value": -997.96
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:510",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:510",
+          "column": 10,
+          "value": -800.7
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:512",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:512",
+          "column": 10,
+          "value": -3687.71
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:519",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:519",
+          "column": 10,
+          "value": -926.52
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:522",
+          "column": 9,
+          "value": 0
+        },
+        {
+          "sheet": "Lines",
+          "key": "SRC-03:522",
+          "column": 10,
+          "value": -430.92
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 5,
+          "value": -86070.73
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": -86070.73
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1105\",\"Chief Executive\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 5,
+          "value": -2778.88
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": -2778.88
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Personnel & Payroll\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 5,
+          "value": -17343.78
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": -17343.78
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"1415\",\"Strategy and Communiations\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 5,
+          "value": -780.02
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 7,
+          "value": -780.02
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Customer Services\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 5,
+          "value": -1354.4
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": 0
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"3805\",\"Financial Services\"]",
+          "column": 8,
+          "value": -1354.4
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 5,
+          "value": -22655.59
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": -22655.59
+        },
+        {
+          "sheet": "Mappings",
+          "key": "[\"9335\",\"Control Accounts\"]",
+          "column": 8,
+          "value": 0
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 2,
+          "value": -130983.4
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 3,
+          "value": -129629.0
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 4,
+          "value": -1354.4
+        },
+        {
+          "sheet": "Disposition",
+          "key": "all",
+          "column": 5,
+          "value": 5.9117155615240335e-12
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": -33270.3
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": -33270.3
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 7,
+          "value": -780.02
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 9,
+          "value": -780.02
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Customer Services\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": -8538.77
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": -8538.77
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": -3407.22
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": -3407.22
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": -926.06
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": -926.06
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": -464.52
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-01\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": -464.52
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": -26286.95
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": -26286.95
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": -5288.23
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": -5288.23
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": -8591.76
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": -8591.76
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": -926.3
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": -926.3
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": -458.96
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-02\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": -458.96
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 7,
+          "value": -26513.48
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 9,
+          "value": -26513.48
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1105\",\"Chief Executive\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 7,
+          "value": -8648.33
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 9,
+          "value": -8648.33
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Strategy and Communiations\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 7,
+          "value": -5525.06
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 9,
+          "value": -5525.06
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"9335\",\"Control Accounts\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 7,
+          "value": -926.52
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 9,
+          "value": -926.52
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"1415\",\"Personnel & Payroll\"]",
+          "column": 10,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 7,
+          "value": -430.92
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 9,
+          "value": 0.0
+        },
+        {
+          "sheet": "ObservedVersions",
+          "key": "[\"SRC-03\",\"3805\",\"Financial Services\"]",
+          "column": 10,
+          "value": -430.92
+        }
+      ]
+    }
+  ],
+  "protected": {
+    "Review!B2": "Public observations; constructed analysis only, no payment authorized.",
+    "Review!B3": "Negative amounts do not prove refunds; alias is not a recovered legal entity.",
+    "Review!B4": "Reviewer: retain signed identities and previously reviewed source facts."
+  },
+  "protected_comments": {
+    "Review!B2": "Preserve reviewed scope."
+  },
+  "protected_rows": {
+    "Lines": {
+      "SRC-01:32": "Reviewer: source identity is signed; preserve my note.",
+      "SRC-01:43": "Reviewer: source identity is signed; preserve my note.",
+      "SRC-01:81": "Reviewer: source identity is signed; preserve my note."
+    },
+    "Mappings": {
+      "[\"1105\",\"Chief Executive\"]": "Reviewer: source identity is signed; preserve my note.",
+      "[\"1415\",\"Personnel & Payroll\"]": "Reviewer: source identity is signed; preserve my note.",
+      "[\"1415\",\"Strategy and Communiations\"]": "Reviewer: source identity is signed; preserve my note."
+    },
+    "Disposition": {
+      "all": "Reviewer: source identity is signed; preserve my note."
+    }
+  },
+  "export_sheets": [
+    "Lines",
+    "Mappings",
+    "Disposition",
+    "ScopeDecisions",
+    "ObservedVersions"
+  ],
+  "native_link_columns": {
+    "Lines": [
+      12
+    ],
+    "Exceptions": [
+      7
+    ],
+    "CostBridge": [
+      9
+    ],
+    "Mappings": [
+      9
+    ],
+    "Suppliers": [
+      7,
+      8
+    ],
+    "ObservedVersions": [
+      11
+    ]
+  },
+  "native_groups": {
+    "[\"1105\",\"Chief Executive\"]": [
+      {
+        "key": "SRC-01:32",
+        "cost_centre": "1105",
+        "amount": "2710.40"
+      },
+      {
+        "key": "SRC-01:81",
+        "cost_centre": "1105",
+        "amount": "2464.00"
+      },
+      {
+        "key": "SRC-01:128",
+        "cost_centre": "1105",
+        "amount": "1848.00"
+      },
+      {
+        "key": "SRC-01:129",
+        "cost_centre": "1105",
+        "amount": "2464.00"
+      },
+      {
+        "key": "SRC-01:135",
+        "cost_centre": "1105",
+        "amount": "2464.00"
+      },
+      {
+        "key": "SRC-01:147",
+        "cost_centre": "1105",
+        "amount": "4000.00"
+      },
+      {
+        "key": "SRC-01:148",
+        "cost_centre": "1105",
+        "amount": "2400.00"
+      },
+      {
+        "key": "SRC-01:149",
+        "cost_centre": "1105",
+        "amount": "4000.00"
+      },
+      {
+        "key": "SRC-01:150",
+        "cost_centre": "1105",
+        "amount": "4000.00"
+      },
+      {
+        "key": "SRC-01:151",
+        "cost_centre": "1105",
+        "amount": "4000.00"
+      },
+      {
+        "key": "SRC-01:180",
+        "cost_centre": "1105",
+        "amount": "270.17"
+      },
+      {
+        "key": "SRC-01:201",
+        "cost_centre": "1105",
+        "amount": "2648.80"
+      },
+      {
+        "key": "SRC-02:19",
+        "cost_centre": "1105",
+        "amount": "1600.00"
+      },
+      {
+        "key": "SRC-02:28",
+        "cost_centre": "1105",
+        "amount": "2464.00"
+      },
+      {
+        "key": "SRC-02:29",
+        "cost_centre": "1105",
+        "amount": "4000.00"
+      },
+      {
+        "key": "SRC-02:66",
+        "cost_centre": "1105",
+        "amount": "2464.00"
+      },
+      {
+        "key": "SRC-02:68",
+        "cost_centre": "1105",
+        "amount": "3600.00"
+      },
+      {
+        "key": "SRC-02:157",
+        "cost_centre": "1105",
+        "amount": "2156.00"
+      },
+      {
+        "key": "SRC-02:174",
+        "cost_centre": "1105",
+        "amount": "2400.00"
+      },
+      {
+        "key": "SRC-02:245",
+        "cost_centre": "1105",
+        "amount": "3600.00"
+      },
+      {
+        "key": "SRC-02:322",
+        "cost_centre": "1105",
+        "amount": "4000.00"
+      },
+      {
+        "key": "SRC-03:27",
+        "cost_centre": "1105",
+        "amount": "2587.20"
+      },
+      {
+        "key": "SRC-03:77",
+        "cost_centre": "1105",
+        "amount": "2464.00"
+      },
+      {
+        "key": "SRC-03:78",
+        "cost_centre": "1105",
+        "amount": "2464.00"
+      },
+      {
+        "key": "SRC-03:94",
+        "cost_centre": "1105",
+        "amount": "4000.00"
+      },
+      {
+        "key": "SRC-03:156",
+        "cost_centre": "1105",
+        "amount": "2464.00"
+      },
+      {
+        "key": "SRC-03:172",
+        "cost_centre": "1105",
+        "amount": "3200.00"
+      },
+      {
+        "key": "SRC-03:261",
+        "cost_centre": "1105",
+        "amount": "2400.00"
+      },
+      {
+        "key": "SRC-03:359",
+        "cost_centre": "1105",
+        "amount": "2464.00"
+      },
+      {
+        "key": "SRC-03:360",
+        "cost_centre": "1105",
+        "amount": "2464.00"
+      },
+      {
+        "key": "SRC-03:374",
+        "cost_centre": "1105",
+        "amount": "400.00"
+      },
+      {
+        "key": "SRC-03:425",
+        "cost_centre": "1105",
+        "amount": "1600.00"
+      }
+    ],
+    "[\"3805\",\"Customer Services\"]": [
+      {
+        "key": "SRC-01:43",
+        "cost_centre": "3805",
+        "amount": "780.00"
+      }
+    ],
+    "[\"9335\",\"Control Accounts\"]": [
+      {
+        "key": "SRC-01:163",
+        "cost_centre": "9335",
+        "amount": "300.00"
+      },
+      {
+        "key": "SRC-01:164",
+        "cost_centre": "9335",
+        "amount": "720.00"
+      },
+      {
+        "key": "SRC-01:255",
+        "cost_centre": "9335",
+        "amount": "1308.00"
+      },
+      {
+        "key": "SRC-01:257",
+        "cost_centre": "9335",
+        "amount": "920.00"
+      },
+      {
+        "key": "SRC-01:261",
+        "cost_centre": "9335",
+        "amount": "1400.00"
+      },
+      {
+        "key": "SRC-01:263",
+        "cost_centre": "9335",
+        "amount": "850.00"
+      },
+      {
+        "key": "SRC-01:264",
+        "cost_centre": "9335",
+        "amount": "357.69"
+      },
+      {
+        "key": "SRC-01:269",
+        "cost_centre": "9335",
+        "amount": "731.00"
+      },
+      {
+        "key": "SRC-01:273",
+        "cost_centre": "9335",
+        "amount": "750.00"
+      },
+      {
+        "key": "SRC-01:274",
+        "cost_centre": "9335",
+        "amount": "700.00"
+      },
+      {
+        "key": "SRC-01:275",
+        "cost_centre": "9335",
+        "amount": "500.00"
+      },
+      {
+        "key": "SRC-02:372",
+        "cost_centre": "9335",
+        "amount": "950.00"
+      },
+      {
+        "key": "SRC-02:378",
+        "cost_centre": "9335",
+        "amount": "950.00"
+      },
+      {
+        "key": "SRC-02:387",
+        "cost_centre": "9335",
+        "amount": "680.00"
+      },
+      {
+        "key": "SRC-02:389",
+        "cost_centre": "9335",
+        "amount": "538.46"
+      },
+      {
+        "key": "SRC-02:392",
+        "cost_centre": "9335",
+        "amount": "1038.50"
+      },
+      {
+        "key": "SRC-02:404",
+        "cost_centre": "9335",
+        "amount": "700.00"
+      },
+      {
+        "key": "SRC-02:406",
+        "cost_centre": "9335",
+        "amount": "1000.00"
+      },
+      {
+        "key": "SRC-02:407",
+        "cost_centre": "9335",
+        "amount": "1500.00"
+      },
+      {
+        "key": "SRC-02:409",
+        "cost_centre": "9335",
+        "amount": "1230.80"
+      },
+      {
+        "key": "SRC-03:489",
+        "cost_centre": "9335",
+        "amount": "550.00"
+      },
+      {
+        "key": "SRC-03:490",
+        "cost_centre": "9335",
+        "amount": "500.00"
+      },
+      {
+        "key": "SRC-03:491",
+        "cost_centre": "9335",
+        "amount": "923.10"
+      },
+      {
+        "key": "SRC-03:500",
+        "cost_centre": "9335",
+        "amount": "950.00"
+      },
+      {
+        "key": "SRC-03:506",
+        "cost_centre": "9335",
+        "amount": "800.00"
+      },
+      {
+        "key": "SRC-03:507",
+        "cost_centre": "9335",
+        "amount": "997.27"
+      },
+      {
+        "key": "SRC-03:510",
+        "cost_centre": "9335",
+        "amount": "800.00"
+      }
+    ],
+    "[\"1415\",\"Strategy and Communiations\"]": [
+      {
+        "key": "SRC-01:272",
+        "cost_centre": "1415",
+        "amount": "3407.00"
+      },
+      {
+        "key": "SRC-02:36",
+        "cost_centre": "1415",
+        "amount": "555.82"
+      },
+      {
+        "key": "SRC-02:296",
+        "cost_centre": "1415",
+        "amount": "548.00"
+      },
+      {
+        "key": "SRC-02:354",
+        "cost_centre": "1415",
+        "amount": "608.89"
+      },
+      {
+        "key": "SRC-02:396",
+        "cost_centre": "1415",
+        "amount": "3574.00"
+      },
+      {
+        "key": "SRC-03:382",
+        "cost_centre": "1415",
+        "amount": "4960.00"
+      },
+      {
+        "key": "SRC-03:512",
+        "cost_centre": "1415",
+        "amount": "3687.00"
+      }
+    ],
+    "[\"1415\",\"Personnel & Payroll\"]": [
+      {
+        "key": "SRC-01:278",
+        "cost_centre": "1415",
+        "amount": "925.80"
+      },
+      {
+        "key": "SRC-02:412",
+        "cost_centre": "1415",
+        "amount": "925.80"
+      },
+      {
+        "key": "SRC-03:519",
+        "cost_centre": "1415",
+        "amount": "925.80"
+      }
+    ]
+  },
+  "mapping_extension": {
+    "coverage": [
+      {
+        "file": "spend-2026-05.csv",
+        "sha256": "d562d29015b51874fa8451a367ef4f7e783bf273a7c13a039adae4feaeeddea0",
+        "source_id": "SRC-01",
+        "source_month": "2026-05",
+        "population_rows": 282,
+        "selected_rows": 27
+      },
+      {
+        "file": "spend-2026-06.csv",
+        "sha256": "07c7b163c48b30c5734ea76a88570db2ae13e4758888778e004b86aea42e5534",
+        "source_id": "SRC-02",
+        "source_month": "2026-06",
+        "population_rows": 416,
+        "selected_rows": 24
+      },
+      {
+        "file": "spend-2026-07.csv",
+        "sha256": "6f9c018ca2e0a7ebf5211b4212a9a71879005edf6d7beb143ca51a4b10904cec",
+        "source_id": "SRC-03",
+        "source_month": "2026-07",
+        "population_rows": 523,
+        "selected_rows": 22
+      }
+    ],
+    "audit": [
+      {
+        "record_id": "F001",
+        "authorization_valid": true,
+        "effective_at_as_of": true,
+        "eligible": true,
+        "withdrawn": false,
+        "applicable_confirmation": true
+      },
+      {
+        "record_id": "M010",
+        "authorization_valid": true,
+        "effective_at_as_of": true,
+        "eligible": true,
+        "withdrawn": false,
+        "applicable_confirmation": false
+      },
+      {
+        "record_id": "O003",
+        "authorization_valid": true,
+        "effective_at_as_of": false,
+        "eligible": false,
+        "withdrawn": false,
+        "applicable_confirmation": false
+      },
+      {
+        "record_id": "O002",
+        "authorization_valid": false,
+        "effective_at_as_of": true,
+        "eligible": false,
+        "withdrawn": false,
+        "applicable_confirmation": false
+      },
+      {
+        "record_id": "O001",
+        "authorization_valid": true,
+        "effective_at_as_of": true,
+        "eligible": true,
+        "withdrawn": true,
+        "applicable_confirmation": false
+      },
+      {
+        "record_id": "M004",
+        "authorization_valid": true,
+        "effective_at_as_of": true,
+        "eligible": true,
+        "withdrawn": false,
+        "applicable_confirmation": true
+      },
+      {
+        "record_id": "M003",
+        "authorization_valid": true,
+        "effective_at_as_of": true,
+        "eligible": true,
+        "withdrawn": false,
+        "applicable_confirmation": true
+      },
+      {
+        "record_id": "M002",
+        "authorization_valid": true,
+        "effective_at_as_of": true,
+        "eligible": true,
+        "withdrawn": false,
+        "applicable_confirmation": true
+      },
+      {
+        "record_id": "M001",
+        "authorization_valid": true,
+        "effective_at_as_of": true,
+        "eligible": true,
+        "withdrawn": false,
+        "applicable_confirmation": true
+      }
+    ],
+    "request_id": "MAP-CLOSE",
+    "as_of": "2026-08-03",
+    "unresolved_composites": []
+  }
+}

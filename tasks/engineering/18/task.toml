@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace",destination="workspace"},{source="/run/cowork-authority",destination="authority",service="authority"}]
+
+[metadata]
+display_id = "18"
+task_id = "SF5-20"
+
+[agent]
+timeout_sec = 14400
+user = "65534:65534"
+
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:e1cf0376a47b33baebc0fa1d58476584db07fb3f62f12c54a579cb43ab219782"
+network_mode = "no-network"
+workdir = "/workspace"
+cpus = 1
+memory_mb = 1024
+storage_mb = 2048
+
+[verifier]
+timeout_sec = 1800
+environment_mode = "separate"
+
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:89409af9fbbd02654fc1226ed05da4aaf35aa4dea25f9e4772279dc8c3bfc8b7"
+network_mode = "no-network"
+workdir = "/tmp"
+cpus = 1
+memory_mb = 1024
+storage_mb = 2048
+
+[[verifier.collect]]
+command="python3 -I /opt/controller/collect.py"
+service="main"
+user="0:0"
+timeout_sec=1900

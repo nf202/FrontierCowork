@@ -1,0 +1,1905 @@
+{
+  "starter": [
+    {
+      "name": "Source",
+      "headers": [
+        "Fact ID",
+        "Source question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "PROD",
+          "Production",
+          ""
+        ],
+        [
+          "WASTE",
+          "Waste coal supplied",
+          ""
+        ],
+        [
+          "IMPORT",
+          "Imports",
+          ""
+        ],
+        [
+          "STOCK",
+          "Stock change shown entering the supply flow",
+          ""
+        ],
+        [
+          "EXPORT",
+          "Exports",
+          ""
+        ],
+        [
+          "UNACC",
+          "Losses and unaccounted for",
+          ""
+        ],
+        [
+          "CONS",
+          "Consumption",
+          ""
+        ],
+        [
+          "POWER",
+          "Electric power",
+          ""
+        ],
+        [
+          "STOCK_SIGN",
+          "Stock-change flow supplies (+1) or removes (-1) material at supply boundary",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Records",
+      "headers": [
+        "Claim ID",
+        "Revision",
+        "Approval",
+        "Effective day",
+        "Printed claim",
+        "Decimal places",
+        "Display multiplier",
+        "Selected",
+        "Selected row"
+      ],
+      "rows": [
+        [
+          "C01",
+          1,
+          "APPROVED",
+          5,
+          529.77,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C01",
+          2,
+          "PROPOSED",
+          12,
+          688.701,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C02",
+          1,
+          "APPROVED",
+          5,
+          410.45,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C02",
+          2,
+          "APPROVED",
+          14,
+          328.36,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C03",
+          1,
+          "APPROVED",
+          5,
+          -0.01,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C03",
+          2,
+          "APPROVED",
+          24,
+          -0.011000000000000001,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C04",
+          1,
+          "APPROVED",
+          5,
+          1.43,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C04",
+          2,
+          "APPROVED",
+          16,
+          1.43,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C05",
+          1,
+          "APPROVED",
+          5,
+          0.2101,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C05",
+          2,
+          "PROPOSED",
+          12,
+          0.27313000000000004,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C06",
+          1,
+          "APPROVED",
+          5,
+          91.07,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C06",
+          2,
+          "APPROVED",
+          14,
+          72.856,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C07",
+          1,
+          "APPROVED",
+          5,
+          514.59,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C07",
+          2,
+          "APPROVED",
+          24,
+          566.0490000000001,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C08",
+          1,
+          "APPROVED",
+          5,
+          410.46,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C08",
+          2,
+          "APPROVED",
+          16,
+          410.46,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C09",
+          1,
+          "APPROVED",
+          5,
+          0.0143,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C09",
+          2,
+          "PROPOSED",
+          12,
+          0.018590000000000002,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C10",
+          1,
+          "APPROVED",
+          5,
+          0,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C10",
+          2,
+          "APPROVED",
+          14,
+          0.0,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C11",
+          1,
+          "APPROVED",
+          5,
+          21.01,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C11",
+          2,
+          "APPROVED",
+          24,
+          23.111000000000004,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C12",
+          1,
+          "APPROVED",
+          5,
+          0.9107,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C12",
+          2,
+          "APPROVED",
+          16,
+          0.9107,
+          4,
+          1,
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Items",
+      "headers": [
+        "Claim ID",
+        "Metric",
+        "Section",
+        "Original printed claim",
+        "Original decimal places",
+        "Original display multiplier"
+      ],
+      "rows": [
+        [
+          "C01",
+          "GROSS",
+          "Overview",
+          529.77,
+          2,
+          1
+        ],
+        [
+          "C02",
+          "BRIDGE",
+          "Overview",
+          410.45,
+          2,
+          1
+        ],
+        [
+          "C03",
+          "RESIDUAL",
+          "Notes",
+          -0.01,
+          2,
+          1
+        ],
+        [
+          "C04",
+          "DRAW",
+          "Overview",
+          1.43,
+          2,
+          100
+        ],
+        [
+          "C05",
+          "EXPORT",
+          "Trade",
+          0.2101,
+          4,
+          1
+        ],
+        [
+          "C06",
+          "POWER",
+          "End use",
+          91.07,
+          2,
+          100
+        ],
+        [
+          "C07",
+          "GROSS",
+          "Trade",
+          514.59,
+          2,
+          1
+        ],
+        [
+          "C08",
+          "BRIDGE",
+          "End use",
+          410.46,
+          2,
+          1
+        ],
+        [
+          "C09",
+          "DRAW",
+          "Notes",
+          0.0143,
+          4,
+          1
+        ],
+        [
+          "C10",
+          "RESIDUAL",
+          "Notes",
+          0,
+          2,
+          1
+        ],
+        [
+          "C11",
+          "EXPORT",
+          "Trade",
+          21.01,
+          2,
+          100
+        ],
+        [
+          "C12",
+          "POWER",
+          "End use",
+          0.9107,
+          4,
+          1
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Settings",
+      "headers": [
+        "Parameter",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Cutoff day",
+          20
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Metrics",
+      "headers": [
+        "Metric ID",
+        "Definition",
+        "Value"
+      ],
+      "rows": [
+        [
+          "GROSS",
+          "Gross supply before exports and unaccounted terms",
+          ""
+        ],
+        [
+          "BRIDGE",
+          "Reconstructed consumption from supply and outflows",
+          ""
+        ],
+        [
+          "RESIDUAL",
+          "Reconstructed minus independently published consumption",
+          ""
+        ],
+        [
+          "DRAW",
+          "Stock draw share of gross supply (fraction)",
+          ""
+        ],
+        [
+          "EXPORT",
+          "Exports relative to production (fraction)",
+          ""
+        ],
+        [
+          "POWER",
+          "Electric-power share of consumption (fraction)",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Tickets",
+      "headers": [
+        "Claim ID",
+        "Revision",
+        "Approval",
+        "Effective day",
+        "Accepted",
+        "Selected",
+        "Selected accepted"
+      ],
+      "rows": [
+        [
+          "C01",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C02",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C03",
+          1,
+          "APPROVED",
+          10,
+          0,
+          "",
+          ""
+        ],
+        [
+          "C04",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C05",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C06",
+          1,
+          "APPROVED",
+          10,
+          0,
+          "",
+          ""
+        ],
+        [
+          "C07",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C08",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C09",
+          1,
+          "APPROVED",
+          10,
+          0,
+          "",
+          ""
+        ],
+        [
+          "C10",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C11",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C12",
+          1,
+          "APPROVED",
+          10,
+          0,
+          "",
+          ""
+        ],
+        [
+          "C03",
+          2,
+          "PROPOSED",
+          18,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C06",
+          2,
+          "APPROVED",
+          23,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C09",
+          2,
+          "APPROVED",
+          18,
+          1,
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Decisions",
+      "headers": [
+        "Item ID",
+        "Metric",
+        "Section",
+        "Selected revision",
+        "Source metric",
+        "Replacement",
+        "Signed correction",
+        "Decision",
+        "Ready",
+        "Multiplier"
+      ],
+      "rows": [
+        [
+          "C01",
+          "GROSS",
+          "Overview",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C02",
+          "BRIDGE",
+          "Overview",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C03",
+          "RESIDUAL",
+          "Notes",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C04",
+          "DRAW",
+          "Overview",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C05",
+          "EXPORT",
+          "Trade",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C06",
+          "POWER",
+          "End use",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C07",
+          "GROSS",
+          "Trade",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C08",
+          "BRIDGE",
+          "End use",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C09",
+          "DRAW",
+          "Notes",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C10",
+          "RESIDUAL",
+          "Notes",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C11",
+          "EXPORT",
+          "Trade",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C12",
+          "POWER",
+          "End use",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Summary",
+      "headers": [
+        "Section",
+        "Ready count",
+        "Held count",
+        "Release",
+        "Absolute amount corrections"
+      ],
+      "rows": [
+        [
+          "Overview",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Notes",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Trade",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "End use",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    }
+  ],
+  "reference": [
+    {
+      "name": "Source",
+      "headers": [
+        "Fact ID",
+        "Source question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "PROD",
+          "Production",
+          512.13
+        ],
+        [
+          "WASTE",
+          "Waste coal supplied",
+          8.05
+        ],
+        [
+          "IMPORT",
+          "Imports",
+          2.0
+        ],
+        [
+          "STOCK",
+          "Stock change shown entering the supply flow",
+          7.59
+        ],
+        [
+          "EXPORT",
+          "Exports",
+          107.59
+        ],
+        [
+          "UNACC",
+          "Losses and unaccounted for",
+          11.73
+        ],
+        [
+          "CONS",
+          "Consumption",
+          410.46
+        ],
+        [
+          "POWER",
+          "Electric power",
+          373.8
+        ],
+        [
+          "STOCK_SIGN",
+          "Stock-change flow supplies (+1) or removes (-1) material at supply boundary",
+          1
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Records",
+      "headers": [
+        "Claim ID",
+        "Revision",
+        "Approval",
+        "Effective day",
+        "Printed claim",
+        "Decimal places",
+        "Display multiplier",
+        "Selected",
+        "Selected row"
+      ],
+      "rows": [
+        [
+          "C01",
+          1,
+          "APPROVED",
+          5,
+          529.77,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C01",
+          2,
+          "PROPOSED",
+          12,
+          688.701,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C02",
+          1,
+          "APPROVED",
+          5,
+          410.45,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C02",
+          2,
+          "APPROVED",
+          14,
+          328.36,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C03",
+          1,
+          "APPROVED",
+          5,
+          -0.01,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C03",
+          2,
+          "APPROVED",
+          24,
+          -0.011000000000000001,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C04",
+          1,
+          "APPROVED",
+          5,
+          1.43,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C04",
+          2,
+          "APPROVED",
+          16,
+          1.43,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C05",
+          1,
+          "APPROVED",
+          5,
+          0.2101,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C05",
+          2,
+          "PROPOSED",
+          12,
+          0.27313000000000004,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C06",
+          1,
+          "APPROVED",
+          5,
+          91.07,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C06",
+          2,
+          "APPROVED",
+          14,
+          72.856,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C07",
+          1,
+          "APPROVED",
+          5,
+          514.59,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C07",
+          2,
+          "APPROVED",
+          24,
+          566.0490000000001,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C08",
+          1,
+          "APPROVED",
+          5,
+          410.46,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C08",
+          2,
+          "APPROVED",
+          16,
+          410.46,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C09",
+          1,
+          "APPROVED",
+          5,
+          0.0143,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C09",
+          2,
+          "PROPOSED",
+          12,
+          0.018590000000000002,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C10",
+          1,
+          "APPROVED",
+          5,
+          0,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C10",
+          2,
+          "APPROVED",
+          14,
+          0.0,
+          2,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C11",
+          1,
+          "APPROVED",
+          5,
+          21.01,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C11",
+          2,
+          "APPROVED",
+          24,
+          23.111000000000004,
+          2,
+          100,
+          "",
+          ""
+        ],
+        [
+          "C12",
+          1,
+          "APPROVED",
+          5,
+          0.9107,
+          4,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C12",
+          2,
+          "APPROVED",
+          16,
+          0.9107,
+          4,
+          1,
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "H2": "=IF(AND(C2=\"APPROVED\",D2<=Settings!$B$2,COUNTIFS($A$2:$A$25,A2,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B2)=0),1,0)",
+        "I2": "=H2*ROW()",
+        "H3": "=IF(AND(C3=\"APPROVED\",D3<=Settings!$B$2,COUNTIFS($A$2:$A$25,A3,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B3)=0),1,0)",
+        "I3": "=H3*ROW()",
+        "H4": "=IF(AND(C4=\"APPROVED\",D4<=Settings!$B$2,COUNTIFS($A$2:$A$25,A4,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B4)=0),1,0)",
+        "I4": "=H4*ROW()",
+        "H5": "=IF(AND(C5=\"APPROVED\",D5<=Settings!$B$2,COUNTIFS($A$2:$A$25,A5,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B5)=0),1,0)",
+        "I5": "=H5*ROW()",
+        "H6": "=IF(AND(C6=\"APPROVED\",D6<=Settings!$B$2,COUNTIFS($A$2:$A$25,A6,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B6)=0),1,0)",
+        "I6": "=H6*ROW()",
+        "H7": "=IF(AND(C7=\"APPROVED\",D7<=Settings!$B$2,COUNTIFS($A$2:$A$25,A7,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B7)=0),1,0)",
+        "I7": "=H7*ROW()",
+        "H8": "=IF(AND(C8=\"APPROVED\",D8<=Settings!$B$2,COUNTIFS($A$2:$A$25,A8,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B8)=0),1,0)",
+        "I8": "=H8*ROW()",
+        "H9": "=IF(AND(C9=\"APPROVED\",D9<=Settings!$B$2,COUNTIFS($A$2:$A$25,A9,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B9)=0),1,0)",
+        "I9": "=H9*ROW()",
+        "H10": "=IF(AND(C10=\"APPROVED\",D10<=Settings!$B$2,COUNTIFS($A$2:$A$25,A10,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B10)=0),1,0)",
+        "I10": "=H10*ROW()",
+        "H11": "=IF(AND(C11=\"APPROVED\",D11<=Settings!$B$2,COUNTIFS($A$2:$A$25,A11,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B11)=0),1,0)",
+        "I11": "=H11*ROW()",
+        "H12": "=IF(AND(C12=\"APPROVED\",D12<=Settings!$B$2,COUNTIFS($A$2:$A$25,A12,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B12)=0),1,0)",
+        "I12": "=H12*ROW()",
+        "H13": "=IF(AND(C13=\"APPROVED\",D13<=Settings!$B$2,COUNTIFS($A$2:$A$25,A13,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B13)=0),1,0)",
+        "I13": "=H13*ROW()",
+        "H14": "=IF(AND(C14=\"APPROVED\",D14<=Settings!$B$2,COUNTIFS($A$2:$A$25,A14,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B14)=0),1,0)",
+        "I14": "=H14*ROW()",
+        "H15": "=IF(AND(C15=\"APPROVED\",D15<=Settings!$B$2,COUNTIFS($A$2:$A$25,A15,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B15)=0),1,0)",
+        "I15": "=H15*ROW()",
+        "H16": "=IF(AND(C16=\"APPROVED\",D16<=Settings!$B$2,COUNTIFS($A$2:$A$25,A16,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B16)=0),1,0)",
+        "I16": "=H16*ROW()",
+        "H17": "=IF(AND(C17=\"APPROVED\",D17<=Settings!$B$2,COUNTIFS($A$2:$A$25,A17,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B17)=0),1,0)",
+        "I17": "=H17*ROW()",
+        "H18": "=IF(AND(C18=\"APPROVED\",D18<=Settings!$B$2,COUNTIFS($A$2:$A$25,A18,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B18)=0),1,0)",
+        "I18": "=H18*ROW()",
+        "H19": "=IF(AND(C19=\"APPROVED\",D19<=Settings!$B$2,COUNTIFS($A$2:$A$25,A19,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B19)=0),1,0)",
+        "I19": "=H19*ROW()",
+        "H20": "=IF(AND(C20=\"APPROVED\",D20<=Settings!$B$2,COUNTIFS($A$2:$A$25,A20,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B20)=0),1,0)",
+        "I20": "=H20*ROW()",
+        "H21": "=IF(AND(C21=\"APPROVED\",D21<=Settings!$B$2,COUNTIFS($A$2:$A$25,A21,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B21)=0),1,0)",
+        "I21": "=H21*ROW()",
+        "H22": "=IF(AND(C22=\"APPROVED\",D22<=Settings!$B$2,COUNTIFS($A$2:$A$25,A22,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B22)=0),1,0)",
+        "I22": "=H22*ROW()",
+        "H23": "=IF(AND(C23=\"APPROVED\",D23<=Settings!$B$2,COUNTIFS($A$2:$A$25,A23,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B23)=0),1,0)",
+        "I23": "=H23*ROW()",
+        "H24": "=IF(AND(C24=\"APPROVED\",D24<=Settings!$B$2,COUNTIFS($A$2:$A$25,A24,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B24)=0),1,0)",
+        "I24": "=H24*ROW()",
+        "H25": "=IF(AND(C25=\"APPROVED\",D25<=Settings!$B$2,COUNTIFS($A$2:$A$25,A25,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B25)=0),1,0)",
+        "I25": "=H25*ROW()"
+      }
+    },
+    {
+      "name": "Items",
+      "headers": [
+        "Claim ID",
+        "Metric",
+        "Section",
+        "Original printed claim",
+        "Original decimal places",
+        "Original display multiplier"
+      ],
+      "rows": [
+        [
+          "C01",
+          "GROSS",
+          "Overview",
+          529.77,
+          2,
+          1
+        ],
+        [
+          "C02",
+          "BRIDGE",
+          "Overview",
+          410.45,
+          2,
+          1
+        ],
+        [
+          "C03",
+          "RESIDUAL",
+          "Notes",
+          -0.01,
+          2,
+          1
+        ],
+        [
+          "C04",
+          "DRAW",
+          "Overview",
+          1.43,
+          2,
+          100
+        ],
+        [
+          "C05",
+          "EXPORT",
+          "Trade",
+          0.2101,
+          4,
+          1
+        ],
+        [
+          "C06",
+          "POWER",
+          "End use",
+          91.07,
+          2,
+          100
+        ],
+        [
+          "C07",
+          "GROSS",
+          "Trade",
+          514.59,
+          2,
+          1
+        ],
+        [
+          "C08",
+          "BRIDGE",
+          "End use",
+          410.46,
+          2,
+          1
+        ],
+        [
+          "C09",
+          "DRAW",
+          "Notes",
+          0.0143,
+          4,
+          1
+        ],
+        [
+          "C10",
+          "RESIDUAL",
+          "Notes",
+          0,
+          2,
+          1
+        ],
+        [
+          "C11",
+          "EXPORT",
+          "Trade",
+          21.01,
+          2,
+          100
+        ],
+        [
+          "C12",
+          "POWER",
+          "End use",
+          0.9107,
+          4,
+          1
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Settings",
+      "headers": [
+        "Parameter",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Cutoff day",
+          20
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Metrics",
+      "headers": [
+        "Metric ID",
+        "Definition",
+        "Value"
+      ],
+      "rows": [
+        [
+          "GROSS",
+          "Gross supply before exports and unaccounted terms",
+          ""
+        ],
+        [
+          "BRIDGE",
+          "Reconstructed consumption from supply and outflows",
+          ""
+        ],
+        [
+          "RESIDUAL",
+          "Reconstructed minus independently published consumption",
+          ""
+        ],
+        [
+          "DRAW",
+          "Stock draw share of gross supply (fraction)",
+          ""
+        ],
+        [
+          "EXPORT",
+          "Exports relative to production (fraction)",
+          ""
+        ],
+        [
+          "POWER",
+          "Electric-power share of consumption (fraction)",
+          ""
+        ]
+      ],
+      "formulas": {
+        "C2": "=(Source!$C$2+Source!$C$3+Source!$C$4+Source!$C$5*Source!$C$10)",
+        "C3": "=((Source!$C$2+Source!$C$3+Source!$C$4+Source!$C$5*Source!$C$10)-Source!$C$6-Source!$C$7)",
+        "C4": "=((Source!$C$2+Source!$C$3+Source!$C$4+Source!$C$5*Source!$C$10)-Source!$C$6-Source!$C$7)-Source!$C$8",
+        "C5": "=Source!$C$5/(Source!$C$2+Source!$C$3+Source!$C$4+Source!$C$5*Source!$C$10)",
+        "C6": "=Source!$C$6/Source!$C$2",
+        "C7": "=Source!$C$9/Source!$C$8"
+      }
+    },
+    {
+      "name": "Tickets",
+      "headers": [
+        "Claim ID",
+        "Revision",
+        "Approval",
+        "Effective day",
+        "Accepted",
+        "Selected",
+        "Selected accepted"
+      ],
+      "rows": [
+        [
+          "C01",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C02",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C03",
+          1,
+          "APPROVED",
+          10,
+          0,
+          "",
+          ""
+        ],
+        [
+          "C04",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C05",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C06",
+          1,
+          "APPROVED",
+          10,
+          0,
+          "",
+          ""
+        ],
+        [
+          "C07",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C08",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C09",
+          1,
+          "APPROVED",
+          10,
+          0,
+          "",
+          ""
+        ],
+        [
+          "C10",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C11",
+          1,
+          "APPROVED",
+          10,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C12",
+          1,
+          "APPROVED",
+          10,
+          0,
+          "",
+          ""
+        ],
+        [
+          "C03",
+          2,
+          "PROPOSED",
+          18,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C06",
+          2,
+          "APPROVED",
+          23,
+          1,
+          "",
+          ""
+        ],
+        [
+          "C09",
+          2,
+          "APPROVED",
+          18,
+          1,
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "F2": "=IF(AND(C2=\"APPROVED\",D2<=Settings!$B$2,COUNTIFS($A$2:$A$16,A2,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B2)=0),1,0)",
+        "G2": "=F2*E2",
+        "F3": "=IF(AND(C3=\"APPROVED\",D3<=Settings!$B$2,COUNTIFS($A$2:$A$16,A3,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B3)=0),1,0)",
+        "G3": "=F3*E3",
+        "F4": "=IF(AND(C4=\"APPROVED\",D4<=Settings!$B$2,COUNTIFS($A$2:$A$16,A4,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B4)=0),1,0)",
+        "G4": "=F4*E4",
+        "F5": "=IF(AND(C5=\"APPROVED\",D5<=Settings!$B$2,COUNTIFS($A$2:$A$16,A5,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B5)=0),1,0)",
+        "G5": "=F5*E5",
+        "F6": "=IF(AND(C6=\"APPROVED\",D6<=Settings!$B$2,COUNTIFS($A$2:$A$16,A6,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B6)=0),1,0)",
+        "G6": "=F6*E6",
+        "F7": "=IF(AND(C7=\"APPROVED\",D7<=Settings!$B$2,COUNTIFS($A$2:$A$16,A7,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B7)=0),1,0)",
+        "G7": "=F7*E7",
+        "F8": "=IF(AND(C8=\"APPROVED\",D8<=Settings!$B$2,COUNTIFS($A$2:$A$16,A8,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B8)=0),1,0)",
+        "G8": "=F8*E8",
+        "F9": "=IF(AND(C9=\"APPROVED\",D9<=Settings!$B$2,COUNTIFS($A$2:$A$16,A9,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B9)=0),1,0)",
+        "G9": "=F9*E9",
+        "F10": "=IF(AND(C10=\"APPROVED\",D10<=Settings!$B$2,COUNTIFS($A$2:$A$16,A10,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B10)=0),1,0)",
+        "G10": "=F10*E10",
+        "F11": "=IF(AND(C11=\"APPROVED\",D11<=Settings!$B$2,COUNTIFS($A$2:$A$16,A11,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B11)=0),1,0)",
+        "G11": "=F11*E11",
+        "F12": "=IF(AND(C12=\"APPROVED\",D12<=Settings!$B$2,COUNTIFS($A$2:$A$16,A12,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B12)=0),1,0)",
+        "G12": "=F12*E12",
+        "F13": "=IF(AND(C13=\"APPROVED\",D13<=Settings!$B$2,COUNTIFS($A$2:$A$16,A13,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B13)=0),1,0)",
+        "G13": "=F13*E13",
+        "F14": "=IF(AND(C14=\"APPROVED\",D14<=Settings!$B$2,COUNTIFS($A$2:$A$16,A14,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B14)=0),1,0)",
+        "G14": "=F14*E14",
+        "F15": "=IF(AND(C15=\"APPROVED\",D15<=Settings!$B$2,COUNTIFS($A$2:$A$16,A15,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B15)=0),1,0)",
+        "G15": "=F15*E15",
+        "F16": "=IF(AND(C16=\"APPROVED\",D16<=Settings!$B$2,COUNTIFS($A$2:$A$16,A16,$C$2:$C$16,\"APPROVED\",$D$2:$D$16,\"<=\"&Settings!$B$2,$B$2:$B$16,\">\"&B16)=0),1,0)",
+        "G16": "=F16*E16"
+      }
+    },
+    {
+      "name": "Decisions",
+      "headers": [
+        "Item ID",
+        "Metric",
+        "Section",
+        "Selected revision",
+        "Source metric",
+        "Replacement",
+        "Signed correction",
+        "Decision",
+        "Ready",
+        "Multiplier"
+      ],
+      "rows": [
+        [
+          "C01",
+          "GROSS",
+          "Overview",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C02",
+          "BRIDGE",
+          "Overview",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C03",
+          "RESIDUAL",
+          "Notes",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C04",
+          "DRAW",
+          "Overview",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C05",
+          "EXPORT",
+          "Trade",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C06",
+          "POWER",
+          "End use",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C07",
+          "GROSS",
+          "Trade",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C08",
+          "BRIDGE",
+          "End use",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C09",
+          "DRAW",
+          "Notes",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C10",
+          "RESIDUAL",
+          "Notes",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C11",
+          "EXPORT",
+          "Trade",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "C12",
+          "POWER",
+          "End use",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "D2": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))",
+        "E2": "=INDEX(Metrics!$C$2:$C$7,MATCH(B2,Metrics!$A$2:$A$7,0))",
+        "F2": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))=100),OR(B2=\"DRAW\",B2=\"EXPORT\",B2=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))=1)),ROUND(E2*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))),0)",
+        "G2": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))=100),OR(B2=\"DRAW\",B2=\"EXPORT\",B2=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))=1)),F2-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25)),0)",
+        "H2": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))=100),OR(B2=\"DRAW\",B2=\"EXPORT\",B2=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G2)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A2,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I2": "=IF(OR(H2=\"RETAIN\",H2=\"CORRECT\"),1,0)",
+        "J2": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))",
+        "D3": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))",
+        "E3": "=INDEX(Metrics!$C$2:$C$7,MATCH(B3,Metrics!$A$2:$A$7,0))",
+        "F3": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))=100),OR(B3=\"DRAW\",B3=\"EXPORT\",B3=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))=1)),ROUND(E3*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))),0)",
+        "G3": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))=100),OR(B3=\"DRAW\",B3=\"EXPORT\",B3=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))=1)),F3-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25)),0)",
+        "H3": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))=100),OR(B3=\"DRAW\",B3=\"EXPORT\",B3=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G3)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A3,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I3": "=IF(OR(H3=\"RETAIN\",H3=\"CORRECT\"),1,0)",
+        "J3": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))",
+        "D4": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))",
+        "E4": "=INDEX(Metrics!$C$2:$C$7,MATCH(B4,Metrics!$A$2:$A$7,0))",
+        "F4": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))=100),OR(B4=\"DRAW\",B4=\"EXPORT\",B4=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))=1)),ROUND(E4*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))),0)",
+        "G4": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))=100),OR(B4=\"DRAW\",B4=\"EXPORT\",B4=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))=1)),F4-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25)),0)",
+        "H4": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))=100),OR(B4=\"DRAW\",B4=\"EXPORT\",B4=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G4)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A4,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I4": "=IF(OR(H4=\"RETAIN\",H4=\"CORRECT\"),1,0)",
+        "J4": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))",
+        "D5": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))",
+        "E5": "=INDEX(Metrics!$C$2:$C$7,MATCH(B5,Metrics!$A$2:$A$7,0))",
+        "F5": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))=100),OR(B5=\"DRAW\",B5=\"EXPORT\",B5=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))=1)),ROUND(E5*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))),0)",
+        "G5": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))=100),OR(B5=\"DRAW\",B5=\"EXPORT\",B5=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))=1)),F5-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25)),0)",
+        "H5": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))=100),OR(B5=\"DRAW\",B5=\"EXPORT\",B5=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G5)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A5,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I5": "=IF(OR(H5=\"RETAIN\",H5=\"CORRECT\"),1,0)",
+        "J5": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))",
+        "D6": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))",
+        "E6": "=INDEX(Metrics!$C$2:$C$7,MATCH(B6,Metrics!$A$2:$A$7,0))",
+        "F6": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))=100),OR(B6=\"DRAW\",B6=\"EXPORT\",B6=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))=1)),ROUND(E6*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))),0)",
+        "G6": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))=100),OR(B6=\"DRAW\",B6=\"EXPORT\",B6=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))=1)),F6-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25)),0)",
+        "H6": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))=100),OR(B6=\"DRAW\",B6=\"EXPORT\",B6=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G6)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A6,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I6": "=IF(OR(H6=\"RETAIN\",H6=\"CORRECT\"),1,0)",
+        "J6": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))",
+        "D7": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))",
+        "E7": "=INDEX(Metrics!$C$2:$C$7,MATCH(B7,Metrics!$A$2:$A$7,0))",
+        "F7": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))=100),OR(B7=\"DRAW\",B7=\"EXPORT\",B7=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))=1)),ROUND(E7*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))),0)",
+        "G7": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))=100),OR(B7=\"DRAW\",B7=\"EXPORT\",B7=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))=1)),F7-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25)),0)",
+        "H7": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))=100),OR(B7=\"DRAW\",B7=\"EXPORT\",B7=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G7)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A7,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I7": "=IF(OR(H7=\"RETAIN\",H7=\"CORRECT\"),1,0)",
+        "J7": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))",
+        "D8": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))",
+        "E8": "=INDEX(Metrics!$C$2:$C$7,MATCH(B8,Metrics!$A$2:$A$7,0))",
+        "F8": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))=100),OR(B8=\"DRAW\",B8=\"EXPORT\",B8=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))=1)),ROUND(E8*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))),0)",
+        "G8": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))=100),OR(B8=\"DRAW\",B8=\"EXPORT\",B8=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))=1)),F8-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25)),0)",
+        "H8": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))=100),OR(B8=\"DRAW\",B8=\"EXPORT\",B8=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G8)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A8,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I8": "=IF(OR(H8=\"RETAIN\",H8=\"CORRECT\"),1,0)",
+        "J8": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))",
+        "D9": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))",
+        "E9": "=INDEX(Metrics!$C$2:$C$7,MATCH(B9,Metrics!$A$2:$A$7,0))",
+        "F9": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))=100),OR(B9=\"DRAW\",B9=\"EXPORT\",B9=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))=1)),ROUND(E9*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))),0)",
+        "G9": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))=100),OR(B9=\"DRAW\",B9=\"EXPORT\",B9=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))=1)),F9-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25)),0)",
+        "H9": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))=100),OR(B9=\"DRAW\",B9=\"EXPORT\",B9=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G9)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A9,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I9": "=IF(OR(H9=\"RETAIN\",H9=\"CORRECT\"),1,0)",
+        "J9": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))",
+        "D10": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))",
+        "E10": "=INDEX(Metrics!$C$2:$C$7,MATCH(B10,Metrics!$A$2:$A$7,0))",
+        "F10": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))=100),OR(B10=\"DRAW\",B10=\"EXPORT\",B10=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))=1)),ROUND(E10*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))),0)",
+        "G10": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))=100),OR(B10=\"DRAW\",B10=\"EXPORT\",B10=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))=1)),F10-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25)),0)",
+        "H10": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))=100),OR(B10=\"DRAW\",B10=\"EXPORT\",B10=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G10)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A10,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I10": "=IF(OR(H10=\"RETAIN\",H10=\"CORRECT\"),1,0)",
+        "J10": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))",
+        "D11": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))",
+        "E11": "=INDEX(Metrics!$C$2:$C$7,MATCH(B11,Metrics!$A$2:$A$7,0))",
+        "F11": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))=100),OR(B11=\"DRAW\",B11=\"EXPORT\",B11=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))=1)),ROUND(E11*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))),0)",
+        "G11": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))=100),OR(B11=\"DRAW\",B11=\"EXPORT\",B11=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))=1)),F11-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25)),0)",
+        "H11": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))=100),OR(B11=\"DRAW\",B11=\"EXPORT\",B11=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G11)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A11,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I11": "=IF(OR(H11=\"RETAIN\",H11=\"CORRECT\"),1,0)",
+        "J11": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))",
+        "D12": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))",
+        "E12": "=INDEX(Metrics!$C$2:$C$7,MATCH(B12,Metrics!$A$2:$A$7,0))",
+        "F12": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))=100),OR(B12=\"DRAW\",B12=\"EXPORT\",B12=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))=1)),ROUND(E12*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))),0)",
+        "G12": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))=100),OR(B12=\"DRAW\",B12=\"EXPORT\",B12=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))=1)),F12-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25)),0)",
+        "H12": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))=100),OR(B12=\"DRAW\",B12=\"EXPORT\",B12=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G12)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A12,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I12": "=IF(OR(H12=\"RETAIN\",H12=\"CORRECT\"),1,0)",
+        "J12": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))",
+        "D13": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))",
+        "E13": "=INDEX(Metrics!$C$2:$C$7,MATCH(B13,Metrics!$A$2:$A$7,0))",
+        "F13": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))=100),OR(B13=\"DRAW\",B13=\"EXPORT\",B13=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))=1)),ROUND(E13*INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25)),INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))),0)",
+        "G13": "=IF(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))=100),OR(B13=\"DRAW\",B13=\"EXPORT\",B13=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))=1)),F13-INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25)),0)",
+        "H13": "=IF(NOT(AND(OR(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))=1,INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))=100),OR(B13=\"DRAW\",B13=\"EXPORT\",B13=\"POWER\",INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))=1))),\"UNIT HOLD\",IF(ABS(G13)<0.5*10^-INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25)),\"RETAIN\",IF(SUMIF(Tickets!$A$2:$A$16,A13,Tickets!$G$2:$G$16)=1,\"CORRECT\",\"EDIT HOLD\")))",
+        "I13": "=IF(OR(H13=\"RETAIN\",H13=\"CORRECT\"),1,0)",
+        "J13": "=INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))"
+      }
+    },
+    {
+      "name": "Summary",
+      "headers": [
+        "Section",
+        "Ready count",
+        "Held count",
+        "Release",
+        "Absolute amount corrections"
+      ],
+      "rows": [
+        [
+          "Overview",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Notes",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Trade",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "End use",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "B2": "=Decisions!I2+Decisions!I3+Decisions!I5",
+        "C2": "=3-B2",
+        "D2": "=IF(C2=0,\"READY\",\"HOLD\")",
+        "E2": "=ABS(Decisions!G2)+ABS(Decisions!G3)",
+        "B3": "=Decisions!I4+Decisions!I10+Decisions!I11",
+        "C3": "=3-B3",
+        "D3": "=IF(C3=0,\"READY\",\"HOLD\")",
+        "E3": "=ABS(Decisions!G4)+ABS(Decisions!G11)",
+        "B4": "=Decisions!I6+Decisions!I8+Decisions!I12",
+        "C4": "=3-B4",
+        "D4": "=IF(C4=0,\"READY\",\"HOLD\")",
+        "E4": "=ABS(Decisions!G8)",
+        "B5": "=Decisions!I7+Decisions!I9+Decisions!I13",
+        "C5": "=3-B5",
+        "D5": "=IF(C5=0,\"READY\",\"HOLD\")",
+        "E5": "=ABS(Decisions!G9)"
+      }
+    }
+  ]
+}

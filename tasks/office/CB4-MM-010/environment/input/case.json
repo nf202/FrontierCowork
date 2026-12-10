@@ -1,0 +1,584 @@
+{
+  "id": "CB4-MM-010",
+  "title": "Coal publication stock-flow claims and correction release",
+  "kernel": "claims",
+  "source_url": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2024/coal-flow-2024.pdf",
+  "source_date": "2024 data; April 2025 publication",
+  "rights": "EIA public data/analysis reuse with source/date credit. Logo-only removal documented in SOURCE_ATTRIBUTION.md; no endorsement. Authored internal operational records are separately identified.",
+  "source_group_id": "EIA-2024-coal",
+  "metrics": [
+    [
+      "GROSS",
+      "Gross supply before exports and unaccounted terms"
+    ],
+    [
+      "BRIDGE",
+      "Reconstructed consumption from supply and outflows"
+    ],
+    [
+      "RESIDUAL",
+      "Reconstructed minus independently published consumption"
+    ],
+    [
+      "DRAW",
+      "Stock draw share of gross supply (fraction)"
+    ],
+    [
+      "EXPORT",
+      "Exports relative to production (fraction)"
+    ],
+    [
+      "POWER",
+      "Electric-power share of consumption (fraction)"
+    ]
+  ],
+  "items": [
+    [
+      "C01",
+      "GROSS",
+      "Overview",
+      529.77,
+      2,
+      1
+    ],
+    [
+      "C02",
+      "BRIDGE",
+      "Overview",
+      410.45,
+      2,
+      1
+    ],
+    [
+      "C03",
+      "RESIDUAL",
+      "Notes",
+      -0.01,
+      2,
+      1
+    ],
+    [
+      "C04",
+      "DRAW",
+      "Overview",
+      1.43,
+      2,
+      100
+    ],
+    [
+      "C05",
+      "EXPORT",
+      "Trade",
+      0.2101,
+      4,
+      1
+    ],
+    [
+      "C06",
+      "POWER",
+      "End use",
+      91.07,
+      2,
+      100
+    ],
+    [
+      "C07",
+      "GROSS",
+      "Trade",
+      514.59,
+      2,
+      1
+    ],
+    [
+      "C08",
+      "BRIDGE",
+      "End use",
+      410.46,
+      2,
+      1
+    ],
+    [
+      "C09",
+      "DRAW",
+      "Notes",
+      0.0143,
+      4,
+      1
+    ],
+    [
+      "C10",
+      "RESIDUAL",
+      "Notes",
+      0,
+      2,
+      1
+    ],
+    [
+      "C11",
+      "EXPORT",
+      "Trade",
+      21.01,
+      2,
+      100
+    ],
+    [
+      "C12",
+      "POWER",
+      "End use",
+      0.9107,
+      4,
+      1
+    ]
+  ],
+  "cutoff": 20,
+  "scenario": "An independent publishing team is preparing an evidence appendix using the historical U.S. coal flow for 2024. The source is real; this commission, management policies, draft claims and correction tickets are authored benchmark material. None of the national amounts is a company forecast or a procurement recommendation.",
+  "note": "Published values are independently rounded preliminary observations. Preserve them; do not force zero residuals or relabel balancing/unaccounted terms as measured physical losses. Different scopes may be simultaneously valid. This task reviews an internal publication, not investment, legal or tax advice.",
+  "records": [
+    [
+      "C01",
+      1,
+      "APPROVED",
+      5,
+      529.77,
+      2,
+      1
+    ],
+    [
+      "C01",
+      2,
+      "PROPOSED",
+      12,
+      688.701,
+      2,
+      1
+    ],
+    [
+      "C02",
+      1,
+      "APPROVED",
+      5,
+      410.45,
+      2,
+      1
+    ],
+    [
+      "C02",
+      2,
+      "APPROVED",
+      14,
+      328.36,
+      2,
+      1
+    ],
+    [
+      "C03",
+      1,
+      "APPROVED",
+      5,
+      -0.01,
+      2,
+      1
+    ],
+    [
+      "C03",
+      2,
+      "APPROVED",
+      24,
+      -0.011000000000000001,
+      2,
+      1
+    ],
+    [
+      "C04",
+      1,
+      "APPROVED",
+      5,
+      1.43,
+      2,
+      100
+    ],
+    [
+      "C04",
+      2,
+      "APPROVED",
+      16,
+      1.43,
+      2,
+      100
+    ],
+    [
+      "C05",
+      1,
+      "APPROVED",
+      5,
+      0.2101,
+      4,
+      1
+    ],
+    [
+      "C05",
+      2,
+      "PROPOSED",
+      12,
+      0.27313000000000004,
+      4,
+      1
+    ],
+    [
+      "C06",
+      1,
+      "APPROVED",
+      5,
+      91.07,
+      2,
+      100
+    ],
+    [
+      "C06",
+      2,
+      "APPROVED",
+      14,
+      72.856,
+      2,
+      100
+    ],
+    [
+      "C07",
+      1,
+      "APPROVED",
+      5,
+      514.59,
+      2,
+      1
+    ],
+    [
+      "C07",
+      2,
+      "APPROVED",
+      24,
+      566.0490000000001,
+      2,
+      1
+    ],
+    [
+      "C08",
+      1,
+      "APPROVED",
+      5,
+      410.46,
+      2,
+      1
+    ],
+    [
+      "C08",
+      2,
+      "APPROVED",
+      16,
+      410.46,
+      2,
+      1
+    ],
+    [
+      "C09",
+      1,
+      "APPROVED",
+      5,
+      0.0143,
+      4,
+      1
+    ],
+    [
+      "C09",
+      2,
+      "PROPOSED",
+      12,
+      0.018590000000000002,
+      4,
+      1
+    ],
+    [
+      "C10",
+      1,
+      "APPROVED",
+      5,
+      0,
+      2,
+      1
+    ],
+    [
+      "C10",
+      2,
+      "APPROVED",
+      14,
+      0.0,
+      2,
+      1
+    ],
+    [
+      "C11",
+      1,
+      "APPROVED",
+      5,
+      21.01,
+      2,
+      100
+    ],
+    [
+      "C11",
+      2,
+      "APPROVED",
+      24,
+      23.111000000000004,
+      2,
+      100
+    ],
+    [
+      "C12",
+      1,
+      "APPROVED",
+      5,
+      0.9107,
+      4,
+      1
+    ],
+    [
+      "C12",
+      2,
+      "APPROVED",
+      16,
+      0.9107,
+      4,
+      1
+    ]
+  ],
+  "policy": [
+    "Original source observations: enter the printed numerical values and requested direction/scope codes in Source. Numbers use the unit printed in the source. Separate nested nodes, complementary classifications and distinct storage directions. The preserved original text is available; no particular perception tool is mandated.",
+    "Select the greatest numeric revision that is APPROVED and effective on or before Settings cutoff. Every record is a full replacement. Retain proposed, superseded and future rows. No implicit approval is inferred from a later timestamp.",
+    "All derived calculations must remain live when an existing approved record amount changes or the cutoff is moved from day 20 to day 25. These independent continuation changes do not alter published historical source values.",
+    "Published values are independently rounded preliminary observations. Preserve them; do not force zero residuals or relabel balancing/unaccounted terms as measured physical losses. Different scopes may be simultaneously valid. This task reviews an internal publication, not investment, legal or tax advice.",
+    "Each selected display multiplier is either 1 (native amount/fraction) or 100 (percentage points). Native amount metrics GROSS/BRIDGE/RESIDUAL cannot use 100; label those UNIT HOLD without publishing a replacement. Fraction metrics DRAW/EXPORT/POWER may use either. Do not change approved unit instructions.",
+    "For a valid unit, compute replacement = ROUND(source metric * multiplier, decimal places), delta = replacement - approved printed claim. A claim is RETAIN if the difference is less than half a unit at its declared decimal precision; otherwise CORRECT. Report replacement even for RETAIN and preserve the published-rounding residual. Section release is READY only when it has no UNIT HOLD and every required correction has its correction ticket approved.",
+    "Correction authorization is separately in Tickets. Latest APPROVED revision effective by cutoff controls Accepted (1/0); absence means 0. Proposed tickets never clear corrections. Unapproved corrections are EDIT HOLD and not released. This approval does not alter source facts."
+  ],
+  "probes": [
+    {
+      "name": "approved-amount-revision",
+      "sheet": "Records",
+      "cell": "E2",
+      "value": 531.77
+    },
+    {
+      "name": "later-editorial-cutoff",
+      "sheet": "Settings",
+      "cell": "B2",
+      "value": 25
+    }
+  ],
+  "item_headers": [
+    "Claim ID",
+    "Metric",
+    "Section",
+    "Original printed claim",
+    "Original decimal places",
+    "Original display multiplier"
+  ],
+  "record_headers": [
+    "Claim ID",
+    "Revision",
+    "Approval",
+    "Effective day",
+    "Printed claim",
+    "Decimal places",
+    "Display multiplier"
+  ],
+  "tickets": [
+    [
+      "C01",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "C02",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "C03",
+      1,
+      "APPROVED",
+      10,
+      0
+    ],
+    [
+      "C04",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "C05",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "C06",
+      1,
+      "APPROVED",
+      10,
+      0
+    ],
+    [
+      "C07",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "C08",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "C09",
+      1,
+      "APPROVED",
+      10,
+      0
+    ],
+    [
+      "C10",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "C11",
+      1,
+      "APPROVED",
+      10,
+      1
+    ],
+    [
+      "C12",
+      1,
+      "APPROVED",
+      10,
+      0
+    ],
+    [
+      "C03",
+      2,
+      "PROPOSED",
+      18,
+      1
+    ],
+    [
+      "C06",
+      2,
+      "APPROVED",
+      23,
+      1
+    ],
+    [
+      "C09",
+      2,
+      "APPROVED",
+      18,
+      1
+    ]
+  ],
+  "work_headers": [
+    "Item ID",
+    "Metric",
+    "Section",
+    "Selected revision",
+    "Source metric",
+    "Replacement",
+    "Signed correction",
+    "Decision",
+    "Ready",
+    "Multiplier"
+  ],
+  "summary_headers": [
+    "Section",
+    "Ready count",
+    "Held count",
+    "Release",
+    "Absolute amount corrections"
+  ],
+  "source_questions": [
+    [
+      "PROD",
+      "Production"
+    ],
+    [
+      "WASTE",
+      "Waste coal supplied"
+    ],
+    [
+      "IMPORT",
+      "Imports"
+    ],
+    [
+      "STOCK",
+      "Stock change shown entering the supply flow"
+    ],
+    [
+      "EXPORT",
+      "Exports"
+    ],
+    [
+      "UNACC",
+      "Losses and unaccounted for"
+    ],
+    [
+      "CONS",
+      "Consumption"
+    ],
+    [
+      "POWER",
+      "Electric power"
+    ],
+    [
+      "STOCK_SIGN",
+      "Stock-change flow supplies (+1) or removes (-1) material at supply boundary"
+    ]
+  ],
+  "source_manifest": [
+    {
+      "file": "source-flow.pdf",
+      "sha256": "a122eec13cb5db327a96b8dfc26c33865016d451369ad466f18161b82c7fbc71",
+      "original_publication": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2024/coal-flow-2024.pdf",
+      "cached_public_asset": "reports/office100-protocol-repair-20261012/tasks/CB3-VI-010/environment/input/source-flow.pdf"
+    },
+    {
+      "file": "source-flow.txt",
+      "sha256": "bc14aef0971c2a51fd429e8effe6404488756a56f4acfa6580df6d585bc454a8",
+      "original_publication": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2024/coal-flow-2024.pdf",
+      "cached_public_asset": "reports/office100-protocol-repair-20261012/tasks/CB3-VI-010/environment/input/source-flow.txt"
+    },
+    {
+      "file": "source-chart.png",
+      "sha256": "ee69691300bfa6451aef2935673da1be5025294dfd253ed59c69febcb54be708",
+      "original_publication": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2024/coal-flow-2024.pdf",
+      "cached_public_asset": "reports/office100-protocol-repair-20261012/tasks/CB3-VI-010/environment/office-service/fixture/source-flow.png"
+    },
+    {
+      "file": "SOURCE_ATTRIBUTION.md",
+      "sha256": "c622aa2ff3976a9e3ba475e59a55b6789ea5912dbd710755cf66a98ecc747ccf",
+      "original_publication": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2024/coal-flow-2024.pdf",
+      "cached_public_asset": "reports/office100-protocol-repair-20261012/tasks/CB3-VI-010/environment/input/ATTRIBUTION.md"
+    }
+  ]
+}

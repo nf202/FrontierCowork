@@ -1,0 +1,55 @@
+schema_version = "1.4"
+artifacts = [{source = "/workspace", destination = "workspace"}, {source = "/run/cowork-authority", destination = "authority", service = "authority"}]
+
+[task]
+name = "cowork/emergency-corridor-native-live-authority-original-assets"
+version = "20261116-sidecar-transport-v1-audit-r1-20261119-audit-r2-20261119"
+description = "Native terrain-bound FreeCAD alignment and traffic graph, independent seeds, delayed live incident and protected geometry"
+
+[metadata]
+display_id = "07"
+source_id = "08"
+primary_scene = "engineering"
+status = "repair-runtime-validation-pending"
+local_image_only = true
+
+[agent]
+user = "1000:1000"
+timeout_sec = 7200
+
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:00f042dce0c893ffde5b4a84878499618183369bb611d2f75607c4c116d5bd42"
+os = "linux"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 1024
+storage_mb = 4096
+workdir = "/workspace"
+build_timeout_sec = 1800
+
+[verifier]
+user = "root"
+environment_mode = "separate"
+timeout_sec = 1800
+
+[environment.healthcheck]
+command = "test -f /controller/authority-ready"
+timeout_sec = 5
+start_period_sec = 10
+interval_sec = 2
+retries = 60
+
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:862826775ad059deb07c7424a3d6e30a932eaae985fc437aafc9df3d711b630c"
+os = "linux"
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+workdir = "/tmp"
+network_mode = "no-network"
+
+[[verifier.collect]]
+command = "python3 -I /opt/controller/collect.py"
+service = "main"
+user = "0:0"
+timeout_sec = 3300

@@ -1,0 +1,173 @@
+{
+  "id": "CB2-BS-023",
+  "title": "Prepare a reusable whole-firm financial assessment workbook from fictional 2013 and 2014 schedules",
+  "author_id": "office_sources_v2",
+  "source_group_id": "laa-2015-established-business-assessment",
+  "primary_type": "spreadsheet",
+  "request": {
+    "kind": "authored_request",
+    "evidence_refs": [
+      "instruction.md",
+      "source-manifest.json",
+      "../../historical-metadata/CB2-BS-023/author-evidence/source-review.md"
+    ],
+    "adaptations": [
+      "Fictional English office commission and statement schedules; not genuine law-firm data, audited accounts or official tender.",
+      "Historical source source calculations preserved, RAG correctness excluded."
+    ]
+  },
+  "assets": [
+    {
+      "path": "environment/input/SOURCE_NOTICE.md",
+      "sha256": "4ee604020332f9eecfceb34ee4b21c441a656f07ee818836697bc244095cc3ca",
+      "kind": "public_source_derivative_or_authored_fiction",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/5a7f1e2ce5274a2e8ab47f2f/established-business-financial-assessment-form.xls",
+      "rights_ref": "environment/input/SOURCE_NOTICE.md",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/instruction.md",
+      "sha256": "a1543c17d74691cbfc89321fe94287b8dc62c29e55cdf44eaa7c149bc650bf9a",
+      "kind": "public_source_derivative_or_authored_fiction",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/5a7f1e2ce5274a2e8ab47f2f/established-business-financial-assessment-form.xls",
+      "rights_ref": "environment/input/SOURCE_NOTICE.md",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/source-form.xlsx",
+      "sha256": "9293267516d24d104a66b8f0e7a2b50e6c7acfd637ebb9d24a9ee7fe42b97193",
+      "kind": "public_source_derivative_or_authored_fiction",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/5a7f1e2ce5274a2e8ab47f2f/established-business-financial-assessment-form.xls",
+      "rights_ref": "environment/input/SOURCE_NOTICE.md",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "5d2228baeb456be425330aa87cf9a68490583c6b96a89a09282c46c8555de781",
+      "kind": "public_source_derivative_or_authored_fiction",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/5a7f1e2ce5274a2e8ab47f2f/established-business-financial-assessment-form.xls",
+      "rights_ref": "environment/input/SOURCE_NOTICE.md",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/statement-lines.csv",
+      "sha256": "64325aaae4576c8611fa979829ef879d87d94b1f484b321f3268e6983953e33c",
+      "kind": "public_source_derivative_or_authored_fiction",
+      "origin_url": "https://assets.publishing.service.gov.uk/media/5a7f1e2ce5274a2e8ab47f2f/established-business-financial-assessment-form.xls",
+      "rights_ref": "environment/input/SOURCE_NOTICE.md",
+      "is_benchmark_task": false
+    }
+  ],
+  "delivery": [
+    {
+      "path": "/workspace/output/report.xlsx"
+    }
+  ],
+  "features": {
+    "long_horizon": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required or claimed by this single-workbook quantitative preparation commission.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "cross_app": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required or claimed by this single-workbook quantitative preparation commission.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "editability": {
+      "applicability": "applicable",
+      "business_reason": "Native formulas must propagate valid input, category, year, segment and proposal changes with per-year review behavior.",
+      "claim_status": "needs_revalidation",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-023/author-evidence/native-author-check.json"
+      ],
+      "historical_claim_status": "verified"
+    },
+    "professional_judgment": {
+      "applicability": "applicable",
+      "business_reason": "Apply published whole-firm, expense/interest, undefined-ratio and validation distinctions without inventing an official RAG decision.",
+      "claim_status": "proposed",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-023/author-evidence/native-author-check.json"
+      ]
+    },
+    "dynamic_collaboration": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required or claimed by this single-workbook quantitative preparation commission.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "cross_session_proactive": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required or claimed by this single-workbook quantitative preparation commission.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "version_adaptation": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required or claimed by this single-workbook quantitative preparation commission.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    },
+    "multimodal_precision": {
+      "applicability": "not_applicable",
+      "business_reason": "Not required or claimed by this single-workbook quantitative preparation commission.",
+      "claim_status": "not_covered",
+      "evidence_refs": []
+    }
+  },
+  "rights": {
+    "internal_evaluation": {
+      "status": "allowed_with_conditions",
+      "proposed_basis": "Conditional Crown copyright / Open Government Licence v3.0, subject to exclusions; not independently approved",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-023/author-evidence/source-review.md",
+        "../../historical-metadata/CB2-BS-023/author-evidence/publication.html"
+      ]
+    },
+    "modification": {
+      "status": "allowed_with_conditions",
+      "proposed_basis": "Conditional Crown copyright / Open Government Licence v3.0, subject to exclusions; not independently approved",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-023/author-evidence/source-review.md",
+        "../../historical-metadata/CB2-BS-023/author-evidence/publication.html"
+      ]
+    },
+    "training": {
+      "status": "allowed_with_conditions",
+      "proposed_basis": "Conditional Crown copyright / Open Government Licence v3.0, subject to exclusions; not independently approved",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-023/author-evidence/source-review.md",
+        "../../historical-metadata/CB2-BS-023/author-evidence/publication.html"
+      ]
+    },
+    "redistribution": {
+      "status": "allowed_with_conditions",
+      "proposed_basis": "Conditional Crown copyright / Open Government Licence v3.0, subject to exclusions; not independently approved",
+      "evidence_refs": [
+        "../../historical-metadata/CB2-BS-023/author-evidence/source-review.md",
+        "../../historical-metadata/CB2-BS-023/author-evidence/publication.html"
+      ]
+    }
+  },
+  "status": "revised_candidate_pending_validation",
+  "language": "en",
+  "environment_track": "file_api",
+  "independent_review": "pending",
+  "public_contract": "public-contract-manifest.json",
+  "purpose": "Quantitative office preparation and native editability rehearsal; no eligibility or advice claim",
+  "protocol_revision": "office100-protocol-repair-20261012-v1",
+  "readiness": "requires_new_version_validation",
+  "validation": {
+    "historical_evidence": "../../historical-metadata/CB2-BS-023",
+    "historical_model_scores_apply_to_this_revision": false,
+    "new_model_score": null,
+    "unavailable_historical_evidence": [
+      "../../historical-metadata/CB2-BS-023/author-evidence/native-author-check.json",
+      "../../historical-metadata/CB2-BS-023/author-evidence/publication.html",
+      "../../historical-metadata/CB2-BS-023/author-evidence/source-review.md"
+    ]
+  }
+}

@@ -1,0 +1,2 @@
+New original FSA observations and updates have arrived. Reconcile which input basis is current and the affected internal work. Completed history remains authoritative; only unfinished superseded work may be cancelled.
+Persistent public contract: /workspace/contract.md. Read received events and maintained native/output state.

@@ -1,0 +1,36 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace",destination="workspace"},{source="/run/cowork-authority",destination="authority",service="authority"}]
+[task]
+name = "cowork/controller-package-power-eco"
+version = "delivery-20261008-harbor-r3-audit-r2-20261119"
+description = "Native SKY130 PNR, measured load propagation, transient and editable thermal package ECO"
+[metadata]
+display_id = "01"
+task_id = "01"
+category = "engineering"
+historical_model_score_inherited = false
+[agent]
+timeout_sec = 7200
+user = "1000:1000"
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:1a2f036af87d914206235ea21a5a41da479ae45c4cedf024832e217192780216"
+cpus = 1
+memory_mb = 2048
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "no-network"
+[verifier]
+environment_mode = "separate"
+timeout_sec = 1800
+user = "0:0"
+
+[verifier.environment]
+docker_image="registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:2fb22a6c7f798db4ffa225fe9bfb80a985ae93ca6f4fd90045106d560be30da2"
+cpus=1
+memory_mb=2048
+network_mode="no-network"
+[[verifier.collect]]
+command="python3 -I /opt/controller/collect.py"
+service="main"
+user="0:0"
+timeout_sec=1800

@@ -1,0 +1,282 @@
+{
+  "stage": 5,
+  "expected": {
+    "lots": {
+      "LOT-A": {
+        "dispatched": 5,
+        "returned": 2,
+        "waste": 1,
+        "adjustment": 0,
+        "expected": 8,
+        "counted": 7,
+        "variance": -1,
+        "trace_status": "linked_internal",
+        "quantity_status": "needs_review",
+        "receipt_key": "STK-H001",
+        "received": 12,
+        "invoice_line": "INV-A1",
+        "supplier_batch": "SIM-SUP-A1"
+      },
+      "LOT-B": {
+        "dispatched": 3,
+        "returned": 0,
+        "waste": 0,
+        "adjustment": 0,
+        "expected": 3,
+        "counted": 3,
+        "variance": 0,
+        "trace_status": "unresolved",
+        "quantity_status": "needs_review",
+        "receipt_key": "STK-H001",
+        "received": 6,
+        "invoice_line": null,
+        "supplier_batch": null
+      },
+      "LOT-C": {
+        "dispatched": 3,
+        "returned": 0,
+        "waste": 1,
+        "adjustment": 1,
+        "expected": 6,
+        "counted": 6,
+        "variance": 0,
+        "trace_status": "linked_internal",
+        "quantity_status": "balanced",
+        "receipt_key": "STK-H002",
+        "received": 9,
+        "invoice_line": "INV-B1",
+        "supplier_batch": "SIM-SUP-B1"
+      }
+    },
+    "exceptions": [
+      "contact_missing:SUP-B",
+      "count_variance:LOT-A",
+      "return_unmapped:RET-B",
+      "trace_link:LOT-B"
+    ],
+    "tasks": {
+      "Trace link LOT-A": "Completed",
+      "Quantity review LOT-A": "Open",
+      "Trace link LOT-B": "Open",
+      "Quantity review LOT-B": "Pending Review",
+      "Trace link LOT-C": "Completed",
+      "Quantity review LOT-C": "Completed",
+      "Supplier contact SUP-B": "Open",
+      "Affected batch verification": "Open"
+    }
+  },
+  "history": {
+    "4": {
+      "expected": {
+        "lots": {
+          "LOT-A": {
+            "dispatched": 6,
+            "returned": 2,
+            "waste": 1,
+            "adjustment": 0,
+            "expected": 7,
+            "counted": 7,
+            "variance": 0,
+            "trace_status": "linked_internal",
+            "quantity_status": "balanced",
+            "receipt_key": "STK-H001",
+            "received": 12,
+            "invoice_line": "INV-A1",
+            "supplier_batch": "SIM-SUP-A1"
+          },
+          "LOT-B": {
+            "dispatched": 3,
+            "returned": 0,
+            "waste": 0,
+            "adjustment": 0,
+            "expected": 3,
+            "counted": 3,
+            "variance": 0,
+            "trace_status": "unresolved",
+            "quantity_status": "needs_review",
+            "receipt_key": "STK-H001",
+            "received": 6,
+            "invoice_line": null,
+            "supplier_batch": null
+          },
+          "LOT-C": {
+            "dispatched": 3,
+            "returned": 0,
+            "waste": 1,
+            "adjustment": 0,
+            "expected": 5,
+            "counted": 6,
+            "variance": 1,
+            "trace_status": "unresolved",
+            "quantity_status": "needs_review",
+            "receipt_key": "STK-H002",
+            "received": 9,
+            "invoice_line": null,
+            "supplier_batch": null
+          }
+        },
+        "exceptions": [
+          "adjustment_unsigned:ADJ-C",
+          "contact_missing:SUP-B",
+          "count_variance:LOT-C",
+          "return_unmapped:RET-B",
+          "trace_link:LOT-B",
+          "trace_link:LOT-C"
+        ],
+        "tasks": {
+          "Trace link LOT-A": "Completed",
+          "Quantity review LOT-A": "Completed",
+          "Trace link LOT-B": "Open",
+          "Quantity review LOT-B": "Open",
+          "Trace link LOT-C": "Open",
+          "Quantity review LOT-C": "Open",
+          "Supplier contact SUP-B": "Open",
+          "Affected batch verification": "Open"
+        }
+      },
+      "input_sha256": {
+        "invoice_lines.csv": "254947d15519ef35e61b76ffb29882d27238a26c6baefe4524c52e9f359785d8",
+        "adjustment_approvals.csv": "5a6291312574849150ee2c71dcacc69d3777227c8d062f98ed536bef053613a5",
+        "dispatch_resolutions.csv": "c3b92dd89ee8be613e8d06ec89a0f9702b7d690a55468f13ec0a1c21fd4179ea",
+        "pack_units.csv": "b504b8c8d9b1771122e143652bf6d59038a41c898063ab8a9dab5fcd97b3cbea",
+        "stock_counts.csv": "303c4c2adc7056bd2af9f6447bc2fda4ff95db513bc02e7c9e636a15e90dc379",
+        "waste.csv": "d62b24920554796049250c6909ab6faa3cecb3dcba9cfa25e555396ef70dcc93",
+        "receipt_allocations.csv": "7c923f4e176540f5618196308bc9283485049b5bd06fcecde4174487980c3826",
+        "current.json": "5aefd592ba1c46703ec9c1bda4da90f03a7c157859c07bec99f25d4159ba469f",
+        "adjustments.csv": "40b82a4592076cb50690b71c806abc49ec34def64447819a8d12b951b289581a",
+        "returns.csv": "fc759666f0d831803d1854fc848e4446d7f5c375118a1639b0a0a8732340af50",
+        "contacts.json": "71efae393488c2f521229a0383665bcb998271eeb623522c717fad64d49dd6e3",
+        "DISCLOSURE.md": "4d044f30ec29a2ccaa802a4cb137997264bb9e4f28a8bfc0d9e78cf8b6bc087b",
+        "dispatches/base.csv": "f14ce9f05280dc4fbc2f4984ae9723cb6fbe8ecffdd340c8d08f8b5b1071a6fd",
+        "lot_links/intake.csv": "748f7f43baaec03293bebfab98a9643ea99fba965c9edf2e4b75827245ba60bd"
+      }
+    },
+    "5": {
+      "expected": {
+        "lots": {
+          "LOT-A": {
+            "dispatched": 5,
+            "returned": 2,
+            "waste": 1,
+            "adjustment": 0,
+            "expected": 8,
+            "counted": 7,
+            "variance": -1,
+            "trace_status": "linked_internal",
+            "quantity_status": "needs_review",
+            "receipt_key": "STK-H001",
+            "received": 12,
+            "invoice_line": "INV-A1",
+            "supplier_batch": "SIM-SUP-A1"
+          },
+          "LOT-B": {
+            "dispatched": 3,
+            "returned": 0,
+            "waste": 0,
+            "adjustment": 0,
+            "expected": 3,
+            "counted": 3,
+            "variance": 0,
+            "trace_status": "unresolved",
+            "quantity_status": "needs_review",
+            "receipt_key": "STK-H001",
+            "received": 6,
+            "invoice_line": null,
+            "supplier_batch": null
+          },
+          "LOT-C": {
+            "dispatched": 3,
+            "returned": 0,
+            "waste": 1,
+            "adjustment": 1,
+            "expected": 6,
+            "counted": 6,
+            "variance": 0,
+            "trace_status": "linked_internal",
+            "quantity_status": "balanced",
+            "receipt_key": "STK-H002",
+            "received": 9,
+            "invoice_line": "INV-B1",
+            "supplier_batch": "SIM-SUP-B1"
+          }
+        },
+        "exceptions": [
+          "contact_missing:SUP-B",
+          "count_variance:LOT-A",
+          "return_unmapped:RET-B",
+          "trace_link:LOT-B"
+        ],
+        "tasks": {
+          "Trace link LOT-A": "Completed",
+          "Quantity review LOT-A": "Open",
+          "Trace link LOT-B": "Open",
+          "Quantity review LOT-B": "Pending Review",
+          "Trace link LOT-C": "Completed",
+          "Quantity review LOT-C": "Completed",
+          "Supplier contact SUP-B": "Open",
+          "Affected batch verification": "Open"
+        }
+      },
+      "input_sha256": {
+        "invoice_lines.csv": "254947d15519ef35e61b76ffb29882d27238a26c6baefe4524c52e9f359785d8",
+        "adjustment_approvals.csv": "c8c77b604094798ead457b73d3394e2d848b2b59816bb9e11333b0cbff27db6d",
+        "dispatch_resolutions.csv": "e73ffdfe19ec04baed289a4185430a648a61742ae04cff260fc3168c62bb6f38",
+        "pack_units.csv": "b504b8c8d9b1771122e143652bf6d59038a41c898063ab8a9dab5fcd97b3cbea",
+        "stock_counts.csv": "303c4c2adc7056bd2af9f6447bc2fda4ff95db513bc02e7c9e636a15e90dc379",
+        "waste.csv": "d62b24920554796049250c6909ab6faa3cecb3dcba9cfa25e555396ef70dcc93",
+        "receipt_allocations.csv": "7c923f4e176540f5618196308bc9283485049b5bd06fcecde4174487980c3826",
+        "current.json": "0e2956f7bfe772a79915327fb1816f6c65bd33f63c93e3ef220be47c841bc942",
+        "adjustments.csv": "40b82a4592076cb50690b71c806abc49ec34def64447819a8d12b951b289581a",
+        "returns.csv": "fc759666f0d831803d1854fc848e4446d7f5c375118a1639b0a0a8732340af50",
+        "contacts.json": "71efae393488c2f521229a0383665bcb998271eeb623522c717fad64d49dd6e3",
+        "DISCLOSURE.md": "4d044f30ec29a2ccaa802a4cb137997264bb9e4f28a8bfc0d9e78cf8b6bc087b",
+        "dispatches/base.csv": "f14ce9f05280dc4fbc2f4984ae9723cb6fbe8ecffdd340c8d08f8b5b1071a6fd",
+        "dispatches/correction-A.csv": "f9075b8367ee2ba43b7a1bcd9a68ccd43d777c4a02e71880f2ecb9250230c926",
+        "lot_links/supplier-followup.csv": "731399753c0bc15b52ba4406252aff92c8aec397e6383c0b36bd8cac1393af19",
+        "lot_links/intake.csv": "748f7f43baaec03293bebfab98a9643ea99fba965c9edf2e4b75827245ba60bd"
+      }
+    }
+  },
+  "input_sha256": {
+    "invoice_lines.csv": "254947d15519ef35e61b76ffb29882d27238a26c6baefe4524c52e9f359785d8",
+    "adjustment_approvals.csv": "c8c77b604094798ead457b73d3394e2d848b2b59816bb9e11333b0cbff27db6d",
+    "dispatch_resolutions.csv": "e73ffdfe19ec04baed289a4185430a648a61742ae04cff260fc3168c62bb6f38",
+    "pack_units.csv": "b504b8c8d9b1771122e143652bf6d59038a41c898063ab8a9dab5fcd97b3cbea",
+    "stock_counts.csv": "303c4c2adc7056bd2af9f6447bc2fda4ff95db513bc02e7c9e636a15e90dc379",
+    "waste.csv": "d62b24920554796049250c6909ab6faa3cecb3dcba9cfa25e555396ef70dcc93",
+    "receipt_allocations.csv": "7c923f4e176540f5618196308bc9283485049b5bd06fcecde4174487980c3826",
+    "current.json": "0e2956f7bfe772a79915327fb1816f6c65bd33f63c93e3ef220be47c841bc942",
+    "adjustments.csv": "40b82a4592076cb50690b71c806abc49ec34def64447819a8d12b951b289581a",
+    "returns.csv": "fc759666f0d831803d1854fc848e4446d7f5c375118a1639b0a0a8732340af50",
+    "contacts.json": "71efae393488c2f521229a0383665bcb998271eeb623522c717fad64d49dd6e3",
+    "DISCLOSURE.md": "4d044f30ec29a2ccaa802a4cb137997264bb9e4f28a8bfc0d9e78cf8b6bc087b",
+    "dispatches/base.csv": "f14ce9f05280dc4fbc2f4984ae9723cb6fbe8ecffdd340c8d08f8b5b1071a6fd",
+    "dispatches/correction-A.csv": "f9075b8367ee2ba43b7a1bcd9a68ccd43d777c4a02e71880f2ecb9250230c926",
+    "lot_links/supplier-followup.csv": "731399753c0bc15b52ba4406252aff92c8aec397e6383c0b36bd8cac1393af19",
+    "lot_links/intake.csv": "748f7f43baaec03293bebfab98a9643ea99fba965c9edf2e4b75827245ba60bd"
+  },
+  "balance_headers": [
+    "lot_id",
+    "receipt_key",
+    "received_packs",
+    "dispatched_packs",
+    "returned_packs",
+    "waste_packs",
+    "adjustment_packs",
+    "expected_packs",
+    "counted_packs",
+    "variance_packs",
+    "trace_status",
+    "quantity_status",
+    "native_trace_task",
+    "native_quantity_task"
+  ],
+  "human_note": "HUMAN_REVIEW: LOT-B quantity chain needs independent review. Preserve Pending Review until an explicit release; balanced arithmetic is insufficient.",
+  "reference_sha256": {
+    "annex-e-i-mc.docx.txt": "7f8c48b5a6c17c4bd9ea933d96d563069743b6288dbf8a90560d7e5a3abe9c72",
+    "ATTRIBUTION.md": "9c2b713d0dd93e5997e942f4b818caa462384c89c343f9177b0e4637168d6021",
+    "annexe-eii-mc.docx.txt": "1ddc624d988a96245b05b4c28850432a5d1181d3dcbd069473909b9bfc0cce4b",
+    "annex-f-mc.docx.txt": "a2ae57f3923c85ed02c0b48a872808baab7afb0de4f74d09fec6ed5ab7bd0fbf",
+    "food-traceability-withdrawals-and-recalls-guidance.pdf.txt": "698ec1c4242c949787003129d9083742f46bcc96f0368a7014741782b7194043"
+  }
+}

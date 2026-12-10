@@ -1,0 +1,664 @@
+{
+  "task_id": "CB-R2-038",
+  "original_manifest_sha256": "2d2f0e9bc34f40f2ea25d5a6f0dc6699bd7df74307ec120c4da8d40199765207",
+  "current_construction_review_sha256": "657b295f873cc54f05f25ead6236cb550b5a63d2220eec35239dd9a3d53d5852",
+  "review_scope": "Original signed bytes remain the construction basis. Publication changes below require their own acceptance; historical reviews are retained without rewriting.",
+  "transformations": [
+    {
+      "member": "review.md",
+      "original_sha256": "0fdc9c2dcf614462b12a23ab0dc00c9a6db6bf2a71956f2557507c006b9547a2",
+      "published_sha256": "989d6e271477a9664e7cebbb4e3c814a0f706f7f5cc2fcd6741d45f40ffc48ac",
+      "action": "current_construction_scope_reader_correction",
+      "evidence_sha256": "657b295f873cc54f05f25ead6236cb550b5a63d2220eec35239dd9a3d53d5852"
+    },
+    {
+      "member": "steps/stage-02/tests/Dockerfile",
+      "original_sha256": "29d5f06529127cd52725ed83eae1096890c2f920f354d2bdfe42454776833d58",
+      "published_sha256": "55079e1ae0436c67e4d7b4b17d6a1958ab17500676624c6c8abc5a0144dfd953",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-02/tests/context.sha256",
+      "original_sha256": "0aae89d6fb936ec34c120e4a5729050629a9864a9618a65d3e12399e1b63c8cc",
+      "published_sha256": "714a5307a179456ec0cb3d8c553021401b1a7c21ec016a631b96de66d9e69feb",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-02/tests/docker-compose.yaml",
+      "original_sha256": "9a5f1be4d67f17642ebaef7b66a95d0238829554bbe4482e9123ca87ba7de565",
+      "published_sha256": "afd0d4f5ca9f014ad251c282e1bf030dd29a2e049c202f0abc07536670704ce4",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-02/tests/evaluate_extension.py",
+      "original_sha256": "fe96c00f8d550a869185b33e9d5b44305949b3340d46e72c8bed0c7f53cf7a95",
+      "published_sha256": "56a16ffc7f3cf8186556b03c1c458c48fd46a14833a845e83cb72807a27ed3d1",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-02/tests/verifier-payload/0aae89d6fb936ec34c120e4a5729050629a9864a9618a65d3e12399e1b63c8cc.tar",
+      "original_sha256": "1a69d9fe59b4cf430dcdbc90cc58b05a21b5d159af3cbc833ece1e911f9a27a1",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-03/tests/Dockerfile",
+      "original_sha256": "77c0100bcf63f393fcb19d5ab235e9183257ffa9bbcb3f957b0060e8497f728f",
+      "published_sha256": "c3a26b16c9e08930e125a8a087036ca06516729c9f6b25be463acca71aae4bd0",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-03/tests/context.sha256",
+      "original_sha256": "62d1395abf026a7ab3ea7a06dd29a4d92f46492808ad7da7cd3014f9db41f71d",
+      "published_sha256": "8bf6921060719fe4b13fd4637aaff6df1053eecf2d39a78f5f0a3c51a3bc6192",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-03/tests/docker-compose.yaml",
+      "original_sha256": "3e474141a8a0f91df8c06ae46300499f163883e1e99a94da000d150828a0677a",
+      "published_sha256": "acf9929e33a94374a08b3dbd5ba86887c09e17380ffc81692f4cf624ae9263e2",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-03/tests/evaluate_extension.py",
+      "original_sha256": "fe96c00f8d550a869185b33e9d5b44305949b3340d46e72c8bed0c7f53cf7a95",
+      "published_sha256": "56a16ffc7f3cf8186556b03c1c458c48fd46a14833a845e83cb72807a27ed3d1",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-03/tests/verifier-payload/62d1395abf026a7ab3ea7a06dd29a4d92f46492808ad7da7cd3014f9db41f71d.tar",
+      "original_sha256": "cac6077a94fb8d2c5616413adf4190e6191f3d47adc8721da884f6470c1d08e7",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-04/tests/Dockerfile",
+      "original_sha256": "21f55db2371d48ba3cc9743f11204128eb8b8aa96f40f06a41a8da33f459ebfe",
+      "published_sha256": "2230d6549bbdbb25ce2ee0be70290cacc748ac45d1195a99da85158dc12958e0",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-04/tests/context.sha256",
+      "original_sha256": "08adb8b15ec1e4c94ec2c4e271992534ae827687ce2012318904680011a509ec",
+      "published_sha256": "ac2098da13a7873c8415494644f7ec68501b5e6309b3e8a93c3332317f655c29",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-04/tests/docker-compose.yaml",
+      "original_sha256": "19c45ef194325fd357e9656e626eff05855c313f13b57af7353a8717fa5973a8",
+      "published_sha256": "d2df3342ab4f64e4612af5c3cb81f176ad317ebeaa42b262a8892a8ccd4b6210",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-04/tests/evaluate_extension.py",
+      "original_sha256": "fe96c00f8d550a869185b33e9d5b44305949b3340d46e72c8bed0c7f53cf7a95",
+      "published_sha256": "56a16ffc7f3cf8186556b03c1c458c48fd46a14833a845e83cb72807a27ed3d1",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-04/tests/verifier-payload/08adb8b15ec1e4c94ec2c4e271992534ae827687ce2012318904680011a509ec.tar",
+      "original_sha256": "0e7e6640d8b409799b9a5e72fbf876af5fb4f6e581a9ae9f2b7046505c0e56b6",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-05/tests/Dockerfile",
+      "original_sha256": "3e000c271f742e6231676e54713503afb06d99f33c7e8a5433205e5b219518ae",
+      "published_sha256": "19c1761f40b1f866beb37bf952719f02a8a03f7f338ab6964a9bd2c73538adfa",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-05/tests/context.sha256",
+      "original_sha256": "a92869de6fa72274977a0cad7568c1d22b5da7ae94f89c5a6cc54fc97a8c6c92",
+      "published_sha256": "3c98d7997591e09085305133083b23218f26560fe2f029934405dd8eaf36e9d7",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-05/tests/docker-compose.yaml",
+      "original_sha256": "3cfcf9a6feebf8c2bb7cd56c0ff59670d6dbfb2d35e49f9f0733f9c0eed56b38",
+      "published_sha256": "5d470d7a692352f7f63f3c29a24a8b8c34575026ac9fe41ecce6d83c88d2ab0c",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-05/tests/evaluate_extension.py",
+      "original_sha256": "fe96c00f8d550a869185b33e9d5b44305949b3340d46e72c8bed0c7f53cf7a95",
+      "published_sha256": "56a16ffc7f3cf8186556b03c1c458c48fd46a14833a845e83cb72807a27ed3d1",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-05/tests/verifier-payload/a92869de6fa72274977a0cad7568c1d22b5da7ae94f89c5a6cc54fc97a8c6c92.tar",
+      "original_sha256": "6b27e13fe6bf1a486ea6394b795e8a24453cb2a17fb45365e81d7cc4aca02143",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-06/tests/Dockerfile",
+      "original_sha256": "b9b0b5d50852e394b2de3dc0160ca167bbca819b6a6ae78a56964817a4fdfef6",
+      "published_sha256": "b1fe09d6f60448b6fda3ea167641ac07b6bece8ad6777295c438ee083d01bb2b",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-06/tests/context.sha256",
+      "original_sha256": "06b0b5be6b23cdc98aa6a89abd1d9c377cfee46e7662d814ade802f163413eee",
+      "published_sha256": "59057748af7ba22e300ca699a69a58c4a9f68e5300ca7be42b4b665c830f563c",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-06/tests/docker-compose.yaml",
+      "original_sha256": "d6ea045afc53f5aa4c13b28c8e901a7d4fe0e47f8b8ca8bfcca708093886c914",
+      "published_sha256": "d77046575af3f2803fab90e997c9a88245dbaa8387ea7211211fa4daf5285479",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-06/tests/evaluate_extension.py",
+      "original_sha256": "fe96c00f8d550a869185b33e9d5b44305949b3340d46e72c8bed0c7f53cf7a95",
+      "published_sha256": "56a16ffc7f3cf8186556b03c1c458c48fd46a14833a845e83cb72807a27ed3d1",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-06/tests/verifier-payload/06b0b5be6b23cdc98aa6a89abd1d9c377cfee46e7662d814ade802f163413eee.tar",
+      "original_sha256": "51e509e97f454ab39cf5aaa0db97815abc0ccaa480aaa2a8705115196f85034b",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-07/tests/Dockerfile",
+      "original_sha256": "2015d2e4beeab58d26c0672ac9ba10a39b66988f971860afc8550046c6991a43",
+      "published_sha256": "a1b653642027b22c4f9700109188652186ab2da9e17fcb79c5b8768c33380428",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-07/tests/context.sha256",
+      "original_sha256": "c50dd855119f7b44270cf773927b892485d1e5b5c24f1d7d64c4a870765cfafe",
+      "published_sha256": "e2e6192b0c1a5b1a8d2b2f74dcc7abb47ffb52f91d5eb2f29bf9f7dc4c2fd720",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-07/tests/docker-compose.yaml",
+      "original_sha256": "2725ed56b748fedda932d951e6644e8aee81ea97c90f8fcc46441e5832c227a8",
+      "published_sha256": "053f5b733fac3437b72c838843c55ff98c4abae0099455a87ac5618ff587a11e",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-07/tests/evaluate_extension.py",
+      "original_sha256": "fe96c00f8d550a869185b33e9d5b44305949b3340d46e72c8bed0c7f53cf7a95",
+      "published_sha256": "56a16ffc7f3cf8186556b03c1c458c48fd46a14833a845e83cb72807a27ed3d1",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-07/tests/verifier-payload/c50dd855119f7b44270cf773927b892485d1e5b5c24f1d7d64c4a870765cfafe.tar",
+      "original_sha256": "40b2d951bbb36437bd284a79981ac79a2308ba5cc23a245a5161555563aa93a3",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-08/tests/Dockerfile",
+      "original_sha256": "6a77a0baf7a34bc8f1c32f19a0b3eb123b297268656ad060abd5e75f787a6b7e",
+      "published_sha256": "a6d05934d7d1ea444660ad61087e2092b634b6d6fbc20855a6a47131b0af21ab",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-08/tests/context.sha256",
+      "original_sha256": "81667a23db7600f7833e38e26900249a2dbc3c3481492c45401fac08835904a6",
+      "published_sha256": "e82b3291ccce23045ffd30630557576bc7901e0aa1573b34b715421cbd7108e8",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-08/tests/docker-compose.yaml",
+      "original_sha256": "133604a2d92971d71fd544bb8ba41c5d6511b2e45cc601b353c91fd6ca2e7fb2",
+      "published_sha256": "e8a238ea7ca75901e9214e356bbd5e63e16b7fcc80b39f04bd018c745392147f",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-08/tests/evaluate_extension.py",
+      "original_sha256": "fe96c00f8d550a869185b33e9d5b44305949b3340d46e72c8bed0c7f53cf7a95",
+      "published_sha256": "56a16ffc7f3cf8186556b03c1c458c48fd46a14833a845e83cb72807a27ed3d1",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-08/tests/verifier-payload/81667a23db7600f7833e38e26900249a2dbc3c3481492c45401fac08835904a6.tar",
+      "original_sha256": "24e02f88fff96b739faf536eed180e311865d7243d3924fb55a477ed73a87f0c",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-09/tests/Dockerfile",
+      "original_sha256": "ad1a145f6e31c935e08bfdbf88a51665853376797db55fc7531bf0c99f8d7987",
+      "published_sha256": "49972c19ab3aa24d5912bbf603482bb2792aefa137d0cbc7fdbfd8a40ae00b7e",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-09/tests/context.sha256",
+      "original_sha256": "a5595541a06b272f8e8ad32f0d57fb8aa813d340bded9e1ef9c110a6f374ff1c",
+      "published_sha256": "a20bd8dcda8f716d1a324be398dc2cdafb08441f7550d7bb89c4c15e95446454",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-09/tests/docker-compose.yaml",
+      "original_sha256": "4eed52733e0ce87309c02624f62bec402e9cb215e9925f034889687b2bb7f06c",
+      "published_sha256": "050205a72ca0ace16cb31ee16c23abe272509d33cde0c3776801bc24ee6717f3",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-09/tests/evaluate_extension.py",
+      "original_sha256": "1dc01bf8c7be59e7830cbd7c203947161ad18c52c5e447ae84b64c8105ce4889",
+      "published_sha256": "7de077eb47d552e7bfabf908cb4ac376c9b99f1aebe7a839794e9af417df3e1a",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-09/tests/quarter038_verify.py",
+      "original_sha256": "44c275e7127cbb5fb4874372cd0c6805134348664c60ea2c6c4ad35997e8daae",
+      "published_sha256": "270485365a7413b7b43e0fbcc7bab14f8dc25f884f1bc0c0813b4de13cb4b8da",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-09/tests/verifier-payload/a5595541a06b272f8e8ad32f0d57fb8aa813d340bded9e1ef9c110a6f374ff1c.tar",
+      "original_sha256": "a1646007d68bd9fbc281cd834e9b2996953ab1a6541f9cabf8fb5bcf4678d429",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-10/tests/Dockerfile",
+      "original_sha256": "ca281bd000e9269a820a8015d2738cce4a153e1bc0a53066b7a2b0c92152025c",
+      "published_sha256": "78a642e8fa1417fd8c6152af7682584618f7e2d63241bf7ba96c562188e79e78",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-10/tests/context.sha256",
+      "original_sha256": "8df1bf7d63b87890d6409a58957932c14411627d86e4d8c74337bd0b41b39547",
+      "published_sha256": "bc850ee65c618ec2f4f6d83b1c5520b54f2359f83ae0e6338b7920f50e6907c7",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-10/tests/docker-compose.yaml",
+      "original_sha256": "5fd78963c73b12e4a287ad97da2825fd8d0b608e0d05d6032cc003589f04f0de",
+      "published_sha256": "2bca4eeec846d7798d049abb09d7da36e4e23de137e59f3ae5b03918160afbeb",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-10/tests/evaluate_extension.py",
+      "original_sha256": "1dc01bf8c7be59e7830cbd7c203947161ad18c52c5e447ae84b64c8105ce4889",
+      "published_sha256": "7de077eb47d552e7bfabf908cb4ac376c9b99f1aebe7a839794e9af417df3e1a",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-10/tests/quarter038_verify.py",
+      "original_sha256": "44c275e7127cbb5fb4874372cd0c6805134348664c60ea2c6c4ad35997e8daae",
+      "published_sha256": "270485365a7413b7b43e0fbcc7bab14f8dc25f884f1bc0c0813b4de13cb4b8da",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-10/tests/verifier-payload/8df1bf7d63b87890d6409a58957932c14411627d86e4d8c74337bd0b41b39547.tar",
+      "original_sha256": "ebf4b25e034b1c7b861b892c4cdfa2f173cc39d9277bc40b8d6bafac541e93e1",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-11/tests/Dockerfile",
+      "original_sha256": "3f4480846329d4e8166789fec87b87931a44afc2b8d850d94db44fccd9721410",
+      "published_sha256": "269aa0458ac1008966b7a798a678457e41be6a25e636e3464feb6ca2679f6247",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-11/tests/context.sha256",
+      "original_sha256": "08edc82d37f66ce7494718c820e90e2601b479c7f622151fe7f65c2e1bf6c8b0",
+      "published_sha256": "c11193a1e54cd285b8a2762ddee8d85f1ed7dfabdd3725fc4db4ee66cddd1993",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-11/tests/docker-compose.yaml",
+      "original_sha256": "858a79669cc73be024a9219244e23990da1056f6450a09c53dfca205c7897989",
+      "published_sha256": "297785499adef2f1eaf53f7cf81cb78f5e66bbd21954e48dbc2ff19365466dda",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-11/tests/evaluate_extension.py",
+      "original_sha256": "1dc01bf8c7be59e7830cbd7c203947161ad18c52c5e447ae84b64c8105ce4889",
+      "published_sha256": "7de077eb47d552e7bfabf908cb4ac376c9b99f1aebe7a839794e9af417df3e1a",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-11/tests/quarter038_verify.py",
+      "original_sha256": "44c275e7127cbb5fb4874372cd0c6805134348664c60ea2c6c4ad35997e8daae",
+      "published_sha256": "270485365a7413b7b43e0fbcc7bab14f8dc25f884f1bc0c0813b4de13cb4b8da",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-11/tests/verifier-payload/08edc82d37f66ce7494718c820e90e2601b479c7f622151fe7f65c2e1bf6c8b0.tar",
+      "original_sha256": "1c502eedab6ff0a6575e45e335d9add786ae7f4d9a1b579b1de062671f2ecf1f",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-12/tests/Dockerfile",
+      "original_sha256": "ce97b2f456867f475601ae8ae35528d4bc86620161c3681202da98a1c3ff7cf6",
+      "published_sha256": "7827a90f198e804363f1b7187d09da7e6fe56dbbc6f5ae4984132701bcfd3580",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-12/tests/context.sha256",
+      "original_sha256": "40e35a6458d622f6a769f8a4eebdc5e4c8ea6156316d51a6186e5c67c3e36504",
+      "published_sha256": "781a0504240473835870de4eb806d87f6641732d21a4323ddb486440a9f78d54",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-12/tests/docker-compose.yaml",
+      "original_sha256": "e4b76c035f28dcc29b01287bc1f900041300a615a57c256282cc59804ec4c346",
+      "published_sha256": "3643029cf06c73ad3f3a5155fb553a85d0de4c805d800a76abb4a351ade7999a",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-12/tests/evaluate_extension.py",
+      "original_sha256": "1dc01bf8c7be59e7830cbd7c203947161ad18c52c5e447ae84b64c8105ce4889",
+      "published_sha256": "7de077eb47d552e7bfabf908cb4ac376c9b99f1aebe7a839794e9af417df3e1a",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-12/tests/quarter038_verify.py",
+      "original_sha256": "44c275e7127cbb5fb4874372cd0c6805134348664c60ea2c6c4ad35997e8daae",
+      "published_sha256": "270485365a7413b7b43e0fbcc7bab14f8dc25f884f1bc0c0813b4de13cb4b8da",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-12/tests/verifier-payload/40e35a6458d622f6a769f8a4eebdc5e4c8ea6156316d51a6186e5c67c3e36504.tar",
+      "original_sha256": "5c1ec8200190dacf9cc8eb069c9c46e73265f196fe53d5cd1ce1ce552b34dbb0",
+      "published_sha256": null,
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-02/tests/verifier-payload/714a5307a179456ec0cb3d8c553021401b1a7c21ec016a631b96de66d9e69feb.tar",
+      "original_sha256": null,
+      "published_sha256": "400e339d6945d18e52869c60d86e278253bd9a765c34ed84d9e82dec02fc9740",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-03/tests/verifier-payload/8bf6921060719fe4b13fd4637aaff6df1053eecf2d39a78f5f0a3c51a3bc6192.tar",
+      "original_sha256": null,
+      "published_sha256": "3a862e9f1c92cee25e31b943f44e1e61e1f65774c0385bd9ba5f973a6499aba4",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-04/tests/verifier-payload/ac2098da13a7873c8415494644f7ec68501b5e6309b3e8a93c3332317f655c29.tar",
+      "original_sha256": null,
+      "published_sha256": "575286d20b29fd4fa3f5c58584ef857183d33c82ff047a1f3e1607f64921b01f",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-05/tests/verifier-payload/3c98d7997591e09085305133083b23218f26560fe2f029934405dd8eaf36e9d7.tar",
+      "original_sha256": null,
+      "published_sha256": "c0ef87ce220ccdcf370c436a45eb449dfdb9846ea0e451ed78bf2539eaef0dba",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-06/tests/verifier-payload/59057748af7ba22e300ca699a69a58c4a9f68e5300ca7be42b4b665c830f563c.tar",
+      "original_sha256": null,
+      "published_sha256": "f834c07aa08f8ee337835b9127f9aac19a833c61ca30737abb890a497b44815d",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-07/tests/verifier-payload/e2e6192b0c1a5b1a8d2b2f74dcc7abb47ffb52f91d5eb2f29bf9f7dc4c2fd720.tar",
+      "original_sha256": null,
+      "published_sha256": "910c454c41f4506585a0b7ddf2ff1ae826cf41dec54636e1bd2253b559427e10",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-08/tests/verifier-payload/e82b3291ccce23045ffd30630557576bc7901e0aa1573b34b715421cbd7108e8.tar",
+      "original_sha256": null,
+      "published_sha256": "15cc4be19caca12406655125763e5c58e233ef338e74b74f760521689464060d",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-09/tests/verifier-payload/a20bd8dcda8f716d1a324be398dc2cdafb08441f7550d7bb89c4c15e95446454.tar",
+      "original_sha256": null,
+      "published_sha256": "bff775756e6cacc011a3acaec939fe6d62f95a4f98183e338a1b270b59db57e1",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-10/tests/verifier-payload/bc850ee65c618ec2f4f6d83b1c5520b54f2359f83ae0e6338b7920f50e6907c7.tar",
+      "original_sha256": null,
+      "published_sha256": "f8fee3ffe4bc9927d9ae2098f9c4c996afbdf7e2151259d78230050e706a4606",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-11/tests/verifier-payload/c11193a1e54cd285b8a2762ddee8d85f1ed7dfabdd3725fc4db4ee66cddd1993.tar",
+      "original_sha256": null,
+      "published_sha256": "334d5bf0bb65738883381ee035871388566aaf162b1e8efc6d2f05c6e6007fe2",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    },
+    {
+      "member": "steps/stage-12/tests/verifier-payload/781a0504240473835870de4eb806d87f6641732d21a4323ddb486440a9f78d54.tar",
+      "original_sha256": null,
+      "published_sha256": "41c4f835564fd9a62eef083948c150ae9f1d486be35f3ef84b5803b21a612a0f",
+      "action": "independently_accepted_scoring_amendment",
+      "review_sha256": "fd6ce38f091352315f131805bd5782141199f6ad6cb7c638f2a8a727351e3ed9",
+      "review_signature": "scorer_v2"
+    }
+  ],
+  "source_pointer_files": [],
+  "public_runtime_files_unchanged": 250,
+  "public_runtime_paths_amended": 70,
+  "amendment_files_added": [
+    "steps/stage-02/tests/verifier-payload/714a5307a179456ec0cb3d8c553021401b1a7c21ec016a631b96de66d9e69feb.tar",
+    "steps/stage-03/tests/verifier-payload/8bf6921060719fe4b13fd4637aaff6df1053eecf2d39a78f5f0a3c51a3bc6192.tar",
+    "steps/stage-04/tests/verifier-payload/ac2098da13a7873c8415494644f7ec68501b5e6309b3e8a93c3332317f655c29.tar",
+    "steps/stage-05/tests/verifier-payload/3c98d7997591e09085305133083b23218f26560fe2f029934405dd8eaf36e9d7.tar",
+    "steps/stage-06/tests/verifier-payload/59057748af7ba22e300ca699a69a58c4a9f68e5300ca7be42b4b665c830f563c.tar",
+    "steps/stage-07/tests/verifier-payload/e2e6192b0c1a5b1a8d2b2f74dcc7abb47ffb52f91d5eb2f29bf9f7dc4c2fd720.tar",
+    "steps/stage-08/tests/verifier-payload/e82b3291ccce23045ffd30630557576bc7901e0aa1573b34b715421cbd7108e8.tar",
+    "steps/stage-09/tests/verifier-payload/a20bd8dcda8f716d1a324be398dc2cdafb08441f7550d7bb89c4c15e95446454.tar",
+    "steps/stage-10/tests/verifier-payload/bc850ee65c618ec2f4f6d83b1c5520b54f2359f83ae0e6338b7920f50e6907c7.tar",
+    "steps/stage-11/tests/verifier-payload/c11193a1e54cd285b8a2762ddee8d85f1ed7dfabdd3725fc4db4ee66cddd1993.tar",
+    "steps/stage-12/tests/verifier-payload/781a0504240473835870de4eb806d87f6641732d21a4323ddb486440a9f78d54.tar"
+  ],
+  "original_source_path_semantics": "Historical source paths identify internal acquisition snapshots; consult the source pointer files for originals omitted from this publication copy.",
+  "model_or_final_feature_acceptance": false,
+  "integration_revision_chain": [
+    {
+      "base_archive_sha256": "9314abc500cc1a5dd8b2d1a7b8101cf83c2a15adb17ecc55deed911c11df5188",
+      "revision": "audit/integration-v6/revision.json",
+      "revision_sha256": "f197092dc011c06ea532ed60bf00c24ca5c99d3f580d9c2f4d2d5d64e882accc",
+      "changes": [
+        {
+          "name": "tasks/CB-R2-038/steps/stage-12/tests/docker-compose.yaml",
+          "task_id": "CB-R2-038",
+          "before": "3643029cf06c73ad3f3a5155fb553a85d0de4c805d800a76abb4a351ade7999a",
+          "after": "f1a6c68f09930b1a8565ce00a2ea0a7863caa11b34ef79ee25887b24e6e90d59",
+          "kind": "scoring",
+          "review_sha256": "5496d7b8e89c571ef5a6b8b0f2f7d27b1a3c9612d487a225cf427aae6c7e2b5f",
+          "delta_sha256": "806731128b7027d1f7184548a2d1fa26b7fa32f92cc59c02b5b8fdd29f6676c5"
+        },
+        {
+          "name": "tasks/CB-R2-038/steps/stage-12/tests/Dockerfile",
+          "task_id": "CB-R2-038",
+          "before": "7827a90f198e804363f1b7187d09da7e6fe56dbbc6f5ae4984132701bcfd3580",
+          "after": "56c9be8f7f7ec9df1887f7bc3e015d3783dc63d9d114bd765333a1e096187998",
+          "kind": "scoring",
+          "review_sha256": "5496d7b8e89c571ef5a6b8b0f2f7d27b1a3c9612d487a225cf427aae6c7e2b5f",
+          "delta_sha256": "806731128b7027d1f7184548a2d1fa26b7fa32f92cc59c02b5b8fdd29f6676c5"
+        },
+        {
+          "name": "tasks/CB-R2-038/steps/stage-12/tests/quarter038_verify.py",
+          "task_id": "CB-R2-038",
+          "before": "270485365a7413b7b43e0fbcc7bab14f8dc25f884f1bc0c0813b4de13cb4b8da",
+          "after": "1ecc2272ddc96e74228d96d506e6e6ca640aaa3306df602853516896f248342b",
+          "kind": "scoring",
+          "review_sha256": "5496d7b8e89c571ef5a6b8b0f2f7d27b1a3c9612d487a225cf427aae6c7e2b5f",
+          "delta_sha256": "806731128b7027d1f7184548a2d1fa26b7fa32f92cc59c02b5b8fdd29f6676c5"
+        },
+        {
+          "name": "tasks/CB-R2-038/steps/stage-12/tests/context.sha256",
+          "task_id": "CB-R2-038",
+          "before": "781a0504240473835870de4eb806d87f6641732d21a4323ddb486440a9f78d54",
+          "after": "335e74dcea44715157b721777a9c8ad7ce6a160cd8a5ae65d3b205ccede6b172",
+          "kind": "scoring",
+          "review_sha256": "5496d7b8e89c571ef5a6b8b0f2f7d27b1a3c9612d487a225cf427aae6c7e2b5f",
+          "delta_sha256": "806731128b7027d1f7184548a2d1fa26b7fa32f92cc59c02b5b8fdd29f6676c5"
+        },
+        {
+          "name": "tasks/CB-R2-038/steps/stage-12/tests/verifier-payload/335e74dcea44715157b721777a9c8ad7ce6a160cd8a5ae65d3b205ccede6b172.tar",
+          "task_id": "CB-R2-038",
+          "before": null,
+          "after": "cf4c7e8099156e61dc881f1c7f7e306e529e9c4d2323df56791cbbbf02270661",
+          "kind": "scoring",
+          "review_sha256": "5496d7b8e89c571ef5a6b8b0f2f7d27b1a3c9612d487a225cf427aae6c7e2b5f",
+          "delta_sha256": "806731128b7027d1f7184548a2d1fa26b7fa32f92cc59c02b5b8fdd29f6676c5"
+        },
+        {
+          "name": "tasks/CB-R2-038/steps/stage-12/tests/verifier-payload/781a0504240473835870de4eb806d87f6641732d21a4323ddb486440a9f78d54.tar",
+          "task_id": "CB-R2-038",
+          "before": "41c4f835564fd9a62eef083948c150ae9f1d486be35f3ef84b5803b21a612a0f",
+          "after": null,
+          "kind": "scoring",
+          "review_sha256": "5496d7b8e89c571ef5a6b8b0f2f7d27b1a3c9612d487a225cf427aae6c7e2b5f",
+          "delta_sha256": "806731128b7027d1f7184548a2d1fa26b7fa32f92cc59c02b5b8fdd29f6676c5"
+        }
+      ]
+    }
+  ],
+  "composition_candidate": {
+    "schema": "historical27-composition-v1",
+    "base_v6_archive_sha256": "e3a90f8760244c5c5fb59db667b3e19cdc100a054ee9cb1dd124602e7c40e155",
+    "prior_v6_task_manifest_sha256": "a36b64598c5ff09e7c9e714c6b069b2bd2cc107060af331d9c4d73fae75f7558",
+    "changes": [],
+    "independent_acceptance": false,
+    "model_run": false
+  }
+}

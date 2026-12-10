@@ -1,0 +1,161 @@
+version = "1.0"
+multi_step_reward_strategy = "mean"
+artifacts = [{source="/workspace/output",service="main"},{source="/workspace/instruction.md",service="main"},{source="/trusted-state",service="witness"}]
+[metadata]
+name = "CB-R2-022"
+category = "business"
+[agent]
+[verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:628af51d3b4009ad9ba571a742e9fdb33f9fa2f9adf14e30ff2c32c90bca29c8"
+cpus = 2
+memory_mb = 4096
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:fb16194cb284e7709bd39a3bcd1da9fdcb2361ef531a563b8c449fab4881e1b1"
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+storage_mb = 16384
+
+[[steps]]
+name = "stage-01"
+[steps.agent]
+[steps.verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:79da664506abcde1e14ccd789d356ddaf8bb20e8a0262e4ac05e4fef631bd8a3"
+cpus = 2
+memory_mb = 4096
+
+
+[[steps.verifier.collect]]
+service="witness"
+command="python3 /runtime/snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-1.json"
+timeout_sec=60
+[[steps]]
+name = "stage-02"
+[steps.agent]
+[steps.verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:4685ddea9adba730c8ae6d405b1d5c663918fcdbaad62ef8ce3f6b454364ee9b"
+cpus = 2
+memory_mb = 4096
+
+[[steps.verifier.collect]]
+service="witness"
+command="python3 /runtime/snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-2.json"
+timeout_sec=60
+
+[[steps]]
+name="stage-03"
+[steps.agent]
+[steps.verifier]
+timeout_sec=900
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:91c06a7ea1dc6fba2c1ac6449511e448cd80e43157f903764d85a221d684d07c"
+cpus = 2
+memory_mb = 4096
+
+[[steps.verifier.collect]]
+service="witness"
+command="python3 /runtime/snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-3.json"
+timeout_sec=60
+
+[[steps]]
+name="stage-04"
+[steps.agent]
+[steps.verifier]
+timeout_sec=900
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:af113e096deb00a103636fccdb6d6c3749467fcfeb05cd70b1e62c864c439cc0"
+cpus = 2
+memory_mb = 4096
+
+[[steps.verifier.collect]]
+service="witness"
+command="python3 /runtime/snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-4.json"
+timeout_sec=60
+
+[[steps]]
+name="stage-05"
+[steps.agent]
+[steps.verifier]
+timeout_sec=900
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:7078c9d156537cfc985210bf535bc6105d7415310f3d31bc2132e3ff908149e7"
+cpus = 2
+memory_mb = 4096
+
+[[steps.verifier.collect]]
+service="witness"
+command="python3 /runtime/snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-5.json"
+timeout_sec=60
+
+[[steps]]
+name="stage-06"
+[steps.agent]
+[steps.verifier]
+timeout_sec=900
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:628af51d3b4009ad9ba571a742e9fdb33f9fa2f9adf14e30ff2c32c90bca29c8"
+cpus = 2
+memory_mb = 4096
+
+[[steps.verifier.collect]]
+service="witness"
+command="python3 /runtime/snapshot.py > /trusted-state/after.json && cp /trusted-state/after.json /trusted-state/stage-6.json"
+timeout_sec=60
+
+[[steps]]
+name="stage-07"
+[steps.agent]
+[steps.verifier]
+timeout_sec=900
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:1d79555ab75917b27ab76b4f8ca8d594f17531c88f7fd30d91f491a46f8f33a1"
+cpus = 2
+memory_mb = 4096
+[[steps.verifier.collect]]
+service="witness"
+command="python3 /runtime/snapshot.py > /trusted-state/stage-7.json"
+timeout_sec=60
+
+[[steps]]
+name="stage-08"
+[steps.agent]
+[steps.verifier]
+timeout_sec=900
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:4834e38e6548b2e352057c303b01923b8ee9c424005e62f4fd79307f1095525b"
+cpus = 2
+memory_mb = 4096
+[[steps.verifier.collect]]
+service="witness"
+command="python3 /runtime/snapshot.py > /trusted-state/stage-8.json"
+timeout_sec=60
+
+[[steps]]
+name="stage-09"
+[steps.agent]
+[steps.verifier]
+timeout_sec=900
+environment_mode="separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:0ebbe868d99dcb23ebc6e4483db90957d8b10278528eb29f0125dc853b97c860"
+cpus = 2
+memory_mb = 4096
+[[steps.verifier.collect]]
+service="witness"
+command="python3 /runtime/snapshot.py > /trusted-state/stage-9.json"
+timeout_sec=60

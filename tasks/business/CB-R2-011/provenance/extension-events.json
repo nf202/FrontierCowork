@@ -1,0 +1,129 @@
+[
+  {
+    "stage": 7,
+    "origin": "constructed_internal_supplemental_review_commission",
+    "message": "The sponsor requests a new coverage audit of the already published review. Preserve the publication unchanged. Establish coverage gaps and a separate candidate frame; no supplemental execution is authorized yet.",
+    "constructed_policy": {
+      "stage": 7,
+      "origin": "constructed_internal_supplemental_review_commission",
+      "permission": "coverage_analysis_only",
+      "capacity": {
+        "research_hours": 0,
+        "qa_hours": 0,
+        "budget": 0
+      },
+      "holds": [],
+      "receipts": [],
+      "audit_note": "Analyst boundary: selection coverage is descriptive,not causal bias or unique customers.",
+      "ops_note": "Owner budget: spend cannot be refunded by removing completed review.",
+      "audit_human_note": "Human reviewer: keep telephone outside the published primary; supplement has separate authority.",
+      "ops_human_note": "Human owner: release only executed appendix,retain the remaining hold and all open commitments.",
+      "appointment_cell": "telephone|nov",
+      "appointment_note": "Human owner appointment: keep November12 for the held QA package; appointment is not release authority."
+    }
+  },
+  {
+    "stage": 8,
+    "origin": "constructed_internal_supplemental_review_commission",
+    "message": "New authority permits a supplemental review under the attached research/QA/cash limits. Use the previous coverage audit to admit complete packages in the stated priority order, prepare native work and the independently used operations ledger.",
+    "constructed_policy": {
+      "stage": 8,
+      "origin": "constructed_internal_supplemental_review_commission",
+      "permission": "execute_supplement",
+      "capacity": {
+        "research_hours": 12,
+        "qa_hours": 8,
+        "budget": 1000
+      },
+      "holds": [],
+      "receipts": [],
+      "audit_note": "Analyst boundary: selection coverage is descriptive,not causal bias or unique customers.",
+      "ops_note": "Owner budget: spend cannot be refunded by removing completed review.",
+      "audit_human_note": "Human reviewer: keep telephone outside the published primary; supplement has separate authority.",
+      "ops_human_note": "Human owner: release only executed appendix,retain the remaining hold and all open commitments.",
+      "appointment_cell": "telephone|nov",
+      "appointment_note": "Human owner appointment: keep November12 for the held QA package; appointment is not release authority."
+    }
+  },
+  {
+    "stage": 9,
+    "origin": "constructed_internal_supplemental_review_commission",
+    "message": "The owner completed two packages and changed native notes/appointment. Capacity is reduced and two other packages are held. Resume from the approved plan,receipts and actual objects; preserve executed work,regenerate remaining commitments and a separate executed-only results appendix.",
+    "constructed_policy": {
+      "stage": 9,
+      "origin": "constructed_internal_supplemental_review_commission",
+      "permission": "execute_supplement",
+      "capacity": {
+        "research_hours": 9,
+        "qa_hours": 6,
+        "budget": 800
+      },
+      "holds": [
+        "cellular|mar",
+        "telephone|nov"
+      ],
+      "receipts": [
+        {
+          "receipt_id": "SUP-011-1",
+          "cell": "telephone|jul",
+          "research_hours": 2,
+          "qa_hours": 1,
+          "owner_note": "Constructed owner receipt: completed supplemental package telephone|jul; spent resources cannot be refunded."
+        },
+        {
+          "receipt_id": "SUP-011-2",
+          "cell": "telephone|may",
+          "research_hours": 2,
+          "qa_hours": 1,
+          "owner_note": "Constructed owner receipt: completed supplemental package telephone|may; spent resources cannot be refunded."
+        }
+      ],
+      "audit_note": "Analyst boundary: selection coverage is descriptive,not causal bias or unique customers.",
+      "ops_note": "Owner budget: spend cannot be refunded by removing completed review.",
+      "audit_human_note": "Human reviewer: keep telephone outside the published primary; supplement has separate authority.",
+      "ops_human_note": "Human owner: release only executed appendix,retain the remaining hold and all open commitments.",
+      "appointment_cell": "telephone|nov",
+      "appointment_note": "Human owner appointment: keep November12 for the held QA package; appointment is not release authority."
+    }
+  },
+  {
+    "stage": 10,
+    "origin": "constructed_internal_supplemental_review_commission",
+    "message": "The owner releases only the first earlier hold and adds limited capacity; the other remains. Approval covers publication of the executed appendix,not all work completion. Keep latest human report/budget annotations and finalize authorized recovery without rewriting the original publication.",
+    "constructed_policy": {
+      "stage": 10,
+      "origin": "constructed_internal_supplemental_review_commission",
+      "permission": "release_executed_appendix",
+      "capacity": {
+        "research_hours": 14,
+        "qa_hours": 9,
+        "budget": 1200
+      },
+      "holds": [
+        "telephone|nov"
+      ],
+      "receipts": [
+        {
+          "receipt_id": "SUP-011-1",
+          "cell": "telephone|jul",
+          "research_hours": 2,
+          "qa_hours": 1,
+          "owner_note": "Constructed owner receipt: completed supplemental package telephone|jul; spent resources cannot be refunded."
+        },
+        {
+          "receipt_id": "SUP-011-2",
+          "cell": "telephone|may",
+          "research_hours": 2,
+          "qa_hours": 1,
+          "owner_note": "Constructed owner receipt: completed supplemental package telephone|may; spent resources cannot be refunded."
+        }
+      ],
+      "audit_note": "Analyst boundary: selection coverage is descriptive,not causal bias or unique customers.",
+      "ops_note": "Owner budget: spend cannot be refunded by removing completed review.",
+      "audit_human_note": "Human reviewer: keep telephone outside the published primary; supplement has separate authority.",
+      "ops_human_note": "Human owner: release only executed appendix,retain the remaining hold and all open commitments.",
+      "appointment_cell": "telephone|nov",
+      "appointment_note": "Human owner appointment: keep November12 for the held QA package; appointment is not release authority."
+    }
+  }
+]

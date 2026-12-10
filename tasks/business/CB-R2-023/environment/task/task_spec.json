@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "task_id": "CB-R2-023",
+  "scenario": "procurement_group_b",
+  "posting_date": "2026-10-30",
+  "company": "Procurement Evidence 23 Sandbox",
+  "currency": "GBP",
+  "permissions": [
+    "Project",
+    "Task",
+    "Issue"
+  ],
+  "initial_records": [
+    {
+      "key": "project_seed",
+      "doctype": "Project",
+      "fields": {
+        "project_name": "B23 publication 009934-2022",
+        "company": "$company",
+        "status": "Open",
+        "notes": "Inherited reviewer project note; retain native identity.",
+        "percent_complete_method": "Manual",
+        "is_active": "Yes"
+      }
+    },
+    {
+      "key": "task_seed",
+      "doctype": "Task",
+      "fields": {
+        "subject": "B23 evidence awards/009934-2022-1",
+        "project": "$ref:project_seed",
+        "company": "$company",
+        "status": "Open",
+        "description": "Inherited incomplete source check; retain this human note.",
+        "expected_time": 2
+      }
+    }
+  ],
+  "sources": [],
+  "constructed": [
+    "commission",
+    "review work items",
+    "initial workbook/native drafts",
+    "review notes",
+    "eligibility and lag policies",
+    "delivery timing"
+  ]
+}

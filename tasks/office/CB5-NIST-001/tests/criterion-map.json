@@ -1,0 +1,279 @@
+{
+  "schema_version": "cowork-criterion-map-v1",
+  "criteria": [
+    {
+      "id": "output_files",
+      "rules": [
+        "R2",
+        "R4",
+        "R10"
+      ],
+      "fields": [
+        "node_id",
+        "readiness"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternative_arrow",
+        "interleaved_helpers"
+      ],
+      "negative_controls": [
+        "missing_file"
+      ]
+    },
+    {
+      "id": "given_evidence",
+      "rules": [
+        "R4",
+        "R5"
+      ],
+      "fields": [
+        "evidence",
+        "revisions"
+      ],
+      "scenarios": [
+        "baseline",
+        "approval_received",
+        "notice_withdrawn"
+      ],
+      "implementation": "verify.py:workbook",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternative_arrow",
+        "interleaved_helpers"
+      ],
+      "negative_controls": [
+        "raw_record_changed",
+        "duplicate_header"
+      ]
+    },
+    {
+      "id": "source_graph",
+      "rules": [
+        "R1",
+        "R6"
+      ],
+      "fields": [
+        "edge"
+      ],
+      "scenarios": [
+        "baseline",
+        "approval_received",
+        "notice_withdrawn"
+      ],
+      "implementation": "verify.py:workbook",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternative_arrow",
+        "interleaved_helpers",
+        "casefree_graph"
+      ],
+      "negative_controls": [
+        "wrong_visual",
+        "typical_wrong"
+      ]
+    },
+    {
+      "id": "state_trace",
+      "rules": [
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ],
+      "fields": [
+        "trace",
+        "evidence"
+      ],
+      "scenarios": [
+        "baseline",
+        "approval_received",
+        "notice_withdrawn"
+      ],
+      "implementation": "verify.py:workbook",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternative_arrow",
+        "interleaved_helpers",
+        "keyed_padding"
+      ],
+      "negative_controls": [
+        "stale_revision",
+        "draft_accepted",
+        "late_accepted",
+        "preapproval_skipped",
+        "missing_visited",
+        "partial_padding"
+      ]
+    },
+    {
+      "id": "readiness",
+      "rules": [
+        "R5",
+        "R6",
+        "R7",
+        "R8"
+      ],
+      "fields": [
+        "readiness"
+      ],
+      "scenarios": [
+        "baseline",
+        "approval_received",
+        "notice_withdrawn"
+      ],
+      "implementation": "verify.py:workbook",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternative_arrow",
+        "interleaved_helpers",
+        "native_boolean"
+      ],
+      "negative_controls": [
+        "broken_dependency",
+        "typical_wrong",
+        "opposite_boolean",
+        "invalid_boolean"
+      ]
+    },
+    {
+      "id": "summary",
+      "rules": [
+        "R8"
+      ],
+      "fields": [
+        "readiness"
+      ],
+      "scenarios": [
+        "baseline",
+        "approval_received",
+        "notice_withdrawn"
+      ],
+      "implementation": "verify.py:workbook",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternative_arrow",
+        "interleaved_helpers"
+      ],
+      "negative_controls": [
+        "typical_wrong"
+      ]
+    },
+    {
+      "id": "live_dependencies",
+      "rules": [
+        "R8",
+        "R10"
+      ],
+      "fields": [
+        "trace",
+        "readiness"
+      ],
+      "scenarios": [
+        "baseline",
+        "approval_received",
+        "notice_withdrawn"
+      ],
+      "implementation": "verify.py:workbook",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternative_arrow",
+        "interleaved_helpers"
+      ],
+      "negative_controls": [
+        "frozen_trace"
+      ]
+    },
+    {
+      "id": "native_diagram",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "fields": [
+        "edge",
+        "node_id",
+        "visibility"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternative_arrow",
+        "interleaved_helpers"
+      ],
+      "negative_controls": [
+        "wrong_visual",
+        "reversed_arrow",
+        "omitted_branch",
+        "unattached",
+        "wrong_text",
+        "wrong_branch_label",
+        "outside_slide",
+        "hidden_node",
+        "missing_arrow"
+      ]
+    },
+    {
+      "id": "cross_application",
+      "rules": [
+        "R9"
+      ],
+      "fields": [
+        "ppt_table"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternative_arrow",
+        "interleaved_helpers"
+      ],
+      "negative_controls": [
+        "stale_ppt"
+      ]
+    },
+    {
+      "id": "rendered_visibility",
+      "rules": [
+        "R3"
+      ],
+      "fields": [
+        "visibility"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternative_arrow",
+        "interleaved_helpers",
+        "nearby_branch"
+      ],
+      "negative_controls": [
+        "clipped_node",
+        "outside_slide"
+      ]
+    }
+  ]
+}

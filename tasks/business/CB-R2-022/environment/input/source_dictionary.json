@@ -1,0 +1,41 @@
+{
+  "source": {
+    "id": "rushmoor",
+    "rows": 1221,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/rushmoor.csv",
+    "sha256": "ec708a21fcf346353e710ca8da81c9832fa40ef3461631e3dbb8be45867d3254",
+    "fields": [
+      "source_id",
+      "source_record",
+      "source_line_start",
+      "source_line_end",
+      "source_month",
+      "service_area",
+      "cost_centre",
+      "expense_type",
+      "payment_date_as_published",
+      "transaction_no_as_published",
+      "amount_gbp",
+      "capital_revenue_as_published",
+      "publisher_supplier_name_status",
+      "supplier_alias"
+    ],
+    "scope": "Audited existing derivative; source coordinates retained, supplier names/IDs already replaced by aliases. Negative amounts are not automatically refunds; repeated transaction IDs may be allocations. Use original manifest for resource URLs.",
+    "sources": [
+      {
+        "path": "docs/materials/20261008-office-workflow-sources/derived/rushmoor-v1/spend_rows.csv",
+        "url": "https://ckan.publishing.service.gov.uk/api/3/action/package_show?id=rushmoor-250-spend",
+        "sha256": "ec708a21fcf346353e710ca8da81c9832fa40ef3461631e3dbb8be45867d3254"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "row_key": "source_id:source_record",
+  "source_month": "publication file month; not necessarily payment date",
+  "nulls": "retain original fields",
+  "currency": "GBP",
+  "aliases": "stable existing derivative alias, not guaranteed irreversible anonymization",
+  "raw_origin": "Rushmoor Council public over-250 spending allocations"
+}

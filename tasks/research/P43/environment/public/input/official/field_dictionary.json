@@ -1,0 +1,93 @@
+{
+  "source_metadata_projection": "sources/source_alternatives/complaints_v1/sf_metadata_no_cached_values.json",
+  "definitions": [
+    {
+      "fieldName": "service_request_id",
+      "name": "CaseID",
+      "dataTypeName": "number",
+      "description": "The unique ID of the service request created.",
+      "research_rule": "Entity key, preserve exact numeric-string value; same-ID identical resend collapses; conflicting same-ID payload quarantined, not silently last-write-wins."
+    },
+    {
+      "fieldName": "requested_datetime",
+      "name": "Opened",
+      "dataTypeName": "calendar_date",
+      "description": "The date and time when the service request was made",
+      "research_rule": "Request creation/request time. Not CFPB date_sent, incident onset, or assignment time. Half-open January windows."
+    },
+    {
+      "fieldName": "closed_date",
+      "name": "Closed",
+      "dataTypeName": "calendar_date",
+      "description": "The date and time when the service request was closed",
+      "research_rule": "Closure timestamp, missing preserved. Closure is not satisfaction, substantiated fix, legal compliance or first response."
+    },
+    {
+      "fieldName": "updated_datetime",
+      "name": "Updated",
+      "dataTypeName": "calendar_date",
+      "description": "The date and time when the service request was last modified. For requests with status=closed, this will be the date the request was closed",
+      "research_rule": "Documented modification time; closed record description says closure time. Check actual equality; not a full status history."
+    },
+    {
+      "fieldName": "status_description",
+      "name": "Status",
+      "dataTypeName": "text",
+      "description": "A single-word indicator of the current state of the service request. (Note: GeoReport V2 only permits ‘open’ and ‘closed’)",
+      "research_rule": "Use observed published Open/Closed case-sensitive values; not verified present-day backlog. Unknown values separate. Missing status never inferred as Closed."
+    },
+    {
+      "fieldName": "agency_responsible",
+      "name": "Responsible Agency",
+      "dataTypeName": "text",
+      "description": "The agency responsible for fulfilling or otherwise addressing the service request.",
+      "research_rule": "Published historical agency/queue label; cannot infer present-day assignment, past routing, each handoff, or responsible individual."
+    },
+    {
+      "fieldName": "service_name",
+      "name": "Category",
+      "dataTypeName": "text",
+      "description": "The human readable name of the service request type",
+      "research_rule": "Published request category; no historical category version inferred."
+    },
+    {
+      "fieldName": "service_subtype",
+      "name": "Request Type",
+      "dataTypeName": "text",
+      "description": "The human readable name of the service request subtype",
+      "research_rule": "Published subtype; local research route may group it without changing original source value."
+    },
+    {
+      "fieldName": "analysis_neighborhood",
+      "name": "Analysis Neighborhood",
+      "dataTypeName": "text",
+      "description": "San Francisco Analysis Neighborhood as defined in 'Analysis Neighborhoods'",
+      "research_rule": "Published Analysis Neighborhood label, not precise address, population denominator, or historical boundary vintage."
+    },
+    {
+      "fieldName": "source",
+      "name": "Source",
+      "dataTypeName": "text",
+      "description": "Mechanism or path by which the service request was received; typically ‘Phone’, ‘Text/SMS’, ‘Website’, ‘Mobile App’, ‘Twitter’, etc but terms may vary by system.",
+      "research_rule": "Submission channel; no caller identifiers."
+    },
+    {
+      "fieldName": "data_as_of",
+      "name": "data_as_of",
+      "dataTypeName": "calendar_date",
+      "description": "Timestamp the row was updated in the source system",
+      "research_rule": "Row timestamp in source system; not original public availability timestamp."
+    },
+    {
+      "fieldName": "data_loaded_at",
+      "name": "data_loaded_at",
+      "dataTypeName": "calendar_date",
+      "description": "Timestamp the row was uploaded to the open data portal",
+      "research_rule": "Portal load timestamp; not original publication or historical vintage."
+    }
+  ],
+  "timestamp_policy": "Official calendar_date values have no numeric timezone offset. Do not invent UTC or exact elapsed UTC hours. Main duration is date(closed)-date(requested) calendar days; same-day closure=0. Windows use published local-looking strings without asserted timezone. No SLA/first-response claims.",
+  "missing_policy": "Keep empty values; unknown status/date quarantined for metric requiring it, maintain denominator reconciliation. Open records retained in status denominator and omitted from closed-only duration denominator.",
+  "duplicate_policy": "Case ID is row entity, not underlying incident. Exact same ID+all selected values dedup; conflicting versions quarantine. Distinct IDs may refer to one real incident; no narrative/geocode to merge them.",
+  "revision_policy": "Single current retrieval of historical cohorts; no historical vintage, reclassification rate, or reconstructable full transition history."
+}

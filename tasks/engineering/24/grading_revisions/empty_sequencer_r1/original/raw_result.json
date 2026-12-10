@@ -1,0 +1,107 @@
+{
+  "schema": "artifact-evaluation/v1",
+  "task": "replacement-display24-source30",
+  "evaluation_status": "scored",
+  "strict_pass": false,
+  "checks": {
+    "artifact_tree": true,
+    "r0_thermal": true,
+    "r0_finish": true,
+    "r0_nc": true,
+    "r0_scene": false,
+    "r1_thermal": true,
+    "r1_finish": true,
+    "r1_nc": true,
+    "r1_scene": false,
+    "lineage": true,
+    "release": true
+  },
+  "errors": [
+    "r0_scene: ['no compositor/sequencer replacement']",
+    "r1_scene: ['no compositor/sequencer replacement']"
+  ],
+  "details": {
+    "artifact_tree": {
+      "bytes": 3693896
+    },
+    "r0_thermal": {
+      "mean_K": 338.1618201235634,
+      "max_K": 352.965332584057,
+      "written_steps": 12,
+      "cells": 144
+    },
+    "r0_finish": {
+      "coupon_01": {
+        "removal": 0.9149468265915602,
+        "uniformity": 0.8821271668635664,
+        "pass": true
+      },
+      "coupon_02": {
+        "removal": 0.85553343369106,
+        "uniformity": 0.8439229154558664,
+        "pass": false
+      },
+      "coupon_03": {
+        "removal": 0.6519205555285776,
+        "uniformity": 0.6492298888787373,
+        "pass": false
+      }
+    },
+    "r0_nc": {
+      "segments": 7
+    },
+    "r1_thermal": {
+      "mean_K": 317.48610613466985,
+      "max_K": 346.8717475716063,
+      "written_steps": 18,
+      "cells": 144
+    },
+    "r1_finish": {
+      "coupon_01": {
+        "removal": 0.9686953085304578,
+        "uniformity": 0.9419960852229423,
+        "pass": true
+      },
+      "coupon_02": {
+        "removal": 0.9331846666290295,
+        "uniformity": 0.987157676453331,
+        "pass": true
+      },
+      "coupon_03": {
+        "removal": 0.6534748489809744,
+        "uniformity": 0.6601986872820957,
+        "pass": false
+      }
+    },
+    "r1_nc": {
+      "segments": 7
+    },
+    "lineage": {
+      "previous_revision": "r0",
+      "previous_tree_sha256": "71066f1b0e00a45076675a1a345381a5d62386a43b446c166d249c9e876ce063",
+      "event_sha256": "d37fc1f55754a4c73ed9ccdddbcf971e386e2145035b1b94948044618b0930e1"
+    },
+    "release": {
+      "revision": "r1",
+      "status": "HOLD",
+      "holds": [
+        "coupon_03"
+      ],
+      "thermal": {
+        "r0": {
+          "mean_K": 338.1618201235634,
+          "max_K": 352.965332584057
+        },
+        "r1": {
+          "mean_K": 317.48610613466985,
+          "max_K": 346.8717475716063
+        }
+      },
+      "costs": {
+        "native_runs": 2,
+        "rework_batches": 1,
+        "signoffs": 0
+      }
+    }
+  }
+}

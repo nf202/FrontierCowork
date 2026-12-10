@@ -1,0 +1,147 @@
+{
+  "decision": "PASS_WITH_CONDITIONS",
+  "scope": "Extension for actual Table II fields used by CB-R2-033; does not replace the earlier Table I review or approve unlisted future payload fields.",
+  "source_id": "treasury-dts-table-II-2025-Q1",
+  "sources": [
+    {
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=10000",
+      "retrieved_at": "2026-10-29T04:33:39.077682+00:00",
+      "http_status": 200,
+      "sha256": "5a74652ae43868280ad5519893388b443ce6b403c645e16ad1b0e25d366a54df",
+      "bytes": 5453977
+    },
+    {
+      "url": "https://api.fiscaldata.treasury.gov/services/api/fiscal_service/v1/accounting/dts/deposits_withdrawals_operating_cash?filter=record_date:gte:2025-01-01,record_date:lte:2025-03-31&page%5Bsize%5D=10000&page%5Bnumber%5D=2",
+      "retrieved_at": "2026-10-29T04:35:18.276635+00:00",
+      "http_status": 200,
+      "sha256": "4c219234d79b58e6cb3bbc78945d06b6b1b99a03a456ea5a12b6cf68cb07358c",
+      "bytes": 636773
+    }
+  ],
+  "source_rows": 11163,
+  "business_dates": 61,
+  "source_date_bounds": [
+    "2025-01-02",
+    "2025-03-31"
+  ],
+  "pages_complete": true,
+  "factual_fields": [
+    "record_date",
+    "account_type",
+    "transaction_type",
+    "transaction_catg",
+    "transaction_today_amt",
+    "src_line_nbr"
+  ],
+  "derived_lineage_fields": {
+    "source_page": "1-based API page",
+    "source_record": "0-based record position inside that exact API page"
+  },
+  "field_review": [
+    {
+      "field": "record_date",
+      "nature": "published observation date",
+      "rule": "retain original YYYY-MM-DD, do not fill calendar gaps"
+    },
+    {
+      "field": "account_type",
+      "nature": "government-account group and total label",
+      "rule": "distinguish detail TGA from published totals"
+    },
+    {
+      "field": "transaction_type",
+      "nature": "Deposits/Withdrawals categorical fact",
+      "rule": "retain direction; not a signed transaction amount"
+    },
+    {
+      "field": "transaction_catg",
+      "nature": "public aggregate government-flow category",
+      "rule": "short factual classification; no individual payees or contacts"
+    },
+    {
+      "field": "transaction_today_amt",
+      "nature": "rounded aggregate daily cash amount, USD millions",
+      "rule": "literal null is unknown, not zero; do not import MTD/FYTD"
+    },
+    {
+      "field": "src_line_nbr",
+      "nature": "published source line number",
+      "rule": "use with date and source snapshot; not globally unique alone"
+    }
+  ],
+  "public_release_fields": [
+    "record_date",
+    "account_type",
+    "transaction_type",
+    "transaction_catg",
+    "transaction_today_amt",
+    "src_line_nbr",
+    "source_page",
+    "source_record"
+  ],
+  "training_fields": [
+    "record_date",
+    "account_type",
+    "transaction_type",
+    "transaction_catg",
+    "transaction_today_amt",
+    "src_line_nbr",
+    "source_page",
+    "source_record"
+  ],
+  "metadata_scope": {
+    "approved": [
+      "meta.count",
+      "meta.total-count",
+      "meta.total-pages",
+      "meta.labels",
+      "meta.dataTypes",
+      "meta.dataFormats"
+    ],
+    "meaning": "Published dictionary, units and pagination; unselected field names in the dictionary do not authorize corresponding row payloads."
+  },
+  "rights_evidence": {
+    "url": "https://fiscaldata.treasury.gov/about-us/",
+    "path": "provenance/rights/treasury-about.html",
+    "sha256": "e57acb676d3939f229a61d3e50a6849fa9f4aa57ceb77ce9fe833e1022b48efa",
+    "heading": "Licensing",
+    "quote": "The data on this site is available to copy, adapt, redistribute, or otherwise use for non-commercial and commercial purposes."
+  },
+  "permission_status": {
+    "internal_eval": "allowed",
+    "training": "allowed_under_general_data_reuse_permission",
+    "derivative_release": "allowed",
+    "redistribution": "allowed"
+  },
+  "permission_interpretation": "Training is covered by the broad otherwise-use permission; the publisher does not separately label a machine-learning-training grant.",
+  "conditions": [
+    "Retain Treasury attribution, source URLs, snapshot receipts, units and provenance.",
+    "Describe task commission, policy floors, workbook defects, reviewer notes and dialogue rounds as constructed.",
+    "Exclude logos, personal records, external attachments and unreviewed third-party material.",
+    "Do not represent federal aggregate cash records as actual company-bank statements or payment authority.",
+    "Software and image licenses and final task validity remain separate reviews."
+  ],
+  "semantic_limits": [
+    "Use total rows exactly once; exclude them from component sums.",
+    "Preserve genuine component-vs-total rounding differences, including both signs.",
+    "Literal nulls remain missing; never force balancing or invent dates/transactions."
+  ],
+  "null_counts": {
+    "record_date": 0,
+    "account_type": 0,
+    "transaction_type": 0,
+    "transaction_catg": 122,
+    "transaction_today_amt": 0,
+    "src_line_nbr": 0
+  },
+  "projection_files": [],
+  "exact_field_checks_across_copies": 265716,
+  "errors": [],
+  "scope_for_this_task": "Historical daily-only review is retained as history. Additional MTD/FYTD fields are covered by a separate independent field decision.",
+  "current_task_extension_status": "approved_for_public_release_and_training_within_reviewed_field_scope",
+  "new_fields": [
+    "transaction_mtd_amt",
+    "transaction_fytd_amt"
+  ],
+  "current_task_extension_decision": "treasury-mtd-fytd-independent-decision.json"
+}

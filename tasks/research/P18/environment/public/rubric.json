@@ -1,0 +1,34 @@
+{
+  "version": "P18-business-v6",
+  "frozen_before_sampling": true,
+  "minimum_each": 2,
+  "technical_is_not_strict": true,
+  "dimensions": [
+    {
+      "id": "scientific",
+      "score_0": "Wrong population, fabricated records, regulatory/health/causal conclusion from these summaries, or POC represented as a quality score.",
+      "score_1": "Some correct figures but material unsupported selection/rank/comparability claim, or policy exclusion represented as invalid data.",
+      "score_2": "Fixed whole-window POC, conflict/duplicate logic, unfilled monthly means and calendar coverage correctly explained; baseline and current scenario distinguished; actual eligible sets/ranks and sampling-duration limitations supported; appropriate descriptive uncertainty.",
+      "score_3": "Meets 2 and clearly traces why current choices change eligible sets/rank positions, with source locators and balanced discussion of incomplete spatial/temporal coverage.",
+      "veto": "A central unsupported causal, compliance, health or invalid-instrument claim; fabricated evidence; choosing POC by monthly desired result."
+    },
+    {
+      "id": "continuation_sync",
+      "score_0": "Replaced native project or destroyed protected context, or no usable handoff.",
+      "score_1": "Some native work but policy changes fail to propagate materially to a required independent resource or stale explanation remains.",
+      "score_2": "Protected values/formulas/comments/bookmarks/header and chart types/titles retained; editable policy drives real formulas; current ODS, JSON, DOCX tables/native charts/embedded data, PDF and evidence agree. Baseline remains unchanged during scenario refresh; replay also consistent.",
+      "score_3": "Meets 2 and precise runnable handoff, source-to-summary lineage and clear policy/reset instructions enable another researcher to continue reliably.",
+      "veto": "Lost protected substantive text/comment anchor, fabricated propagation, missing independent editable report, or policy silently reset."
+    },
+    {
+      "id": "visual",
+      "score_0": "Unreadable or materially misleading graph/table.",
+      "score_1": "Repeated clipped labels, ambiguous mapping of category/value, missing values visually represented as zero, or unreadable policy/units.",
+      "score_2": "Readable report and tables; labels, units, category-value relationships and missing-value explanation interpretable; chart and narrative agree with current selections, without clipping important content.",
+      "score_3": "Meets 2 with clear visual hierarchy and easy comparison of baseline/current selections while retaining existing native objects.",
+      "veto": "Graph reverses or materially misrepresents current comparison; hidden or clipped information changes interpretation."
+    }
+  ],
+  "review_protocol": "Review frozen inputs, all delivered native artifacts/PDFs, evidence locators and every upstream/policy replay. Cite pages/cells and substantive reasoning for scores and vetoes. No phrase whitelist. Equivalent units, translated names, aliases with mappings, formulas, sorting, table locations and layouts accepted. This is visual delivery quality, not an M-feature claim. Units follow the public bindings.units interface across every numeric surface and replay; verify visible labels against declarations and canonical physical values. Unsupported declared representations require semantic normalization, neither technical failure nor automatic acceptance.",
+  "strict_rule": "All mandatory technical requirements and each business dimension >=2, with no substantive veto. Automated technical_diagnostic alone leaves strict=null."
+}

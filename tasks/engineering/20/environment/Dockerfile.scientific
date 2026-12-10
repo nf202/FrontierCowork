@@ -1,0 +1,4 @@
+FROM riverbend20-tools:20261012
+RUN /usr/bin/python3 -m pip install --no-cache-dir pip==23.3.2 && /usr/bin/python3 -m pip install --no-cache-dir --only-binary=:all: numpy==1.24.4 scipy==1.10.1
+RUN mkdir -p /workspace && chown 60020:60020 /workspace
+USER 60020:60020

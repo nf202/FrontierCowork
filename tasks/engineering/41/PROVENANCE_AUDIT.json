@@ -1,0 +1,22 @@
+{
+  "old_display_id": 41,
+  "old_source_id": 49,
+  "replaced_assets": "All task inputs, geometry, weather, engineering specifications and scenario records independently authored in this replacement.",
+  "confirmed_old_weather": {
+    "ale_original": "engineering_lab/_sources/ale_data_public_engineering/mpc_control_building_v1/base/input/Denver_current_TMY.epw",
+    "renamed_old_source": "engineering_lab/sourcefirst_v5_20261007/blind_exports/V5-49/starter/inputs/building/weather.epw",
+    "both_sha256": "75841a7b71cbdedeeb2973ce184fe03b97d466c743ce891485452698fff46ade"
+  },
+  "new_weather": {
+    "path": "public/inputs/weather.epw",
+    "sha256": "4ebe8f1b2cb70c46381b8607988df7206d5cd0cf87e7546cd3075e40e43a2e9e",
+    "rows": 8760,
+    "method": "Independent synthetic harmonics, astronomical solar geometry and seeded synoptic perturbations; no observed TMY values used."
+  },
+  "old_idf": "ALE SFH.idf derivative: discarded, no geometry copied",
+  "old_grader": "Harbor test.sh was an unbound infrastructure-HOLD placeholder; not inherited or counted as qualification.",
+  "old_image": "Missing selected historical image 0eb800aad860 is not used as evidence or ancestry.",
+  "data_license": "CC0-1.0",
+  "new_code_license": "MIT",
+  "software_licenses": "Preserved in clean runtime. See RIGHTS.md."
+}

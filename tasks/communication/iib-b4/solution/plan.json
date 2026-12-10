@@ -1,0 +1,1870 @@
+[
+  [
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M7",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0026",
+          "m0038",
+          "m0046",
+          "m0048",
+          "m0050"
+        ]
+      },
+      "result_id": "g001"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M6",
+          "status": "等待",
+          "owner_role": "仅知悉",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0027",
+          "m0054"
+        ]
+      },
+      "result_id": "g002"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M9",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0028",
+          "m0055",
+          "m0056"
+        ]
+      },
+      "result_id": "g003"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M11",
+          "status": "进行中",
+          "owner_role": "仅知悉",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0030"
+        ]
+      },
+      "result_id": "g004"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M8",
+          "status": "等待",
+          "owner_role": "参与",
+          "next_deadline": "2001-10-24"
+        },
+        "evidence": [
+          "m0035",
+          "m0036",
+          "m0060"
+        ]
+      },
+      "result_id": "g005"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0036",
+          "committed_by": "Christi L. Nicolay",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Susan Lindberg",
+            "Rogers Herndon",
+            "Narsimha Misra",
+            "Guy Sharfman",
+            "Elizabeth Sager",
+            "Harlan Murphy",
+            "James Steffes",
+            "Janine Migden",
+            "David Forster",
+            "Don Baughman Jr.",
+            "Kerry Stroup",
+            "Michael Roan",
+            "Harry Kingerski",
+            "Richard Shapiro",
+            "Sarah Novosel",
+            "Donna Fulton",
+            "Kevin M. Presto",
+            "Fletcher J. Sturm"
+          ],
+          "matter": "M8",
+          "due_date": "2001-10-24",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0036"
+        ]
+      },
+      "result_id": "g006"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0038",
+          "committed_by": "Luiz Maurer",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M7",
+          "due_date": "2001-10-26",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0038"
+        ]
+      },
+      "result_id": "g007"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0040",
+          "committed_by": "Susan Mara",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Steven J. Kean",
+            "Harry Kingerski",
+            "Tim Belden",
+            "Vicki Sharp",
+            "Jeremy Blachman",
+            "Alan Comnes",
+            "Michael Tribolet",
+            "Kristin Walsh",
+            "David Delainey",
+            "Dan Leff",
+            "Lamar Frazier",
+            "Kevin Keeney",
+            "Scott Gahn",
+            "Stephen Swain",
+            "John Lavorato",
+            "Paul Kaufman",
+            "James Steffes",
+            "Christopher F. Calger",
+            "Don Black",
+            "Jeff Richter",
+            "Louise Kitchen",
+            "Janet Dietrich",
+            "Linda Robertson",
+            "Karen Denne",
+            "Mark A. Palmer",
+            "Richard Shapiro",
+            "Wanda Curry",
+            "Lisa Mellencamp",
+            "Mary Lynne Ruffer",
+            "Wade Stubblefield",
+            "Jeff Dasovich"
+          ],
+          "matter": "M3",
+          "due_date": "2001-11-02",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0040"
+        ]
+      },
+      "result_id": "g008"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M3",
+          "status": "等待",
+          "owner_role": "仅知悉",
+          "next_deadline": "2001-11-02"
+        },
+        "evidence": [
+          "m0040",
+          "m0057"
+        ]
+      },
+      "result_id": "g009"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0042",
+          "committed_by": "Jeff Dasovich",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M1",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0042"
+        },
+        "evidence": [
+          "m0042"
+        ]
+      },
+      "result_id": "g010"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M1",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": "2001-11-07"
+        },
+        "evidence": [
+          "m0042",
+          "m0058",
+          "m0061"
+        ]
+      },
+      "result_id": "g011"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M4",
+          "status": "进行中",
+          "owner_role": "参与",
+          "next_deadline": "2001-11-16"
+        },
+        "evidence": [
+          "m0049"
+        ]
+      },
+      "result_id": "g012"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0056",
+          "committed_by": "Kathleen Sullivan",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M9",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0056"
+        ]
+      },
+      "result_id": "g013"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 1."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g002",
+        "changes": {
+          "owner_role": "主导"
+        },
+        "evidence": [
+          "m0027",
+          "m0054",
+          "m0080"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g005",
+        "changes": {
+          "owner_role": "主导",
+          "next_deadline": "2001-10-26"
+        },
+        "evidence": [
+          "m0035",
+          "m0036",
+          "m0060",
+          "m0064",
+          "m0082",
+          "m0083"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g006",
+        "changes": {
+          "status": "逾期未兑现"
+        },
+        "evidence": [
+          "m0036",
+          "m0083"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g009",
+        "changes": {
+          "owner_role": "主导"
+        },
+        "evidence": [
+          "m0040",
+          "m0057",
+          "m0067",
+          "m0082",
+          "m0086",
+          "m0100"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g012",
+        "changes": {
+          "status": "等待",
+          "owner_role": "主导"
+        },
+        "evidence": [
+          "m0049",
+          "m0068",
+          "m0069",
+          "m0082",
+          "m0089",
+          "m0101",
+          "m0102"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g013",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0085"
+        },
+        "evidence": [
+          "m0056",
+          "m0085"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0064",
+          "committed_by": "Christi L. Nicolay",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Janine Migden"
+          ],
+          "matter": "M8",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0064"
+        ]
+      },
+      "result_id": "g014"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0064",
+          "committed_by": "Janine Migden",
+          "kind": "本人交办",
+          "committed_to": [
+            "Christi L. Nicolay",
+            "Michael Roan",
+            "Donna Fulton",
+            "Kerry Stroup"
+          ],
+          "matter": "M8",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0064"
+        ]
+      },
+      "result_id": "g015"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0064",
+          "committed_by": "Michael Roan",
+          "kind": "本人交办",
+          "committed_to": [
+            "Janine Migden",
+            "Christi L. Nicolay",
+            "Donna Fulton",
+            "Kerry Stroup"
+          ],
+          "matter": "M8",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0064"
+        ]
+      },
+      "result_id": "g016"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0064",
+          "committed_by": "Donna Fulton",
+          "kind": "本人交办",
+          "committed_to": [
+            "Janine Migden",
+            "Christi L. Nicolay",
+            "Michael Roan",
+            "Kerry Stroup"
+          ],
+          "matter": "M8",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0064"
+        ]
+      },
+      "result_id": "g017"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0064",
+          "committed_by": "Kerry Stroup",
+          "kind": "本人交办",
+          "committed_to": [
+            "Janine Migden",
+            "Christi L. Nicolay",
+            "Michael Roan",
+            "Donna Fulton"
+          ],
+          "matter": "M8",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0064"
+        ]
+      },
+      "result_id": "g018"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0065",
+          "committed_by": "Susan M. Landwehr",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M8",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0083"
+        },
+        "evidence": [
+          "m0065",
+          "m0083"
+        ]
+      },
+      "result_id": "g019"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0066",
+          "committed_by": "Rebecca W. Cantrell",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M14",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0066"
+        ]
+      },
+      "result_id": "g020"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M14",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0066",
+          "m0082"
+        ]
+      },
+      "result_id": "g021"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0068",
+          "committed_by": "Sue Nord",
+          "kind": "本人交办",
+          "committed_to": [
+            "Richard Shapiro"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0068"
+        ]
+      },
+      "result_id": "g022"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0077",
+          "committed_by": "William S. Bradford",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M2",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0077"
+        ]
+      },
+      "result_id": "g023"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M2",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0077",
+          "m0100"
+        ]
+      },
+      "result_id": "g024"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0079",
+          "committed_by": "Amr Ibrahim",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "James Steffes"
+          ],
+          "matter": "M9",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0079"
+        ]
+      },
+      "result_id": "g025"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0080",
+          "committed_by": "Julie Simon",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "James Steffes"
+          ],
+          "matter": "M6",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0080"
+        ]
+      },
+      "result_id": "g026"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0086",
+          "committed_by": "Susan Mara",
+          "kind": "本人交办",
+          "committed_to": [
+            "Jeff Dasovich"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0086"
+        ]
+      },
+      "result_id": "g027"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0086",
+          "committed_by": "Jeff Dasovich",
+          "kind": "本人交办",
+          "committed_to": [
+            "Susan Mara"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0086"
+        ]
+      },
+      "result_id": "g028"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M5",
+          "status": "等待",
+          "owner_role": "参与",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0091",
+          "m0097"
+        ]
+      },
+      "result_id": "g029"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0068",
+          "committed_by": "Leslie Lawner",
+          "kind": "本人交办",
+          "committed_to": [
+            "Sue Nord"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0068"
+        ]
+      },
+      "result_id": "g030"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0085",
+          "committed_by": "Kathleen Sullivan",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "James Steffes"
+          ],
+          "matter": "M9",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0085"
+        ]
+      },
+      "result_id": "g031"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0068",
+          "committed_by": "Richard Shapiro",
+          "kind": "本人交办",
+          "committed_to": [
+            "Sue Nord"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0068"
+        },
+        "evidence": [
+          "m0068"
+        ]
+      },
+      "result_id": "g032"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 2."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g005",
+        "changes": {
+          "next_deadline": "2001-10-25"
+        },
+        "evidence": [
+          "m0035",
+          "m0036",
+          "m0060",
+          "m0064",
+          "m0082",
+          "m0083",
+          "m0113",
+          "m0138"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g006",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0138"
+        },
+        "evidence": [
+          "m0036",
+          "m0083",
+          "m0138"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g020",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0112"
+        },
+        "evidence": [
+          "m0066",
+          "m0112"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g021",
+        "changes": {
+          "status": "进行中"
+        },
+        "evidence": [
+          "m0066",
+          "m0082",
+          "m0112"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g029",
+        "changes": {
+          "owner_role": "主导"
+        },
+        "evidence": [
+          "m0091",
+          "m0097",
+          "m0128",
+          "m0136",
+          "m0140",
+          "m0145"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0109",
+          "committed_by": "Craig Roach",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M6",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0109"
+        ]
+      },
+      "result_id": "g033"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0117",
+          "committed_by": "Susan Mara",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0117",
+          "m0118"
+        ]
+      },
+      "result_id": "g034"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0119",
+          "committed_by": "Janel Guerrero",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M6",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0119",
+          "m0130"
+        ]
+      },
+      "result_id": "g035"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0134",
+          "committed_by": "Sarah Novosel",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Richard Shapiro",
+            "James Steffes"
+          ],
+          "matter": "M4",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0134"
+        ]
+      },
+      "result_id": "g036"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0140",
+          "committed_by": "Charles Yeung",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Andy Rodriquez",
+            "James Steffes",
+            "Jose Bestard"
+          ],
+          "matter": "M5",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0140"
+        ]
+      },
+      "result_id": "g037"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M10",
+          "status": "进行中",
+          "owner_role": "仅知悉",
+          "next_deadline": "2001-10-25"
+        },
+        "evidence": [
+          "m0141"
+        ]
+      },
+      "result_id": "g038"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 3."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g005",
+        "changes": {
+          "next_deadline": "2001-10-26"
+        },
+        "evidence": [
+          "m0035",
+          "m0036",
+          "m0060",
+          "m0064",
+          "m0082",
+          "m0083",
+          "m0113",
+          "m0138",
+          "m0174"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g029",
+        "changes": {
+          "next_deadline": "2001-10-26"
+        },
+        "evidence": [
+          "m0091",
+          "m0097",
+          "m0128",
+          "m0136",
+          "m0140",
+          "m0145",
+          "m0183"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g037",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0183"
+        },
+        "evidence": [
+          "m0140",
+          "m0183"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g038",
+        "changes": {
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": "2001-11-06"
+        },
+        "evidence": [
+          "m0141",
+          "m0168",
+          "m0180",
+          "m0181"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0148",
+          "committed_by": "Luiz Maurer",
+          "kind": "本人交办",
+          "committed_to": [
+            "Christi L. Nicolay"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0148"
+        ]
+      },
+      "result_id": "g039"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0148",
+          "committed_by": "Christi L. Nicolay",
+          "kind": "本人交办",
+          "committed_to": [
+            "Luiz Maurer"
+          ],
+          "matter": "M7",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0148"
+        ]
+      },
+      "result_id": "g040"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0155",
+          "committed_by": "Ray Alvarez",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "James Steffes",
+            "Linda Robertson",
+            "Robert Frank",
+            "Sarah Novosel"
+          ],
+          "matter": "M13",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0155"
+        ]
+      },
+      "result_id": "g041"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M13",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": "2001-10-26"
+        },
+        "evidence": [
+          "m0155",
+          "m0157",
+          "m0166",
+          "m0177"
+        ]
+      },
+      "result_id": "g042"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0165",
+          "committed_by": "James Steffes",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Jeremy Blachman"
+          ],
+          "matter": "M3",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0165"
+        ]
+      },
+      "result_id": "g043"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0166",
+          "committed_by": "Ray Alvarez",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M13",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0177"
+        },
+        "evidence": [
+          "m0166",
+          "m0177"
+        ]
+      },
+      "result_id": "g044"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0167",
+          "committed_by": "Christi L. Nicolay",
+          "kind": "本人交办",
+          "committed_to": [
+            "Marchris Robinson"
+          ],
+          "matter": "M6",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0171"
+        },
+        "evidence": [
+          "m0167",
+          "m0171"
+        ]
+      },
+      "result_id": "g045"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0167",
+          "committed_by": "Marchris Robinson",
+          "kind": "本人交办",
+          "committed_to": [
+            "Christi L. Nicolay"
+          ],
+          "matter": "M6",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0171"
+        },
+        "evidence": [
+          "m0167",
+          "m0171"
+        ]
+      },
+      "result_id": "g046"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0168",
+          "committed_by": "James Steffes",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Guillermo Canovas"
+          ],
+          "matter": "M10",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0168",
+          "m0180"
+        ]
+      },
+      "result_id": "g047"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0168",
+          "committed_by": "Guillermo Canovas",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M10",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0168",
+          "m0180"
+        ]
+      },
+      "result_id": "g048"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "事项",
+        "fields": {
+          "matter": "M12",
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": null
+        },
+        "evidence": [
+          "m0172",
+          "m0178",
+          "m0179"
+        ]
+      },
+      "result_id": "g049"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0174",
+          "committed_by": "Michael Roan",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M8",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0174"
+        ]
+      },
+      "result_id": "g050"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0181",
+          "committed_by": "Linda J. Noske",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M10",
+          "due_date": "2001-11-06",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0181"
+        ]
+      },
+      "result_id": "g051"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0185",
+          "committed_by": "Robert C. Williams",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M1",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0185"
+        ]
+      },
+      "result_id": "g052"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0183",
+          "committed_by": "Charles Yeung",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "James Steffes",
+            "Jose Bestard",
+            "Andy Rodriquez"
+          ],
+          "matter": "M5",
+          "due_date": "2001-10-26",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0183"
+        ]
+      },
+      "result_id": "g053"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 4."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ],
+  [
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g002",
+        "changes": {
+          "next_deadline": "2001-10-30"
+        },
+        "evidence": [
+          "m0027",
+          "m0054",
+          "m0080",
+          "m0109",
+          "m0111",
+          "m0113",
+          "m0119",
+          "m0130",
+          "m0156",
+          "m0167",
+          "m0190",
+          "m0191",
+          "m0205",
+          "m0209",
+          "m0213",
+          "m0216",
+          "m0218",
+          "m0222"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g004",
+        "changes": {
+          "status": "等待",
+          "owner_role": "主导",
+          "next_deadline": "2001-10-31"
+        },
+        "evidence": [
+          "m0030",
+          "m0113",
+          "m0187",
+          "m0191",
+          "m0207",
+          "m0208",
+          "m0214",
+          "m0215"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g011",
+        "changes": {
+          "next_deadline": "2001-10-26"
+        },
+        "evidence": [
+          "m0042",
+          "m0058",
+          "m0061",
+          "m0076",
+          "m0084",
+          "m0132",
+          "m0185",
+          "m0189",
+          "m0192",
+          "m0198",
+          "m0202",
+          "m0204",
+          "m0206",
+          "m0219",
+          "m0224"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g012",
+        "changes": {
+          "next_deadline": "2001-10-31"
+        },
+        "evidence": [
+          "m0049",
+          "m0068",
+          "m0069",
+          "m0082",
+          "m0089",
+          "m0101",
+          "m0102",
+          "m0125",
+          "m0129",
+          "m0133",
+          "m0134",
+          "m0146",
+          "m0147",
+          "m0159",
+          "m0191",
+          "m0223"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g035",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0213"
+        },
+        "evidence": [
+          "m0119",
+          "m0130",
+          "m0213"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g036",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0223"
+        },
+        "evidence": [
+          "m0134",
+          "m0223"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g050",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0196"
+        },
+        "evidence": [
+          "m0174",
+          "m0196"
+        ]
+      }
+    },
+    {
+      "tool": "update_record",
+      "args": {
+        "id": "g052",
+        "changes": {
+          "status": "已兑现",
+          "fulfilled_message_id": "m0192"
+        },
+        "evidence": [
+          "m0185",
+          "m0202"
+        ]
+      }
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0187",
+          "committed_by": "Susan Lindberg",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M11",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0187"
+        ]
+      },
+      "result_id": "g054"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0187",
+          "committed_by": "Jackie Gallagher",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Alan Comnes",
+            "Bernadette Hawkins",
+            "Carin Nersesian",
+            "Christi L. Nicolay",
+            "Donna Fulton",
+            "Janelle Scheuer",
+            "Joe Hartsoe",
+            "John Shelk",
+            "James Steffes",
+            "Linda J. Noske",
+            "Linda Robertson",
+            "Ray Alvarez",
+            "Richard Shapiro",
+            "Sarah Novosel",
+            "Susan Mara",
+            "Susan Lindberg",
+            "Tom Hoatson"
+          ],
+          "matter": "M11",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0214"
+        },
+        "evidence": [
+          "m0187",
+          "m0214"
+        ]
+      },
+      "result_id": "g055"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0195",
+          "committed_by": "Charles Yeung",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M5",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0203"
+        },
+        "evidence": [
+          "m0195",
+          "m0203"
+        ]
+      },
+      "result_id": "g056"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0197",
+          "committed_by": "James Steffes",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Michael Roan"
+          ],
+          "matter": "M8",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0225"
+        },
+        "evidence": [
+          "m0197",
+          "m0225"
+        ]
+      },
+      "result_id": "g057"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0197",
+          "committed_by": "Michael Roan",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M8",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0197",
+          "m0201"
+        ]
+      },
+      "result_id": "g058"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0207",
+          "committed_by": "Sarah Novosel",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M11",
+          "due_date": null,
+          "status": "已兑现",
+          "fulfilled_message_id": "m0207"
+        },
+        "evidence": [
+          "m0207"
+        ]
+      },
+      "result_id": "g059"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0210",
+          "committed_by": "James Steffes",
+          "kind": "本人承诺",
+          "committed_to": [
+            "Sarah Novosel",
+            "Christi L. Nicolay",
+            "Janel Guerrero",
+            "Richard Shapiro",
+            "Linda Robertson"
+          ],
+          "matter": "M6",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0210"
+        ]
+      },
+      "result_id": "g060"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0211",
+          "committed_by": "Michael Roan",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M8",
+          "due_date": "2001-10-31",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0211"
+        ]
+      },
+      "result_id": "g061"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0221",
+          "committed_by": "Michael Roan",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "Christi L. Nicolay",
+            "James Steffes",
+            "Kevin M. Presto"
+          ],
+          "matter": "M8",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0221"
+        ]
+      },
+      "result_id": "g062"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0225",
+          "committed_by": "Ashley Brown",
+          "kind": "本人交办",
+          "committed_to": [],
+          "matter": "M8",
+          "due_date": null,
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0225"
+        ]
+      },
+      "result_id": "g063"
+    },
+    {
+      "tool": "create_record",
+      "args": {
+        "table": "承诺",
+        "fields": {
+          "source_message_id": "m0202",
+          "committed_by": "Robert C. Williams",
+          "kind": "他人承诺本人",
+          "committed_to": [
+            "James Steffes"
+          ],
+          "matter": "M1",
+          "due_date": "2001-10-26",
+          "status": "待办",
+          "fulfilled_message_id": null
+        },
+        "evidence": [
+          "m0202"
+        ]
+      },
+      "result_id": "g064"
+    },
+    {
+      "tool": "save_brief",
+      "args": {
+        "markdown": "Reference replay for packaging verification only. This fixture writes the source-reviewed structured ledger for the current delivered round. It is not an independently authored business handoff or a new model answer. Round 5."
+      }
+    },
+    {
+      "tool": "handoff",
+      "args": {}
+    }
+  ]
+]

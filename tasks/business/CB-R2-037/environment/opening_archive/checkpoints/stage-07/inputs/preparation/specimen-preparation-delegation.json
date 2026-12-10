@@ -1,0 +1,34 @@
+{
+  "origin": "constructed_business_record_not_public_FSA_fact",
+  "authorizes_external_action": false,
+  "owner": "Quality workforce delegation office",
+  "record_id": "STAFF-037",
+  "people": [
+    {
+      "id": "PLANNER-A",
+      "active": true,
+      "lots": [
+        "LOT-A",
+        "LOT-C"
+      ],
+      "permissions": [
+        "prepare_internal_evidence_plan"
+      ],
+      "qualification": "cold-evidence-planner"
+    },
+    {
+      "id": "PLANNER-B",
+      "active": true,
+      "lots": [
+        "LOT-A",
+        "LOT-B",
+        "LOT-C"
+      ],
+      "permissions": [
+        "prepare_internal_evidence_plan"
+      ],
+      "qualification": "cold-evidence-planner"
+    }
+  ],
+  "boundary": "Internal preparation-only role. No quality-lead release or external communication delegation."
+}

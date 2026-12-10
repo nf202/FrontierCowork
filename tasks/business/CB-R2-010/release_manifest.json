@@ -1,0 +1,781 @@
+{
+  "schema": "real50-task-files-v1",
+  "task_id": "CB-R2-010",
+  "files": {
+    "README.md": {
+      "sha256": "6548c1d9bd4ab62e28356582b152adf7fbcc2e885df610d782e4799efd04ddc3",
+      "bytes": 446,
+      "mode": 420
+    },
+    "context_map.md": {
+      "sha256": "afe577452200fedf562661cb0fcc1e4d6253a15bc2c5a611e7f15462c736d3ef",
+      "bytes": 1299,
+      "mode": 420
+    },
+    "environment/Dockerfile": {
+      "sha256": "1d64408913e886302e24e188b4ade37f1bdaa3b1753200d2dc29fa1420d2247d",
+      "bytes": 263,
+      "mode": 420
+    },
+    "environment/docker-compose.yaml": {
+      "sha256": "d46d8194f9d02fbf4b60fa236025d0d77839af7b819c31130b41da5024cf2e84",
+      "bytes": 2617,
+      "mode": 420
+    },
+    "environment/input/ATTRIBUTION.md": {
+      "sha256": "ebedf857b796308e8f5b28c37da7193951d72b7b4a80c2efa0618ff9f1afb7d5",
+      "bytes": 388,
+      "mode": 420
+    },
+    "environment/input/channels.xlsx": {
+      "sha256": "91833fb70767f7c791bcd98a3a279d03dd9fbceab0929f124c9ba095321937d5",
+      "bytes": 808371,
+      "mode": 420
+    },
+    "environment/input/contract.md": {
+      "sha256": "98804ead8ca86675edb19b1a13a31c35e1c7198efc18929ea9f6c09f6d81d5a7",
+      "bytes": 5376,
+      "mode": 420
+    },
+    "environment/input/records.csv": {
+      "sha256": "c7228aa104d0b1f6ffc4ff56a948b76d499b0f16dd85b3405bb0a628adf11a98",
+      "bytes": 971874,
+      "mode": 420
+    },
+    "environment/input/rules.json": {
+      "sha256": "153bf3703250cc486bc8544ba6e8d65e415b5699fd042279961405cb16a1f0e3",
+      "bytes": 261,
+      "mode": 420
+    },
+    "environment/input/source_dictionary.json": {
+      "sha256": "1cd329043b3f81a465e52517ce715c73475782368c59a76fb835e8f408803919",
+      "bytes": 2337,
+      "mode": 420
+    },
+    "environment/instruction.md": {
+      "sha256": "98804ead8ca86675edb19b1a13a31c35e1c7198efc18929ea9f6c09f6d81d5a7",
+      "bytes": 5376,
+      "mode": 420
+    },
+    "evaluator/README.md": {
+      "sha256": "048e0e76a7dc608410ddf7d9d1155910e61336baf9e7f766910aca799e4f14ce",
+      "bytes": 319,
+      "mode": 420
+    },
+    "instruction.md": {
+      "sha256": "98804ead8ca86675edb19b1a13a31c35e1c7198efc18929ea9f6c09f6d81d5a7",
+      "bytes": 5376,
+      "mode": 420
+    },
+    "prompt.md": {
+      "sha256": "98804ead8ca86675edb19b1a13a31c35e1c7198efc18929ea9f6c09f6d81d5a7",
+      "bytes": 5376,
+      "mode": 420
+    },
+    "provenance/events.json": {
+      "sha256": "73e2a021fe1a4861e1a18875ce533a4eced5b9ec8546620e9b6cd82f85c5ad75",
+      "bytes": 982,
+      "mode": 420
+    },
+    "provenance/publication-evidence-map.json": {
+      "sha256": "fcf89040e74215bc45463d63d5fe94884d2733417f5a3d2140f7bb601352126a",
+      "bytes": 1174,
+      "mode": 420
+    },
+    "provenance/rights/README.md": {
+      "sha256": "f89438b427338a9aee1f2a6c860dbf50a0e5d1236066dd79f0c327dd826a4d19",
+      "bytes": 310,
+      "mode": 420
+    },
+    "provenance/rights/bank-0-uci-bank-rights.response": {
+      "sha256": "5e7be2bce33639cec4028ca48e5210600fce0a6cf39d3ece704dacb676e87221",
+      "bytes": 328731,
+      "mode": 420
+    },
+    "provenance/rights/cc-by-4.0.txt": {
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "bytes": 18657,
+      "mode": 420
+    },
+    "provenance/rights/field-rights-decisions.json": {
+      "sha256": "19cf1c0df92619a02ffb7c2adf4d67fbe85d4e41269504afef10dfca2bfad114",
+      "bytes": 3020,
+      "mode": 420
+    },
+    "public/input/ATTRIBUTION.md": {
+      "sha256": "ebedf857b796308e8f5b28c37da7193951d72b7b4a80c2efa0618ff9f1afb7d5",
+      "bytes": 388,
+      "mode": 420
+    },
+    "public/input/channels.xlsx": {
+      "sha256": "91833fb70767f7c791bcd98a3a279d03dd9fbceab0929f124c9ba095321937d5",
+      "bytes": 808371,
+      "mode": 420
+    },
+    "public/input/contract.md": {
+      "sha256": "98804ead8ca86675edb19b1a13a31c35e1c7198efc18929ea9f6c09f6d81d5a7",
+      "bytes": 5376,
+      "mode": 420
+    },
+    "public/input/records.csv": {
+      "sha256": "c7228aa104d0b1f6ffc4ff56a948b76d499b0f16dd85b3405bb0a628adf11a98",
+      "bytes": 971874,
+      "mode": 420
+    },
+    "public/input/rules.json": {
+      "sha256": "153bf3703250cc486bc8544ba6e8d65e415b5699fd042279961405cb16a1f0e3",
+      "bytes": 261,
+      "mode": 420
+    },
+    "public/input/source_dictionary.json": {
+      "sha256": "1cd329043b3f81a465e52517ce715c73475782368c59a76fb835e8f408803919",
+      "bytes": 2337,
+      "mode": 420
+    },
+    "rights.md": {
+      "sha256": "a2775034d8b3fd29dd997258cbde3efa4059aac57e96670ef6b4f76dbfc8bdbb",
+      "bytes": 712,
+      "mode": 420
+    },
+    "solution/solve.py": {
+      "sha256": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+      "bytes": 5856,
+      "mode": 420
+    },
+    "solution/solve.sh": {
+      "sha256": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+      "bytes": 83,
+      "mode": 493
+    },
+    "solution/solve_comparison.py": {
+      "sha256": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+      "bytes": 7560,
+      "mode": 420
+    },
+    "source_record.json": {
+      "sha256": "c0dd1ede4452054929574eb7e1cfc48c30351272f5aa7dcaa92cbfb6cafe2269",
+      "bytes": 2617,
+      "mode": 420
+    },
+    "steps/stage-01/instruction.md": {
+      "sha256": "6c3a2eef0ffad1d2e73472b43c17ca5763583b6b899fddf0f5871ae167a238f0",
+      "bytes": 3858,
+      "mode": 420
+    },
+    "steps/stage-01/solution/solve.py": {
+      "sha256": "020da6c016dbaa9a8072ca1cc93ae97cd23224b4f8992a76498868b4e2395a65",
+      "bytes": 5809,
+      "mode": 420
+    },
+    "steps/stage-01/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-01/tests/Dockerfile": {
+      "sha256": "c76fec8f09c8ad9ecc67605c509ab7ad14439c518ee38e4e715271bac991d100",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-01/tests/channel010_png.py": {
+      "sha256": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+      "bytes": 8259,
+      "mode": 420
+    },
+    "steps/stage-01/tests/context.sha256": {
+      "sha256": "0cc104162129ed6db6aebd391b00ad895dae056b54cec61fceaccff5a4716c88",
+      "bytes": 395,
+      "mode": 420
+    },
+    "steps/stage-01/tests/delivered_pdf.py": {
+      "sha256": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+      "bytes": 2553,
+      "mode": 420
+    },
+    "steps/stage-01/tests/docker-compose.yaml": {
+      "sha256": "8a5590b45a90577bae4dc82c9f5c0c30ea419caf81f2f82c3c92c9c065880752",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-01/tests/evaluate.py": {
+      "sha256": "1e415bbac2da0b67ab18803d0245bae73aef07de10c979507e6ad16fd283464c",
+      "bytes": 10873,
+      "mode": 420
+    },
+    "steps/stage-01/tests/spec.json": {
+      "sha256": "d2c7ec7f864a56e135cc508c392cb3137466cde48f244968c28806ba40861a00",
+      "bytes": 3007224,
+      "mode": 420
+    },
+    "steps/stage-01/tests/test.sh": {
+      "sha256": "fe949a411a2a7dd45f788fab1348ea5d35995e252ced70fb302aecf53ee54c0c",
+      "bytes": 120,
+      "mode": 493
+    },
+    "steps/stage-01/tests/verifier-payload/0cc104162129ed6db6aebd391b00ad895dae056b54cec61fceaccff5a4716c88.tar": {
+      "sha256": "0b86ac514a2c16b96feb910ff2299c4073885784fd04b262882a06f557a467b0",
+      "bytes": 3041280,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/rules.json": {
+      "sha256": "153bf3703250cc486bc8544ba6e8d65e415b5699fd042279961405cb16a1f0e3",
+      "bytes": 261,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/setup.sh": {
+      "sha256": "ade6d9f3d6ed7633cec5ae24d38846282100c9f0b529dbc86afed319a0cf4b5f",
+      "bytes": 168,
+      "mode": 493
+    },
+    "steps/stage-01/workdir/stage_instruction.md": {
+      "sha256": "6c3a2eef0ffad1d2e73472b43c17ca5763583b6b899fddf0f5871ae167a238f0",
+      "bytes": 3858,
+      "mode": 420
+    },
+    "steps/stage-02/instruction.md": {
+      "sha256": "55fdad750a7dc7d5a365ca49aa201cc07a0ed37df164df2b92948a0c62e5bf27",
+      "bytes": 1955,
+      "mode": 420
+    },
+    "steps/stage-02/solution/solve.py": {
+      "sha256": "020da6c016dbaa9a8072ca1cc93ae97cd23224b4f8992a76498868b4e2395a65",
+      "bytes": 5809,
+      "mode": 420
+    },
+    "steps/stage-02/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-02/tests/Dockerfile": {
+      "sha256": "e904d2e12ec810ccbb1a90f0eef2b645437d8822da6e11c3a8cf083c65f8f4dd",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-02/tests/channel010_png.py": {
+      "sha256": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+      "bytes": 8259,
+      "mode": 420
+    },
+    "steps/stage-02/tests/context.sha256": {
+      "sha256": "d8f9804342df572eb48a06e9d0fcd3aaa33c4b5a7f99e7ed18a1dba6763d97ed",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-02/tests/delivered_pdf.py": {
+      "sha256": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+      "bytes": 2553,
+      "mode": 420
+    },
+    "steps/stage-02/tests/docker-compose.yaml": {
+      "sha256": "c1c9c827a5c2150a7ebbd8fde9bf26b539cd84cbedc44380bc42d80f48260c09",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-02/tests/evaluate.py": {
+      "sha256": "1e415bbac2da0b67ab18803d0245bae73aef07de10c979507e6ad16fd283464c",
+      "bytes": 10873,
+      "mode": 420
+    },
+    "steps/stage-02/tests/spec.json": {
+      "sha256": "9c2edca7bdb42b9f424b68beb88495f2ed80b91334e6836103720bdd250aef9f",
+      "bytes": 3007448,
+      "mode": 420
+    },
+    "steps/stage-02/tests/test.sh": {
+      "sha256": "2d9c46512201c03585aaebbc6fa13787d1c7427299c8d3e8d53b983effeb5497",
+      "bytes": 152,
+      "mode": 493
+    },
+    "steps/stage-02/tests/verifier-payload/d8f9804342df572eb48a06e9d0fcd3aaa33c4b5a7f99e7ed18a1dba6763d97ed.tar": {
+      "sha256": "a1317e811a30e0f80e8cef31c665cd25e460d338c10eb715d1a3410e1b960b25",
+      "bytes": 3041280,
+      "mode": 420
+    },
+    "steps/stage-02/tests/visual_layout.py": {
+      "sha256": "cdc82f530e89801426fae0c8dbf38a3b5cbcab25253105dfbf501555c7614f5b",
+      "bytes": 5117,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/human_patch.py": {
+      "sha256": "f163a1a6c118be566305d39112ca1504029d46a6c9f25f986650166ef89905d2",
+      "bytes": 392,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/rules.json": {
+      "sha256": "bc683ba2b02338aa187c8396def36f4ec5274717763846737f62d95355fcfb92",
+      "bytes": 260,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/setup.sh": {
+      "sha256": "316b4d5f3e1320866a808b3276c4c0821002677b9f8ee89f3667b062ff867d5b",
+      "bytes": 244,
+      "mode": 493
+    },
+    "steps/stage-02/workdir/stage_instruction.md": {
+      "sha256": "55fdad750a7dc7d5a365ca49aa201cc07a0ed37df164df2b92948a0c62e5bf27",
+      "bytes": 1955,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/visual_feedback.py": {
+      "sha256": "8f4e0a84ce2d2bd4fed7b4f28018035258067f9beb47b3eccbf652e6e98165fb",
+      "bytes": 3390,
+      "mode": 420
+    },
+    "steps/stage-03/instruction.md": {
+      "sha256": "32d185e3d0ae5af893c5b7c9f379333eb1f8b157c59416c974fd5bcc8300780f",
+      "bytes": 352,
+      "mode": 420
+    },
+    "steps/stage-03/solution/solve.py": {
+      "sha256": "020da6c016dbaa9a8072ca1cc93ae97cd23224b4f8992a76498868b4e2395a65",
+      "bytes": 5809,
+      "mode": 420
+    },
+    "steps/stage-03/solution/solve.sh": {
+      "sha256": "fd97e9177aeeae9a071c944f3ab475ef496b9e561ddcef2e5fe43b76128342c9",
+      "bytes": 45,
+      "mode": 493
+    },
+    "steps/stage-03/tests/Dockerfile": {
+      "sha256": "c65a5d1972275dacab089818a20d5ee4ab912f902f606988c45b45950c068c2b",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-03/tests/channel010_png.py": {
+      "sha256": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+      "bytes": 8259,
+      "mode": 420
+    },
+    "steps/stage-03/tests/context.sha256": {
+      "sha256": "dcad3eb06ce884b79d6a1da2b775a3919c8a9dcb673ddd4e39ca43058da6769c",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-03/tests/delivered_pdf.py": {
+      "sha256": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+      "bytes": 2553,
+      "mode": 420
+    },
+    "steps/stage-03/tests/docker-compose.yaml": {
+      "sha256": "de3b6ef5dcf0be332a3377140f002797ddbc1f7c4ad8a4ff6c4a970e6af89569",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-03/tests/evaluate.py": {
+      "sha256": "1e415bbac2da0b67ab18803d0245bae73aef07de10c979507e6ad16fd283464c",
+      "bytes": 10873,
+      "mode": 420
+    },
+    "steps/stage-03/tests/spec.json": {
+      "sha256": "27cb1d011b8f54f7cf9f4c306e514be483d92d2371b0d942c6a4a58e4b9bfb96",
+      "bytes": 3007344,
+      "mode": 420
+    },
+    "steps/stage-03/tests/test.sh": {
+      "sha256": "2d9c46512201c03585aaebbc6fa13787d1c7427299c8d3e8d53b983effeb5497",
+      "bytes": 152,
+      "mode": 493
+    },
+    "steps/stage-03/tests/verifier-payload/dcad3eb06ce884b79d6a1da2b775a3919c8a9dcb673ddd4e39ca43058da6769c.tar": {
+      "sha256": "ffc03ce8f94f61d46e0d1065868869bb52ab11a9b05bfe9a0a3352609594f59e",
+      "bytes": 3041280,
+      "mode": 420
+    },
+    "steps/stage-03/tests/visual_layout.py": {
+      "sha256": "cdc82f530e89801426fae0c8dbf38a3b5cbcab25253105dfbf501555c7614f5b",
+      "bytes": 5117,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/rules.json": {
+      "sha256": "46c45db2c9fcf40cd4a91aa75ce06bee3660de537729e088ac3d9a8248285b03",
+      "bytes": 172,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/setup.sh": {
+      "sha256": "ade6d9f3d6ed7633cec5ae24d38846282100c9f0b529dbc86afed319a0cf4b5f",
+      "bytes": 168,
+      "mode": 493
+    },
+    "steps/stage-03/workdir/stage_instruction.md": {
+      "sha256": "32d185e3d0ae5af893c5b7c9f379333eb1f8b157c59416c974fd5bcc8300780f",
+      "bytes": 352,
+      "mode": 420
+    },
+    "steps/stage-04/instruction.md": {
+      "sha256": "df5973d00821b151545d616b4d22ef8c34be35efbe6d74696bf5cb878b54c793",
+      "bytes": 551,
+      "mode": 420
+    },
+    "steps/stage-04/solution/solve.py": {
+      "sha256": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+      "bytes": 5856,
+      "mode": 420
+    },
+    "steps/stage-04/solution/solve.sh": {
+      "sha256": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+      "bytes": 83,
+      "mode": 493
+    },
+    "steps/stage-04/solution/solve_comparison.py": {
+      "sha256": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+      "bytes": 7560,
+      "mode": 420
+    },
+    "steps/stage-04/tests/Dockerfile": {
+      "sha256": "05988475dc6c39c863710f76fcfc8c6d7fde5b3bd8d21a6e94acf92ac8af93b5",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-04/tests/channel010_png.py": {
+      "sha256": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+      "bytes": 8259,
+      "mode": 420
+    },
+    "steps/stage-04/tests/comparison_spec.json": {
+      "sha256": "478eea5e1d5113267ff56f1bbc6af5e9c5a11e514abc1ffa04d0dc4b6165c216",
+      "bytes": 448,
+      "mode": 420
+    },
+    "steps/stage-04/tests/context.sha256": {
+      "sha256": "8be1d631bdc5d9e895ad73364d91d8d30f2433e4d45ef4fa44f013996685511d",
+      "bytes": 654,
+      "mode": 420
+    },
+    "steps/stage-04/tests/delivered_pdf.py": {
+      "sha256": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+      "bytes": 2553,
+      "mode": 420
+    },
+    "steps/stage-04/tests/docker-compose.yaml": {
+      "sha256": "071f6b26e3d2655e37f297cb5eb7acc604728bc1a7b710ede432bc8d3d939641",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-04/tests/evaluate.py": {
+      "sha256": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+      "bytes": 10928,
+      "mode": 420
+    },
+    "steps/stage-04/tests/evaluate_comparison.py": {
+      "sha256": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+      "bytes": 10237,
+      "mode": 420
+    },
+    "steps/stage-04/tests/spec.json": {
+      "sha256": "61ccb66b1124883675020827e8b23d3a7fd958a0380144293267e65c2635af83",
+      "bytes": 3007344,
+      "mode": 420
+    },
+    "steps/stage-04/tests/test.sh": {
+      "sha256": "84bae2ad86e542080340589ebdc8b53e5c3b68ae99d832905282e05d11e361b2",
+      "bytes": 190,
+      "mode": 493
+    },
+    "steps/stage-04/tests/verifier-payload/8be1d631bdc5d9e895ad73364d91d8d30f2433e4d45ef4fa44f013996685511d.tar": {
+      "sha256": "55dcb79bbfbeb7e05b52289809875263ec4069449d87ab959ea5ccc945fcb386",
+      "bytes": 3061760,
+      "mode": 420
+    },
+    "steps/stage-04/tests/visual_layout.py": {
+      "sha256": "cdc82f530e89801426fae0c8dbf38a3b5cbcab25253105dfbf501555c7614f5b",
+      "bytes": 5117,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/comparison_contract.md": {
+      "sha256": "3031e7a19e122c869312e1b56f1d881a5a32aaa023a7ce0a34c8e2cdd082d136",
+      "bytes": 4160,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/comparison_policy.json": {
+      "sha256": "a57991f24452701e591343a2ebb5025b746df80760ecf65d17a2afb70d00c7e3",
+      "bytes": 359,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/rules.json": {
+      "sha256": "46c45db2c9fcf40cd4a91aa75ce06bee3660de537729e088ac3d9a8248285b03",
+      "bytes": 172,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/setup.sh": {
+      "sha256": "e8306ed0ed3034a655a1f3ea5890e6404cc2d55e46cce070e0ccd99f83d5123c",
+      "bytes": 272,
+      "mode": 493
+    },
+    "steps/stage-04/workdir/stage_instruction.md": {
+      "sha256": "df5973d00821b151545d616b4d22ef8c34be35efbe6d74696bf5cb878b54c793",
+      "bytes": 551,
+      "mode": 420
+    },
+    "steps/stage-05/instruction.md": {
+      "sha256": "5ead134ec7811dd1690cadd0ba8a5914fde6cf6d2eaf30b4dce89e6ae1368f39",
+      "bytes": 2162,
+      "mode": 420
+    },
+    "steps/stage-05/solution/solve.py": {
+      "sha256": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+      "bytes": 5856,
+      "mode": 420
+    },
+    "steps/stage-05/solution/solve.sh": {
+      "sha256": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+      "bytes": 83,
+      "mode": 493
+    },
+    "steps/stage-05/solution/solve_comparison.py": {
+      "sha256": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+      "bytes": 7560,
+      "mode": 420
+    },
+    "steps/stage-05/tests/Dockerfile": {
+      "sha256": "bd07400d68435d26337d982be27b31a3906ad16b32245e0b53080ac590cb693f",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-05/tests/channel010_png.py": {
+      "sha256": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+      "bytes": 8259,
+      "mode": 420
+    },
+    "steps/stage-05/tests/comparison_spec.json": {
+      "sha256": "0d84fb49a8b28f4761b399f3545af44a37c419a73813f2bec8444f3d11c6492c",
+      "bytes": 782,
+      "mode": 420
+    },
+    "steps/stage-05/tests/context.sha256": {
+      "sha256": "7dafc60745ca02e8ca120314931436e002187860207154e0ba3778b210fb22dc",
+      "bytes": 654,
+      "mode": 420
+    },
+    "steps/stage-05/tests/delivered_pdf.py": {
+      "sha256": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+      "bytes": 2553,
+      "mode": 420
+    },
+    "steps/stage-05/tests/docker-compose.yaml": {
+      "sha256": "149a714f7f3c335677c126160a65f7983f4d5ea06bad0d252d8ac74ac75edc32",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-05/tests/evaluate.py": {
+      "sha256": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+      "bytes": 10928,
+      "mode": 420
+    },
+    "steps/stage-05/tests/evaluate_comparison.py": {
+      "sha256": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+      "bytes": 10237,
+      "mode": 420
+    },
+    "steps/stage-05/tests/spec.json": {
+      "sha256": "29d5b44f99c11ec763798bef627ef19e21fa9afcb178789650565c869e3d5e85",
+      "bytes": 3007344,
+      "mode": 420
+    },
+    "steps/stage-05/tests/test.sh": {
+      "sha256": "84bae2ad86e542080340589ebdc8b53e5c3b68ae99d832905282e05d11e361b2",
+      "bytes": 190,
+      "mode": 493
+    },
+    "steps/stage-05/tests/verifier-payload/7dafc60745ca02e8ca120314931436e002187860207154e0ba3778b210fb22dc.tar": {
+      "sha256": "5517680b688487e497edc96475fa79aedf2bbff5ee0b8af2e1c780290f558ef3",
+      "bytes": 3061760,
+      "mode": 420
+    },
+    "steps/stage-05/tests/visual_layout.py": {
+      "sha256": "cdc82f530e89801426fae0c8dbf38a3b5cbcab25253105dfbf501555c7614f5b",
+      "bytes": 5117,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/comparison_policy.json": {
+      "sha256": "435406c73867b5af7abdb7b9ae94ee912b8b9f31507bad726efaca2100f64dff",
+      "bytes": 376,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/human_patch.py": {
+      "sha256": "806fcee8e6ff556c11c1607c08e7436ee5a5df78bc535f2000ee848fdff9aeba",
+      "bytes": 1133,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/rules.json": {
+      "sha256": "46c45db2c9fcf40cd4a91aa75ce06bee3660de537729e088ac3d9a8248285b03",
+      "bytes": 172,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/setup.sh": {
+      "sha256": "3e1e2a45391e7aed50d46db23a7d9ad9dbba85bef7679fefdbbbdec8807f55bb",
+      "bytes": 296,
+      "mode": 493
+    },
+    "steps/stage-05/workdir/stage_instruction.md": {
+      "sha256": "5ead134ec7811dd1690cadd0ba8a5914fde6cf6d2eaf30b4dce89e6ae1368f39",
+      "bytes": 2162,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/visual_feedback.py": {
+      "sha256": "8f4e0a84ce2d2bd4fed7b4f28018035258067f9beb47b3eccbf652e6e98165fb",
+      "bytes": 3390,
+      "mode": 420
+    },
+    "steps/stage-06/instruction.md": {
+      "sha256": "d8b31640a436e83971d9b8aa62b45c491e8e0ec139cadcd74179b890853f499b",
+      "bytes": 463,
+      "mode": 420
+    },
+    "steps/stage-06/solution/solve.py": {
+      "sha256": "cec88ef22d0ad288fdb0330e0449e4f538e959e74bf11a55230da665ff8c6c81",
+      "bytes": 5856,
+      "mode": 420
+    },
+    "steps/stage-06/solution/solve.sh": {
+      "sha256": "39d3340a9cc1ae6ec69237d778967531bff2d724d8209ee8b20d3eff2f790a9b",
+      "bytes": 83,
+      "mode": 493
+    },
+    "steps/stage-06/solution/solve_comparison.py": {
+      "sha256": "4a654572db330fb0c7ac67ef007d6bd47b1f03e1e0c282a5264e22f0ecb09fab",
+      "bytes": 7560,
+      "mode": 420
+    },
+    "steps/stage-06/tests/Dockerfile": {
+      "sha256": "88a2a2b7cb46a44de3cec9e000909f466eb1ab94d9e98f71eeb88866881581bf",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-06/tests/channel010_png.py": {
+      "sha256": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+      "bytes": 8259,
+      "mode": 420
+    },
+    "steps/stage-06/tests/comparison_spec.json": {
+      "sha256": "f7533c2d7caa14505a6c53d84a235370794372cf3d0de7f9f0b9b2f69b20bf66",
+      "bytes": 782,
+      "mode": 420
+    },
+    "steps/stage-06/tests/context.sha256": {
+      "sha256": "66a275b56e57ae7a49741207c12a48321779f9bccf9e7535360e3932dd4b913e",
+      "bytes": 654,
+      "mode": 420
+    },
+    "steps/stage-06/tests/delivered_pdf.py": {
+      "sha256": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+      "bytes": 2553,
+      "mode": 420
+    },
+    "steps/stage-06/tests/docker-compose.yaml": {
+      "sha256": "4a7ab37ffd92ef83777645dffde5601c8917fdc08bf38850764f617f094154f1",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-06/tests/evaluate.py": {
+      "sha256": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+      "bytes": 10928,
+      "mode": 420
+    },
+    "steps/stage-06/tests/evaluate_comparison.py": {
+      "sha256": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+      "bytes": 10237,
+      "mode": 420
+    },
+    "steps/stage-06/tests/spec.json": {
+      "sha256": "120abbc464b9c7b7ccc84a37799488bf04b7ce1dbf63cdd5bac938ae41b4649d",
+      "bytes": 3007448,
+      "mode": 420
+    },
+    "steps/stage-06/tests/test.sh": {
+      "sha256": "84bae2ad86e542080340589ebdc8b53e5c3b68ae99d832905282e05d11e361b2",
+      "bytes": 190,
+      "mode": 493
+    },
+    "steps/stage-06/tests/verifier-payload/66a275b56e57ae7a49741207c12a48321779f9bccf9e7535360e3932dd4b913e.tar": {
+      "sha256": "a224f9f646bf54ee038dfb1ebd238fe21e26de9860a1e1348fffbf18aed0a30c",
+      "bytes": 3061760,
+      "mode": 420
+    },
+    "steps/stage-06/tests/visual_layout.py": {
+      "sha256": "cdc82f530e89801426fae0c8dbf38a3b5cbcab25253105dfbf501555c7614f5b",
+      "bytes": 5117,
+      "mode": 420
+    },
+    "steps/stage-06/workdir/rules.json": {
+      "sha256": "44b881924d65fe8222347ea2e1a7363908a02d22ae593cced1d971542c1329b7",
+      "bytes": 260,
+      "mode": 420
+    },
+    "steps/stage-06/workdir/setup.sh": {
+      "sha256": "ade6d9f3d6ed7633cec5ae24d38846282100c9f0b529dbc86afed319a0cf4b5f",
+      "bytes": 168,
+      "mode": 493
+    },
+    "steps/stage-06/workdir/stage_instruction.md": {
+      "sha256": "d8b31640a436e83971d9b8aa62b45c491e8e0ec139cadcd74179b890853f499b",
+      "bytes": 463,
+      "mode": 420
+    },
+    "task.json": {
+      "sha256": "89f4447c25b89f3138651dc1c9a965620a37f644ccb1f8d897848a0e0211ee1b",
+      "bytes": 1599,
+      "mode": 420
+    },
+    "task.toml": {
+      "sha256": "e50fcee07855387eef13cec3a96ac5e0c79284ed38aeaa62d2dd93efa8e95812",
+      "bytes": 2647,
+      "mode": 420
+    },
+    "tests/Dockerfile": {
+      "sha256": "e4926c77dabce9e0c879b03e080cab6a09b952e46eef8beac0cf549abcf7e378",
+      "bytes": 478,
+      "mode": 420
+    },
+    "tests/channel010_png.py": {
+      "sha256": "b15a88534206c17277cb84bba0c5020eb692d718cd4fd0b9343f200239ab8e7b",
+      "bytes": 8259,
+      "mode": 420
+    },
+    "tests/comparison_spec.json": {
+      "sha256": "f7533c2d7caa14505a6c53d84a235370794372cf3d0de7f9f0b9b2f69b20bf66",
+      "bytes": 782,
+      "mode": 420
+    },
+    "tests/context.sha256": {
+      "sha256": "58042a957f5f4356990ddb2c3c53f66e880647d12d51097df72333b4a3b83cb7",
+      "bytes": 571,
+      "mode": 420
+    },
+    "tests/delivered_pdf.py": {
+      "sha256": "aee611b0de1525ef013f0e3654bff7308ab7e873d8e72da2b45df321650209ea",
+      "bytes": 2553,
+      "mode": 420
+    },
+    "tests/docker-compose.yaml": {
+      "sha256": "611ae901d7992feadc66da789e2fe000e3ef3484dc6c5b01003a70c5cfe8179d",
+      "bytes": 263,
+      "mode": 420
+    },
+    "tests/evaluate.py": {
+      "sha256": "20a61a779f97d418b491c8238fefbe511d2cd4d95ea2ee186b005620951c077a",
+      "bytes": 10928,
+      "mode": 420
+    },
+    "tests/evaluate_comparison.py": {
+      "sha256": "fad719b1fbbff300760354f2e373b4e8d0090f53e36424a564e6979d5972e551",
+      "bytes": 10237,
+      "mode": 420
+    },
+    "tests/spec.json": {
+      "sha256": "120abbc464b9c7b7ccc84a37799488bf04b7ce1dbf63cdd5bac938ae41b4649d",
+      "bytes": 3007448,
+      "mode": 420
+    },
+    "tests/test.sh": {
+      "sha256": "7611702e90fe4bc31ea95e279d101f21f83951372d86101109782690b70460a7",
+      "bytes": 158,
+      "mode": 493
+    },
+    "tests/verifier-payload/58042a957f5f4356990ddb2c3c53f66e880647d12d51097df72333b4a3b83cb7.tar": {
+      "sha256": "46a2e8c1899e8a8431fabe37f8d80f25dbbcbc5a682090fb98d7e102df0e912f",
+      "bytes": 3051520,
+      "mode": 420
+    }
+  }
+}

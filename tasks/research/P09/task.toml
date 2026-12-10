@@ -1,0 +1,40 @@
+schema_version = "1.4"
+artifacts = ["/work/out", "/work/collected"]
+multi_step_reward_strategy = "final"
+[task]
+name = "research50/p09-reference-dependency-repair-v1"
+version = "1.0.1-reference-dependency-candidate"
+[metadata]
+author_revision = "reference_dependency_repair_v1"
+stage_protocol = "r2_standard_harbor_step_setup_adapter"
+business_stage_contract_status = "retained_inactive_until_business_stage_host_hook"
+stage_adapter = "protocol/r2_standard_harbor_adapter.json"
+stage_contract = "execution_contract.json"
+legacy_setup_enabled = false
+primary_scene = "research"
+reward_scope = "technical_diagnostic_only"
+author_name = "P09 business candidate author"
+category = "research"
+tags = ["research", "candidate", "F05", "Q13"]
+[agent]
+user = "research"
+timeout_sec = 5400
+[environment]
+build_timeout_sec = 900
+network_mode = "no-network"
+workdir = "/work"
+cpus = 2
+memory_mb = 4096
+[verifier]
+environment_mode = "separate"
+timeout_sec = 2400
+[verifier.environment]
+cpus = 2
+memory_mb = 4096
+network_mode = "no-network"
+
+[[steps]]
+name = "draft"
+
+[[steps]]
+name = "revision"

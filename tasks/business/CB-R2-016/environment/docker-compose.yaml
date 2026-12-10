@@ -1,0 +1,126 @@
+{
+  "services": {
+    "main": {
+      "network_mode": "none",
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:2aaa485f257d5d8e5f44e840630214385da6ba03d34e7ad72422dd860b3bd886",
+      "volumes": [
+        "output:/workspace/output",
+        "workspace:/workspace",
+        "./model-relay:/model-relay:ro",
+        "model-channel:/model-channel:ro"
+      ],
+      "pull_policy": "missing",
+      "command": [
+        "sh",
+        "-c",
+        "python3 -I /model-relay/gateway_loopback_bridge.py & exec sleep infinity"
+      ],
+      "depends_on": {
+        "cowork-model-relay": {
+          "condition": "service_healthy"
+        }
+      }
+    },
+    "witness": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:0c40b7c17141f16cf897c247c2a5b2c16493a6713b4655ae4b4c42d9665b60fd",
+      "network_mode": "none",
+      "volumes": [
+        "output:/output:ro",
+        "trusted:/trusted-state",
+        {
+          "type": "volume",
+          "source": "workspace",
+          "target": "/agent-workspace",
+          "read_only": true,
+          "volume": {
+            "nocopy": true
+          }
+        }
+      ],
+      "cpus": 0.25,
+      "mem_limit": "256m",
+      "pull_policy": "missing"
+    },
+    "cowork-model-relay": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:f42ffb587de1387fe914837423a412983f341e9942bb55289218c9e526588689",
+      "pull_policy": "missing",
+      "user": "65534:65534",
+      "entrypoint": [
+        "python3",
+        "-I",
+        "-u",
+        "/relay/gateway_relay.py"
+      ],
+      "environment": {
+        "RELAY_UNIX_SOCKET": "/model-channel/gateway.sock"
+      },
+      "working_dir": "/tmp",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "pids_limit": 64,
+      "cpus": 0.25,
+      "mem_limit": "128m",
+      "networks": [
+        "model-egress"
+      ],
+      "volumes": [
+        "./model-relay:/relay:ro",
+        "model-channel:/model-channel"
+      ],
+      "depends_on": {
+        "model-channel-init": {
+          "condition": "service_completed_successfully"
+        }
+      },
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "python3",
+          "-I",
+          "-c",
+          "import socket;s=socket.socket(socket.AF_UNIX);s.connect('/model-channel/gateway.sock');s.close()"
+        ],
+        "interval": "2s",
+        "timeout": "3s",
+        "retries": 15
+      }
+    },
+    "model-channel-init": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:f42ffb587de1387fe914837423a412983f341e9942bb55289218c9e526588689",
+      "pull_policy": "missing",
+      "user": "0:0",
+      "entrypoint": [
+        "sh",
+        "-c",
+        "chmod 0777 /model-channel"
+      ],
+      "network_mode": "none",
+      "read_only": true,
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "volumes": [
+        "model-channel:/model-channel"
+      ],
+      "cpus": 0.1,
+      "mem_limit": "32m"
+    }
+  },
+  "volumes": {
+    "output": {},
+    "trusted": {},
+    "workspace": {},
+    "model-channel": {}
+  },
+  "networks": {
+    "model-egress": {}
+  }
+}

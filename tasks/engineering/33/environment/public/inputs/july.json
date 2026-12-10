@@ -1,0 +1,69 @@
+{
+  "schema": 2,
+  "case_id": "july-plan",
+  "revision": 1,
+  "start": "2025-07-01",
+  "end": "2025-07-14",
+  "clock": "local_standard",
+  "timestep_minutes": 15,
+  "weather": "inputs/synthetic-july.epw",
+  "template": "inputs/building.idf.in",
+  "model": "inputs/commissioning-v2.json",
+  "cop_estimate": 3.2,
+  "comfort_c": [
+    23,
+    25
+  ],
+  "capacity_limit_kw": 8.0,
+  "comfort_limit_dh": 3.0,
+  "tariff": {
+    "ordinary_usd_per_kwh": 0.11,
+    "peak_usd_per_kwh": 0.29,
+    "peak_start": "17:00",
+    "peak_end": "20:00",
+    "peak_weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "zones": {
+    "Archive": {
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "open": "07:30",
+      "close": "16:30"
+    },
+    "Preparation": {
+      "weekdays": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "open": "10:15",
+      "close": "18:45"
+    }
+  },
+  "overrides": {},
+  "recipes": {
+    "continuous": {
+      "occupied_c": 24,
+      "setback_c": 24,
+      "precool_minutes": 0
+    },
+    "scheduled": {
+      "occupied_c": 24,
+      "setback_c": 30,
+      "precool_minutes": 60
+    }
+  }
+}

@@ -1,0 +1,9 @@
+# OR2 source and construction boundaries
+
+The engineering scenario combines native SUMO route/signal/detector calibration, a disclosed auxiliary feedback plant and an ordered authority/revision workflow. Prior conceptual inspiration included ALE traffic calibration/MPC tasks and OSWorld streaming-review workflows; this revision does not copy their runtime implementation, candidate traces or metric outputs into fixtures.
+
+Retained original scientific code is byte-bound to the project builder /root/workforce_coordinator60/build45_delivery through its original admission_manifest, freeze_inventory and explicit SOURCE_LINEAGE declarations. These are source/authorship evidence only; old scientific scores or reviewer approvals do not qualify OR2.
+
+72-node geometry and the six signal-node roles use the separately frozen OR1 original construction. Edge, detector, load and protected-row files independently match the project's original v45 author generator exactly. The remaining signal/demand/observation expression is newly constructed by new_fixture_source.py from functional link/routing constraints and a declared synthetic target law. The generator does not load prior assets or private reference results. Numeric targets, route/departure/flow attributes and phase semantics are checked unchanged; serialization and the non-scored observation source label are new; native root-child creation order is also preserved.
+
+This is conditional project-firstparty MIT code/CC0 authored fixture and prose scope, not a blanket license for software. SUMO, the native Debian/Python base and permission helper retain their own third-party terms and unresolved corresponding-source facts in the separate software provenance ledger. The source tree does not need an author machine absolute path or a human review receipt to calculate its new automatic machine result.

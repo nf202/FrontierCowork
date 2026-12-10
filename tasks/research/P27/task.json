@@ -1,0 +1,78 @@
+{
+  "schema_version": "CoworkBench-task-v0.2",
+  "task_version": "P27-v5",
+  "author_revision": "v5",
+  "task_id": "P27",
+  "batch": 3,
+  "family_id": "household_water_expenditure_continuation",
+  "instance_id": "abs_2023_24_table12_2019_20_vs_2023_24",
+  "variant_id": "native_scope_cost_bridge",
+  "prompt_path": "instruction.md",
+  "primary_scene": "research",
+  "domain": "水务经济研究",
+  "features": [
+    "editability",
+    "cross_app"
+  ],
+  "candidate_feature_codes": [
+    "X"
+  ],
+  "feature_status": "E withdrawn: protected template is not substantive prior research; X locally calibrated, current independent review pending",
+  "source": {
+    "type": "synthetic_anchored",
+    "source_group_id": "F14",
+    "observations": "real frozen ABS Water Account 2023–24 Table 1.2",
+    "request": "constructed research commission",
+    "legacy_task": "Q64",
+    "reuse_mode": "retain"
+  },
+  "rights": {
+    "evidence_path": "provenance/source_record.json",
+    "internal_eval": "restricted",
+    "training": "pending",
+    "redistribution": "pending",
+    "derivative_release": "pending"
+  },
+  "apps": [
+    {
+      "id": "LibreOffice",
+      "version_ref": "coworkbench-research:20261031"
+    },
+    {
+      "id": "Python",
+      "version_ref": "coworkbench-research:20261031"
+    }
+  ],
+  "deliverables": [
+    "analysis.ods",
+    "report.docx",
+    "report.pdf",
+    "cost_bridge.csv",
+    "rates.csv",
+    "evidence.csv",
+    "bindings.json",
+    "result.json",
+    "pipeline.py",
+    "refresh.py",
+    "README.md"
+  ],
+  "execution": {
+    "mode": "hybrid",
+    "max_actions": 600,
+    "max_wall_seconds": 5400,
+    "network_policy": "no-network",
+    "single_stage": true,
+    "official_entrypoints": [
+      "scripts/harbor_job.py",
+      "scripts/harbor_entry.py"
+    ],
+    "formal_run_owner": "lead coordinator"
+  },
+  "environment_ref": "environment/Dockerfile",
+  "evaluator_ref": "tests/test.sh",
+  "public_rubric_ref": "instruction.md#公开业务评价",
+  "technical_reward": "technical_diagnostic",
+  "strict": null,
+  "split_group": "ABS-F14-Q64-Q71-water-account",
+  "release_status": "author_content_candidate; independent review and official sampling not run"
+}

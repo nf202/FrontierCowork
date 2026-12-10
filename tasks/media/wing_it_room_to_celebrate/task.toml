@@ -1,0 +1,42 @@
+schema_version = "1.4"
+
+[task]
+name = "design-media/wing_it_room_to_celebrate"
+version = "harbor-adapter-1.1.0"
+description = "wing it room to celebrate"
+
+[metadata]
+category = "design-and-media"
+source_task_id = "wing_it_room_to_celebrate"
+evaluation_mode = "manual_semantic_required"
+automatic_quality_scoring = false
+runtime_validation = "shared_native_runtime_smoke_passed_inputs_hash_verified"
+dynamic_staging = "not_required"
+
+[agent]
+timeout_sec = 5400.0
+network_mode = "no-network"
+
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-media/runtime@sha256:6fe9bb516e6adef81ab2807329b864283aa72341047b802430ae1c16671ae96b"
+network_mode = "no-network"
+build_timeout_sec = 3600.0
+cpus = 4
+memory_mb = 16384
+storage_mb = 65536
+
+[verifier]
+timeout_sec = 600.0
+network_mode = "no-network"
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+build_timeout_sec = 600.0
+cpus = 1
+memory_mb = 1024
+storage_mb = 65536
+
+[[artifacts]]
+source = "/workspace/outputs"
+destination = "output"

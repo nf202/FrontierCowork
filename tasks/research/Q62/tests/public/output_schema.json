@@ -1,0 +1,21 @@
+{
+  "tables": {
+    "events": [
+      "id",
+      "quarter",
+      "mag",
+      "depth"
+    ],
+    "quarterly": [
+      "quarter",
+      "count",
+      "mean_mag",
+      "median_depth"
+    ]
+  },
+  "stages": [
+    "complete"
+  ],
+  "current_tables": {},
+  "tolerance": "public scientific tolerances; semantic equivalence permitted"
+}

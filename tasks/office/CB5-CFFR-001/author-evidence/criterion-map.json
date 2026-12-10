@@ -1,0 +1,210 @@
+{
+  "schema_version": "cowork-criterion-map-v1",
+  "criteria": [
+    {
+      "id": "output_structure",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "fields": [
+        "source"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ],
+      "negative_controls": [
+        "missing_output"
+      ]
+    },
+    {
+      "id": "source_preservation",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "fields": [
+        "source"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ],
+      "negative_controls": [
+        "wrong_source_formula"
+      ]
+    },
+    {
+      "id": "capital_accounting",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "fields": [
+        "capital"
+      ],
+      "scenarios": [
+        "baseline",
+        "cost_and_completion",
+        "sale_collection"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ],
+      "negative_controls": [
+        "wrong_revision",
+        "double_capitalise",
+        "grant_as_income",
+        "ignore_retention",
+        "sale_cash_equals_gain"
+      ]
+    },
+    {
+      "id": "closed_actuals_and_controls",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "fields": [
+        "closed"
+      ],
+      "scenarios": [
+        "baseline",
+        "cost_and_completion",
+        "sale_collection"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ],
+      "negative_controls": [
+        "changed_actual"
+      ]
+    },
+    {
+      "id": "evidence_selection",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "fields": [
+        "audit"
+      ],
+      "scenarios": [
+        "baseline",
+        "cost_and_completion",
+        "sale_collection"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ],
+      "negative_controls": [
+        "omitted_branch"
+      ]
+    },
+    {
+      "id": "monthly_handoff",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "fields": [
+        "monthly"
+      ],
+      "scenarios": [
+        "baseline",
+        "cost_and_completion",
+        "sale_collection"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ],
+      "negative_controls": [
+        "wrong_revision"
+      ]
+    },
+    {
+      "id": "native_continuation",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "fields": [
+        "capital"
+      ],
+      "scenarios": [
+        "cost_and_completion",
+        "sale_collection"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ],
+      "negative_controls": [
+        "broken_dependency"
+      ]
+    },
+    {
+      "id": "word_handoff",
+      "rules": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "fields": [
+        "word"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:grade",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "reordered_valid",
+        "combined_alias_valid"
+      ],
+      "negative_controls": [
+        "stale_word"
+      ]
+    }
+  ]
+}

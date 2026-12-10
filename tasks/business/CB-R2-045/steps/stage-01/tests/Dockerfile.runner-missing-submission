@@ -1,0 +1,8 @@
+FROM coworkbench/r50-office:20261027-amd64
+USER root
+COPY verifier-payload/9aae1b7b15820ea5d4830610bae1ede05825dda26b6c94717324f5cc1425d894.tar /payload.tar
+RUN mkdir -p /tests /logs/verifier && tar -xf /payload.tar -C /tests && cd /tests && sha256sum --check context.sha256 && chmod +x test.sh
+RUN echo "eb83c7418918eddcf7792527f8d23ed9d14ece09dec1f14675e217b624e5670c  /opt/r50-office/native_calc.py" | sha256sum --check - && cp /opt/r50-office/native_calc.py /opt/r50-office/native_calc.original-hash-contract.py && cp /tests/native_calc_capture.py /opt/r50-office/native_calc.py
+
+COPY missing-runtime-cf7adf2a2e008ab16049b086e849d528ed39419d39db3e2c37c0c22275537ea6/ /tests/
+RUN cd /tests && sha256sum --check context.sha256

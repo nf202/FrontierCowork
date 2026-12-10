@@ -1,0 +1,35 @@
+#!/usr/bin/python3
+"""NO daemon/socket: narrow native compatibility bridge for original T02 tools.
+
+This accepts only the two frozen legacy `docker run` command shapes. Original
+receipt image strings remain binary provenance, not claims of nested containers.
+"""
+import os,pathlib,re,subprocess,sys
+args=sys.argv[1:];mounts={};i=0
+if not args or args.pop(0)!='run':raise SystemExit('native bridge supports only the frozen T02 run boundary')
+while i<len(args):
+    a=args[i]
+    if a=='--rm':i+=1
+    elif a in ['--platform','--entrypoint']:i+=2
+    elif a=='-v':
+        host,guest,mode=args[i+1].rsplit(':',2)
+        if guest not in ['/mnt/submission','/out'] or mode not in ['ro','rw']:raise SystemExit('unsupported native mount translation')
+        if not pathlib.Path(host).is_absolute():raise SystemExit('native paths must be absolute')
+        mounts[guest]=host;i+=2
+    else:break
+image=args[i];command=args[i+1:]
+allowed=['sf5-native-arm64:20261007@sha256:49072e169cc6d0244ce8a326af3f77d7ce5e43d890cdeaa5eaab4cc21a0648af','nrel/energyplus:22.1.0@sha256:f5049166677456ca9d7aa88c514119b4ff893b92be7e10c0c30e53eea4d3494b']
+if image not in allowed or set(mounts)!={'/mnt/submission','/out'}:raise SystemExit('unfrozen native engine request')
+def translate(s):
+    # Single-pass token replacement: /out must not rewrite an inserted /output.
+    return re.sub(r'/mnt/submission(?=/|$)|/out(?=/|$)',lambda m:mounts[m.group(0)],s)
+if image==allowed[0]:
+    if len(command)!=2 or command[0]!='-lc':raise SystemExit('unexpected SUMO launch')
+    script=translate(command[1]);cmd=['/bin/bash','-c',script]
+else:
+    if not command or command[0]!='energyplus':raise SystemExit('unexpected EnergyPlus launch')
+    cmd=['/usr/local/bin/energyplus',*map(translate,command[1:])]
+# ExpandObjects/ReadVarsESO use cwd for their in.idf/eplusout symlinks.
+# Their working directory is the caller-owned actual output, never /workspace.
+cwd=cmd[cmd.index('-d')+1] if image==allowed[1] and '-d' in cmd else None
+sys.exit(subprocess.call(cmd,cwd=cwd))

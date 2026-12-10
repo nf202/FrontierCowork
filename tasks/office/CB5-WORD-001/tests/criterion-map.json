@@ -1,0 +1,599 @@
+{
+  "schema_version": "cowork-criterion-map-v1",
+  "criteria": [
+    {
+      "id": "files",
+      "rules": [
+        "R1",
+        "R5"
+      ],
+      "fields": [
+        "contract",
+        "handoff"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "missing_output"
+      ]
+    },
+    {
+      "id": "R1.protected_content",
+      "rules": [
+        "R1"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "protected_text_wrong",
+        "wrong_numeric_target",
+        "parenthetical_wrong_target",
+        "external_annex_redirect"
+      ]
+    },
+    {
+      "id": "R1.annex_scope",
+      "rules": [
+        "R1"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "missing_annex"
+      ]
+    },
+    {
+      "id": "R1.optional_bodies",
+      "rules": [
+        "R1"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "draft_override",
+        "unused_body_hidden"
+      ]
+    },
+    {
+      "id": "R1.order_choices",
+      "rules": [
+        "R1"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "wrong_choice"
+      ]
+    },
+    {
+      "id": "R3.live_relationships",
+      "rules": [
+        "R3"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "dangling_reference"
+      ]
+    },
+    {
+      "id": "R4.live_index_and_pages",
+      "rules": [
+        "R4"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "static_contents",
+        "missing_page_field",
+        "total_page_field_missing",
+        "footer_unlinked"
+      ]
+    },
+    {
+      "id": "R5.source_and_approval",
+      "rules": [
+        "R5"
+      ],
+      "fields": [
+        "handoff"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "handoff_wrong_approval",
+        "edition_wrong"
+      ]
+    },
+    {
+      "id": "R5.annex_handoff",
+      "rules": [
+        "R5"
+      ],
+      "fields": [
+        "handoff"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "handoff_wrong_state"
+      ]
+    },
+    {
+      "id": "R5.native_handoff",
+      "rules": [
+        "R5"
+      ],
+      "fields": [
+        "handoff"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "handoff_wrong_approval",
+        "edition_wrong"
+      ]
+    },
+    {
+      "id": "R6.continuation_setup",
+      "rules": [
+        "R6"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline",
+        "insert_annex",
+        "rename_annex"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "missing_annex"
+      ]
+    },
+    {
+      "id": "R1.page_furniture",
+      "rules": [
+        "R1"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "copyright_removed",
+        "header_unlinked",
+        "footer_unlinked"
+      ]
+    },
+    {
+      "id": "R2.core_numbering",
+      "rules": [
+        "R2",
+        "R6"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline",
+        "insert_annex",
+        "rename_annex"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "unreferenced_number_removed"
+      ]
+    },
+    {
+      "id": "R3.native_reference_count",
+      "rules": [
+        "R3",
+        "R6"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline",
+        "insert_annex",
+        "rename_annex"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "static_references",
+        "helper_masks_missing_reference",
+        "wrong_numeric_target",
+        "whole_heading_as_number",
+        "parenthetical_static",
+        "parenthetical_wrong_target",
+        "external_annex_redirect"
+      ]
+    },
+    {
+      "id": "R3.native_reference_values",
+      "rules": [
+        "R3",
+        "R6"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline",
+        "insert_annex",
+        "rename_annex"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "fixed_annex_number"
+      ]
+    },
+    {
+      "id": "R4.no_broken_fields",
+      "rules": [
+        "R4",
+        "R6"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline",
+        "insert_annex",
+        "rename_annex"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "dangling_reference"
+      ]
+    },
+    {
+      "id": "R4.native_index",
+      "rules": [
+        "R4",
+        "R6"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline",
+        "insert_annex",
+        "rename_annex"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "static_contents"
+      ]
+    },
+    {
+      "id": "R2.native_annex_numbers",
+      "rules": [
+        "R2",
+        "R6"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline",
+        "insert_annex",
+        "rename_annex"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "fixed_annex_number",
+        "static_sequence_number"
+      ]
+    },
+    {
+      "id": "R4.index_annex_entries",
+      "rules": [
+        "R4",
+        "R6"
+      ],
+      "fields": [
+        "contract"
+      ],
+      "scenarios": [
+        "baseline",
+        "insert_annex",
+        "rename_annex"
+      ],
+      "implementation": "verify.py:run / independent_checks.py",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "alternate_sequence_valid",
+        "extra_file_valid",
+        "furniture_runs_valid",
+        "numbered_paragraph_split_valid",
+        "furniture_parts_renamed_valid",
+        "edition_spelling_valid",
+        "frontmatter_helper_valid",
+        "no_cache_seq_valid",
+        "parenthetical_live_complex_valid"
+      ],
+      "negative_controls": [
+        "static_contents"
+      ]
+    }
+  ]
+}

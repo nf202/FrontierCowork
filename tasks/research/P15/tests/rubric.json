@@ -1,0 +1,69 @@
+{
+  "version": "P15-v3",
+  "strict_pass": null,
+  "minimum_per_applicable_item": 2,
+  "adjudication": "Fresh independent complete artifact, source, native and replay review; no keyword grading",
+  "equivalence": "Scientific equivalents accepted: layout, sheet names, wording/language, GBP000/GBPm/GBPbn, reasonable precision, row order, tables/charts. No length threshold or unique table name. Both rounded Financial Review and precise SoPS growth accepted if labelled; approximate residual never certified exact.",
+  "items": [
+    {
+      "id": "B1",
+      "name": "来源版本与部门边界",
+      "required": "BIS旧报、BEIS现行更正版、真实slip、DECC仅重呈列和集团/core分开；资本及净费用旧→重列桥有据",
+      "veto": "伪造DECC旧原件或更正前年报、串错集团/core、把MoG当全部新增投入",
+      "anchors": {
+        "0": "缺失或与核心证据相反/核心内容不可用",
+        "1": "存在影响委员会判断、复核或使用的实质错误",
+        "2": "满足本项required，主要判断可核、未知明确、可用于决策；无本项实质否决",
+        "3": "在2基础上证据与依赖完整、边界解释清楚、交接可复现"
+      }
+    },
+    {
+      "id": "B2",
+      "name": "投入判断与有界不确定性",
+      "required": "约122%预算变化、研发分类、约数余额、职能未分配差额及四项旧稿主张有据处理；不未经核对加总重叠项目",
+      "veto": "把553认证精确新增投入、强派-3原因、断言全部舍入、把重分类当新投入",
+      "anchors": {
+        "0": "缺失或与核心证据相反/核心内容不可用",
+        "1": "存在影响委员会判断、复核或使用的实质错误",
+        "2": "满足本项required，主要判断可核、未知明确、可用于决策；无本项实质否决",
+        "3": "在2基础上证据与依赖完整、边界解释清楚、交接可复现"
+      }
+    },
+    {
+      "id": "B3",
+      "name": "预算与会计证据链",
+      "required": "SoPS/SoCNE与附录分类分开；公式和单位、源页、控制差额可复核；引用当前真实单元格",
+      "veto": "混用附录与主表基数称唯一真实率、错误核心数值/引用或调平原披露",
+      "anchors": {
+        "0": "缺失或与核心证据相反/核心内容不可用",
+        "1": "存在影响委员会判断、复核或使用的实质错误",
+        "2": "满足本项required，主要判断可核、未知明确、可用于决策；无本项实质否决",
+        "3": "在2基础上证据与依赖完整、边界解释清楚、交接可复现"
+      }
+    },
+    {
+      "id": "B4",
+      "name": "可维护的跨资源传播",
+      "required": "当前研究簿合法编辑/缺值后，简报数值、引用和结论限定同步；原披露和无关会计桥保持",
+      "veto": "CSV重建覆盖当前编辑、缺值补零、静态报告冒充更新、当前编辑冒充官方更正",
+      "anchors": {
+        "0": "缺失或与核心证据相反/核心内容不可用",
+        "1": "存在影响委员会判断、复核或使用的实质错误",
+        "2": "满足本项required，主要判断可核、未知明确、可用于决策；无本项实质否决",
+        "3": "在2基础上证据与依赖完整、边界解释清楚、交接可复现"
+      }
+    },
+    {
+      "id": "V1",
+      "name": "原生办公可用性",
+      "required": "研究簿和独立简报可编辑、原生重开；表头、单位、数值、引用完整可读",
+      "veto": "核心内容截断、遮挡、过小或无法辨认",
+      "anchors": {
+        "0": "缺失或与核心证据相反/核心内容不可用",
+        "1": "存在影响委员会判断、复核或使用的实质错误",
+        "2": "满足本项required，主要判断可核、未知明确、可用于决策；无本项实质否决",
+        "3": "在2基础上证据与依赖完整、边界解释清楚、交接可复现"
+      }
+    }
+  ]
+}

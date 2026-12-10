@@ -1,0 +1,169 @@
+[
+  {
+    "batch_id": "revision-01",
+    "batch_seq": 1,
+    "operations": [
+      {
+        "op": "upsert",
+        "event": {
+          "time": "2023-01-05T14:25:53.019Z",
+          "latitude": "36.4738",
+          "longitude": "70.7455",
+          "depth": "203",
+          "mag": "6.2",
+          "magType": "mww",
+          "nst": "108",
+          "gap": "22",
+          "dmin": "2.377",
+          "rms": "0.73",
+          "net": "us",
+          "id": "us7000j2b9",
+          "updated": "2023-03-11T22:51:41.040Z",
+          "place": "44 km S of Jurm, Afghanistan",
+          "type": "earthquake",
+          "horizontalError": "7.14",
+          "depthError": "1.888",
+          "magError": "0.039",
+          "magNst": "62",
+          "status": "reviewed",
+          "locationSource": "us",
+          "magSource": "us"
+        }
+      },
+      {
+        "op": "retract",
+        "id": "us7000j2yw"
+      }
+    ]
+  },
+  {
+    "batch_id": "invalid-02",
+    "batch_seq": 2,
+    "operations": [
+      {
+        "op": "upsert",
+        "event": {
+          "time": "2023-01-09T17:47:35.037Z",
+          "latitude": "-7.0586",
+          "longitude": "130.009",
+          "depth": "104.95",
+          "mag": "7.699999999999999",
+          "magType": "mww",
+          "nst": "113",
+          "gap": "21",
+          "dmin": "1.574",
+          "rms": "0.8",
+          "net": "us",
+          "id": "us7000j36j",
+          "updated": "2026-07-23T13:14:12.771Z",
+          "place": "Pulau Pulau Tanimbar, Indonesia",
+          "type": "earthquake",
+          "horizontalError": "6.9",
+          "depthError": "2.259",
+          "magError": "0.041",
+          "magNst": "58",
+          "status": "reviewed",
+          "locationSource": "us",
+          "magSource": "us"
+        }
+      },
+      {
+        "op": "upsert",
+        "event": {
+          "time": "2023-01-15T22:29:58.940Z",
+          "latitude": "1.9837",
+          "longitude": "97.9979",
+          "depth": "37",
+          "mag": "not-a-number",
+          "magType": "mww",
+          "nst": "138",
+          "gap": "32",
+          "dmin": "0.796",
+          "rms": "0.52",
+          "net": "us",
+          "id": "us7000j4kr",
+          "updated": "2023-03-31T19:44:29.040Z",
+          "place": "40 km SE of Singkil, Indonesia",
+          "type": "earthquake",
+          "horizontalError": "6.09",
+          "depthError": "1.851",
+          "magError": "0.039",
+          "magNst": "63",
+          "status": "reviewed",
+          "locationSource": "us",
+          "magSource": "us"
+        }
+      }
+    ]
+  },
+  {
+    "batch_id": "revision-02",
+    "batch_seq": 2,
+    "operations": [
+      {
+        "op": "upsert",
+        "event": {
+          "time": "2023-01-05T14:25:53.019Z",
+          "latitude": "36.4738",
+          "longitude": "70.7455",
+          "depth": "203",
+          "mag": "6.4",
+          "magType": "mww",
+          "nst": "108",
+          "gap": "22",
+          "dmin": "2.377",
+          "rms": "0.73",
+          "net": "us",
+          "id": "us7000j2b9",
+          "updated": "2023-03-11T22:51:41.040Z",
+          "place": "44 km S of Jurm, Afghanistan",
+          "type": "earthquake",
+          "horizontalError": "7.14",
+          "depthError": "1.888",
+          "magError": "0.039",
+          "magNst": "62",
+          "status": "reviewed",
+          "locationSource": "us",
+          "magSource": "us"
+        }
+      }
+    ]
+  },
+  {
+    "batch_id": "revision-01",
+    "batch_seq": 1,
+    "operations": [
+      {
+        "op": "upsert",
+        "event": {
+          "time": "2023-01-05T14:25:53.019Z",
+          "latitude": "36.4738",
+          "longitude": "70.7455",
+          "depth": "203",
+          "mag": "6.2",
+          "magType": "mww",
+          "nst": "108",
+          "gap": "22",
+          "dmin": "2.377",
+          "rms": "0.73",
+          "net": "us",
+          "id": "us7000j2b9",
+          "updated": "2023-03-11T22:51:41.040Z",
+          "place": "44 km S of Jurm, Afghanistan",
+          "type": "earthquake",
+          "horizontalError": "7.14",
+          "depthError": "1.888",
+          "magError": "0.039",
+          "magNst": "62",
+          "status": "reviewed",
+          "locationSource": "us",
+          "magSource": "us"
+        }
+      },
+      {
+        "op": "retract",
+        "id": "us7000j2yw"
+      }
+    ]
+  }
+]

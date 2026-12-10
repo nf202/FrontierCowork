@@ -1,0 +1,990 @@
+{
+  "sheets": [
+    {
+      "name": "Summary",
+      "rows": [
+        [
+          "Decision",
+          "Value"
+        ],
+        [
+          "Service benefit",
+          null
+        ],
+        [
+          "Federal commitment",
+          null
+        ],
+        [
+          "Local match",
+          null
+        ],
+        [
+          "Direct cost",
+          null
+        ],
+        [
+          "Indirect cost",
+          null
+        ],
+        [
+          "Facility cumulative draws",
+          null
+        ],
+        [
+          "Closing facility debt",
+          null
+        ],
+        [
+          "Federal headroom status",
+          null
+        ],
+        [
+          "Facility capacity status",
+          null
+        ]
+      ],
+      "formulas": {
+        "B2": "=SUM(Plan!D2:D7)",
+        "B3": "=SUM(Ledger!O2:O19)",
+        "B4": "=SUM(Ledger!P2:P19)",
+        "B5": "=SUM(Ledger!K2:K19)",
+        "B6": "=SUM(Ledger!N2:N10)+SUM(Ledger!N11:N19)",
+        "B7": "=Cash!N5",
+        "B8": "=Cash!M5",
+        "B9": "=IF(B3<=Inputs!B5,\"OK\",\"OVER\")",
+        "B10": "=IF(B7<=Inputs!B9,\"OK\",\"OVER\")"
+      }
+    },
+    {
+      "name": "Inputs",
+      "rows": [
+        [
+          "Parameter",
+          "Value"
+        ],
+        [
+          "Elected indirect rate",
+          0.15
+        ],
+        [
+          "Federal share",
+          0.8
+        ],
+        [
+          "Lifetime subaward cap",
+          50000
+        ],
+        [
+          "Federal headroom",
+          92000
+        ],
+        [
+          "Local match available",
+          30000
+        ],
+        [
+          "Opening cash",
+          18000
+        ],
+        [
+          "Initial advance",
+          26000
+        ],
+        [
+          "Nonrevolving draw limit",
+          38000
+        ],
+        [
+          "",
+          "",
+          ""
+        ],
+        [
+          "Month",
+          "Local cash contribution"
+        ],
+        [
+          1,
+          6000
+        ],
+        [
+          2,
+          6000
+        ],
+        [
+          3,
+          6000
+        ],
+        [
+          4,
+          6000
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Plan",
+      "rows": [
+        [
+          "Project",
+          "Approved phases",
+          "Minimum phases",
+          "Benefit"
+        ],
+        [
+          "NORTH",
+          2,
+          1,
+          null
+        ],
+        [
+          "SOUTH",
+          2,
+          1,
+          null
+        ],
+        [
+          "EAST",
+          2,
+          0,
+          null
+        ],
+        [
+          "WEST",
+          1,
+          0,
+          null
+        ],
+        [
+          "ACCESS",
+          3,
+          1,
+          null
+        ],
+        [
+          "TRAIN",
+          3,
+          0,
+          null
+        ]
+      ],
+      "formulas": {
+        "D2": "=SUMIF(Ledger!A2:A19,A2,Ledger!J2:J19)",
+        "D3": "=SUMIF(Ledger!A2:A19,A3,Ledger!J2:J19)",
+        "D4": "=SUMIF(Ledger!A2:A19,A4,Ledger!J2:J19)",
+        "D5": "=SUMIF(Ledger!A2:A19,A5,Ledger!J2:J19)",
+        "D6": "=SUMIF(Ledger!A2:A19,A6,Ledger!J2:J19)",
+        "D7": "=SUMIF(Ledger!A2:A19,A7,Ledger!J2:J19)"
+      }
+    },
+    {
+      "name": "Ledger",
+      "rows": [
+        [
+          "Project",
+          "Phase",
+          "Category",
+          "Subaward",
+          "Approved record",
+          "Base price",
+          "Selected",
+          "Month",
+          "Phase benefit",
+          "Benefit",
+          "Direct cost",
+          "Prior subaward cost",
+          "MTDC",
+          "Indirect",
+          "Federal claim",
+          "Local match"
+        ],
+        [
+          "NORTH",
+          1,
+          "subaward",
+          "SA-N",
+          "NORTH-1-v1",
+          8000,
+          null,
+          1,
+          30,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "NORTH",
+          2,
+          "subaward",
+          "SA-N",
+          "NORTH-2-v1",
+          11000,
+          null,
+          2,
+          27,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "NORTH",
+          3,
+          "subaward",
+          "SA-N",
+          "NORTH-3-v1",
+          14000,
+          null,
+          3,
+          20,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "SOUTH",
+          1,
+          "subaward",
+          "SA-S",
+          "SOUTH-1-v1",
+          7500,
+          null,
+          1,
+          28,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "SOUTH",
+          2,
+          "subaward",
+          "SA-S",
+          "SOUTH-2-v1",
+          10500,
+          null,
+          2,
+          26,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "SOUTH",
+          3,
+          "subaward",
+          "SA-S",
+          "SOUTH-3-v1",
+          14500,
+          null,
+          3,
+          21,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "EAST",
+          1,
+          "subaward",
+          "SA-E",
+          "EAST-1-v1",
+          9000,
+          null,
+          1,
+          32,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "EAST",
+          2,
+          "subaward",
+          "SA-E",
+          "EAST-2-v2",
+          10800,
+          null,
+          2,
+          28,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "EAST",
+          3,
+          "subaward",
+          "SA-E",
+          "EAST-3-v1",
+          15000,
+          null,
+          3,
+          23,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WEST",
+          1,
+          "subaward",
+          "SA-W",
+          "WEST-1-v1",
+          7000,
+          null,
+          1,
+          25,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WEST",
+          2,
+          "subaward",
+          "SA-W",
+          "WEST-2-v1",
+          9500,
+          null,
+          2,
+          24,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WEST",
+          3,
+          "subaward",
+          "SA-W",
+          "WEST-3-v1",
+          13500,
+          null,
+          3,
+          22,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "ACCESS",
+          1,
+          "participant_support",
+          "",
+          "ACCESS-1-v1",
+          5000,
+          null,
+          1,
+          18,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "ACCESS",
+          2,
+          "participant_support",
+          "",
+          "ACCESS-2-v1",
+          6000,
+          null,
+          2,
+          20,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "ACCESS",
+          3,
+          "participant_support",
+          "",
+          "ACCESS-3-v1",
+          7000,
+          null,
+          3,
+          20,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "TRAIN",
+          1,
+          "services",
+          "",
+          "TRAIN-1-v1",
+          6500,
+          null,
+          1,
+          22,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "TRAIN",
+          2,
+          "services",
+          "",
+          "TRAIN-2-v1",
+          8500,
+          null,
+          2,
+          25,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "TRAIN",
+          3,
+          "services",
+          "",
+          "TRAIN-3-v1",
+          10000,
+          null,
+          3,
+          27,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {
+        "G2": "=IF(B2<=Plan!B2,1,0)",
+        "J2": "=G2*I2",
+        "K2": "=G2*F2",
+        "L2": "=IF(C2=\"subaward\",SUMIF(History!$C$2:$C$12,D2,History!$D$2:$D$12),0)",
+        "M2": "=IF(C2=\"subaward\",MIN(Inputs!$B$4,L2+K2)-MIN(Inputs!$B$4,L2),IF(C2=\"services\",K2,0))",
+        "N2": "=M2*Inputs!$B$2",
+        "O2": "=(K2+N2)*Inputs!$B$3",
+        "P2": "=K2+N2-O2",
+        "G3": "=IF(B3<=Plan!B2,1,0)",
+        "J3": "=G3*I3",
+        "K3": "=G3*F3",
+        "L3": "=IF(C3=\"subaward\",SUMIF(History!$C$2:$C$12,D3,History!$D$2:$D$12)+SUMIF($D$2:D2,D3,$K$2:K2),0)",
+        "M3": "=IF(C3=\"subaward\",MIN(Inputs!$B$4,L3+K3)-MIN(Inputs!$B$4,L3),IF(C3=\"services\",K3,0))",
+        "N3": "=M3*Inputs!$B$2",
+        "O3": "=(K3+N3)*Inputs!$B$3",
+        "P3": "=K3+N3-O3",
+        "G4": "=IF(B4<=Plan!B2,1,0)",
+        "J4": "=G4*I4",
+        "K4": "=G4*F4",
+        "L4": "=IF(C4=\"subaward\",SUMIF(History!$C$2:$C$12,D4,History!$D$2:$D$12)+SUMIF($D$2:D3,D4,$K$2:K3),0)",
+        "M4": "=IF(C4=\"subaward\",MIN(Inputs!$B$4,L4+K4)-MIN(Inputs!$B$4,L4),IF(C4=\"services\",K4,0))",
+        "N4": "=M4*Inputs!$B$2",
+        "O4": "=(K4+N4)*Inputs!$B$3",
+        "P4": "=K4+N4-O4",
+        "G5": "=IF(B5<=Plan!B3,1,0)",
+        "J5": "=G5*I5",
+        "K5": "=G5*F5",
+        "L5": "=IF(C5=\"subaward\",SUMIF(History!$C$2:$C$12,D5,History!$D$2:$D$12)+SUMIF($D$2:D4,D5,$K$2:K4),0)",
+        "M5": "=IF(C5=\"subaward\",MIN(Inputs!$B$4,L5+K5)-MIN(Inputs!$B$4,L5),IF(C5=\"services\",K5,0))",
+        "N5": "=M5*Inputs!$B$2",
+        "O5": "=(K5+N5)*Inputs!$B$3",
+        "P5": "=K5+N5-O5",
+        "G6": "=IF(B6<=Plan!B3,1,0)",
+        "J6": "=G6*I6",
+        "K6": "=G6*F6",
+        "L6": "=IF(C6=\"subaward\",SUMIF(History!$C$2:$C$12,D6,History!$D$2:$D$12)+SUMIF($D$2:D5,D6,$K$2:K5),0)",
+        "M6": "=IF(C6=\"subaward\",MIN(Inputs!$B$4,L6+K6)-MIN(Inputs!$B$4,L6),IF(C6=\"services\",K6,0))",
+        "N6": "=M6*Inputs!$B$2",
+        "O6": "=(K6+N6)*Inputs!$B$3",
+        "P6": "=K6+N6-O6",
+        "G7": "=IF(B7<=Plan!B3,1,0)",
+        "J7": "=G7*I7",
+        "K7": "=G7*F7",
+        "L7": "=IF(C7=\"subaward\",SUMIF(History!$C$2:$C$12,D7,History!$D$2:$D$12)+SUMIF($D$2:D6,D7,$K$2:K6),0)",
+        "M7": "=IF(C7=\"subaward\",MIN(Inputs!$B$4,L7+K7)-MIN(Inputs!$B$4,L7),IF(C7=\"services\",K7,0))",
+        "N7": "=M7*Inputs!$B$2",
+        "O7": "=(K7+N7)*Inputs!$B$3",
+        "P7": "=K7+N7-O7",
+        "G8": "=IF(B8<=Plan!B4,1,0)",
+        "J8": "=G8*I8",
+        "K8": "=G8*F8",
+        "L8": "=IF(C8=\"subaward\",SUMIF(History!$C$2:$C$12,D8,History!$D$2:$D$12)+SUMIF($D$2:D7,D8,$K$2:K7),0)",
+        "M8": "=IF(C8=\"subaward\",MIN(Inputs!$B$4,L8+K8)-MIN(Inputs!$B$4,L8),IF(C8=\"services\",K8,0))",
+        "N8": "=M8*Inputs!$B$2",
+        "O8": "=(K8+N8)*Inputs!$B$3",
+        "P8": "=K8+N8-O8",
+        "G9": "=IF(B9<=Plan!B4,1,0)",
+        "J9": "=G9*I9",
+        "K9": "=G9*F9",
+        "L9": "=IF(C9=\"subaward\",SUMIF(History!$C$2:$C$12,D9,History!$D$2:$D$12)+SUMIF($D$2:D8,D9,$K$2:K8),0)",
+        "M9": "=IF(C9=\"subaward\",MIN(Inputs!$B$4,L9+K9)-MIN(Inputs!$B$4,L9),IF(C9=\"services\",K9,0))",
+        "N9": "=M9*Inputs!$B$2",
+        "O9": "=(K9+N9)*Inputs!$B$3",
+        "P9": "=K9+N9-O9",
+        "G10": "=IF(B10<=Plan!B4,1,0)",
+        "J10": "=G10*I10",
+        "K10": "=G10*F10",
+        "L10": "=IF(C10=\"subaward\",SUMIF(History!$C$2:$C$12,D10,History!$D$2:$D$12)+SUMIF($D$2:D9,D10,$K$2:K9),0)",
+        "M10": "=IF(C10=\"subaward\",MIN(Inputs!$B$4,L10+K10)-MIN(Inputs!$B$4,L10),IF(C10=\"services\",K10,0))",
+        "N10": "=M10*Inputs!$B$2",
+        "O10": "=(K10+N10)*Inputs!$B$3",
+        "P10": "=K10+N10-O10",
+        "G11": "=IF(B11<=Plan!B5,1,0)",
+        "J11": "=G11*I11",
+        "K11": "=G11*F11",
+        "L11": "=IF(C11=\"subaward\",SUMIF(History!$C$2:$C$12,D11,History!$D$2:$D$12)+SUMIF($D$2:D10,D11,$K$2:K10),0)",
+        "M11": "=IF(C11=\"subaward\",MIN(Inputs!$B$4,L11+K11)-MIN(Inputs!$B$4,L11),IF(C11=\"services\",K11,0))",
+        "N11": "=M11*Inputs!$B$2",
+        "O11": "=(K11+N11)*Inputs!$B$3",
+        "P11": "=K11+N11-O11",
+        "G12": "=IF(B12<=Plan!B5,1,0)",
+        "J12": "=G12*I12",
+        "K12": "=G12*F12",
+        "L12": "=IF(C12=\"subaward\",SUMIF(History!$C$2:$C$12,D12,History!$D$2:$D$12)+SUMIF($D$2:D11,D12,$K$2:K11),0)",
+        "M12": "=IF(C12=\"subaward\",MIN(Inputs!$B$4,L12+K12)-MIN(Inputs!$B$4,L12),IF(C12=\"services\",K12,0))",
+        "N12": "=M12*Inputs!$B$2",
+        "O12": "=(K12+N12)*Inputs!$B$3",
+        "P12": "=K12+N12-O12",
+        "G13": "=IF(B13<=Plan!B5,1,0)",
+        "J13": "=G13*I13",
+        "K13": "=G13*F13",
+        "L13": "=IF(C13=\"subaward\",SUMIF(History!$C$2:$C$12,D13,History!$D$2:$D$12)+SUMIF($D$2:D12,D13,$K$2:K12),0)",
+        "M13": "=IF(C13=\"subaward\",MIN(Inputs!$B$4,L13+K13)-MIN(Inputs!$B$4,L13),IF(C13=\"services\",K13,0))",
+        "N13": "=M13*Inputs!$B$2",
+        "O13": "=(K13+N13)*Inputs!$B$3",
+        "P13": "=K13+N13-O13",
+        "G14": "=IF(B14<=Plan!B6,1,0)",
+        "J14": "=G14*I14",
+        "K14": "=G14*F14",
+        "L14": "=IF(C14=\"subaward\",SUMIF(History!$C$2:$C$12,D14,History!$D$2:$D$12)+SUMIF($D$2:D13,D14,$K$2:K13),0)",
+        "M14": "=IF(C14=\"subaward\",MIN(Inputs!$B$4,L14+K14)-MIN(Inputs!$B$4,L14),IF(C14=\"services\",K14,0))",
+        "N14": "=M14*Inputs!$B$2",
+        "O14": "=(K14+N14)*Inputs!$B$3",
+        "P14": "=K14+N14-O14",
+        "G15": "=IF(B15<=Plan!B6,1,0)",
+        "J15": "=G15*I15",
+        "K15": "=G15*F15",
+        "L15": "=IF(C15=\"subaward\",SUMIF(History!$C$2:$C$12,D15,History!$D$2:$D$12)+SUMIF($D$2:D14,D15,$K$2:K14),0)",
+        "M15": "=IF(C15=\"subaward\",MIN(Inputs!$B$4,L15+K15)-MIN(Inputs!$B$4,L15),IF(C15=\"services\",K15,0))",
+        "N15": "=M15*Inputs!$B$2",
+        "O15": "=(K15+N15)*Inputs!$B$3",
+        "P15": "=K15+N15-O15",
+        "G16": "=IF(B16<=Plan!B6,1,0)",
+        "J16": "=G16*I16",
+        "K16": "=G16*F16",
+        "L16": "=IF(C16=\"subaward\",SUMIF(History!$C$2:$C$12,D16,History!$D$2:$D$12)+SUMIF($D$2:D15,D16,$K$2:K15),0)",
+        "M16": "=IF(C16=\"subaward\",MIN(Inputs!$B$4,L16+K16)-MIN(Inputs!$B$4,L16),IF(C16=\"services\",K16,0))",
+        "N16": "=M16*Inputs!$B$2",
+        "O16": "=(K16+N16)*Inputs!$B$3",
+        "P16": "=K16+N16-O16",
+        "G17": "=IF(B17<=Plan!B7,1,0)",
+        "J17": "=G17*I17",
+        "K17": "=G17*F17",
+        "L17": "=IF(C17=\"subaward\",SUMIF(History!$C$2:$C$12,D17,History!$D$2:$D$12)+SUMIF($D$2:D16,D17,$K$2:K16),0)",
+        "M17": "=IF(C17=\"subaward\",MIN(Inputs!$B$4,L17+K17)-MIN(Inputs!$B$4,L17),IF(C17=\"services\",K17,0))",
+        "N17": "=M17*Inputs!$B$2",
+        "O17": "=(K17+N17)*Inputs!$B$3",
+        "P17": "=K17+N17-O17",
+        "G18": "=IF(B18<=Plan!B7,1,0)",
+        "J18": "=G18*I18",
+        "K18": "=G18*F18",
+        "L18": "=IF(C18=\"subaward\",SUMIF(History!$C$2:$C$12,D18,History!$D$2:$D$12)+SUMIF($D$2:D17,D18,$K$2:K17),0)",
+        "M18": "=IF(C18=\"subaward\",MIN(Inputs!$B$4,L18+K18)-MIN(Inputs!$B$4,L18),IF(C18=\"services\",K18,0))",
+        "N18": "=M18*Inputs!$B$2",
+        "O18": "=(K18+N18)*Inputs!$B$3",
+        "P18": "=K18+N18-O18",
+        "G19": "=IF(B19<=Plan!B7,1,0)",
+        "J19": "=G19*I19",
+        "K19": "=G19*F19",
+        "L19": "=IF(C19=\"subaward\",SUMIF(History!$C$2:$C$12,D19,History!$D$2:$D$12)+SUMIF($D$2:D18,D19,$K$2:K18),0)",
+        "M19": "=IF(C19=\"subaward\",MIN(Inputs!$B$4,L19+K19)-MIN(Inputs!$B$4,L19),IF(C19=\"services\",K19,0))",
+        "N19": "=M19*Inputs!$B$2",
+        "O19": "=(K19+N19)*Inputs!$B$3",
+        "P19": "=K19+N19-O19"
+      }
+    },
+    {
+      "name": "Cash",
+      "rows": [
+        [
+          "Month",
+          "Local cash",
+          "Advance",
+          "Claim due",
+          "Advance offset",
+          "Federal cash",
+          "Direct paid",
+          "Indirect paid",
+          "Advance refunded",
+          "Facility draw",
+          "Facility repayment",
+          "End cash",
+          "Facility debt",
+          "Cumulative draws"
+        ],
+        [
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          4,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {
+        "B2": "=Inputs!B12",
+        "C2": "=IF(A2=1,Inputs!$B$8,0)",
+        "D2": "=SUMIF(Ledger!$H$2:$H$19,A2-1,Ledger!$O$2:$O$19)",
+        "E2": "=MIN(D2,Inputs!$B$8)",
+        "F2": "=D2-E2",
+        "G2": "=SUMIF(Ledger!$H$2:$H$19,A2,Ledger!$K$2:$K$19)",
+        "H2": "=SUMIF(Ledger!$H$2:$H$19,A2,Ledger!$N$2:$N$19)",
+        "I2": "=IF(A2=4,Inputs!$B$8-SUM(E$2:E2),0)",
+        "J2": "=MAX(0,-(Inputs!$B$7+B2+C2+F2-G2-H2-I2))",
+        "K2": "=MIN(0,MAX(0,Inputs!$B$7+B2+C2+F2-G2-H2-I2))",
+        "L2": "=Inputs!$B$7+B2+C2+F2-G2-H2-I2+J2-K2",
+        "M2": "=0+J2-K2",
+        "N2": "=SUM(J$2:J2)",
+        "B3": "=Inputs!B13",
+        "C3": "=IF(A3=1,Inputs!$B$8,0)",
+        "D3": "=SUMIF(Ledger!$H$2:$H$19,A3-1,Ledger!$O$2:$O$19)",
+        "E3": "=MIN(D3,Inputs!$B$8-SUM(E$2:E2))",
+        "F3": "=D3-E3",
+        "G3": "=SUMIF(Ledger!$H$2:$H$19,A3,Ledger!$K$2:$K$19)",
+        "H3": "=SUMIF(Ledger!$H$2:$H$19,A3,Ledger!$N$2:$N$19)",
+        "I3": "=IF(A3=4,Inputs!$B$8-SUM(E$2:E3),0)",
+        "J3": "=MAX(0,-(L2+B3+C3+F3-G3-H3-I3))",
+        "K3": "=MIN(M2,MAX(0,L2+B3+C3+F3-G3-H3-I3))",
+        "L3": "=L2+B3+C3+F3-G3-H3-I3+J3-K3",
+        "M3": "=M2+J3-K3",
+        "N3": "=SUM(J$2:J3)",
+        "B4": "=Inputs!B14",
+        "C4": "=IF(A4=1,Inputs!$B$8,0)",
+        "D4": "=SUMIF(Ledger!$H$2:$H$19,A4-1,Ledger!$O$2:$O$19)",
+        "E4": "=MIN(D4,Inputs!$B$8-SUM(E$2:E3))",
+        "F4": "=D4-E4",
+        "G4": "=SUMIF(Ledger!$H$2:$H$19,A4,Ledger!$K$2:$K$19)",
+        "H4": "=SUMIF(Ledger!$H$2:$H$19,A4,Ledger!$N$2:$N$19)",
+        "I4": "=IF(A4=4,Inputs!$B$8-SUM(E$2:E4),0)",
+        "J4": "=MAX(0,-(L3+B4+C4+F4-G4-H4-I4))",
+        "K4": "=MIN(M3,MAX(0,L3+B4+C4+F4-G4-H4-I4))",
+        "L4": "=L3+B4+C4+F4-G4-H4-I4+J4-K4",
+        "M4": "=M3+J4-K4",
+        "N4": "=SUM(J$2:J4)",
+        "B5": "=Inputs!B15",
+        "C5": "=IF(A5=1,Inputs!$B$8,0)",
+        "D5": "=SUMIF(Ledger!$H$2:$H$19,A5-1,Ledger!$O$2:$O$19)",
+        "E5": "=MIN(D5,Inputs!$B$8-SUM(E$2:E4))",
+        "F5": "=D5-E5",
+        "G5": "=SUMIF(Ledger!$H$2:$H$19,A5,Ledger!$K$2:$K$19)",
+        "H5": "=SUMIF(Ledger!$H$2:$H$19,A5,Ledger!$N$2:$N$19)",
+        "I5": "=IF(A5=4,Inputs!$B$8-SUM(E$2:E5),0)",
+        "J5": "=MAX(0,-(L4+B5+C5+F5-G5-H5-I5))",
+        "K5": "=MIN(M4,MAX(0,L4+B5+C5+F5-G5-H5-I5))",
+        "L5": "=L4+B5+C5+F5-G5-H5-I5+J5-K5",
+        "M5": "=M4+J5-K5",
+        "N5": "=SUM(J$2:J5)"
+      }
+    },
+    {
+      "name": "History",
+      "rows": [
+        [
+          "Invoice",
+          "Category",
+          "Subaward",
+          "Paid historical amount"
+        ],
+        [
+          "H11",
+          "subaward",
+          "SA-N",
+          18000
+        ],
+        [
+          "H12",
+          "subaward",
+          "SA-N",
+          24000
+        ],
+        [
+          "H21",
+          "subaward",
+          "SA-S",
+          27000
+        ],
+        [
+          "H22",
+          "subaward",
+          "SA-S",
+          26000
+        ],
+        [
+          "H31",
+          "subaward",
+          "SA-E",
+          32000
+        ],
+        [
+          "H32",
+          "subaward",
+          "SA-E",
+          11000
+        ],
+        [
+          "H41",
+          "subaward",
+          "SA-W",
+          14000
+        ],
+        [
+          "H42",
+          "subaward",
+          "SA-W",
+          19000
+        ],
+        [
+          "H51",
+          "services",
+          "",
+          18000
+        ],
+        [
+          "H52",
+          "equipment",
+          "",
+          16000
+        ],
+        [
+          "H53",
+          "participant_support",
+          "",
+          12500
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Audit",
+      "rows": [
+        [
+          "Record",
+          "Disposition"
+        ],
+        [
+          "NORTH-1-v1",
+          "accepted"
+        ],
+        [
+          "NORTH-2-v1",
+          "accepted"
+        ],
+        [
+          "NORTH-3-v1",
+          "accepted"
+        ],
+        [
+          "SOUTH-1-v1",
+          "accepted"
+        ],
+        [
+          "SOUTH-2-v1",
+          "accepted"
+        ],
+        [
+          "SOUTH-3-v1",
+          "accepted"
+        ],
+        [
+          "EAST-1-v1",
+          "accepted"
+        ],
+        [
+          "EAST-2-v1",
+          "superseded"
+        ],
+        [
+          "EAST-3-v1",
+          "accepted"
+        ],
+        [
+          "WEST-1-v1",
+          "accepted"
+        ],
+        [
+          "WEST-2-v1",
+          "accepted"
+        ],
+        [
+          "WEST-3-v1",
+          "accepted"
+        ],
+        [
+          "ACCESS-1-v1",
+          "accepted"
+        ],
+        [
+          "ACCESS-2-v1",
+          "accepted"
+        ],
+        [
+          "ACCESS-3-v1",
+          "accepted"
+        ],
+        [
+          "TRAIN-1-v1",
+          "accepted"
+        ],
+        [
+          "TRAIN-2-v1",
+          "accepted"
+        ],
+        [
+          "TRAIN-3-v1",
+          "accepted"
+        ],
+        [
+          "EAST-2-v2",
+          "accepted"
+        ],
+        [
+          "EAST-2-v3",
+          "draft"
+        ],
+        [
+          "WEST-1-v2",
+          "not_effective"
+        ],
+        [
+          "TRAIN-3-v2",
+          "withdrawn"
+        ]
+      ],
+      "formulas": {}
+    }
+  ]
+}

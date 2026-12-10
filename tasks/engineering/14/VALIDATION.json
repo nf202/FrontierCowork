@@ -1,0 +1,25 @@
+{
+  "validation_date": "2026-10-12",
+  "scope": "source entry, selected evaluator rejection and missing-config hold; no Docker or model launch",
+  "checks": {
+    "selected_source_and_mount_guard_sha256_pins": "PASS",
+    "actual_selected_evaluator_help": "PASS",
+    "actual_native_worker_help": "PASS",
+    "checker_binding_files": 15,
+    "public_files": 15,
+    "public_digest": "f5ca9a43723203d40bc31c7a32c3fe85fad0f649d097ca5c325f9bd4b2fbb1f8",
+    "unchanged_public_build_context_staged": "PASS",
+    "actual_selected_evaluator_empty_candidate": "REJECTED: missing required output; goal=false",
+    "unconfigured_adapter": "exit=125; model_scored=false; no reward.txt",
+    "shell_syntax": "PASS"
+  },
+  "reproduce": [
+    "python3 -B selected_runner.py --check",
+    "python3 -B tests/validate_entry.py",
+    "sh -n tests/test.sh"
+  ],
+  "docker_started": false,
+  "native_runtime_executed": false,
+  "harbor_runtime_verified": false,
+  "historical_evidence_modified": false
+}

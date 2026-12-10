@@ -1,0 +1,16 @@
+{
+  "status": "needs_independent_review",
+  "source": "same exact official TableII snapshots as source_record.json",
+  "new_fields": [
+    "transaction_mtd_amt",
+    "transaction_fytd_amt"
+  ],
+  "nature": "public aggregate cash amounts, USD millions, no personal data",
+  "existing_license_evidence": "treasury-about.html",
+  "interpretation": "General Treasury data-reuse grant supports these numeric facts; field expansion independently reviewable, original field review did not authorize these payloads.",
+  "constraints": [
+    "MTD/FYTD are cumulative, not additive daily flows.",
+    "January FYTD boundary unknown without prior December; do not invent.",
+    "All source gaps remain visible."
+  ]
+}

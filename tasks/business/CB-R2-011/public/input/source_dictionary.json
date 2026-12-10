@@ -1,0 +1,52 @@
+{
+  "origin": {
+    "id": "bank",
+    "rows": 45211,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/bank.csv",
+    "sha256": "adefe4b8cb0fdc7ec0e3e5f6594035d60d6b2065ac37f7d4aa34a50162c27daf",
+    "fields": [
+      "source_row",
+      "contact",
+      "month",
+      "duration",
+      "campaign",
+      "pdays",
+      "previous",
+      "poutcome",
+      "y",
+      "last_contact_day_of_month"
+    ],
+    "scope": "Real contact observations, not unique customer master. Demographics and balances removed. UCI CSV day_of_week renamed last_contact_day_of_month based on the original day variable description; raw value preserved, no weekday or calendar year inferred. duration/y are outcomes, not pre-contact predictors.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/uci-bank-data.response",
+        "url": "https://archive.ics.uci.edu/static/public/222/data.csv",
+        "sha256": "94a5cb4b7d461dab12f7f6123723054911fbdd28d84a2c4ec92378af019be686"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "source_rows": 45211,
+  "selection_fields": [
+    "source_row",
+    "contact",
+    "month",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "last_contact_day_of_month"
+  ],
+  "later_fields": [
+    "y",
+    "duration"
+  ],
+  "limits": "Rows are contact observations, not unique customers. month has no usable year; pdays=-1 is a no-previous-contact sentinel, not minus one day. y and duration are observed outcomes, not predictors or causal effects. NaN remains literal unknown.",
+  "source_value_transformations": [
+    "remove y/duration from first selection delivery; retain exact field strings",
+    "later join y/duration by original source_row; no source values are synthesized"
+  ],
+  "purpose": "retrospective evidence review, not real bank targeting/operations"
+}

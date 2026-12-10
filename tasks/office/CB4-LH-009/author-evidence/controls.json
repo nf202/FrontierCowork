@@ -1,0 +1,64 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "typical_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "broken_dependency",
+      "expected_pass": false
+    },
+    {
+      "name": "omitted_branch",
+      "expected_pass": false
+    },
+    {
+      "name": "rewrote_history",
+      "expected_pass": false
+    },
+    {
+      "name": "boolean_text",
+      "expected_pass": true
+    },
+    {
+      "name": "boolean_native",
+      "expected_pass": true
+    },
+    {
+      "name": "boolean_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "boolean_invalid",
+      "expected_pass": false
+    },
+    {
+      "name": "ignored_equivalent",
+      "expected_pass": true
+    },
+    {
+      "name": "unapproved_applied",
+      "expected_pass": false
+    },
+    {
+      "name": "approved_ignored",
+      "expected_pass": false
+    },
+    {
+      "name": "unknown_event_result",
+      "expected_pass": false
+    }
+  ]
+}

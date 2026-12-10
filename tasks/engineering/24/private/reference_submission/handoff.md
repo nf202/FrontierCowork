@@ -1,0 +1,1 @@
+Retained r0 native thermal, optical, NC and editable scene results. ECO-CM24-02 changes velocity, cooling horizon, optical ROI and witness-tab frame in r1; all dependent outputs recomputed. Final decision uses r1 numerical and coating measurements; costs count committed revisions.

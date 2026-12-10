@@ -1,0 +1,23 @@
+{
+  "schema": "riverbend-runtime/v1",
+  "main_image_id": "sha256:8468eb9b3674387463b083f1dd1e03d92254f86fc227e5a186ac8dd8a3b0dd4c",
+  "verifier_image_id": "sha256:934085c40a203c46c5e0acbaf3320ed5d2336564eb6491aef382b4fb3236c1e7",
+  "scientific_image_id": "sha256:c0e58623cfa82fd3a5c6fb1cec19a6c8e7f5daf626e74db0c01bee9d3df46f09",
+  "base_image_ids": ["sha256:f5049166677456ca9d7aa88c514119b4ff893b92be7e10c0c30e53eea4d3494b"],
+  "platform": "linux/amd64",
+  "candidate_user": "60020:60020",
+  "public_duration_seconds": 3600,
+  "dormant_seconds": 900,
+  "grading_timeout_seconds": 1800,
+  "baseline_hook_timeout_seconds": 660,
+  "issue_hook_timeout_seconds": 60,
+  "cpus": 1,
+  "memory_mb": 1536,
+  "pids": 128,
+  "network_policy": "Docker network none; stock Harbor config uses public capability with compose overlay enforcing network_mode:none",
+  "public_mounts": ["public -> /public:ro", "session/workspace -> /workspace:rw"],
+  "private_solver_mounts": [],
+  "temporary_filesystems": ["/tmp:rw,exec,nosuid,nodev,size=256m,mode=1777", "/run/riverbend-authority:rw,nosuid,nodev,size=1m,mode=755"],
+  "entrypoints": {"lifecycle": "private/session.py", "baseline_and_issue": "private/operator_hooks.py", "verifier": "tests/test.sh"},
+  "versions": {"EnergyPlus": "22.1.0", "SUMO": "1.9.2", "Python": "3.8.10", "NumPy": "1.24.4", "SciPy": "1.10.1"}
+}

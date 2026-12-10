@@ -1,0 +1,133 @@
+[
+  {
+    "signer_id": "ASSESS-FHRS",
+    "purposes": [
+      "assessment"
+    ],
+    "schemes": [
+      "FHRS"
+    ],
+    "authority_codes": [
+      "197",
+      "202",
+      "402",
+      "413",
+      "415",
+      "556",
+      "568",
+      "760",
+      "773",
+      "776",
+      "807",
+      "813"
+    ],
+    "valid_from": "2026-01-01T00:00:00Z",
+    "valid_until": "2027-12-31T23:59:59Z",
+    "origin": "constructed_internal_delegation"
+  },
+  {
+    "signer_id": "ASSESS-FHIS",
+    "purposes": [
+      "assessment"
+    ],
+    "schemes": [
+      "FHIS"
+    ],
+    "authority_codes": [
+      "197",
+      "202",
+      "402",
+      "413",
+      "415",
+      "556",
+      "568",
+      "760",
+      "773",
+      "776",
+      "807",
+      "813"
+    ],
+    "valid_from": "2026-01-01T00:00:00Z",
+    "valid_until": "2027-12-31T23:59:59Z",
+    "origin": "constructed_internal_delegation"
+  },
+  {
+    "signer_id": "REVIEW-ALL",
+    "purposes": [
+      "approval"
+    ],
+    "schemes": [
+      "FHRS",
+      "FHIS"
+    ],
+    "authority_codes": [
+      "197",
+      "202",
+      "402",
+      "413",
+      "415",
+      "556",
+      "568",
+      "807",
+      "813"
+    ],
+    "valid_from": "2026-01-01T00:00:00Z",
+    "valid_until": "2027-12-31T23:59:59Z",
+    "origin": "constructed_internal_delegation"
+  },
+  {
+    "signer_id": "REVIEW-EXPIRED",
+    "purposes": [
+      "approval"
+    ],
+    "schemes": [
+      "FHRS",
+      "FHIS"
+    ],
+    "authority_codes": [
+      "197",
+      "202",
+      "402",
+      "413",
+      "415",
+      "556",
+      "568",
+      "760",
+      "773",
+      "776",
+      "807",
+      "813"
+    ],
+    "valid_from": "2026-01-01T00:00:00Z",
+    "valid_until": "2026-10-01T23:59:59Z",
+    "origin": "constructed_internal_delegation"
+  },
+  {
+    "signer_id": "SELF-REVIEW",
+    "purposes": [
+      "assessment",
+      "approval"
+    ],
+    "schemes": [
+      "FHRS",
+      "FHIS"
+    ],
+    "authority_codes": [
+      "197",
+      "202",
+      "402",
+      "413",
+      "415",
+      "556",
+      "568",
+      "760",
+      "773",
+      "776",
+      "807",
+      "813"
+    ],
+    "valid_from": "2026-01-01T00:00:00Z",
+    "valid_until": "2027-12-31T23:59:59Z",
+    "origin": "constructed_internal_delegation"
+  }
+]

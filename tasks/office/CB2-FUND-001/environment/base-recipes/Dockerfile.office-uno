@@ -1,0 +1,9 @@
+# Add the native LibreOffice Python bridge without changing the prior image.
+# The build job verifies the exact parent image ID before this Dockerfile runs.
+FROM coworkbench-v2-office:20261005
+RUN apt-get update && \
+    office_deb_version="$(dpkg-query -W -f='${Version}' libreoffice-core)" && \
+    apt-get install -y --no-install-recommends "python3-uno=${office_deb_version}" && \
+    rm -rf /var/lib/apt/lists/* && \
+    /usr/bin/python3 -c 'import uno; print("UNO import available")' && \
+    dpkg-query -W > /opt/office-uno-dpkg.lock

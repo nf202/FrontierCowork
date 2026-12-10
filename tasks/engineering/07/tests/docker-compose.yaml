@@ -1,0 +1,19 @@
+{
+  "services": {
+    "main": {
+      "image": "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:862826775ad059deb07c7424a3d6e30a932eaae985fc437aafc9df3d711b630c",
+      "pull_policy": "missing",
+      "platform": "linux/amd64",
+      "network_mode": "none",
+      "cap_drop": [
+        "ALL"
+      ],
+      "cap_add": [
+        "DAC_OVERRIDE"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ]
+    }
+  }
+}

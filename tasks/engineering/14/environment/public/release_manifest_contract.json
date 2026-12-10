@@ -1,0 +1,15 @@
+{
+  "schema": "sf5-16r2-release-contract/v1",
+  "output_schema": "sf5-16r2-release/v1",
+  "task_id": "SF5-16R2",
+  "source_hashes": "Object mapping every regular file beneath /public to its SHA256, keyed by path relative to /public. Include the prompt, helpers, contracts, drawing, survey and source video.",
+  "artifact_hashes": "Object mapping every required output file to its SHA256, keyed relative to output. Include all 30 component files, r0/inspection.mkv, r0/masks.npz, inspection.mkv, masks.npz, assembly.obj, views/plan.png, views/elevation.png, views/axon.png, supplier_event.json and checkpoint_receipt.json. Exclude release_manifest.json itself.",
+  "component_decisions": "Object with exactly stock_0 through stock_5. Each has dimension_ids (sorted six mapped IDs plus role-specific D36/D37/D38 and D39), datum_id, actual material, and source_precedence set to released_drawing_over_planning_note.",
+  "event_response": {
+    "event_id": "Copy from authenticated event",
+    "affected_slots": "Copy affected_slots list from event",
+    "invalidated": "Copy the event invalidation list, preserving order",
+    "protected_prefix_frames": 360,
+    "rerun_commands": "Object with exactly stock_3, stock_4, stock_5, inspection_suffix and combined_export. Each value is your actual reproducible rerun command (8..4096 characters). The ledger is provenance only; actual CAD, NC, stock, media and native replay determine acceptance."
+  }
+}

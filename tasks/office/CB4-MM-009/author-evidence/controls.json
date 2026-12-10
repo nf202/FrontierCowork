@@ -1,0 +1,44 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "absolute_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "typical_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_visual",
+      "expected_pass": false
+    },
+    {
+      "name": "mixed_convention",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_delta_magnitude",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_award",
+      "expected_pass": false
+    },
+    {
+      "name": "word_wrong_sign",
+      "expected_pass": false
+    }
+  ]
+}

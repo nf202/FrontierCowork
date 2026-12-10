@@ -1,0 +1,358 @@
+{
+  "task_id": "CB-R2-023",
+  "source_id": "fts-02b21a",
+  "publisher": "UK Find a Tender",
+  "original_url": "https://www.find-tender.service.gov.uk/api/1.0/ocdsReleasePackages/ocds-h6vhtk-02b21a",
+  "original_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+  "projection": "provenance/source-projection.csv",
+  "projection_sha256": "04a9c09c00aad583a154217eddce925d8f9d1bbe3f336673fe3cddab42722f44",
+  "original_cleaned_sha256": "5e308dba3f7c152985c4ba36739ab5413e1fbb27742fb9ceacd704f11311805d",
+  "fields": [
+    "ocid",
+    "release_id",
+    "release_date",
+    "tag",
+    "section",
+    "object_id",
+    "source_pointer",
+    "status",
+    "relatedLots",
+    "awardID",
+    "dateSigned",
+    "value.amount",
+    "value.currency",
+    "period.durationInDays"
+  ],
+  "observations": 101,
+  "distinct_object_keys": 101,
+  "release_count": 31,
+  "source_pointers": "/releases/index/awards|contracts/index in original package",
+  "license": "http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "field_comparisons": 808,
+  "source_facts": "Original public whitelist exactly preserved, no same-key revision invented",
+  "constructed": [
+    "commission",
+    "review work items",
+    "initial workbook/native drafts",
+    "review notes",
+    "eligibility and lag policies",
+    "delivery timing"
+  ],
+  "publication_inputs": {
+    "files": [
+      {
+        "release_id": "009934-2022",
+        "stage": 1,
+        "file": "public/input/publications/009934-2022.json",
+        "sha256": "66b348c40f57bb9f76fa946845b50935adcbea72f3fac065461f6f97b74c2d72",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 31,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "009945-2022",
+        "stage": 1,
+        "file": "public/input/publications/009945-2022.json",
+        "sha256": "3991cfc00f030a2a311f40727066b873a838c41003e31853fe4a0a300a78c277",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 30,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "011657-2022",
+        "stage": 1,
+        "file": "public/input/publications/011657-2022.json",
+        "sha256": "42d439ee3f398c1f4dfa0ff9eebda051446cb1b59a87d39afcf51bd4c5b7e8fc",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 29,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "012541-2024",
+        "stage": 1,
+        "file": "public/input/publications/012541-2024.json",
+        "sha256": "c9ae61f542555d372308f1c6aa4a43caf1a15879d51dc09830a732753a17b3e5",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 24,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "014254-2023",
+        "stage": 1,
+        "file": "public/input/publications/014254-2023.json",
+        "sha256": "76bf8800b12133e5338cd34a5615ddbc3bb27b91aa48f9d46396760dcd840370",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 27,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "017194-2023",
+        "stage": 1,
+        "file": "public/input/publications/017194-2023.json",
+        "sha256": "b0d5407f3c62ef3dd973b663c2d42948414817e303650b4498e5795bf095df22",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 26,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "018368-2024",
+        "stage": 1,
+        "file": "public/input/publications/018368-2024.json",
+        "sha256": "3d119e0c7280e53fe5cf7df734abd91561069fa58decde6d543741c3fe1c8735",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 22,
+        "objects": 3,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "025484-2022",
+        "stage": 1,
+        "file": "public/input/publications/025484-2022.json",
+        "sha256": "06427de11cced9f37025ab2c1437a765be32b902fe56aef4313a956b3180b8f1",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 28,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "026056-2024",
+        "stage": 1,
+        "file": "public/input/publications/026056-2024.json",
+        "sha256": "570e72572a31f7b038e425871f22ebf58450c2762491baa54b6c1038682e3c0c",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 21,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "026343-2024",
+        "stage": 1,
+        "file": "public/input/publications/026343-2024.json",
+        "sha256": "b98726690346a0598c40cd076961902a4ccdb18ea0a630d8a637eaccf446a467",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 20,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "029352-2023",
+        "stage": 1,
+        "file": "public/input/publications/029352-2023.json",
+        "sha256": "5c1dc94bc0e2f135df632b47a31a504f178beb5a91371a778d62038e4b56fdff",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 25,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "031455-2024",
+        "stage": 1,
+        "file": "public/input/publications/031455-2024.json",
+        "sha256": "26e411ac8a0a05428d7c35f42f18d8e9b2ee8b4a1af2345652acebd4109e0c4e",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 19,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "031868-2024",
+        "stage": 1,
+        "file": "public/input/publications/031868-2024.json",
+        "sha256": "083967747c8bf4872b6e9a083f34301ba1432f55ace650ca5dd731252c7cc47f",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 18,
+        "objects": 4,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "038459-2024",
+        "stage": 1,
+        "file": "public/input/publications/038459-2024.json",
+        "sha256": "bb4ac2f83a399147e196abaca51489f000ee26b509c5b7d00567cc1cca55f2ce",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 17,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "038661-2024",
+        "stage": 1,
+        "file": "public/input/publications/038661-2024.json",
+        "sha256": "b7478e8ef0ff8a5ae6d4d8091686d5f44b1522b94d8c5ed05cc5a92416b963e6",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 16,
+        "objects": 4,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "000453-2026",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/000453-2026.json",
+        "sha256": "270401590a6ba78561eedf22285903d54032ec24af50ed386dcc3232f6578046",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 4,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "002843-2025",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/002843-2025.json",
+        "sha256": "b28d7dcfcf1bf15ee0507764803db219e996aa77b47279cd53c77549d95dbbaf",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 14,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "003070-2025",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/003070-2025.json",
+        "sha256": "b21ef7815440afa21e7565567176bb107af9f5f84f27a1c04275da30b164a418",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 13,
+        "objects": 8,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "008590-2025",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/008590-2025.json",
+        "sha256": "0d30e3fca7b95d77eed776d51ef0887ac6ccddee9f63048308be6d7258de2fce",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 12,
+        "objects": 4,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "012954-2026",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/012954-2026.json",
+        "sha256": "39510709abf570d52c0de58ac5dfc9b243e9da42d4fd7e4cd47af0fa98759005",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 3,
+        "objects": 8,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "018094-2026",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/018094-2026.json",
+        "sha256": "19582e569ee91a700db13bc4fa904a346438e52bb16bb218d35c420a684356f4",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 2,
+        "objects": 8,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "023899-2026",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/023899-2026.json",
+        "sha256": "6de367ac12cd3e24288703250b588f16c6f4f2838ef22ef7aeddd1aeafd943e8",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 1,
+        "objects": 6,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "023914-2026",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/023914-2026.json",
+        "sha256": "cf23ce7714111b7e254f8731f7dfe6491e83170ccef8eb99e69f97dcde6e8ad3",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 0,
+        "objects": 6,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "026674-2025",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/026674-2025.json",
+        "sha256": "440f5731c758934da8b8c4b95c1c6c19262fc54b181298c4828b377f6ebaa1b6",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 11,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "041405-2024",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/041405-2024.json",
+        "sha256": "d2b8e513217e851615cdbda8019231585012b5074befb6fc75f6d5b41b2c9a4f",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 15,
+        "objects": 4,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "048402-2025",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/048402-2025.json",
+        "sha256": "8d2340f71c3cb1ad666396baabefa62c5625d8a52f3007f222d39d3ddf03d17d",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 10,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "048405-2025",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/048405-2025.json",
+        "sha256": "1a3fdcd22e671d93358167eff554af69c746e35e8a27fd45e219db93185a870b",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 9,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "056486-2025",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/056486-2025.json",
+        "sha256": "2b2b64c2d330d6765618d7658c060e57937ee8bd0d6f533510e32e7b84496f91",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 8,
+        "objects": 6,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "062313-2025",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/062313-2025.json",
+        "sha256": "7a6fd7c741a9a91188c0c70a450ad4343a8f9059d9c5fed5b196864c4d589bb9",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 7,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "066699-2025",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/066699-2025.json",
+        "sha256": "bb336c326d1aab24c9042133378cdbeca1097277e6a01144ed59f3d14b964474",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 6,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      },
+      {
+        "release_id": "066729-2025",
+        "stage": 2,
+        "file": "steps/stage-02/workdir/publications/066729-2025.json",
+        "sha256": "53499a7d9bccacb95205586845a17c2c8ed88310a52e6db4548015da40c68aac",
+        "source_package_sha256": "e4a81fb1536f90cdf9357cb57002fe34b91e51ae2e3eae3e3499e5872c190332",
+        "source_index": 5,
+        "objects": 2,
+        "dependency": "publication -> Evidence rows -> Project/evidence Tasks -> batch gate -> editable queue and CSV"
+      }
+    ],
+    "retained_source": "frozen official OCDS package",
+    "current_notice_endpoint_check": "31 HTTP 403 responses retained; no fresh HTML download or additional factual claim",
+    "original_or_projection": "per-notice factual projection; same previously reviewed fields and source bytes"
+  }
+}

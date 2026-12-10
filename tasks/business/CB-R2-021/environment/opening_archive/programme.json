@@ -1,0 +1,407 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": 1,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-01/inputs/active_rules.json",
+        "checkpoints/stage-01/inputs/decision_register.json",
+        "checkpoints/stage-01/inputs/governance.json",
+        "checkpoints/stage-01/inputs/scope_request.json",
+        "checkpoints/stage-01/inputs/spend.csv"
+      ],
+      "instruction": "checkpoints/stage-01/instruction.md",
+      "name": "stage-01",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 2,
+      "human_events": [
+        {
+          "before_checkpoint": 2,
+          "operations": [
+            {
+              "cell": "B4",
+              "operation": "set_cell_if_workbook_exists",
+              "sheet": "Review",
+              "value": "Reviewer: retain signed identities and previously reviewed source facts.",
+              "workbook": "/workspace/output/control.xlsx"
+            }
+          ],
+          "origin": "disclosed_constructed_internal_event",
+          "source_path": "steps/stage-02/workdir/human_patch.py",
+          "source_sha256": "4c276d1837f57e9c83331b3a4813fade83630ff8249fd0c6498c5574c9b1acf8"
+        },
+        {
+          "before_checkpoint": 2,
+          "operations": [
+            {
+              "cell": "B3",
+              "operation": "set_cell_if_workbook_exists",
+              "sheet": "ScopeReview",
+              "value": "Human review: preserve the full published evidence separately from the effective internal scope.",
+              "workbook": "/workspace/output/control.xlsx"
+            }
+          ],
+          "origin": "disclosed_constructed_internal_event",
+          "source_path": "steps/stage-02/workdir/scope_human_patch.py",
+          "source_sha256": "a30df4d9e4c3b56556cd02ceabf398c4a1f0886d98bf4904f1fab9b4860023b1"
+        }
+      ],
+      "inputs": [
+        "checkpoints/stage-02/inputs/active_rules.json",
+        "checkpoints/stage-02/inputs/decision_register.json",
+        "checkpoints/stage-02/inputs/governance.json",
+        "checkpoints/stage-02/inputs/months/spend-2026-05.csv",
+        "checkpoints/stage-02/inputs/months/spend-2026-06.csv",
+        "checkpoints/stage-02/inputs/months/spend-2026-07.csv",
+        "checkpoints/stage-02/inputs/scope_request.json",
+        "checkpoints/stage-02/inputs/spend.csv"
+      ],
+      "instruction": "checkpoints/stage-02/instruction.md",
+      "name": "stage-02",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 3,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-03/inputs/active_rules.json",
+        "checkpoints/stage-03/inputs/decision_register.json",
+        "checkpoints/stage-03/inputs/governance.json",
+        "checkpoints/stage-03/inputs/months/spend-2025-08.csv",
+        "checkpoints/stage-03/inputs/months/spend-2025-09.csv",
+        "checkpoints/stage-03/inputs/months/spend-2025-10.csv",
+        "checkpoints/stage-03/inputs/months/spend-2025-11.csv",
+        "checkpoints/stage-03/inputs/months/spend-2025-12.csv",
+        "checkpoints/stage-03/inputs/months/spend-2026-01.csv",
+        "checkpoints/stage-03/inputs/scope_request.json",
+        "checkpoints/stage-03/inputs/spend.csv"
+      ],
+      "instruction": "checkpoints/stage-03/instruction.md",
+      "name": "stage-03",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 4,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-04/inputs/active_rules.json",
+        "checkpoints/stage-04/inputs/decision_register.json",
+        "checkpoints/stage-04/inputs/governance.json",
+        "checkpoints/stage-04/inputs/months/spend-2026-02.csv",
+        "checkpoints/stage-04/inputs/months/spend-2026-03.csv",
+        "checkpoints/stage-04/inputs/months/spend-2026-04.csv",
+        "checkpoints/stage-04/inputs/scope_request.json",
+        "checkpoints/stage-04/inputs/spend.csv"
+      ],
+      "instruction": "checkpoints/stage-04/instruction.md",
+      "name": "stage-04",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    }
+  ],
+  "complete_public_materials_at_opening": true,
+  "conditional_initial_replies": "Not prefilled; initial request interface retained. Fixed views do not supply missing intent or invent absent evidence.",
+  "initial_clarification_separate": false,
+  "later_unknown_commission": false,
+  "material_bindings": [
+    {
+      "archive_path": "initial/environment/public/API.md",
+      "bytes": 2305,
+      "sha256": "36b29f1312aa91468397e6fd2c92a0ab6159ac1beda9befde1f65f4c50a6bcd8",
+      "source_path": "environment/public/API.md"
+    },
+    {
+      "archive_path": "initial/environment/public/input/active_rules.json",
+      "bytes": 182,
+      "sha256": "e4d38fab2f52b3e8c8e61d588ce8099be9f977c0cee00a8710960d5983256d85",
+      "source_path": "environment/public/input/active_rules.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/control.xlsx",
+      "bytes": 9611,
+      "sha256": "9d44df88dee136646fe127ab74811b2355da6cd7b76cd8779295cf2ff097caf5",
+      "source_path": "environment/public/input/control.xlsx"
+    },
+    {
+      "archive_path": "initial/environment/public/input/decision_register.json",
+      "bytes": 3195,
+      "sha256": "7f3c5ca460fa34fcdb8ff198b2e43a2ae400301b2bb59f557cf6ae9d4bf6b483",
+      "source_path": "environment/public/input/decision_register.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/governance.json",
+      "bytes": 2327,
+      "sha256": "0b14d7313d62bb8366b06e106fecdb168ff242959bd70d7c963f769d0b8b04dd",
+      "source_path": "environment/public/input/governance.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/scope_request.json",
+      "bytes": 334,
+      "sha256": "572452e1adf6325b364625a6776cbf92f74bd9ca0b8d437ed30fec9761761726",
+      "source_path": "environment/public/input/scope_request.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/source_dictionary.json",
+      "bytes": 4918,
+      "sha256": "3440069a7ed10e8a080935d1f479c95542fca4fd3af2a9ec778e1c9607b3fd1a",
+      "source_path": "environment/public/input/source_dictionary.json"
+    },
+    {
+      "archive_path": "initial/environment/public/input/spend.csv",
+      "bytes": 16019,
+      "sha256": "dcab8fb512e8a9c4d58c2c3c1042271b4b2e616a307b6c69b7fc289b23eac676",
+      "source_path": "environment/public/input/spend.csv"
+    },
+    {
+      "archive_path": "initial/environment/task/input/all.csv",
+      "bytes": 47320,
+      "sha256": "03331c881ad7628da1d25c9b776b0c292a5859b8f4e221fab759370e6dc43506",
+      "source_path": "environment/task/input/all.csv"
+    },
+    {
+      "archive_path": "initial/public/API.md",
+      "bytes": 2305,
+      "sha256": "36b29f1312aa91468397e6fd2c92a0ab6159ac1beda9befde1f65f4c50a6bcd8",
+      "source_path": "public/API.md"
+    },
+    {
+      "archive_path": "initial/public/input/active_rules.json",
+      "bytes": 182,
+      "sha256": "e4d38fab2f52b3e8c8e61d588ce8099be9f977c0cee00a8710960d5983256d85",
+      "source_path": "public/input/active_rules.json"
+    },
+    {
+      "archive_path": "initial/public/input/control.xlsx",
+      "bytes": 9611,
+      "sha256": "9d44df88dee136646fe127ab74811b2355da6cd7b76cd8779295cf2ff097caf5",
+      "source_path": "public/input/control.xlsx"
+    },
+    {
+      "archive_path": "initial/public/input/decision_register.json",
+      "bytes": 3195,
+      "sha256": "7f3c5ca460fa34fcdb8ff198b2e43a2ae400301b2bb59f557cf6ae9d4bf6b483",
+      "source_path": "public/input/decision_register.json"
+    },
+    {
+      "archive_path": "initial/public/input/governance.json",
+      "bytes": 2327,
+      "sha256": "0b14d7313d62bb8366b06e106fecdb168ff242959bd70d7c963f769d0b8b04dd",
+      "source_path": "public/input/governance.json"
+    },
+    {
+      "archive_path": "initial/public/input/scope_request.json",
+      "bytes": 334,
+      "sha256": "572452e1adf6325b364625a6776cbf92f74bd9ca0b8d437ed30fec9761761726",
+      "source_path": "public/input/scope_request.json"
+    },
+    {
+      "archive_path": "initial/public/input/source_dictionary.json",
+      "bytes": 4918,
+      "sha256": "3440069a7ed10e8a080935d1f479c95542fca4fd3af2a9ec778e1c9607b3fd1a",
+      "source_path": "public/input/source_dictionary.json"
+    },
+    {
+      "archive_path": "initial/public/input/spend.csv",
+      "bytes": 16019,
+      "sha256": "dcab8fb512e8a9c4d58c2c3c1042271b4b2e616a307b6c69b7fc289b23eac676",
+      "source_path": "public/input/spend.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/active_rules.json",
+      "bytes": 182,
+      "sha256": "e4d38fab2f52b3e8c8e61d588ce8099be9f977c0cee00a8710960d5983256d85",
+      "source_path": "steps/stage-01/workdir/active_rules.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/decision_register.json",
+      "bytes": 3195,
+      "sha256": "7f3c5ca460fa34fcdb8ff198b2e43a2ae400301b2bb59f557cf6ae9d4bf6b483",
+      "source_path": "steps/stage-01/workdir/decision_register.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/governance.json",
+      "bytes": 2327,
+      "sha256": "0b14d7313d62bb8366b06e106fecdb168ff242959bd70d7c963f769d0b8b04dd",
+      "source_path": "steps/stage-01/workdir/governance.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/scope_request.json",
+      "bytes": 334,
+      "sha256": "572452e1adf6325b364625a6776cbf92f74bd9ca0b8d437ed30fec9761761726",
+      "source_path": "steps/stage-01/workdir/scope_request.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/spend.csv",
+      "bytes": 16019,
+      "sha256": "dcab8fb512e8a9c4d58c2c3c1042271b4b2e616a307b6c69b7fc289b23eac676",
+      "source_path": "steps/stage-01/workdir/spend.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/active_rules.json",
+      "bytes": 182,
+      "sha256": "cafc06c5047e52f47a8f2689dbc3a240f7105d10ad25c968e077f13753928701",
+      "source_path": "steps/stage-02/workdir/active_rules.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/decision_register.json",
+      "bytes": 3195,
+      "sha256": "1dd4b248ec981d650d8e1e2ada54c49574bf8a1051a6e10d3392a963c317017a",
+      "source_path": "steps/stage-02/workdir/decision_register.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/governance.json",
+      "bytes": 2327,
+      "sha256": "0b14d7313d62bb8366b06e106fecdb168ff242959bd70d7c963f769d0b8b04dd",
+      "source_path": "steps/stage-02/workdir/governance.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/months/spend-2026-05.csv",
+      "bytes": 39609,
+      "sha256": "d562d29015b51874fa8451a367ef4f7e783bf273a7c13a039adae4feaeeddea0",
+      "source_path": "steps/stage-02/workdir/months/spend-2026-05.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/months/spend-2026-06.csv",
+      "bytes": 58030,
+      "sha256": "07c7b163c48b30c5734ea76a88570db2ae13e4758888778e004b86aea42e5534",
+      "source_path": "steps/stage-02/workdir/months/spend-2026-06.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/months/spend-2026-07.csv",
+      "bytes": 73007,
+      "sha256": "6f9c018ca2e0a7ebf5211b4212a9a71879005edf6d7beb143ca51a4b10904cec",
+      "source_path": "steps/stage-02/workdir/months/spend-2026-07.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/scope_request.json",
+      "bytes": 334,
+      "sha256": "a884158c5349233644baf0c7f794f523bfcd78b10efdbb19f0aff3e60680f230",
+      "source_path": "steps/stage-02/workdir/scope_request.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/spend.csv",
+      "bytes": 16019,
+      "sha256": "dcab8fb512e8a9c4d58c2c3c1042271b4b2e616a307b6c69b7fc289b23eac676",
+      "source_path": "steps/stage-02/workdir/spend.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/active_rules.json",
+      "bytes": 182,
+      "sha256": "925e07a5406a1e7e6bf3719f4430c0598e2f965f5cd5537d5dc5a85fce78335b",
+      "source_path": "steps/stage-03/workdir/active_rules.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/decision_register.json",
+      "bytes": 3195,
+      "sha256": "1dd4b248ec981d650d8e1e2ada54c49574bf8a1051a6e10d3392a963c317017a",
+      "source_path": "steps/stage-03/workdir/decision_register.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/governance.json",
+      "bytes": 2327,
+      "sha256": "0b14d7313d62bb8366b06e106fecdb168ff242959bd70d7c963f769d0b8b04dd",
+      "source_path": "steps/stage-03/workdir/governance.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/months/spend-2025-08.csv",
+      "bytes": 41116,
+      "sha256": "8c2f30b63554b88d8f13f399a9c0f68636b698aee38ae7f3d4f8ffd86b2280db",
+      "source_path": "steps/stage-03/workdir/months/spend-2025-08.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/months/spend-2025-09.csv",
+      "bytes": 55474,
+      "sha256": "5be0800d42de7a4484430d1156e0601b317583d20bc567d2245ffa6f1cc7c208",
+      "source_path": "steps/stage-03/workdir/months/spend-2025-09.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/months/spend-2025-10.csv",
+      "bytes": 73118,
+      "sha256": "d373000321b2ab9b1ae45c63f5a23503499fae52694fe21a7be2d1056a198227",
+      "source_path": "steps/stage-03/workdir/months/spend-2025-10.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/months/spend-2025-11.csv",
+      "bytes": 66769,
+      "sha256": "d5c8699693d1f689de3897acbc29eb79caa28ec579d7813a7c9e37ead4a666b9",
+      "source_path": "steps/stage-03/workdir/months/spend-2025-11.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/months/spend-2025-12.csv",
+      "bytes": 51494,
+      "sha256": "841a2ee7e9a6589a4025d67a6266f3f9fda55869441cc682afb51777ecb63d57",
+      "source_path": "steps/stage-03/workdir/months/spend-2025-12.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/months/spend-2026-01.csv",
+      "bytes": 80882,
+      "sha256": "614f2a338904cbe60eb95627c1cafa401a738cee64abdada95da2340b2fca375",
+      "source_path": "steps/stage-03/workdir/months/spend-2026-01.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/scope_request.json",
+      "bytes": 334,
+      "sha256": "a884158c5349233644baf0c7f794f523bfcd78b10efdbb19f0aff3e60680f230",
+      "source_path": "steps/stage-03/workdir/scope_request.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/spend.csv",
+      "bytes": 16019,
+      "sha256": "dcab8fb512e8a9c4d58c2c3c1042271b4b2e616a307b6c69b7fc289b23eac676",
+      "source_path": "steps/stage-03/workdir/spend.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/active_rules.json",
+      "bytes": 182,
+      "sha256": "b32a3e31a4e5dad490df574b2e519798f4176fc03a2187817a0a795ca1926df8",
+      "source_path": "steps/stage-04/workdir/active_rules.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/decision_register.json",
+      "bytes": 3691,
+      "sha256": "fbfce55f44a05cdd256e147e0c19d46c0ddac01176930acb8511a6be813e54b6",
+      "source_path": "steps/stage-04/workdir/decision_register.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/governance.json",
+      "bytes": 2327,
+      "sha256": "0b14d7313d62bb8366b06e106fecdb168ff242959bd70d7c963f769d0b8b04dd",
+      "source_path": "steps/stage-04/workdir/governance.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/months/spend-2026-02.csv",
+      "bytes": 57157,
+      "sha256": "65b9ce5408ec123036c3e800f59ec4d115eb1bcb996d4558997413f9eb35012f",
+      "source_path": "steps/stage-04/workdir/months/spend-2026-02.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/months/spend-2026-03.csv",
+      "bytes": 61317,
+      "sha256": "a21c8678a742a09b329206d9f003cb0d85a9afc92ece8158830c2be3b6188bc0",
+      "source_path": "steps/stage-04/workdir/months/spend-2026-03.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/months/spend-2026-04.csv",
+      "bytes": 51402,
+      "sha256": "5e53dacb712ad564fb388b39396b4c52fa3c14a27a63735a9a436a77aeccefae",
+      "source_path": "steps/stage-04/workdir/months/spend-2026-04.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/scope_request.json",
+      "bytes": 393,
+      "sha256": "576ce3d9e7084d57afa1b5a73f144289d4593129a62703518a7e2573fa562d7a",
+      "source_path": "steps/stage-04/workdir/scope_request.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-04/inputs/spend.csv",
+      "bytes": 16019,
+      "sha256": "dcab8fb512e8a9c4d58c2c3c1042271b4b2e616a307b6c69b7fc289b23eac676",
+      "source_path": "steps/stage-04/workdir/spend.csv"
+    }
+  ],
+  "new_deliverable_required": false,
+  "original_source_dates_unchanged": true,
+  "schema": "complete-fixed-opening-programme-v1",
+  "task_id": "CB-R2-021"
+}

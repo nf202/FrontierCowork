@@ -1,0 +1,345 @@
+{
+  "task_id": "CB-R2-038",
+  "scope": "independent source and public-contract pre-review; not runnable task acceptance",
+  "decision": "PASS_WITH_CONDITIONS_five_source_fields_and_notice_url_relationships_only",
+  "source_files": [
+    {
+      "file": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q1.response",
+      "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv",
+      "download_receipt": "docs/research/20261029-real50-v2/source-review/replacements/fsa-recalls-2019-q1.receipt.json",
+      "sha256": "1cd77eb6f3d73950a53bf857fbfd7f7e146707dafd61ff4628515b1ade3f0522",
+      "rows": 23
+    },
+    {
+      "file": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q2.response",
+      "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv",
+      "download_receipt": "docs/research/20261029-real50-v2/source-review/replacements/fsa-recalls-2019-q2.receipt.json",
+      "sha256": "3f904ff696a80c1ed8d88dc3d5fb1dd91ac9f8d82aca0f96e50da9e79baa3b4c",
+      "rows": 13
+    }
+  ],
+  "cleaned_file": "docs/materials/20261029-business-real50-v2/cleaned/fsa-recalls.csv",
+  "cleaned_sha256": "656b0f4e0ac391e89941e0b0a7561a1f74e39cb68dcc130a08df9de29c6f1fa9",
+  "prior_review_sha256": "b2554f5f16867eed36761d3d7dc72e8773ca46923f002d4d56c49af2c69cc81f",
+  "selected_records": 5,
+  "source_fields_checked": 25,
+  "field_equality_comparisons": 50,
+  "mismatches": [],
+  "notice_families": 3,
+  "records": [
+    {
+      "source_file": "fsa-recalls-2019-q1.response",
+      "source_row": 20,
+      "row_number_semantics": "1-based data record excluding header; not physical text line",
+      "fields": {
+        "DescriptionOfIncident": "P & B Foods recalls Heera Chilli Powder Extra Hot because of the presence of salmonella",
+        "ActionTaken": "Recalled",
+        "RiskToConsumers": "The presence of salmonella in the product listed above. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+        "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-30-2019",
+        "IssuedDate": "2019-06-27"
+      },
+      "notice_id": "fsa-prin-30-2019",
+      "notice_family_derived_from_url": "fsa-prin-30-2019",
+      "field_checks": [
+        {
+          "field": "DescriptionOfIncident",
+          "raw_value": "P & B Foods recalls Heera Chilli Powder Extra Hot because of the presence of salmonella",
+          "cleaned_value": "P & B Foods recalls Heera Chilli Powder Extra Hot because of the presence of salmonella",
+          "prior_review_value": "P & B Foods recalls Heera Chilli Powder Extra Hot because of the presence of salmonella",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "ActionTaken",
+          "raw_value": "Recalled",
+          "cleaned_value": "Recalled",
+          "prior_review_value": "Recalled",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "RiskToConsumers",
+          "raw_value": "The presence of salmonella in the product listed above. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+          "cleaned_value": "The presence of salmonella in the product listed above. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+          "prior_review_value": "The presence of salmonella in the product listed above. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "LinkToNotice",
+          "raw_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-30-2019",
+          "cleaned_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-30-2019",
+          "prior_review_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-30-2019",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "IssuedDate",
+          "raw_value": "2019-06-27",
+          "cleaned_value": "2019-06-27",
+          "prior_review_value": "2019-06-27",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        }
+      ]
+    },
+    {
+      "source_file": "fsa-recalls-2019-q1.response",
+      "source_row": 21,
+      "row_number_semantics": "1-based data record excluding header; not physical text line",
+      "fields": {
+        "DescriptionOfIncident": "Iceland recalls 60 Crispy Chicken Dippers as they may contain pieces of hard plastic",
+        "ActionTaken": "Recalled",
+        "RiskToConsumers": "This product may contain pieces of hard plastic which makes the product unsafe to eat.",
+        "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2019",
+        "IssuedDate": "2019-06-28"
+      },
+      "notice_id": "fsa-prin-31-2019",
+      "notice_family_derived_from_url": "fsa-prin-31-2019",
+      "field_checks": [
+        {
+          "field": "DescriptionOfIncident",
+          "raw_value": "Iceland recalls 60 Crispy Chicken Dippers as they may contain pieces of hard plastic",
+          "cleaned_value": "Iceland recalls 60 Crispy Chicken Dippers as they may contain pieces of hard plastic",
+          "prior_review_value": "Iceland recalls 60 Crispy Chicken Dippers as they may contain pieces of hard plastic",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "ActionTaken",
+          "raw_value": "Recalled",
+          "cleaned_value": "Recalled",
+          "prior_review_value": "Recalled",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "RiskToConsumers",
+          "raw_value": "This product may contain pieces of hard plastic which makes the product unsafe to eat.",
+          "cleaned_value": "This product may contain pieces of hard plastic which makes the product unsafe to eat.",
+          "prior_review_value": "This product may contain pieces of hard plastic which makes the product unsafe to eat.",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "LinkToNotice",
+          "raw_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2019",
+          "cleaned_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2019",
+          "prior_review_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2019",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "IssuedDate",
+          "raw_value": "2019-06-28",
+          "cleaned_value": "2019-06-28",
+          "prior_review_value": "2019-06-28",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        }
+      ]
+    },
+    {
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": 1,
+      "row_number_semantics": "1-based data record excluding header; not physical text line",
+      "fields": {
+        "DescriptionOfIncident": "P & B Foods extends its recall of Heera Chilli Powder Extra Hot because of the presence of salmonella",
+        "ActionTaken": "Recalled",
+        "RiskToConsumers": "The presence of salmonella in the product listed above. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+        "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-30-2019-update-1",
+        "IssuedDate": "2019-07-02"
+      },
+      "notice_id": "fsa-prin-30-2019-update-1",
+      "notice_family_derived_from_url": "fsa-prin-30-2019",
+      "field_checks": [
+        {
+          "field": "DescriptionOfIncident",
+          "raw_value": "P & B Foods extends its recall of Heera Chilli Powder Extra Hot because of the presence of salmonella",
+          "cleaned_value": "P & B Foods extends its recall of Heera Chilli Powder Extra Hot because of the presence of salmonella",
+          "prior_review_value": "P & B Foods extends its recall of Heera Chilli Powder Extra Hot because of the presence of salmonella",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "ActionTaken",
+          "raw_value": "Recalled",
+          "cleaned_value": "Recalled",
+          "prior_review_value": "Recalled",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "RiskToConsumers",
+          "raw_value": "The presence of salmonella in the product listed above. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+          "cleaned_value": "The presence of salmonella in the product listed above. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+          "prior_review_value": "The presence of salmonella in the product listed above. Symptoms caused by salmonella usually include fever, diarrhoea and abdominal cramps.",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "LinkToNotice",
+          "raw_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-30-2019-update-1",
+          "cleaned_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-30-2019-update-1",
+          "prior_review_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-30-2019-update-1",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "IssuedDate",
+          "raw_value": "2019-07-02",
+          "cleaned_value": "2019-07-02",
+          "prior_review_value": "2019-07-02",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        }
+      ]
+    },
+    {
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": 2,
+      "row_number_semantics": "1-based data record excluding header; not physical text line",
+      "fields": {
+        "DescriptionOfIncident": "Iceland recalls 60 Crispy Chicken Dippers as they may contain pieces of hard plastic",
+        "ActionTaken": "Recalled",
+        "RiskToConsumers": "This product may contain pieces of hard plastic which makes the product unsafe to eat.",
+        "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2019-update-1",
+        "IssuedDate": "2019-07-15"
+      },
+      "notice_id": "fsa-prin-31-2019-update-1",
+      "notice_family_derived_from_url": "fsa-prin-31-2019",
+      "field_checks": [
+        {
+          "field": "DescriptionOfIncident",
+          "raw_value": "Iceland recalls 60 Crispy Chicken Dippers as they may contain pieces of hard plastic",
+          "cleaned_value": "Iceland recalls 60 Crispy Chicken Dippers as they may contain pieces of hard plastic",
+          "prior_review_value": "Iceland recalls 60 Crispy Chicken Dippers as they may contain pieces of hard plastic",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "ActionTaken",
+          "raw_value": "Recalled",
+          "cleaned_value": "Recalled",
+          "prior_review_value": "Recalled",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "RiskToConsumers",
+          "raw_value": "This product may contain pieces of hard plastic which makes the product unsafe to eat.",
+          "cleaned_value": "This product may contain pieces of hard plastic which makes the product unsafe to eat.",
+          "prior_review_value": "This product may contain pieces of hard plastic which makes the product unsafe to eat.",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "LinkToNotice",
+          "raw_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2019-update-1",
+          "cleaned_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2019-update-1",
+          "prior_review_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-31-2019-update-1",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "IssuedDate",
+          "raw_value": "2019-07-15",
+          "cleaned_value": "2019-07-15",
+          "prior_review_value": "2019-07-15",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        }
+      ]
+    },
+    {
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": 3,
+      "row_number_semantics": "1-based data record excluding header; not physical text line",
+      "fields": {
+        "DescriptionOfIncident": "Tesco recalls 4 flavours of Tesco Finest Fruit Presse because of fermentation",
+        "ActionTaken": "Recalled",
+        "RiskToConsumers": "Spoilage of the products. The products potentially present a risk to health because they have fermented and as a result pressure may have built up in the bottles which could cause them to explode.",
+        "LinkToNotice": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-34-2019",
+        "IssuedDate": "2019-07-22"
+      },
+      "notice_id": "fsa-prin-34-2019",
+      "notice_family_derived_from_url": "fsa-prin-34-2019",
+      "field_checks": [
+        {
+          "field": "DescriptionOfIncident",
+          "raw_value": "Tesco recalls 4 flavours of Tesco Finest Fruit Presse because of fermentation",
+          "cleaned_value": "Tesco recalls 4 flavours of Tesco Finest Fruit Presse because of fermentation",
+          "prior_review_value": "Tesco recalls 4 flavours of Tesco Finest Fruit Presse because of fermentation",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "ActionTaken",
+          "raw_value": "Recalled",
+          "cleaned_value": "Recalled",
+          "prior_review_value": "Recalled",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "RiskToConsumers",
+          "raw_value": "Spoilage of the products. The products potentially present a risk to health because they have fermented and as a result pressure may have built up in the bottles which could cause them to explode.",
+          "cleaned_value": "Spoilage of the products. The products potentially present a risk to health because they have fermented and as a result pressure may have built up in the bottles which could cause them to explode.",
+          "prior_review_value": "Spoilage of the products. The products potentially present a risk to health because they have fermented and as a result pressure may have built up in the bottles which could cause them to explode.",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "LinkToNotice",
+          "raw_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-34-2019",
+          "cleaned_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-34-2019",
+          "prior_review_value": "https://www.food.gov.uk/news-alerts/alert/fsa-prin-34-2019",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        },
+        {
+          "field": "IssuedDate",
+          "raw_value": "2019-07-22",
+          "cleaned_value": "2019-07-22",
+          "prior_review_value": "2019-07-22",
+          "cleaned_exact_match": true,
+          "prior_review_exact_match": true
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "fsa-prin-30-2019-update-1",
+      "to": "fsa-prin-30-2019",
+      "relation": "same_notice_url_family_update",
+      "url_suffix_evidence": true,
+      "published_later": true,
+      "title_explicit_extension": true,
+      "same_description": false,
+      "does_not_prove": [
+        "exact changed lots",
+        "quantity expansion",
+        "affected inventory",
+        "legal or operational closure"
+      ]
+    },
+    {
+      "from": "fsa-prin-31-2019-update-1",
+      "to": "fsa-prin-31-2019",
+      "relation": "same_notice_url_family_update",
+      "url_suffix_evidence": true,
+      "published_later": true,
+      "title_explicit_extension": false,
+      "same_description": true,
+      "does_not_prove": [
+        "exact changed lots",
+        "quantity expansion",
+        "affected inventory",
+        "legal or operational closure"
+      ]
+    }
+  ],
+  "distinct_notice": "fsa-prin-34-2019",
+  "limit": "Three derived notice families, not proof of three independent epidemiological incidents. Staff messages, native Issue objects and business directives must be labeled constructed."
+}

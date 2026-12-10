@@ -1,0 +1,1047 @@
+{
+  "source_id": "S13",
+  "provider": "OpenAlex",
+  "source_family": "openalex_battery_recycling_title_queries_2018_2024",
+  "retrieval_version": "2026-11-02 frozen sequential API requests, not a dated global snapshot",
+  "assets": [
+    {
+      "asset": "license.html",
+      "requested_url": "https://help.openalex.org/hc/en-us/articles/24397285563671-License",
+      "params": null,
+      "utc": "2026-11-02T09:31:47.960680+00:00",
+      "status": 200,
+      "final_url": "https://help.openalex.org/how-to/",
+      "sha256": "7fddadbf655ae05daf921af192eccbbd5487ab0b25de101770d578ea70f71633",
+      "bytes": 36733,
+      "content_type": "text/html; charset=utf-8",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "navigation/index only; not permission evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "overview.html",
+      "requested_url": "https://docs.openalex.org",
+      "params": null,
+      "utc": "2026-11-02T09:31:48.141825+00:00",
+      "status": 200,
+      "final_url": "https://help.openalex.org/",
+      "sha256": "4da0d6bd341a2db9ce877ea6fcd78d15908150f09d83b02fa43c2e8845c37077",
+      "bytes": 20753,
+      "content_type": "text/html; charset=utf-8",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "navigation/index only; not permission evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "github_readme.txt",
+      "requested_url": "https://raw.githubusercontent.com/ourresearch/openalex-docs/main/README.md",
+      "params": null,
+      "utc": "2026-11-02T09:31:48.361687+00:00",
+      "status": 200,
+      "final_url": "https://raw.githubusercontent.com/ourresearch/openalex-docs/main/README.md",
+      "sha256": "fa22f2a779d5d64496d6da91b153aa5c9c9316d32a011a12d83590a13e89298b",
+      "bytes": 4005,
+      "content_type": "text/plain; charset=utf-8",
+      "role": "official_documentation_original",
+      "interpretation": "official repository CC0 statement, older authentication guidance not used",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "q1_page001.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "cursor": "*"
+      },
+      "utc": "2026-11-02T09:31:48.595456+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&cursor=%2A",
+      "sha256": "764b07dd1484d1a49d1ec7c0433ab6bf0af08c33b53daf73e44a2b516a9bb54e",
+      "bytes": 144520,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_page002.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "cursor": "Ils0OS4wNjU3OCwgMTcwNDA2NzIwMDAwMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c0NDAzMTkwNTUzJ10i"
+      },
+      "utc": "2026-11-02T09:31:49.137882+00:00",
+      "status": 401,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&cursor=Ils0OS4wNjU3OCwgMTcwNDA2NzIwMDAwMCwgJ2h0dHBzOi8vb3BlbmFsZXgub3JnL1c0NDAzMTkwNTUzJ10i",
+      "sha256": "6657336d7055d70c8262369739e0dffa349947cc54ac79ccc740820da9fdc98f",
+      "bytes": 177,
+      "content_type": "application/json",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "q2_page001.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "cursor": "*"
+      },
+      "utc": "2026-11-02T09:31:49.229551+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&cursor=%2A",
+      "sha256": "e891c655d3c70f4f653d9e283b4007ba8d68d9d31489123bbab7e3f906d01b53",
+      "bytes": 147218,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q2_page002.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "cursor": "IlsxOC42MzYxNzMsIDE2NjQ5MjgwMDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDMwMjAxMTk5NSddIg=="
+      },
+      "utc": "2026-11-02T09:31:49.885555+00:00",
+      "status": 401,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&cursor=IlsxOC42MzYxNzMsIDE2NjQ5MjgwMDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XNDMwMjAxMTk5NSddIg%3D%3D",
+      "sha256": "6657336d7055d70c8262369739e0dffa349947cc54ac79ccc740820da9fdc98f",
+      "bytes": 177,
+      "content_type": "application/json",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "q3_page001.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:cathode recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "cursor": "*"
+      },
+      "utc": "2026-11-02T09:31:49.995277+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Acathode+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&cursor=%2A",
+      "sha256": "39a65a9e4a6dec598812c731e890767af5644a345a6f159e2ce37568cd379240",
+      "bytes": 149087,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q3_page002.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:cathode recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "cursor": "IlsxNi4wNDA0MDMsIDE1MjM1Nzc2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMjgwNzIxNjk3MiddIg=="
+      },
+      "utc": "2026-11-02T09:31:50.666392+00:00",
+      "status": 401,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Acathode+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&cursor=IlsxNi4wNDA0MDMsIDE1MjM1Nzc2MDAwMDAsICdodHRwczovL29wZW5hbGV4Lm9yZy9XMjgwNzIxNjk3MiddIg%3D%3D",
+      "sha256": "6657336d7055d70c8262369739e0dffa349947cc54ac79ccc740820da9fdc98f",
+      "bytes": 177,
+      "content_type": "application/json",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "q1_basic002.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 2
+      },
+      "utc": "2026-11-02T09:32:39.844126+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=2",
+      "sha256": "bd3df0c73e39406b612d33fb0875e7526e75878a7b1395361f746e403675d357",
+      "bytes": 149543,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic003.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 3
+      },
+      "utc": "2026-11-02T09:32:40.470881+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=3",
+      "sha256": "2f71f52ca2db9ebb6e5b09ed51d71a09cf560babc71ad7f97290913d8f0d1428",
+      "bytes": 154156,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic004.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 4
+      },
+      "utc": "2026-11-02T09:32:40.942571+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=4",
+      "sha256": "17c8fa24ff59f2ffa38a6b55244be7a6c4ecb5b9b205fb29dea5f61ef72a73bc",
+      "bytes": 152052,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic005.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 5
+      },
+      "utc": "2026-11-02T09:32:41.764503+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=5",
+      "sha256": "c8240ad3c3b1f842b1d246482354093687bb96055059ae48fe915c4b01e24935",
+      "bytes": 145916,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic006.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 6
+      },
+      "utc": "2026-11-02T09:32:42.334510+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=6",
+      "sha256": "6562046092bcfcdd01a18ed9ada8ae07d660459cafe1e60bc23f786852535245",
+      "bytes": 147331,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic007.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 7
+      },
+      "utc": "2026-11-02T09:32:43.015786+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=7",
+      "sha256": "dea593205ab0fa7d19cbd8857815d175ac1c3c072dcb49dcc1266ef9db77658b",
+      "bytes": 149038,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic008.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 8
+      },
+      "utc": "2026-11-02T09:32:43.685694+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=8",
+      "sha256": "08760ce7ee2a0db73a545fab3a2c46fa8b87eae8f4ce655a3f4d97ffc69757f2",
+      "bytes": 151812,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic009.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 9
+      },
+      "utc": "2026-11-02T09:32:44.277653+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=9",
+      "sha256": "212f099281df3d042d79556ae2952242ffc20e3630681c4165b61a7fe9f365d3",
+      "bytes": 152600,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic010.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 10
+      },
+      "utc": "2026-11-02T09:32:44.859981+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=10",
+      "sha256": "143df8ba01f975d31f0299a44beda471763cc20d7512ff6407f5eee181026a14",
+      "bytes": 154445,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic011.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 11
+      },
+      "utc": "2026-11-02T09:32:45.459106+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=11",
+      "sha256": "862dd2fac2a972b7b388ab6e05e13b41cc775d4fc9a5d718a60eafdb2df762c5",
+      "bytes": 156001,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic012.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 12
+      },
+      "utc": "2026-11-02T09:32:46.080281+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=12",
+      "sha256": "c8bdebb5944014a1cb266e41b7dc24b35a0700ef04bc96e17de45a5d7b4e1832",
+      "bytes": 157442,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic013.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 13
+      },
+      "utc": "2026-11-02T09:32:46.654246+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=13",
+      "sha256": "38038d39baa27442008171ce5d906e5e40132dd81c768508a52de0b6b32aa819",
+      "bytes": 161000,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q1_basic014.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:battery recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 14
+      },
+      "utc": "2026-11-02T09:32:47.511330+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Abattery+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=14",
+      "sha256": "a93cab4b2260b3c448b77a78fbec582e67174c2e7f8b7a89dd0af56b72c2c2ba",
+      "bytes": 51198,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q2_basic002.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 2
+      },
+      "utc": "2026-11-02T09:32:48.049926+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=2",
+      "sha256": "c4c4686b1e9857913b9045d01f5c98a78a1756b92ba2d117e986b5684f0307bb",
+      "bytes": 147386,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q2_basic003.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 3
+      },
+      "utc": "2026-11-02T09:32:48.713052+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=3",
+      "sha256": "cd0af987f1341ccb9abb6117b2ed6960440f621f309381d49d8c15674685ad4e",
+      "bytes": 148843,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q2_basic004.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 4
+      },
+      "utc": "2026-11-02T09:32:49.299929+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=4",
+      "sha256": "8e97df04ef28fc530560005d4e7d3fe3d03fd88910d7ce207bb4d168afc523d1",
+      "bytes": 152080,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q2_basic005.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 5
+      },
+      "utc": "2026-11-02T09:32:49.924751+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=5",
+      "sha256": "ca5f37cf83fc5cc38c74ad5d43432bddce292c263a2deea54acdcdea4c36ccd5",
+      "bytes": 152887,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q2_basic006.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 6
+      },
+      "utc": "2026-11-02T09:32:50.560932+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=6",
+      "sha256": "5df8da4acf3a481fa29338a37727c895c3201979eb5795bedae74ca8d367c339",
+      "bytes": 154654,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q2_basic007.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 7
+      },
+      "utc": "2026-11-02T09:32:51.168982+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=7",
+      "sha256": "95828b0cec99ac1108162e256d2a75b73652ffd1fc459c37b3e40732f0dc6407",
+      "bytes": 158096,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q2_basic008.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:lithium recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 8
+      },
+      "utc": "2026-11-02T09:32:51.668850+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Alithium+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=8",
+      "sha256": "c529fa20a7b76928a578acdf94204b3122d22b7d9e8dbb698aca09363d977cc8",
+      "bytes": 74740,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q3_basic002.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:cathode recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 2
+      },
+      "utc": "2026-11-02T09:32:52.126073+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Acathode+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=2",
+      "sha256": "859743d9951eaf1063fcb0c4bd50be60de6057a3f4a1d331fa99aa526028c239",
+      "bytes": 154079,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "q3_basic003.json",
+      "requested_url": "https://api.openalex.org/works",
+      "params": {
+        "filter": "title.search:cathode recycling,from_publication_date:2018-01-01,to_publication_date:2024-12-31",
+        "select": "id,doi,title,publication_year,publication_date,type,is_retracted,cited_by_count,primary_topic",
+        "per-page": 200,
+        "page": 3
+      },
+      "utc": "2026-11-02T09:32:52.784741+00:00",
+      "status": 200,
+      "final_url": "https://api.openalex.org/works?filter=title.search%3Acathode+recycling%2Cfrom_publication_date%3A2018-01-01%2Cto_publication_date%3A2024-12-31&select=id%2Cdoi%2Ctitle%2Cpublication_year%2Cpublication_date%2Ctype%2Cis_retracted%2Ccited_by_count%2Cprimary_topic&per-page=200&page=3",
+      "sha256": "d810ba09dea0459e4144f3272e9a0942df680e08c679993e163c51ec27edf5df",
+      "bytes": 87377,
+      "content_type": "application/json",
+      "role": "official_metadata_original",
+      "interpretation": "official selected-field work metadata; complete basic pages",
+      "delivered": true,
+      "purpose": "screening, deduplication, publication-year/type evidence",
+      "rights": {
+        "internal_evaluation": "allowed",
+        "training": "allowed",
+        "redistribution": "allowed",
+        "basis": "OpenAlex metadata CC0; no abstracts/fulltext included"
+      }
+    },
+    {
+      "asset": "llms.txt",
+      "requested_url": "https://help.openalex.org/llms.txt",
+      "params": null,
+      "utc": "2026-11-02T09:33:18.260982+00:00",
+      "status": 200,
+      "final_url": "https://help.openalex.org/llms.txt",
+      "sha256": "a3621cb8b46d16b393557ee7803cd1cb9528ea8027c9107e16a70ecda9526626",
+      "bytes": 36680,
+      "content_type": "text/plain; charset=utf-8",
+      "role": "official_documentation_original",
+      "interpretation": "navigation/index only; not permission evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "doc_53.md",
+      "requested_url": "https://help.openalex.org/how-to/search-strategies-from-other-databases/.md",
+      "params": null,
+      "utc": "2026-11-02T09:33:18.362936+00:00",
+      "status": 404,
+      "final_url": "https://help.openalex.org/how-to/search-strategies-from-other-databases/.md",
+      "sha256": "a8ee1a87b64868b3316e6412d79d8e09765a507209b55d8146fe338171b49af4",
+      "bytes": 15705,
+      "content_type": "text/html; charset=utf-8",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "doc_54.md",
+      "requested_url": "https://help.openalex.org/how-to/searching/.md",
+      "params": null,
+      "utc": "2026-11-02T09:33:18.514074+00:00",
+      "status": 404,
+      "final_url": "https://help.openalex.org/how-to/searching/.md",
+      "sha256": "a8ee1a87b64868b3316e6412d79d8e09765a507209b55d8146fe338171b49af4",
+      "bytes": 15705,
+      "content_type": "text/html; charset=utf-8",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "doc_123.md",
+      "requested_url": "https://help.openalex.org/data/licenses/.md",
+      "params": null,
+      "utc": "2026-11-02T09:33:18.648870+00:00",
+      "status": 404,
+      "final_url": "https://help.openalex.org/data/licenses/.md",
+      "sha256": "a8ee1a87b64868b3316e6412d79d8e09765a507209b55d8146fe338171b49af4",
+      "bytes": 15705,
+      "content_type": "text/html; charset=utf-8",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "doc_124.md",
+      "requested_url": "https://help.openalex.org/data/locations/.md",
+      "params": null,
+      "utc": "2026-11-02T09:33:18.785618+00:00",
+      "status": 404,
+      "final_url": "https://help.openalex.org/data/locations/.md",
+      "sha256": "a8ee1a87b64868b3316e6412d79d8e09765a507209b55d8146fe338171b49af4",
+      "bytes": 15705,
+      "content_type": "text/html; charset=utf-8",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "doc_139.md",
+      "requested_url": "https://help.openalex.org/data/vocabulary/.md",
+      "params": null,
+      "utc": "2026-11-02T09:33:18.947758+00:00",
+      "status": 404,
+      "final_url": "https://help.openalex.org/data/vocabulary/.md",
+      "sha256": "a8ee1a87b64868b3316e6412d79d8e09765a507209b55d8146fe338171b49af4",
+      "bytes": 15705,
+      "content_type": "text/html; charset=utf-8",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "doc_146.md",
+      "requested_url": "https://help.openalex.org/data/works/open-access/.md",
+      "params": null,
+      "utc": "2026-11-02T09:33:19.075647+00:00",
+      "status": 404,
+      "final_url": "https://help.openalex.org/data/works/open-access/.md",
+      "sha256": "a8ee1a87b64868b3316e6412d79d8e09765a507209b55d8146fe338171b49af4",
+      "bytes": 15705,
+      "content_type": "text/html; charset=utf-8",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "doc_164.md",
+      "requested_url": "https://help.openalex.org/api/searching/.md",
+      "params": null,
+      "utc": "2026-11-02T09:33:19.209750+00:00",
+      "status": 404,
+      "final_url": "https://help.openalex.org/api/searching/.md",
+      "sha256": "a8ee1a87b64868b3316e6412d79d8e09765a507209b55d8146fe338171b49af4",
+      "bytes": 15705,
+      "content_type": "text/html; charset=utf-8",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "access_current.md",
+      "requested_url": "https://help.openalex.org/access/overview.md",
+      "params": null,
+      "utc": "2026-11-02T09:34:25.216236+00:00",
+      "status": 200,
+      "final_url": "https://help.openalex.org/access/overview.md",
+      "sha256": "e4c37f219eb7bc6053521f49f15de705faa12b4a3b069b5d414eb7eee6bed5df",
+      "bytes": 3756,
+      "content_type": "text/markdown; charset=utf-8",
+      "role": "official_documentation_original",
+      "interpretation": "current official metadata CC0 statement",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "paging_current.md",
+      "requested_url": "https://help.openalex.org/api/paging.md",
+      "params": null,
+      "utc": "2026-11-02T09:34:25.349973+00:00",
+      "status": 200,
+      "final_url": "https://help.openalex.org/api/paging.md",
+      "sha256": "528ee635bef8065f593213c7e3c68194e4db75fc1e09dc74ac07cf0214afbe83",
+      "bytes": 2544,
+      "content_type": "text/markdown; charset=utf-8",
+      "role": "official_documentation_original",
+      "interpretation": "current official pagination semantics",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    },
+    {
+      "asset": "about_current.md",
+      "requested_url": "https://help.openalex.org/data/overview.md",
+      "params": null,
+      "utc": "2026-11-02T09:34:25.471998+00:00",
+      "status": 404,
+      "final_url": "https://help.openalex.org/data/overview.md",
+      "sha256": "a8ee1a87b64868b3316e6412d79d8e09765a507209b55d8146fe338171b49af4",
+      "bytes": 15705,
+      "content_type": "text/html; charset=utf-8",
+      "role": "failed_or_irrelevant_source_attempt",
+      "interpretation": "failed acquisition; not factual or rights evidence",
+      "delivered": false,
+      "purpose": "author provenance/permission audit only",
+      "rights": {
+        "internal_evaluation": "restricted",
+        "training": "pending",
+        "redistribution": "pending",
+        "basis": "author audit retention; no website navigation or branding delivered"
+      }
+    }
+  ],
+  "permission_evidence": [
+    {
+      "path": "sources/batch05/P47/access_current.md",
+      "sha256": "e4c37f219eb7bc6053521f49f15de705faa12b4a3b069b5d414eb7eee6bed5df"
+    },
+    {
+      "path": "sources/batch05/P47/github_readme.txt",
+      "sha256": "fa22f2a779d5d64496d6da91b153aa5c9c9316d32a011a12d83590a13e89298b"
+    }
+  ],
+  "metadata_license": "CC0",
+  "whole_package": {
+    "internal_evaluation": "allowed",
+    "training": "pending",
+    "redistribution": "pending"
+  },
+  "exclusions": "No abstract, full text, website navigation, third-party logos or author contact data delivered. Official license statements retained only in author/source evidence. Whole image/software/font redistribution needs separate clearance."
+}

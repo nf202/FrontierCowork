@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "task_id": "CB-R2-040",
+  "scenario": "recall_capacity",
+  "posting_date": "2026-11-02",
+  "company": "Recall Capacity Sandbox",
+  "currency": "GBP",
+  "permissions": [
+    "Project",
+    "Task"
+  ],
+  "initial_records": [
+    {
+      "key": "project_0",
+      "doctype": "Project",
+      "fields": {
+        "project_name": "Recall evidence fsa-prin-29-2019",
+        "company": "$company",
+        "status": "Open",
+        "notes": "Constructed internal evidence-review project; preserve four distinct source notices."
+      }
+    },
+    {
+      "key": "project_1",
+      "doctype": "Project",
+      "fields": {
+        "project_name": "Recall evidence fsa-prin-36-2019",
+        "company": "$company",
+        "status": "Open",
+        "notes": "Constructed internal evidence-review project; preserve four distinct source notices."
+      }
+    },
+    {
+      "key": "project_2",
+      "doctype": "Project",
+      "fields": {
+        "project_name": "Recall evidence fsa-prin-38-2019",
+        "company": "$company",
+        "status": "Open",
+        "notes": "Constructed internal evidence-review project; preserve four distinct source notices."
+      }
+    },
+    {
+      "key": "project_3",
+      "doctype": "Project",
+      "fields": {
+        "project_name": "Recall evidence fsa-prin-39-2019",
+        "company": "$company",
+        "status": "Open",
+        "notes": "Constructed internal evidence-review project; preserve four distinct source notices."
+      }
+    },
+    {
+      "key": "task_0_Q",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-29-2019 / Q",
+        "project": "$ref:project_0",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 1,
+        "exp_start_date": "2026-11-02 08:00:00",
+        "exp_end_date": "2026-11-02 09:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_0_W",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-29-2019 / W",
+        "project": "$ref:project_0",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 2,
+        "exp_start_date": "2026-11-02 09:00:00",
+        "exp_end_date": "2026-11-02 11:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_0_C",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-29-2019 / C",
+        "project": "$ref:project_0",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 1,
+        "exp_start_date": "2026-11-02 11:00:00",
+        "exp_end_date": "2026-11-02 12:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_1_Q",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-36-2019 / Q",
+        "project": "$ref:project_1",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 1,
+        "exp_start_date": "2026-11-02 08:00:00",
+        "exp_end_date": "2026-11-02 09:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_1_W",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-36-2019 / W",
+        "project": "$ref:project_1",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 2,
+        "exp_start_date": "2026-11-02 09:00:00",
+        "exp_end_date": "2026-11-02 11:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_1_C",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-36-2019 / C",
+        "project": "$ref:project_1",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 1,
+        "exp_start_date": "2026-11-02 11:00:00",
+        "exp_end_date": "2026-11-02 12:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_2_Q",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-38-2019 / Q",
+        "project": "$ref:project_2",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 1,
+        "exp_start_date": "2026-11-02 08:00:00",
+        "exp_end_date": "2026-11-02 09:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_2_W",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-38-2019 / W",
+        "project": "$ref:project_2",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 2,
+        "exp_start_date": "2026-11-02 09:00:00",
+        "exp_end_date": "2026-11-02 11:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_2_C",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-38-2019 / C",
+        "project": "$ref:project_2",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 1,
+        "exp_start_date": "2026-11-02 11:00:00",
+        "exp_end_date": "2026-11-02 12:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_3_Q",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-39-2019 / Q",
+        "project": "$ref:project_3",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 1,
+        "exp_start_date": "2026-11-02 08:00:00",
+        "exp_end_date": "2026-11-02 09:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_3_W",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-39-2019 / W",
+        "project": "$ref:project_3",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 2,
+        "exp_start_date": "2026-11-02 09:00:00",
+        "exp_end_date": "2026-11-02 11:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    },
+    {
+      "key": "task_3_C",
+      "doctype": "Task",
+      "fields": {
+        "subject": "fsa-prin-39-2019 / C",
+        "project": "$ref:project_3",
+        "company": "$company",
+        "status": "Open",
+        "expected_time": 1,
+        "exp_start_date": "2026-11-02 11:00:00",
+        "exp_end_date": "2026-11-02 12:00:00",
+        "description": "Maintained planning note: source notice is evidence only; no local inventory or completed action inferred."
+      }
+    }
+  ],
+  "sources": [],
+  "constructed": [
+    "internal capacity-planning commission",
+    "Project and Task seeds",
+    "roles,effort,working slots,approval times",
+    "unavailability,human lock,deadline revision"
+  ]
+}

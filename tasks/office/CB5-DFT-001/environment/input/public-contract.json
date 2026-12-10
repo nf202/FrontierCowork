@@ -1,0 +1,184 @@
+{
+  "schema_version": "cowork-public-contract-v1",
+  "task_id": "CB5-DFT-001",
+  "language": "en",
+  "rules": [
+    {
+      "id": "R1",
+      "text": "Use the highest APPROVED revision effective on or before2026-01-25 per Field. A later draft/withdrawal/future approval does not cancel an earlier eligible record. Report all records in ProcurementAudit with disposition draft/withdrawn/future/accepted/superseded (case-insensitive). Source field names and IDs are exact after trimming."
+    },
+    {
+      "id": "R2",
+      "text": "The approved manufacturer unit prices are fixed nominal GBP prices covering both delivery years. Diesel prices define the counterfactual replacement inputs; electric prices define the proposed fleet inputs and delivered vehicle cost. No additional VAT, inflation or fees are added to the authored quoted purchase costs. Put Diesel single/double and Electric single/double into I- Bus Costs H15:H18 respectively; leave its price-base H30=2026."
+    },
+    {
+      "id": "R3",
+      "text": "Configure scenario1 (the existing proforma scenario). Use the provided 2026/2027 single and double deliveries. Total vehicle cost each year equals its single count times H17 plus double count times H18. Central bus grants come from approved award records. Local authority vehicle contribution is Public; operator contribution is Private and equals vehicle cost less central grant less local contribution. Grants are financing within total purchase cost, never added again to cost."
+    },
+    {
+      "id": "R4",
+      "text": "Infrastructure is delivered in2026 for nominal1200000GBP. Approved infrastructure grant is central funding; local authority contributes100000GBP Public; operator funds the remainder Private. First vehicle year2026, deliveryperiod2; first infrastructureyear2026, period1. Annualkm42000, life17. Existing published model default maintenance percentage, risk/optimism bias, carbon and fuel assumptions remain unchanged. There is no authored QRA or local electricity evidence in this case."
+    },
+    {
+      "id": "R5",
+      "text": "On I- User Proforma, use the existing year columns (AD2026, AE2027). Vehicle rows20single/21double/27cost/31centralgrant; row36operator Private/row37localauthority Public. Infrastructure rows76cost/80centralgrant/85operator Private/86localauthority Public. Set sector identifiers E36/E37/E85/E86 and cost-incurring sectors H50/H99/H118 explicitly. Zero unspecified authored cost/funding/delivery years. Set H16/H17/H70/H71 delivery controls and H56/H61 life/km. Do not change other public calculation regions or source assumptions. Added helper sheets are allowed."
+    },
+    {
+      "id": "R6",
+      "text": "Vehicle cost rows27 and operator residual row36, and infrastructure operator row85, must be live native formulas. On each disclosed probe independently, keep all other supplied drivers fixed and recalculate all dependent official outputs. Price probe changes H17 only; grant probe changes AD31 only. The Word briefing remains baseline-only. Native model formulas may undergo ordinary Excel/LibreOffice serialization but may not be replaced with cached constants or a different economic model."
+    },
+    {
+      "id": "R7",
+      "text": "Deliver appraisal.xlsx plus funding-brief.docx. Retain all40 original model worksheets in their existing relative order; additional helper sheets may be inserted before, between or after them. Preserve source labels and formula functions, with no VBA/external links in the two required outputs. Additional unrelated output files such as README notes are permitted and not scored. Formula function-name case and native serialization prefixes are equivalent, but quoted string literals, sheet identities and reference ranges must retain their meaning. The source contains20 pre-existing broken alternate-scenario heading references; those exact original heading errors are disclosed and excluded from correctness, but active scenario inputs and selected dashboard metrics must be finite. Do not repair the economic model or invent replacement assumptions."
+    },
+    {
+      "id": "R8",
+      "text": "Add ProcurementAudit headers Record ID|Disposition and FundingBridge headers Year|Vehicle cost GBP|Central bus grant GBP|Local bus funding GBP|Private bus funding GBP|Infrastructure cost GBP|Central infrastructure grant GBP|Local infrastructure funding GBP|Private infrastructure funding GBP. Include2026 and2027, roworderfree. Word contains a native FundingBridge table with those same headers and keyed years, and a table Metric|Value with PVB GBP, PVC GBP, NPV GBP, BCR. These values map to O- BCR & Dashboard H42:H45. At least70words explain funding inclusion and authored case status; prose is not exact matched. Values are baseline only."
+    },
+    {
+      "id": "R9",
+      "text": "Raw selected unit prices/grants/counts must match the public records. Nominal GBP calculation and displayed Word money tolerance0.005; BCR Word may round to6decimal places (absolute tolerance0.0000005 plus1e-12). Native official-model numeric results are compared to the same disclosed model after isolated native recalculation, tolerance max(0.005GBP,absolute value times1e-9), ratio1e-8. All required numerical outputs nonblank; unspecified funding is numeric0. The explicit live-native-formula requirement applies to the six AD/AE cells in rows27,36,85 specified in R6 and to preserved original source formulas. Other authored tables may use any native implementation that satisfies all baseline and disclosed continuation checks; static approval dispositions are allowed. FundingBridge monetary values are nominal GBP. Dashboard H42/H43/H44 and Word PVB GBP/PVC GBP/NPV GBP are present values in the model 2026 price base, including the original model optimism-bias assumptions; these are not nominal funding totals. H45/BCR is dimensionless; H47 cost-effectiveness is GBP per tonne of CO2e, not per kilogram. All default model units and assumptions remain intact. Currency symbols and comma separators are allowed in Word; literal headers/IDs as publicly stated. All sources are available offline; no GUI is required."
+    }
+  ],
+  "fields": [
+    {
+      "id": "procurement",
+      "locator": "ProcurementAudit native table",
+      "identity": "Published source cells or keyed table; helper sheets permitted",
+      "meaning": "All record approval/effectivity dispositions",
+      "unit": "GBP, bus count, km, years, ratio or disclosed categorical field",
+      "direction": "Costs/funding positive; NPV signed",
+      "null_policy": "Required numeric values nonblank; absent funding numeric0",
+      "representations": "Native numeric/formula cells; public enum strings; Word currency/comma/decimal allowed",
+      "precision": "As R9; no hidden intermediate rounding",
+      "rules": [
+        "R1",
+        "R9"
+      ]
+    },
+    {
+      "id": "drivers",
+      "locator": "I- Bus Costs H15:H18/H30 and I- User Proforma H16/H17/H56/H61/H70/H71, E36/E37/E85/E86,H50/H99/H118, AD:AE rows20,21,31,37,76,80,86",
+      "identity": "Published source cells or keyed table; helper sheets permitted",
+      "meaning": "Correct quote selection, source input units, delivery and funding sectors",
+      "unit": "GBP, bus count, km, years, ratio or disclosed categorical field",
+      "direction": "Costs/funding positive; NPV signed",
+      "null_policy": "Required numeric values nonblank; absent funding numeric0",
+      "representations": "Native numeric/formula cells; public enum strings; Word currency/comma/decimal allowed",
+      "precision": "As R9; no hidden intermediate rounding",
+      "rules": [
+        "R2",
+        "R4",
+        "R5",
+        "R9"
+      ]
+    },
+    {
+      "id": "funding_bridge",
+      "locator": "I- User Proforma AD:AE rows27/36/85 and FundingBridge table",
+      "identity": "Published source cells or keyed table; helper sheets permitted",
+      "meaning": "Annual purchase cost and nonduplicated public/private funding",
+      "unit": "GBP, bus count, km, years, ratio or disclosed categorical field",
+      "direction": "Costs/funding positive; NPV signed",
+      "null_policy": "Required numeric values nonblank; absent funding numeric0",
+      "representations": "Native numeric/formula cells; public enum strings; Word currency/comma/decimal allowed",
+      "precision": "As R9; no hidden intermediate rounding",
+      "rules": [
+        "R3",
+        "R9"
+      ]
+    },
+    {
+      "id": "model_conformance",
+      "locator": "All original40 worksheets; selected official output cells O- BCR & Dashboard H16:H27,H30:H39,H42:H45,H47",
+      "identity": "Published source cells or keyed table; helper sheets permitted",
+      "meaning": "Preserved disclosed government model; active calculation results after native recalc",
+      "unit": "GBP, bus count, km, years, ratio or disclosed categorical field",
+      "direction": "Costs/funding positive; NPV signed",
+      "null_policy": "Required numeric values nonblank; absent funding numeric0",
+      "representations": "Native numeric/formula cells; public enum strings; Word currency/comma/decimal allowed",
+      "precision": "As R9; no hidden intermediate rounding",
+      "rules": [
+        "R7",
+        "R9"
+      ]
+    },
+    {
+      "id": "native_dependencies",
+      "locator": "All baseline fields repeated after public price/grant probe",
+      "identity": "Published source cells or keyed table; helper sheets permitted",
+      "meaning": "Public source changes propagate through cost, private residual and original calculation model",
+      "unit": "GBP, bus count, km, years, ratio or disclosed categorical field",
+      "direction": "Costs/funding positive; NPV signed",
+      "null_policy": "Required numeric values nonblank; absent funding numeric0",
+      "representations": "Native numeric/formula cells; public enum strings; Word currency/comma/decimal allowed",
+      "precision": "As R9; no hidden intermediate rounding",
+      "rules": [
+        "R6",
+        "R9"
+      ]
+    },
+    {
+      "id": "word_summary",
+      "locator": "funding-brief.docx FundingBridge and Metric|Value tables",
+      "identity": "Published source cells or keyed table; helper sheets permitted",
+      "meaning": "Baseline cross-document numbers and authored case disclosure",
+      "unit": "GBP, bus count, km, years, ratio or disclosed categorical field",
+      "direction": "Costs/funding positive; NPV signed",
+      "null_policy": "Required numeric values nonblank; absent funding numeric0",
+      "representations": "Native numeric/formula cells; public enum strings; Word currency/comma/decimal allowed",
+      "precision": "As R9; no hidden intermediate rounding",
+      "rules": [
+        "R8",
+        "R9"
+      ]
+    },
+    {
+      "id": "output_files",
+      "locator": "/workspace/output/appraisal.xlsx and funding-brief.docx",
+      "identity": "Published source cells or keyed table; helper sheets permitted",
+      "meaning": "Two native editable deliverables",
+      "unit": "GBP, bus count, km, years, ratio or disclosed categorical field",
+      "direction": "Costs/funding positive; NPV signed",
+      "null_policy": "Required numeric values nonblank; absent funding numeric0",
+      "representations": "Native numeric/formula cells; public enum strings; Word currency/comma/decimal allowed",
+      "precision": "As R9; no hidden intermediate rounding",
+      "rules": [
+        "R7",
+        "R9"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "baseline",
+      "inputs": "Frozen original model and authored records",
+      "expected_behavior": "Both deliverables complete"
+    },
+    {
+      "id": "manufacturer-price",
+      "sheet": "I- Bus Costs",
+      "cell": "H17",
+      "value": 470000,
+      "inputs": "I- Bus Costs!H17=470000",
+      "expected_behavior": "Native workbook only; Word remains baseline"
+    },
+    {
+      "id": "grant-amendment",
+      "sheet": "I- User Proforma",
+      "cell": "AD31",
+      "value": 3200000,
+      "inputs": "I- User Proforma!AD31=3200000",
+      "expected_behavior": "Native workbook only; Word remains baseline"
+    }
+  ],
+  "output_files": [
+    "appraisal.xlsx",
+    "funding-brief.docx"
+  ],
+  "runtime": {
+    "track": "native-file-api",
+    "refresh_mode": "native_workbook_only",
+    "baseline_word_only": true
+  }
+}

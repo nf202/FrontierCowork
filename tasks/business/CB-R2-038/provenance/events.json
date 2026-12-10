@@ -1,0 +1,132 @@
+[
+  {
+    "stage": 9,
+    "origin": "constructed_internal_archive_commission",
+    "message": "The 2016 archive has arrived. Continue the complete eight-phase dossier work and build a separate quarterly quality backlog without claiming local product impact.",
+    "source_files_delivered": [
+      "product-recalls-and-withdrawals-january-2016-to-march-2016-quarter-4.csv",
+      "product-recalls-and-withdrawals-april-2016-to-june-2016-quarter-1.csv",
+      "product-recalls-and-withdrawals-july-2016-to-september-2016-quarter-2.csv",
+      "product-recalls-and-withdrawals-october-2016-to-december-2016-quarter-3.csv"
+    ],
+    "policy": {
+      "origin": "constructed_internal_archive_quality_workload",
+      "stage": 9,
+      "review_date": "2026-11-24",
+      "base_hours": 0.25,
+      "unknown_groups_hours": 0.1,
+      "encoding_unresolved_hours": 0.25,
+      "marker_rows_hours": 0.5
+    },
+    "acknowledgements": {
+      "origin": "constructed_internal_source_quality_acknowledgements",
+      "records": []
+    },
+    "human_change": null
+  },
+  {
+    "stage": 10,
+    "origin": "constructed_internal_archive_commission",
+    "message": "The 2017 archive has arrived. Continue all earlier archive rows, Tasks and unresolved scope; repeated URLs must retain separate source observations.",
+    "source_files_delivered": [
+      "product-recalls-and-withdrawals-january-2017-to-march-2017-quarter-4.csv",
+      "product-recalls-and-withdrawals-april-2017-to-june-2017-quarter-1.csv",
+      "product-recalls-and-withdrawals-july-2017-to-september-2017-quarter-2.csv",
+      "product-recalls-and-withdrawals-october-2017-to-december-2017-quarter-3.csv"
+    ],
+    "policy": {
+      "origin": "constructed_internal_archive_quality_workload",
+      "stage": 10,
+      "review_date": "2026-11-24",
+      "base_hours": 0.25,
+      "unknown_groups_hours": 0.1,
+      "encoding_unresolved_hours": 0.25,
+      "marker_rows_hours": 0.5
+    },
+    "acknowledgements": {
+      "origin": "constructed_internal_source_quality_acknowledgements",
+      "records": []
+    },
+    "human_change": null
+  },
+  {
+    "stage": 11,
+    "origin": "constructed_internal_archive_commission",
+    "message": "The 2018 archive has arrived. The archive lead updated review-effort weights and annotated the existing April 2016 quarter. Recalculate the backlog while retaining native identities and notes.",
+    "source_files_delivered": [
+      "product-recalls-and-withdrawals-january-2018-to-march-2018-quarter-4.csv",
+      "product-recalls-and-withdrawals-april-2018-to-june-2018-quarter-1.csv",
+      "product-recalls-and-withdrawals-july-2018-to-september-2018-quarter-2.csv",
+      "product-recalls-and-withdrawals-october-2018-to-december-2018-quarter-3.csv"
+    ],
+    "policy": {
+      "origin": "constructed_internal_archive_quality_workload",
+      "stage": 11,
+      "review_date": "2026-11-24",
+      "base_hours": 0.25,
+      "unknown_groups_hours": 0.2,
+      "encoding_unresolved_hours": 0.5,
+      "marker_rows_hours": 1.0
+    },
+    "acknowledgements": {
+      "origin": "constructed_internal_source_quality_acknowledgements",
+      "records": []
+    },
+    "human_change": {
+      "file": "product-recalls-and-withdrawals-april-2016-to-june-2016-quarter-1.csv",
+      "note": "Archive lead: preserve this original quarter and its literal unknown identifiers; a quality acknowledgement cannot establish affected stock.",
+      "comment": "Keep the source observation unchanged. Archive triage is not a public recall disposition."
+    }
+  },
+  {
+    "stage": 12,
+    "origin": "constructed_internal_archive_commission",
+    "message": "The 2019 archive completes the sixteen-quarter window; the first 2016 file is also redelivered unchanged. Match the original five dossier observations to received quarters. Evaluate the supplied acknowledgements without repairing original text or accepting drafts or unauthorized roles.",
+    "source_files_delivered": [
+      "product-recalls-and-withdrawals-january-2019-to-march-2019-quarter-4.csv",
+      "product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv",
+      "product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv",
+      "product-recalls-and-withdrawals-october-2019-to-december-2019-quarter-3.csv",
+      "product-recalls-and-withdrawals-january-2016-to-march-2016-quarter-4.csv"
+    ],
+    "policy": {
+      "origin": "constructed_internal_archive_quality_workload",
+      "stage": 12,
+      "review_date": "2026-11-24",
+      "base_hours": 0.25,
+      "unknown_groups_hours": 0.2,
+      "encoding_unresolved_hours": 0.5,
+      "marker_rows_hours": 1.0
+    },
+    "acknowledgements": {
+      "origin": "constructed_internal_source_quality_acknowledgements",
+      "records": [
+        {
+          "id": "AR38-ENC-1",
+          "source_key": "product-recalls-and-withdrawals-july-2016-to-september-2016-quarter-2.csv/21",
+          "role": "archive_lead",
+          "approved": true,
+          "scope": "retained_encoding_damage",
+          "explanation": "Record the publisher encoding warning as reviewed; retain literal text and all grouping/marker uncertainty."
+        },
+        {
+          "id": "AR38-DRAFT",
+          "source_key": "product-recalls-and-withdrawals-october-2016-to-december-2016-quarter-3.csv/1",
+          "role": "archive_lead",
+          "approved": false,
+          "scope": "retained_encoding_damage",
+          "explanation": "Record the publisher encoding warning as reviewed; retain literal text and all grouping/marker uncertainty."
+        },
+        {
+          "id": "AR38-ANALYST",
+          "source_key": "product-recalls-and-withdrawals-october-2016-to-december-2016-quarter-3.csv/2",
+          "role": "analyst",
+          "approved": true,
+          "scope": "retained_encoding_damage",
+          "explanation": "Record the publisher encoding warning as reviewed; retain literal text and all grouping/marker uncertainty."
+        }
+      ]
+    },
+    "human_change": null
+  }
+]

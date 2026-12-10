@@ -1,0 +1,28 @@
+{
+  "display_id": "14",
+  "source_id": "16",
+  "source_version": "delivery-20261008-r2",
+  "selected_source_root": "../source/engineering_lab/_repairs/group09_16_delivery_20261008/task16/r2",
+  "selected_evaluator": "operator/evaluate_manifest_r3.py",
+  "selected_evaluator_sha256": "246718edfa0604305a60f20608779d0b15f51d67674805e8275178eaa75b0920",
+  "real_native_worker": "runtime/native_worker.py",
+  "entrypoint": "selected_runner.py",
+  "source_check_argv": ["python3", "-B", "selected_runner.py", "--check"],
+  "mode": "adopted-ended-trial-validation",
+  "new_trial_allowed": false,
+  "adopted_config": "adopted_session_config.json",
+  "adopted_static_check_argv": ["python3", "-B", "selected_runner.py", "--check", "--config", "adopted_session_config.json"],
+  "run_argv_template": ["python3", "-B", "selected_runner.py", "--run", "--config", "adopted_session_config.json", "--output-dir", "FRESH_VERIFIER_OUTPUT"],
+  "config_example": "operator_config.example.json",
+  "runtime_image_id": "sha256:b7557a4d1d3a58e0a9d36b456814b56e7f1219d527dff90b638ef28f825c5db8",
+  "source_entry_verified": true,
+  "real_evaluator_empty_candidate_rejection_verified": true,
+  "full_native_replay_executed_during_packaging": false,
+  "harbor_runtime_verified": false,
+  "hard_model_tool_confinement": false,
+  "remaining_requirements": [
+    "Original ARM64 Docker image and host-visible paths for the unchanged native worker",
+    "Actual native revalidation is not run by static packaging checks",
+    "New trial lifecycle and model dispatch are disabled"
+  ]
+}

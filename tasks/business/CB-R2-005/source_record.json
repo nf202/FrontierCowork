@@ -1,0 +1,21 @@
+{
+  "source_kind": "real_observed_retail_transactions",
+  "source_group": "UCI-Online-Retail-352",
+  "sources": [
+    {
+      "path": "docs/materials/20261029-business-real50-v2/raw/uci-retail.csv",
+      "url": "https://archive.ics.uci.edu/static/public/352/data.csv",
+      "sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05"
+    }
+  ],
+  "cleaned_source_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "observed_user_request": false,
+  "constructed": [
+    "commission",
+    "working draft",
+    "thresholds",
+    "review notes",
+    "batch arrival timing"
+  ],
+  "raw_data_real": true
+}

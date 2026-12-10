@@ -1,0 +1,14 @@
+{
+  "task": "SF6-31",
+  "status": "frozen_candidate",
+  "platform": "linux/arm64",
+  "image": "sf5-native-arm64-plus:20261007",
+  "image_digest": "sha256:bdd9e1fe46a170173362d262cb2472997781243477e845ce73183c8d57b79088",
+  "python": ">=3.9,<3.13",
+  "required_packages": ["numpy", "scipy"],
+  "optional_packages": [],
+  "native_gates": ["FreeCAD module native FCStd readback", "Part native STEP export and reimport"],
+  "network": "disabled",
+  "runtime_entrypoints": ["starter/runtime/run_pipeline.py"],
+  "notes": "New original public runtime implementation; actual FreeCAD/Part native readback remains a HOLD gate, never a text fallback. The transparent public integrator provides no operator commitment, evaluator score or gold trajectory. Image/source runtime qualification pending."
+}

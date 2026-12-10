@@ -1,0 +1,14 @@
+FROM sf6-23-native:20261008 AS toolchain
+FROM nrel/energyplus:22.1.0
+# Copy installed open-source software and its licence records only. The source
+# image's /task and /shared benchmark directories are not present in this image.
+COPY --from=toolchain /usr /usr
+COPY --from=toolchain /lib /lib
+COPY --from=toolchain /lib64 /lib64
+COPY --from=toolchain /etc /etc
+COPY --from=toolchain /var/lib/dpkg /var/lib/dpkg
+ENV PATH=/EnergyPlus-22.1.0-ed759b17ee-Linux-Ubuntu18.04-x86_64:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+ENV SUMO_HOME=/usr/share/sumo PYTHONPATH= OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1
+WORKDIR /workspace
+ENTRYPOINT []
+CMD ["sleep", "infinity"]

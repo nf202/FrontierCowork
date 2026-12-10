@@ -1,0 +1,23 @@
+{
+  "private_handler_sha256": "5884029c207a20442d2543a10c14a784af0aa03e2d3c2972c5362e44609a37c7",
+  "private_evaluator_sha256": "d5304478a7878c48a409412ce98848516c62ce1ef3eceaf79ec0625d041a5fbf",
+  "public_freeze_sha256": "23a589cafaf79c264987e09d4f2fd2137d9eecc85dcfa54bab6db8de5d1bc933",
+  "declared_runtime_config": {
+    "revision": "isolated-compose-authority/v2",
+    "base_config_id": "sha256:39ee9a91ee6d77e0db04e5f28b890c22884553da6deeb64880e30c9297a57698",
+    "native_worker_readonly": true,
+    "native_worker_cpus": 1,
+    "native_worker_memory_mb": 1024,
+    "native_worker_pids": 128,
+    "native_worker_private_authority_mount": false,
+    "candidate_cpus": 1,
+    "candidate_memory_mb": 1024,
+    "candidate_storage_mb": 4096,
+    "candidate_uid": 1000,
+    "candidate_network": "none",
+    "authority_service": "authority",
+    "candidate_has_private_mount": false,
+    "native_science_unchanged": true,
+    "native_worker_config_id": "sha256:3aaa0d7f4ac25958cc49ffc3033d6f76dfe9f88859f9d3fa50128c14d2805b30"
+  }
+}

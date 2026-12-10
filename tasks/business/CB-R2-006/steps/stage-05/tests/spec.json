@@ -1,0 +1,97 @@
+{
+  "task_id": "CB-R2-006",
+  "stage": 5,
+  "commission": {
+    "task_id": "CB-R2-006",
+    "origin": "constructed_internal_evidence_review_commission",
+    "customer_ids": [
+      "12346",
+      "12347",
+      "12348",
+      "12350",
+      "12352",
+      "12356",
+      "12357",
+      "12359",
+      "12360",
+      "12362",
+      "12365",
+      "12370"
+    ],
+    "source_columns": [
+      "source_row",
+      "InvoiceNo",
+      "StockCode",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "CustomerID",
+      "Country"
+    ],
+    "analyst_rate": 45,
+    "qa_rate": 65,
+    "project_name": "CB-R2-006 evidence review allocation",
+    "prefix": "CB-R2-006 review"
+  },
+  "current": {
+    "stage": 5,
+    "origin": "constructed_internal_authorization",
+    "capacity": {
+      "analyst_hours": 18,
+      "qa_hours": 14,
+      "budget_gbp": 1700
+    },
+    "holds": [
+      "12362"
+    ],
+    "options": [
+      {
+        "id": "analyst_extension",
+        "capacity": {
+          "analyst_hours": 24,
+          "qa_hours": 10,
+          "budget_gbp": 1700
+        }
+      },
+      {
+        "id": "qa_extension",
+        "capacity": {
+          "analyst_hours": 18,
+          "qa_hours": 14,
+          "budget_gbp": 1700
+        }
+      }
+    ],
+    "approved_option": "qa_extension"
+  },
+  "execution": {
+    "origin": "constructed_internal_execution_receipts_not_real_enterprise_events",
+    "receipts": [
+      {
+        "receipt_id": "E006-01",
+        "job_key": "12346/r1/analysis",
+        "kind": "analysis",
+        "hours": 2,
+        "owner_note": "Owner receipt E006-01: analysis executed; 2 hours are spent,never returned."
+      },
+      {
+        "receipt_id": "E006-02",
+        "job_key": "12346/r1/qa",
+        "kind": "qa",
+        "hours": 2,
+        "owner_note": "Owner receipt E006-02: QA executed on r1; preserve historical evidence only."
+      },
+      {
+        "receipt_id": "E006-03",
+        "job_key": "12352/r1/analysis",
+        "kind": "analysis",
+        "hours": 3,
+        "owner_note": "Owner receipt E006-03: analysis executed on early source; new evidence needs a new work package."
+      }
+    ]
+  },
+  "review_note": "Signed source observations only; constructed review effort is not sales, cash, profit or a refund.",
+  "source_note": "Human source review: original locator and signed values must survive revisions.",
+  "protected_source_row": "54382",
+  "human_note": "Human owner: keep this December 2 evidence review appointment even if this old QA work package is superseded."
+}

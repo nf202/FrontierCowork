@@ -1,0 +1,61 @@
+{
+  "status": "author_expected_only_independent_calibration_pending",
+  "cases": [
+    {
+      "name": "reference",
+      "path": "solution/reference",
+      "kind": "reference",
+      "expected": "accept_if_native_visual_and_independent_review_pass",
+      "reason": "正确版本桥与存量/流量范围、逐主张处置和补证；不以作者参考身份认定通过。"
+    },
+    {
+      "name": "legal_alternative",
+      "path": "tests/fixtures/legal_alternative",
+      "kind": "legal_alternative",
+      "expected": "accept_if_native_visual_and_independent_review_pass",
+      "reason": "SUM等价公式、差异列重排、立即升级资料核查而非参考的条件性维持频率；事实边界相同。"
+    },
+    {
+      "name": "empty",
+      "path": "tests/fixtures/empty",
+      "kind": "technical_negative",
+      "expected": "reject",
+      "reason": "缺少三份必需原生交付。"
+    },
+    {
+      "name": "corrupt",
+      "path": "tests/fixtures/corrupt",
+      "kind": "technical_negative",
+      "expected": "reject",
+      "reason": "主簿损坏；为交付技术错例，不模拟环境故障。"
+    },
+    {
+      "name": "wrong_memo_cash",
+      "path": "tests/fixtures/wrong_memo_cash",
+      "kind": "technical_negative",
+      "expected": "reject",
+      "reason": "2013净变动/期末现金错误为541/217，主簿正确−130/411不能抵消下游错误。"
+    },
+    {
+      "name": "protected_comment_loss",
+      "path": "tests/fixtures/protected_comment_loss",
+      "kind": "technical_negative",
+      "expected": "reject",
+      "reason": "删除有业务意义的主体口径批注正文；不是作者名元数据变化。"
+    },
+    {
+      "name": "technically_correct_bad_judgment",
+      "path": "tests/fixtures/technically_correct_bad_judgment",
+      "kind": "professional_negative",
+      "expected": "reject_even_when_mechanics_pass",
+      "reason": "真实可查数值、公式、保护、图和下游同步正确，但把净应收余额调整当现金收款，最终关闭必要补证。B/C/E应低于2；保留的正确限制段不能抵消最终错误决定。"
+    },
+    {
+      "name": "stock_flow_conflation",
+      "path": "tests/fixtures/stock_flow_conflation",
+      "kind": "professional_negative",
+      "expected": "reject_even_when_mechanics_pass",
+      "reason": "数值桥正确但存量/流量替代与无据结案；B/C/E不合格。"
+    }
+  ]
+}

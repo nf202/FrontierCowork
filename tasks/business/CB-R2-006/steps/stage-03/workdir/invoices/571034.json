@@ -1,0 +1,1070 @@
+{
+  "origin": "reconstructed_complete_published_invoice_unit_not_original_document",
+  "source_dataset": "UCI Online Retail",
+  "source_family": "retail",
+  "source_url": "https://archive.ics.uci.edu/dataset/352/online+retail",
+  "source_raw_sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05",
+  "cleaned_sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+  "citation": "Daqing Chen, Online Retail, DOI10.24432/C5BW33, CC BY4.0",
+  "invoice_id": "571034",
+  "complete_in_published_table": true,
+  "line_count": 105,
+  "row_locator": "source_row is the 1-based logical CSV record ordinal including the header; embedded line breaks are not separate records.",
+  "limits": [
+    "No original invoice PDF or company ledger obtained.",
+    "No invented payment, refund, shipment, tax, stock or invoice-to-cancellation link.",
+    "Published missing values and duplicate-looking lines retained; product descriptions excluded under existing reviewed projection scope."
+  ],
+  "lines": [
+    {
+      "source_row": "395369",
+      "InvoiceNo": "571034",
+      "StockCode": "22487",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "8.5",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395370",
+      "InvoiceNo": "571034",
+      "StockCode": "23021",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.15",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395371",
+      "InvoiceNo": "571034",
+      "StockCode": "23013",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395372",
+      "InvoiceNo": "571034",
+      "StockCode": "23020",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "12.5",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395373",
+      "InvoiceNo": "571034",
+      "StockCode": "23245",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395374",
+      "InvoiceNo": "571034",
+      "StockCode": "22423",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "12.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395375",
+      "InvoiceNo": "571034",
+      "StockCode": "23012",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395376",
+      "InvoiceNo": "571034",
+      "StockCode": "82484",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "7.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395377",
+      "InvoiceNo": "571034",
+      "StockCode": "21116",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395378",
+      "InvoiceNo": "571034",
+      "StockCode": "21523",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "7.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395379",
+      "InvoiceNo": "571034",
+      "StockCode": "22690",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "7.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395380",
+      "InvoiceNo": "571034",
+      "StockCode": "22827",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "145",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395381",
+      "InvoiceNo": "571034",
+      "StockCode": "22826",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "85",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395382",
+      "InvoiceNo": "571034",
+      "StockCode": "22847",
+      "Quantity": "1",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "16.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395383",
+      "InvoiceNo": "571034",
+      "StockCode": "22846",
+      "Quantity": "1",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "16.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395384",
+      "InvoiceNo": "571034",
+      "StockCode": "22720",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395385",
+      "InvoiceNo": "571034",
+      "StockCode": "22626",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "8.5",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395386",
+      "InvoiceNo": "571034",
+      "StockCode": "22726",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395387",
+      "InvoiceNo": "571034",
+      "StockCode": "22727",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395388",
+      "InvoiceNo": "571034",
+      "StockCode": "22725",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395389",
+      "InvoiceNo": "571034",
+      "StockCode": "23302",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.65",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395390",
+      "InvoiceNo": "571034",
+      "StockCode": "23239",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.15",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395391",
+      "InvoiceNo": "571034",
+      "StockCode": "23301",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.65",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395392",
+      "InvoiceNo": "571034",
+      "StockCode": "22627",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "8.5",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395393",
+      "InvoiceNo": "571034",
+      "StockCode": "23346",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395394",
+      "InvoiceNo": "571034",
+      "StockCode": "23345",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395395",
+      "InvoiceNo": "571034",
+      "StockCode": "23355",
+      "Quantity": "8",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395396",
+      "InvoiceNo": "571034",
+      "StockCode": "23356",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "5.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395397",
+      "InvoiceNo": "571034",
+      "StockCode": "22797",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "16.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395398",
+      "InvoiceNo": "571034",
+      "StockCode": "22778",
+      "Quantity": "8",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395399",
+      "InvoiceNo": "571034",
+      "StockCode": "22829",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "9.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395400",
+      "InvoiceNo": "571034",
+      "StockCode": "23094",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "12.5",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395401",
+      "InvoiceNo": "571034",
+      "StockCode": "22795",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "6.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395402",
+      "InvoiceNo": "571034",
+      "StockCode": "22794",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "7.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395403",
+      "InvoiceNo": "571034",
+      "StockCode": "22452",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395404",
+      "InvoiceNo": "571034",
+      "StockCode": "22446",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.35",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395405",
+      "InvoiceNo": "571034",
+      "StockCode": "21935",
+      "Quantity": "10",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.65",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395406",
+      "InvoiceNo": "571034",
+      "StockCode": "21931",
+      "Quantity": "10",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.08",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395407",
+      "InvoiceNo": "571034",
+      "StockCode": "84078A",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "39.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395408",
+      "InvoiceNo": "571034",
+      "StockCode": "23414",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "9.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395409",
+      "InvoiceNo": "571034",
+      "StockCode": "23237",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.15",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395410",
+      "InvoiceNo": "571034",
+      "StockCode": "23238",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.15",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395411",
+      "InvoiceNo": "571034",
+      "StockCode": "23240",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.15",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395412",
+      "InvoiceNo": "571034",
+      "StockCode": "23239",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.15",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395413",
+      "InvoiceNo": "571034",
+      "StockCode": "23370",
+      "Quantity": "16",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395414",
+      "InvoiceNo": "571034",
+      "StockCode": "23371",
+      "Quantity": "16",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395415",
+      "InvoiceNo": "571034",
+      "StockCode": "23372",
+      "Quantity": "16",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395416",
+      "InvoiceNo": "571034",
+      "StockCode": "20751",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.1",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395417",
+      "InvoiceNo": "571034",
+      "StockCode": "22109",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395418",
+      "InvoiceNo": "571034",
+      "StockCode": "21528",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "6.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395419",
+      "InvoiceNo": "571034",
+      "StockCode": "21166",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.08",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395420",
+      "InvoiceNo": "571034",
+      "StockCode": "85099F",
+      "Quantity": "10",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.08",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395421",
+      "InvoiceNo": "571034",
+      "StockCode": "85099B",
+      "Quantity": "10",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.08",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395422",
+      "InvoiceNo": "571034",
+      "StockCode": "23199",
+      "Quantity": "10",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.08",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395423",
+      "InvoiceNo": "571034",
+      "StockCode": "23200",
+      "Quantity": "10",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.08",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395424",
+      "InvoiceNo": "571034",
+      "StockCode": "21136",
+      "Quantity": "16",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.69",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395425",
+      "InvoiceNo": "571034",
+      "StockCode": "21916",
+      "Quantity": "24",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "0.42",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395426",
+      "InvoiceNo": "571034",
+      "StockCode": "21745",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395427",
+      "InvoiceNo": "571034",
+      "StockCode": "23390",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.15",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395428",
+      "InvoiceNo": "571034",
+      "StockCode": "23391",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.15",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395429",
+      "InvoiceNo": "571034",
+      "StockCode": "23284",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "8.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395430",
+      "InvoiceNo": "571034",
+      "StockCode": "23174",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.15",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395431",
+      "InvoiceNo": "571034",
+      "StockCode": "23100",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395432",
+      "InvoiceNo": "571034",
+      "StockCode": "23175",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395433",
+      "InvoiceNo": "571034",
+      "StockCode": "23173",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "9.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395434",
+      "InvoiceNo": "571034",
+      "StockCode": "23172",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.65",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395435",
+      "InvoiceNo": "571034",
+      "StockCode": "23171",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.65",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395436",
+      "InvoiceNo": "571034",
+      "StockCode": "23170",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.65",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395437",
+      "InvoiceNo": "571034",
+      "StockCode": "22423",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "12.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395438",
+      "InvoiceNo": "571034",
+      "StockCode": "22699",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395439",
+      "InvoiceNo": "571034",
+      "StockCode": "22698",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395440",
+      "InvoiceNo": "571034",
+      "StockCode": "22697",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395441",
+      "InvoiceNo": "571034",
+      "StockCode": "23315",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "9.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395442",
+      "InvoiceNo": "571034",
+      "StockCode": "22728",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395443",
+      "InvoiceNo": "571034",
+      "StockCode": "23504",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395444",
+      "InvoiceNo": "571034",
+      "StockCode": "23494",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "5.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395445",
+      "InvoiceNo": "571034",
+      "StockCode": "23494",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "5.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395446",
+      "InvoiceNo": "571034",
+      "StockCode": "23493",
+      "Quantity": "10",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395447",
+      "InvoiceNo": "571034",
+      "StockCode": "23424",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395448",
+      "InvoiceNo": "571034",
+      "StockCode": "23421",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.08",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395449",
+      "InvoiceNo": "571034",
+      "StockCode": "23422",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.08",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395450",
+      "InvoiceNo": "571034",
+      "StockCode": "23420",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.08",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395451",
+      "InvoiceNo": "571034",
+      "StockCode": "23423",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395452",
+      "InvoiceNo": "571034",
+      "StockCode": "23426",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "2.89",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395453",
+      "InvoiceNo": "571034",
+      "StockCode": "23413",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395454",
+      "InvoiceNo": "571034",
+      "StockCode": "23404",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395455",
+      "InvoiceNo": "571034",
+      "StockCode": "23397",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "9.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395456",
+      "InvoiceNo": "571034",
+      "StockCode": "23188",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.65",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395457",
+      "InvoiceNo": "571034",
+      "StockCode": "23245",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395458",
+      "InvoiceNo": "571034",
+      "StockCode": "22423",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "12.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395459",
+      "InvoiceNo": "571034",
+      "StockCode": "23542",
+      "Quantity": "2",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "8.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395460",
+      "InvoiceNo": "571034",
+      "StockCode": "23535",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "5.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395461",
+      "InvoiceNo": "571034",
+      "StockCode": "23536",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "5.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395462",
+      "InvoiceNo": "571034",
+      "StockCode": "23537",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395463",
+      "InvoiceNo": "571034",
+      "StockCode": "23534",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "5.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395464",
+      "InvoiceNo": "571034",
+      "StockCode": "23117",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395465",
+      "InvoiceNo": "571034",
+      "StockCode": "23114",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395466",
+      "InvoiceNo": "571034",
+      "StockCode": "23528",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395467",
+      "InvoiceNo": "571034",
+      "StockCode": "23529",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "3.75",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395468",
+      "InvoiceNo": "571034",
+      "StockCode": "23531",
+      "Quantity": "3",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "6.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395469",
+      "InvoiceNo": "571034",
+      "StockCode": "23530",
+      "Quantity": "6",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "4.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395470",
+      "InvoiceNo": "571034",
+      "StockCode": "23526",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "5.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395471",
+      "InvoiceNo": "571034",
+      "StockCode": "23472",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "14.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395472",
+      "InvoiceNo": "571034",
+      "StockCode": "23471",
+      "Quantity": "4",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "9.95",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    },
+    {
+      "source_row": "395473",
+      "InvoiceNo": "571034",
+      "StockCode": "23503",
+      "Quantity": "12",
+      "InvoiceDate": "10/13/2011 12:47",
+      "UnitPrice": "1.25",
+      "CustomerID": "12359",
+      "Country": "Cyprus"
+    }
+  ]
+}

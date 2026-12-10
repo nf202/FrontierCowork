@@ -1,0 +1,23 @@
+<Feeder revision="E49" name="North-Campus-10kV">
+  <substation id="SUB1" voltage_kv="10.0"/>
+  <section id="S1" from="SUB1" to="N1" switch="SW1" length_km="0.62"/>
+  <section id="S2" from="N1" to="N2" switch="SW2" length_km="0.47"/>
+  <section id="S3" from="N2" to="N3" switch="SW3" length_km="0.31"/>
+  <section id="S4" from="N3" to="N4" switch="SW4" length_km="0.26"/>
+  <section id="S5" from="N4" to="N5" switch="SW5" length_km="0.38"/>
+  <section id="S6" from="N2" to="N6" switch="SW6" length_km="0.22"/>
+  <switch id="SW1" from="SUB1" to="N1" state="closed" type="sectionalizer"/>
+  <switch id="SW2" from="N1" to="N2" state="closed" type="sectionalizer"/>
+  <switch id="SW3" from="N2" to="N3" state="closed" type="sectionalizer"/>
+  <switch id="SW4" from="N3" to="N4" state="open" type="sectionalizer"/>
+  <switch id="SW5" from="N4" to="N5" state="closed" type="sectionalizer"/>
+  <switch id="SW6" from="N2" to="N6" state="closed" type="sectionalizer"/>
+  <switch id="SW_TIE" from="N6" to="N4" state="open" type="normally_open_tie"/>
+  <power_transformer id="TX1" section="S2" kva="500"/>
+  <power_transformer id="TX2" section="S4" kva="315"/>
+  <power_transformer id="TX3" section="S6" kva="250"/>
+  <customer id="HOSP" section="S3" kw="118" priority="critical"/>
+  <customer id="LAB" section="S4" kw="74" priority="high"/>
+  <customer id="WATER" section="S5" kw="43" priority="high"/>
+  <customer id="EV_DEPOT" section="S6" kw="58" priority="interruptible"/>
+</Feeder>

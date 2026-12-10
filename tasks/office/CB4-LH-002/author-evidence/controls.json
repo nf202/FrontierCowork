@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "typical_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "broken_dependency",
+      "expected_pass": false
+    },
+    {
+      "name": "omitted_branch",
+      "expected_pass": false
+    },
+    {
+      "name": "capacity_equivalent",
+      "expected_pass": true
+    },
+    {
+      "name": "capacity_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "capacity_invalid",
+      "expected_pass": false
+    },
+    {
+      "name": "memo_capacity_wrong",
+      "expected_pass": false
+    },
+    {
+      "name": "memo_capacity_invalid",
+      "expected_pass": false
+    }
+  ]
+}

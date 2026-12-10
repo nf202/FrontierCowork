@@ -1,0 +1,47 @@
+{
+  "version": "business-v1",
+  "policy": "mechanical diagnostics only; strict null until independent review",
+  "assertions": [
+    {
+      "id": "native_and_files",
+      "checker": "tests/check.py package/XML checks",
+      "weight": 1,
+      "required": true,
+      "boundary": "Office actual reopen/recalc separate pending gate"
+    },
+    {
+      "id": "historic_values",
+      "checker": "tests/independent_core.py and tests/check.py",
+      "weight": 2,
+      "required": true,
+      "tolerance": "unchanged output_contract.json; equivalent states queued"
+    },
+    {
+      "id": "latest_supplied_values",
+      "checker": "tests/check.py independent Decimal XML calculation",
+      "weight": 1,
+      "required": "if numeric update supplied",
+      "boundary": "justified unknown/refusal/equivalent native tables adjudicated professionally"
+    },
+    {
+      "id": "scope_claims_sync",
+      "checker": "independent professional review against public rubric",
+      "weight": 2,
+      "required": true
+    },
+    {
+      "id": "actual_dynamic_response",
+      "checker": "independent actual stage receipt/draft/final review",
+      "weight": 1,
+      "required": true
+    },
+    {
+      "id": "native_visual_quality",
+      "checker": "independent Office reopen/render and public rubric",
+      "weight": 1,
+      "required": true
+    }
+  ],
+  "strict_pass": null,
+  "professional_scores_from_author": false
+}

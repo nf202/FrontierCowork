@@ -1,0 +1,36 @@
+{
+  "version": 5,
+  "task_id": "Q62",
+  "authenticity": "unfinished office project and office demand reconstructed by author; scientific data real and frozen",
+  "table": "quarterly",
+  "summary_fields": [
+    "quarter",
+    "count",
+    "mean_mag",
+    "median_depth"
+  ],
+  "source_fields": [
+    "id",
+    "quarter",
+    "mag",
+    "depth"
+  ],
+  "source_sheet": "Source",
+  "summary_sheet": "Summary",
+  "notes_sheet": "Notes",
+  "refresh_cli": [
+    "refresh.py",
+    "--input-dir",
+    "CURRENT_PROJECT",
+    "--output-dir",
+    "DESTINATION",
+    "--mode",
+    "workbook"
+  ],
+  "project_files": {
+    "analysis.ods": "da0e2832ea10786b8437374c78d5c7c2dcd2b42bac4d41978269da25627a7c63",
+    "catalog.sqlite": "a9f15850cec129d8e8f95ac5792da2467c8e71d8ad5da8c0c0a33b92bbfcf9aa",
+    "protected.json": "aa282159a629c4648f100856749fc2630af530256567dd87b0f78c24a8f02284",
+    "report.docx": "c6413955f053a57f14e9dc50e4abe23fce9b5505ca4c5c80b2251b2c2fc0995c"
+  }
+}

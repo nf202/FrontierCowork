@@ -1,0 +1,1552 @@
+{
+  "starter": [
+    {
+      "name": "Source",
+      "headers": [
+        "Fact ID",
+        "Source question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "INPUT",
+          "Energy consumed to generate electricity",
+          ""
+        ],
+        [
+          "CONVERSION",
+          "Conversion losses",
+          ""
+        ],
+        [
+          "GROSS",
+          "Gross generation",
+          ""
+        ],
+        [
+          "PLANT",
+          "Plant use",
+          ""
+        ],
+        [
+          "NET",
+          "Net generation",
+          ""
+        ],
+        [
+          "IMPORTS",
+          "Net imports",
+          ""
+        ],
+        [
+          "GRID",
+          "T&D losses and unaccounted for",
+          ""
+        ],
+        [
+          "END",
+          "End use",
+          ""
+        ],
+        [
+          "DIRECT",
+          "Direct use",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Records",
+      "headers": [
+        "Claim ID",
+        "Revision",
+        "Approval",
+        "Effective day",
+        "Claim fraction",
+        "Request USD",
+        "Scope acknowledged",
+        "Selected",
+        "Selected row"
+      ],
+      "rows": [
+        [
+          "E01",
+          1,
+          "APPROVED",
+          5,
+          0.52,
+          2400,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E01",
+          2,
+          "PROPOSED",
+          12,
+          0.676,
+          2400,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E02",
+          1,
+          "APPROVED",
+          5,
+          0.05,
+          1250,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E02",
+          2,
+          "APPROVED",
+          14,
+          0.04000000000000001,
+          1250,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E03",
+          1,
+          "APPROVED",
+          5,
+          0.06,
+          1800,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E03",
+          2,
+          "APPROVED",
+          24,
+          0.066,
+          1800,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E04",
+          1,
+          "APPROVED",
+          5,
+          0.54,
+          3200,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E04",
+          2,
+          "APPROVED",
+          16,
+          0.54,
+          3200,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E05",
+          1,
+          "APPROVED",
+          5,
+          0.95,
+          2100,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E05",
+          2,
+          "PROPOSED",
+          12,
+          1.2349999999999999,
+          2100,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E06",
+          1,
+          "APPROVED",
+          5,
+          0.05,
+          1700,
+          0,
+          "",
+          ""
+        ],
+        [
+          "E06",
+          2,
+          "APPROVED",
+          14,
+          0.04000000000000001,
+          1700,
+          0,
+          "",
+          ""
+        ],
+        [
+          "E07",
+          1,
+          "APPROVED",
+          5,
+          0.047,
+          1900,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E07",
+          2,
+          "APPROVED",
+          24,
+          0.0517,
+          1900,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E08",
+          1,
+          "APPROVED",
+          5,
+          0.949,
+          2600,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E08",
+          2,
+          "APPROVED",
+          16,
+          0.949,
+          2600,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E09",
+          1,
+          "APPROVED",
+          5,
+          0.535,
+          1400,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E09",
+          2,
+          "PROPOSED",
+          12,
+          0.6955000000000001,
+          1400,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E10",
+          1,
+          "APPROVED",
+          5,
+          0.051,
+          900,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E10",
+          2,
+          "APPROVED",
+          14,
+          0.0408,
+          900,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E11",
+          1,
+          "APPROVED",
+          5,
+          0.045,
+          800,
+          0,
+          "",
+          ""
+        ],
+        [
+          "E11",
+          2,
+          "APPROVED",
+          24,
+          0.0495,
+          800,
+          0,
+          "",
+          ""
+        ],
+        [
+          "E12",
+          1,
+          "APPROVED",
+          5,
+          0.948,
+          1500,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E12",
+          2,
+          "APPROVED",
+          16,
+          0.948,
+          1500,
+          1,
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Items",
+      "headers": [
+        "Claim ID",
+        "Metric",
+        "Budget pool",
+        "Original claim fraction",
+        "Original request USD",
+        "Original scope acknowledgement"
+      ],
+      "rows": [
+        [
+          "E01",
+          "THERMAL",
+          "Training",
+          0.52,
+          2400,
+          1
+        ],
+        [
+          "E02",
+          "STATION",
+          "Training",
+          0.05,
+          1250,
+          1
+        ],
+        [
+          "E03",
+          "DELIVERY",
+          "Training",
+          0.06,
+          1800,
+          1
+        ],
+        [
+          "E04",
+          "THERMAL",
+          "Briefing",
+          0.54,
+          3200,
+          1
+        ],
+        [
+          "E05",
+          "ENDUSE",
+          "Briefing",
+          0.95,
+          2100,
+          1
+        ],
+        [
+          "E06",
+          "DELIVERY",
+          "Briefing",
+          0.05,
+          1700,
+          0
+        ],
+        [
+          "E07",
+          "STATION",
+          "Training",
+          0.047,
+          1900,
+          1
+        ],
+        [
+          "E08",
+          "ENDUSE",
+          "Briefing",
+          0.949,
+          2600,
+          1
+        ],
+        [
+          "E09",
+          "THERMAL",
+          "Training",
+          0.535,
+          1400,
+          1
+        ],
+        [
+          "E10",
+          "DELIVERY",
+          "Briefing",
+          0.051,
+          900,
+          1
+        ],
+        [
+          "E11",
+          "STATION",
+          "Training",
+          0.045,
+          800,
+          0
+        ],
+        [
+          "E12",
+          "ENDUSE",
+          "Briefing",
+          0.948,
+          1500,
+          1
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Settings",
+      "headers": [
+        "Parameter",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Cutoff day",
+          20
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Metrics",
+      "headers": [
+        "Metric ID",
+        "Definition",
+        "Value"
+      ],
+      "rows": [
+        [
+          "THERMAL",
+          "Conversion-loss fraction of generation inputs",
+          ""
+        ],
+        [
+          "STATION",
+          "Station-use fraction of gross output",
+          ""
+        ],
+        [
+          "DELIVERY",
+          "T&D/unaccounted fraction of net supply including imports",
+          ""
+        ],
+        [
+          "ENDUSE",
+          "End-use fraction of net supply including imports",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Budgets",
+      "headers": [
+        "Pool",
+        "USD"
+      ],
+      "rows": [
+        [
+          "Training",
+          5000
+        ],
+        [
+          "Briefing",
+          6500
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Decisions",
+      "headers": [
+        "Item ID",
+        "Metric",
+        "Section",
+        "Selected revision",
+        "Source metric",
+        "Approved claim",
+        "Claim difference",
+        "Decision",
+        "Award USD",
+        "Remaining pool USD"
+      ],
+      "rows": [
+        [
+          "E01",
+          "THERMAL",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E02",
+          "STATION",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E03",
+          "DELIVERY",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E04",
+          "THERMAL",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E05",
+          "ENDUSE",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E06",
+          "DELIVERY",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E07",
+          "STATION",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E08",
+          "ENDUSE",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E09",
+          "THERMAL",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E10",
+          "DELIVERY",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E11",
+          "STATION",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E12",
+          "ENDUSE",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Summary",
+      "headers": [
+        "Pool",
+        "Funded count",
+        "Other count",
+        "Awards USD",
+        "Remaining USD"
+      ],
+      "rows": [
+        [
+          "Training",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Briefing",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {}
+    }
+  ],
+  "reference": [
+    {
+      "name": "Source",
+      "headers": [
+        "Fact ID",
+        "Source question",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "INPUT",
+          "Energy consumed to generate electricity",
+          33.48
+        ],
+        [
+          "CONVERSION",
+          "Conversion losses",
+          18.07
+        ],
+        [
+          "GROSS",
+          "Gross generation",
+          15.41
+        ],
+        [
+          "PLANT",
+          "Plant use",
+          0.72
+        ],
+        [
+          "NET",
+          "Net generation",
+          14.69
+        ],
+        [
+          "IMPORTS",
+          "Net imports",
+          0.05
+        ],
+        [
+          "GRID",
+          "T&D losses and unaccounted for",
+          0.75
+        ],
+        [
+          "END",
+          "End use",
+          13.98
+        ],
+        [
+          "DIRECT",
+          "Direct use",
+          0.46
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Records",
+      "headers": [
+        "Claim ID",
+        "Revision",
+        "Approval",
+        "Effective day",
+        "Claim fraction",
+        "Request USD",
+        "Scope acknowledged",
+        "Selected",
+        "Selected row"
+      ],
+      "rows": [
+        [
+          "E01",
+          1,
+          "APPROVED",
+          5,
+          0.52,
+          2400,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E01",
+          2,
+          "PROPOSED",
+          12,
+          0.676,
+          2400,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E02",
+          1,
+          "APPROVED",
+          5,
+          0.05,
+          1250,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E02",
+          2,
+          "APPROVED",
+          14,
+          0.04000000000000001,
+          1250,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E03",
+          1,
+          "APPROVED",
+          5,
+          0.06,
+          1800,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E03",
+          2,
+          "APPROVED",
+          24,
+          0.066,
+          1800,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E04",
+          1,
+          "APPROVED",
+          5,
+          0.54,
+          3200,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E04",
+          2,
+          "APPROVED",
+          16,
+          0.54,
+          3200,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E05",
+          1,
+          "APPROVED",
+          5,
+          0.95,
+          2100,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E05",
+          2,
+          "PROPOSED",
+          12,
+          1.2349999999999999,
+          2100,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E06",
+          1,
+          "APPROVED",
+          5,
+          0.05,
+          1700,
+          0,
+          "",
+          ""
+        ],
+        [
+          "E06",
+          2,
+          "APPROVED",
+          14,
+          0.04000000000000001,
+          1700,
+          0,
+          "",
+          ""
+        ],
+        [
+          "E07",
+          1,
+          "APPROVED",
+          5,
+          0.047,
+          1900,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E07",
+          2,
+          "APPROVED",
+          24,
+          0.0517,
+          1900,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E08",
+          1,
+          "APPROVED",
+          5,
+          0.949,
+          2600,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E08",
+          2,
+          "APPROVED",
+          16,
+          0.949,
+          2600,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E09",
+          1,
+          "APPROVED",
+          5,
+          0.535,
+          1400,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E09",
+          2,
+          "PROPOSED",
+          12,
+          0.6955000000000001,
+          1400,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E10",
+          1,
+          "APPROVED",
+          5,
+          0.051,
+          900,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E10",
+          2,
+          "APPROVED",
+          14,
+          0.0408,
+          900,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E11",
+          1,
+          "APPROVED",
+          5,
+          0.045,
+          800,
+          0,
+          "",
+          ""
+        ],
+        [
+          "E11",
+          2,
+          "APPROVED",
+          24,
+          0.0495,
+          800,
+          0,
+          "",
+          ""
+        ],
+        [
+          "E12",
+          1,
+          "APPROVED",
+          5,
+          0.948,
+          1500,
+          1,
+          "",
+          ""
+        ],
+        [
+          "E12",
+          2,
+          "APPROVED",
+          16,
+          0.948,
+          1500,
+          1,
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "H2": "=IF(AND(C2=\"APPROVED\",D2<=Settings!$B$2,COUNTIFS($A$2:$A$25,A2,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B2)=0),1,0)",
+        "I2": "=H2*ROW()",
+        "H3": "=IF(AND(C3=\"APPROVED\",D3<=Settings!$B$2,COUNTIFS($A$2:$A$25,A3,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B3)=0),1,0)",
+        "I3": "=H3*ROW()",
+        "H4": "=IF(AND(C4=\"APPROVED\",D4<=Settings!$B$2,COUNTIFS($A$2:$A$25,A4,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B4)=0),1,0)",
+        "I4": "=H4*ROW()",
+        "H5": "=IF(AND(C5=\"APPROVED\",D5<=Settings!$B$2,COUNTIFS($A$2:$A$25,A5,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B5)=0),1,0)",
+        "I5": "=H5*ROW()",
+        "H6": "=IF(AND(C6=\"APPROVED\",D6<=Settings!$B$2,COUNTIFS($A$2:$A$25,A6,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B6)=0),1,0)",
+        "I6": "=H6*ROW()",
+        "H7": "=IF(AND(C7=\"APPROVED\",D7<=Settings!$B$2,COUNTIFS($A$2:$A$25,A7,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B7)=0),1,0)",
+        "I7": "=H7*ROW()",
+        "H8": "=IF(AND(C8=\"APPROVED\",D8<=Settings!$B$2,COUNTIFS($A$2:$A$25,A8,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B8)=0),1,0)",
+        "I8": "=H8*ROW()",
+        "H9": "=IF(AND(C9=\"APPROVED\",D9<=Settings!$B$2,COUNTIFS($A$2:$A$25,A9,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B9)=0),1,0)",
+        "I9": "=H9*ROW()",
+        "H10": "=IF(AND(C10=\"APPROVED\",D10<=Settings!$B$2,COUNTIFS($A$2:$A$25,A10,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B10)=0),1,0)",
+        "I10": "=H10*ROW()",
+        "H11": "=IF(AND(C11=\"APPROVED\",D11<=Settings!$B$2,COUNTIFS($A$2:$A$25,A11,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B11)=0),1,0)",
+        "I11": "=H11*ROW()",
+        "H12": "=IF(AND(C12=\"APPROVED\",D12<=Settings!$B$2,COUNTIFS($A$2:$A$25,A12,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B12)=0),1,0)",
+        "I12": "=H12*ROW()",
+        "H13": "=IF(AND(C13=\"APPROVED\",D13<=Settings!$B$2,COUNTIFS($A$2:$A$25,A13,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B13)=0),1,0)",
+        "I13": "=H13*ROW()",
+        "H14": "=IF(AND(C14=\"APPROVED\",D14<=Settings!$B$2,COUNTIFS($A$2:$A$25,A14,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B14)=0),1,0)",
+        "I14": "=H14*ROW()",
+        "H15": "=IF(AND(C15=\"APPROVED\",D15<=Settings!$B$2,COUNTIFS($A$2:$A$25,A15,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B15)=0),1,0)",
+        "I15": "=H15*ROW()",
+        "H16": "=IF(AND(C16=\"APPROVED\",D16<=Settings!$B$2,COUNTIFS($A$2:$A$25,A16,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B16)=0),1,0)",
+        "I16": "=H16*ROW()",
+        "H17": "=IF(AND(C17=\"APPROVED\",D17<=Settings!$B$2,COUNTIFS($A$2:$A$25,A17,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B17)=0),1,0)",
+        "I17": "=H17*ROW()",
+        "H18": "=IF(AND(C18=\"APPROVED\",D18<=Settings!$B$2,COUNTIFS($A$2:$A$25,A18,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B18)=0),1,0)",
+        "I18": "=H18*ROW()",
+        "H19": "=IF(AND(C19=\"APPROVED\",D19<=Settings!$B$2,COUNTIFS($A$2:$A$25,A19,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B19)=0),1,0)",
+        "I19": "=H19*ROW()",
+        "H20": "=IF(AND(C20=\"APPROVED\",D20<=Settings!$B$2,COUNTIFS($A$2:$A$25,A20,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B20)=0),1,0)",
+        "I20": "=H20*ROW()",
+        "H21": "=IF(AND(C21=\"APPROVED\",D21<=Settings!$B$2,COUNTIFS($A$2:$A$25,A21,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B21)=0),1,0)",
+        "I21": "=H21*ROW()",
+        "H22": "=IF(AND(C22=\"APPROVED\",D22<=Settings!$B$2,COUNTIFS($A$2:$A$25,A22,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B22)=0),1,0)",
+        "I22": "=H22*ROW()",
+        "H23": "=IF(AND(C23=\"APPROVED\",D23<=Settings!$B$2,COUNTIFS($A$2:$A$25,A23,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B23)=0),1,0)",
+        "I23": "=H23*ROW()",
+        "H24": "=IF(AND(C24=\"APPROVED\",D24<=Settings!$B$2,COUNTIFS($A$2:$A$25,A24,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B24)=0),1,0)",
+        "I24": "=H24*ROW()",
+        "H25": "=IF(AND(C25=\"APPROVED\",D25<=Settings!$B$2,COUNTIFS($A$2:$A$25,A25,$C$2:$C$25,\"APPROVED\",$D$2:$D$25,\"<=\"&Settings!$B$2,$B$2:$B$25,\">\"&B25)=0),1,0)",
+        "I25": "=H25*ROW()"
+      }
+    },
+    {
+      "name": "Items",
+      "headers": [
+        "Claim ID",
+        "Metric",
+        "Budget pool",
+        "Original claim fraction",
+        "Original request USD",
+        "Original scope acknowledgement"
+      ],
+      "rows": [
+        [
+          "E01",
+          "THERMAL",
+          "Training",
+          0.52,
+          2400,
+          1
+        ],
+        [
+          "E02",
+          "STATION",
+          "Training",
+          0.05,
+          1250,
+          1
+        ],
+        [
+          "E03",
+          "DELIVERY",
+          "Training",
+          0.06,
+          1800,
+          1
+        ],
+        [
+          "E04",
+          "THERMAL",
+          "Briefing",
+          0.54,
+          3200,
+          1
+        ],
+        [
+          "E05",
+          "ENDUSE",
+          "Briefing",
+          0.95,
+          2100,
+          1
+        ],
+        [
+          "E06",
+          "DELIVERY",
+          "Briefing",
+          0.05,
+          1700,
+          0
+        ],
+        [
+          "E07",
+          "STATION",
+          "Training",
+          0.047,
+          1900,
+          1
+        ],
+        [
+          "E08",
+          "ENDUSE",
+          "Briefing",
+          0.949,
+          2600,
+          1
+        ],
+        [
+          "E09",
+          "THERMAL",
+          "Training",
+          0.535,
+          1400,
+          1
+        ],
+        [
+          "E10",
+          "DELIVERY",
+          "Briefing",
+          0.051,
+          900,
+          1
+        ],
+        [
+          "E11",
+          "STATION",
+          "Training",
+          0.045,
+          800,
+          0
+        ],
+        [
+          "E12",
+          "ENDUSE",
+          "Briefing",
+          0.948,
+          1500,
+          1
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Settings",
+      "headers": [
+        "Parameter",
+        "Value"
+      ],
+      "rows": [
+        [
+          "Cutoff day",
+          20
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Metrics",
+      "headers": [
+        "Metric ID",
+        "Definition",
+        "Value"
+      ],
+      "rows": [
+        [
+          "THERMAL",
+          "Conversion-loss fraction of generation inputs",
+          ""
+        ],
+        [
+          "STATION",
+          "Station-use fraction of gross output",
+          ""
+        ],
+        [
+          "DELIVERY",
+          "T&D/unaccounted fraction of net supply including imports",
+          ""
+        ],
+        [
+          "ENDUSE",
+          "End-use fraction of net supply including imports",
+          ""
+        ]
+      ],
+      "formulas": {
+        "C2": "=Source!$C$3/Source!$C$2",
+        "C3": "=Source!$C$5/Source!$C$4",
+        "C4": "=Source!$C$8/(Source!$C$6+Source!$C$7)",
+        "C5": "=Source!$C$9/(Source!$C$6+Source!$C$7)"
+      }
+    },
+    {
+      "name": "Budgets",
+      "headers": [
+        "Pool",
+        "USD"
+      ],
+      "rows": [
+        [
+          "Training",
+          5000
+        ],
+        [
+          "Briefing",
+          6500
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Decisions",
+      "headers": [
+        "Item ID",
+        "Metric",
+        "Section",
+        "Selected revision",
+        "Source metric",
+        "Approved claim",
+        "Claim difference",
+        "Decision",
+        "Award USD",
+        "Remaining pool USD"
+      ],
+      "rows": [
+        [
+          "E01",
+          "THERMAL",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E02",
+          "STATION",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E03",
+          "DELIVERY",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E04",
+          "THERMAL",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E05",
+          "ENDUSE",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E06",
+          "DELIVERY",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E07",
+          "STATION",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E08",
+          "ENDUSE",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E09",
+          "THERMAL",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E10",
+          "DELIVERY",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E11",
+          "STATION",
+          "Training",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "E12",
+          "ENDUSE",
+          "Briefing",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "D2": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))",
+        "E2": "=INDEX(Metrics!$C$2:$C$5,MATCH(B2,Metrics!$A$2:$A$5,0))",
+        "F2": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))",
+        "G2": "=F2-E2",
+        "H2": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G2)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C2,Budgets!$A$2:$A$3,0))-0>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I2": "=IF(H2=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A2,Records!$I$2:$I$25)),0)",
+        "J2": "=INDEX(Budgets!$B$2:$B$3,MATCH(C2,Budgets!$A$2:$A$3,0))-0-I2",
+        "D3": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))",
+        "E3": "=INDEX(Metrics!$C$2:$C$5,MATCH(B3,Metrics!$A$2:$A$5,0))",
+        "F3": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))",
+        "G3": "=F3-E3",
+        "H3": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G3)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C3,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C2,C3,$I$2:I2)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I3": "=IF(H3=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A3,Records!$I$2:$I$25)),0)",
+        "J3": "=INDEX(Budgets!$B$2:$B$3,MATCH(C3,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C2,C3,$I$2:I2)-I3",
+        "D4": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))",
+        "E4": "=INDEX(Metrics!$C$2:$C$5,MATCH(B4,Metrics!$A$2:$A$5,0))",
+        "F4": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))",
+        "G4": "=F4-E4",
+        "H4": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G4)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C4,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C3,C4,$I$2:I3)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I4": "=IF(H4=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A4,Records!$I$2:$I$25)),0)",
+        "J4": "=INDEX(Budgets!$B$2:$B$3,MATCH(C4,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C3,C4,$I$2:I3)-I4",
+        "D5": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))",
+        "E5": "=INDEX(Metrics!$C$2:$C$5,MATCH(B5,Metrics!$A$2:$A$5,0))",
+        "F5": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))",
+        "G5": "=F5-E5",
+        "H5": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G5)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C5,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C4,C5,$I$2:I4)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I5": "=IF(H5=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A5,Records!$I$2:$I$25)),0)",
+        "J5": "=INDEX(Budgets!$B$2:$B$3,MATCH(C5,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C4,C5,$I$2:I4)-I5",
+        "D6": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))",
+        "E6": "=INDEX(Metrics!$C$2:$C$5,MATCH(B6,Metrics!$A$2:$A$5,0))",
+        "F6": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))",
+        "G6": "=F6-E6",
+        "H6": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G6)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C6,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C5,C6,$I$2:I5)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I6": "=IF(H6=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A6,Records!$I$2:$I$25)),0)",
+        "J6": "=INDEX(Budgets!$B$2:$B$3,MATCH(C6,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C5,C6,$I$2:I5)-I6",
+        "D7": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))",
+        "E7": "=INDEX(Metrics!$C$2:$C$5,MATCH(B7,Metrics!$A$2:$A$5,0))",
+        "F7": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))",
+        "G7": "=F7-E7",
+        "H7": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G7)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C7,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C6,C7,$I$2:I6)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I7": "=IF(H7=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A7,Records!$I$2:$I$25)),0)",
+        "J7": "=INDEX(Budgets!$B$2:$B$3,MATCH(C7,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C6,C7,$I$2:I6)-I7",
+        "D8": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))",
+        "E8": "=INDEX(Metrics!$C$2:$C$5,MATCH(B8,Metrics!$A$2:$A$5,0))",
+        "F8": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))",
+        "G8": "=F8-E8",
+        "H8": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G8)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C8,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C7,C8,$I$2:I7)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I8": "=IF(H8=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A8,Records!$I$2:$I$25)),0)",
+        "J8": "=INDEX(Budgets!$B$2:$B$3,MATCH(C8,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C7,C8,$I$2:I7)-I8",
+        "D9": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))",
+        "E9": "=INDEX(Metrics!$C$2:$C$5,MATCH(B9,Metrics!$A$2:$A$5,0))",
+        "F9": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))",
+        "G9": "=F9-E9",
+        "H9": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G9)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C9,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C8,C9,$I$2:I8)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I9": "=IF(H9=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A9,Records!$I$2:$I$25)),0)",
+        "J9": "=INDEX(Budgets!$B$2:$B$3,MATCH(C9,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C8,C9,$I$2:I8)-I9",
+        "D10": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))",
+        "E10": "=INDEX(Metrics!$C$2:$C$5,MATCH(B10,Metrics!$A$2:$A$5,0))",
+        "F10": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))",
+        "G10": "=F10-E10",
+        "H10": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G10)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C10,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C9,C10,$I$2:I9)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I10": "=IF(H10=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A10,Records!$I$2:$I$25)),0)",
+        "J10": "=INDEX(Budgets!$B$2:$B$3,MATCH(C10,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C9,C10,$I$2:I9)-I10",
+        "D11": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))",
+        "E11": "=INDEX(Metrics!$C$2:$C$5,MATCH(B11,Metrics!$A$2:$A$5,0))",
+        "F11": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))",
+        "G11": "=F11-E11",
+        "H11": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G11)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C11,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C10,C11,$I$2:I10)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I11": "=IF(H11=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A11,Records!$I$2:$I$25)),0)",
+        "J11": "=INDEX(Budgets!$B$2:$B$3,MATCH(C11,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C10,C11,$I$2:I10)-I11",
+        "D12": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))",
+        "E12": "=INDEX(Metrics!$C$2:$C$5,MATCH(B12,Metrics!$A$2:$A$5,0))",
+        "F12": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))",
+        "G12": "=F12-E12",
+        "H12": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G12)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C12,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C11,C12,$I$2:I11)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I12": "=IF(H12=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A12,Records!$I$2:$I$25)),0)",
+        "J12": "=INDEX(Budgets!$B$2:$B$3,MATCH(C12,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C11,C12,$I$2:I11)-I12",
+        "D13": "=INDEX(Records!$B$1:$B$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))",
+        "E13": "=INDEX(Metrics!$C$2:$C$5,MATCH(B13,Metrics!$A$2:$A$5,0))",
+        "F13": "=INDEX(Records!$E$1:$E$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))",
+        "G13": "=F13-E13",
+        "H13": "=IF(INDEX(Records!$G$1:$G$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25))<>1,\"SCOPE HOLD\",IF(ABS(G13)>0.005,\"CORRECTION HOLD\",IF(INDEX(Budgets!$B$2:$B$3,MATCH(C13,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C12,C13,$I$2:I12)>=INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25)),\"FUNDED\",\"WAITLIST\")))",
+        "I13": "=IF(H13=\"FUNDED\",INDEX(Records!$F$1:$F$25,SUMIF(Records!$A$2:$A$25,A13,Records!$I$2:$I$25)),0)",
+        "J13": "=INDEX(Budgets!$B$2:$B$3,MATCH(C13,Budgets!$A$2:$A$3,0))-SUMIF($C$2:C12,C13,$I$2:I12)-I13"
+      }
+    },
+    {
+      "name": "Summary",
+      "headers": [
+        "Pool",
+        "Funded count",
+        "Other count",
+        "Awards USD",
+        "Remaining USD"
+      ],
+      "rows": [
+        [
+          "Training",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "Briefing",
+          "",
+          "",
+          "",
+          ""
+        ]
+      ],
+      "formulas": {
+        "B2": "=COUNTIFS(Decisions!$C$2:$C$13,A2,Decisions!$H$2:$H$13,\"FUNDED\")",
+        "C2": "=6-B2",
+        "D2": "=Decisions!I2+Decisions!I3+Decisions!I4+Decisions!I8+Decisions!I10+Decisions!I12",
+        "E2": "=INDEX(Budgets!$B$2:$B$3,MATCH(A2,Budgets!$A$2:$A$3,0))-D2",
+        "B3": "=COUNTIFS(Decisions!$C$2:$C$13,A3,Decisions!$H$2:$H$13,\"FUNDED\")",
+        "C3": "=6-B3",
+        "D3": "=Decisions!I5+Decisions!I6+Decisions!I7+Decisions!I9+Decisions!I11+Decisions!I13",
+        "E3": "=INDEX(Budgets!$B$2:$B$3,MATCH(A3,Budgets!$A$2:$A$3,0))-D3"
+      }
+    }
+  ]
+}

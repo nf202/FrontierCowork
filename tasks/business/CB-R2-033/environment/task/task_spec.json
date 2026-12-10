@@ -1,0 +1,77 @@
+{
+  "task_id": "CB-R2-033",
+  "scenario": "treasury_publication",
+  "company": "Treasury Analysis Sandbox",
+  "currency": "USD",
+  "posting_date": "2026-11-01",
+  "permissions": [
+    "Project",
+    "Task",
+    "Issue"
+  ],
+  "initial_records": [
+    {
+      "key": "project",
+      "doctype": "Project",
+      "fields": {
+        "project_name": "C033 Treasury Publication",
+        "company": "$company",
+        "status": "Open",
+        "is_active": "Yes",
+        "notes": "Inherited analytical publication. No fiscal payment authority."
+      }
+    },
+    {
+      "key": "jan_evidence",
+      "doctype": "Task",
+      "fields": {
+        "subject": "C033 January evidence",
+        "project": "$ref:project",
+        "company": "$company",
+        "status": "Working",
+        "expected_time": 1,
+        "exp_end_date": "2026-11-03",
+        "description": "Inherited review identity / jan_evidence",
+        "depends_on": []
+      }
+    },
+    {
+      "key": "grain",
+      "doctype": "Task",
+      "fields": {
+        "subject": "C033 Grain review",
+        "project": "$ref:project",
+        "company": "$company",
+        "status": "Pending Review",
+        "expected_time": 1,
+        "exp_end_date": "2026-11-04",
+        "description": "Inherited review identity / grain",
+        "depends_on": []
+      }
+    },
+    {
+      "key": "jan_release",
+      "doctype": "Task",
+      "fields": {
+        "subject": "C033 January release",
+        "project": "$ref:project",
+        "company": "$company",
+        "status": "Pending Review",
+        "expected_time": 1,
+        "exp_end_date": "2026-11-06",
+        "description": "Inherited review identity / jan_release",
+        "depends_on": [
+          {
+            "task": "$ref:jan_evidence"
+          },
+          {
+            "task": "$ref:grain"
+          }
+        ]
+      }
+    }
+  ],
+  "constructed": [
+    "Internal analytical release work, not Treasury transactions or external requests."
+  ]
+}

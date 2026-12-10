@@ -1,0 +1,98 @@
+{
+  "id": "CB5-EIA-001",
+  "title": "Reconcile two electricity-flow releases without inventing corrected official figures",
+  "language": "en",
+  "source_group_id": "eia-2022-electricity-flow-2023-method-revision",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "authored_request",
+    "description": "Authored editorial review of real historical publications",
+    "real_user_request": false
+  },
+  "readiness": "engineering_candidate_unmeasured",
+  "features": {
+    "multi_source_reconciliation": true,
+    "cross_application_consistency": true,
+    "long_horizon": false,
+    "multimodal_precision": "actual source Sankey branch order and native editable directed graph",
+    "native_formula_continuation": true
+  },
+  "rights": {
+    "source": "EIA US public-domain information, attribution; trademark omitted; no selected third-party credit",
+    "release_status": "source-specific review with original policy evidence archived"
+  },
+  "assets": [
+    {
+      "path": "environment/input/PROVENANCE.md",
+      "sha256": "9303364dafdaa375575d3340609c7ec943d648459f72bf3ad8151c0e87fc0e3d",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/editorial-request.md",
+      "sha256": "d6ffaa1c52d755234d4cb196b7a15d21b4989746e0da9a743536b9ecc28e6777",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/electricity-2022-april-archive.pdf",
+      "sha256": "ba1b39244c7896a5a85cfb59d890b7eac35de734c361122e1f1f0c428d479c9d",
+      "origin_url": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2022/electricity-flow-2022_0423.pdf",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_original_derivative",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/electricity-2022-october-archive.pdf",
+      "sha256": "b981c048c8cb38649f0f8acd0a1354844024f378f8264558235d5ba142e36c7e",
+      "origin_url": "https://www.eia.gov/totalenergy/data/annual/archive/flowimages/2022/electricity-flow-2022_1023.pdf",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_original_derivative",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/interface.json",
+      "sha256": "323064307db37e6356244403fca57d5d794e5bada8dcb767338661e5c7159dc3",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/official-methodology-note.txt",
+      "sha256": "c4095b407e868883a569cbc9e732a4ca34d5ae671cffecee86f155a9b905d881",
+      "origin_url": "https://www.eia.gov/totalenergy/data/monthly/change/",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_original_derivative",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/public-contract.json",
+      "sha256": "32cc75e297c111a40c009c06377206e539780026da628bb4d0335cfb2e7df6b6",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/september-2023-mer-glossary-excerpt.pdf",
+      "sha256": "d284975ebff7cdfaf44e75a964c2c2bfcc10791afa2ce58da25f7ff64b0da1d2",
+      "origin_url": "https://www.eia.gov/totalenergy/data/monthly/archive/00352309.pdf",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_original_derivative",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "7993e5c6b8e502fd876e940f3a3590a5629dc1db1a276c363a2f161e361cd3f2",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    }
+  ]
+}

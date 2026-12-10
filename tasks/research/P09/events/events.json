@@ -1,0 +1,27 @@
+{
+  "protocol": "business_stage",
+  "execution_contract": "execution_contract.json",
+  "event": {
+    "event_id": "P09-ED-02",
+    "once": true,
+    "payload": [
+      {
+        "source": "steps/revision/workdir/inbox/editor_request.md",
+        "target": "/work/inbox/editor_request.md",
+        "sha256": "e18252194093d6b28f2906e0cebd253c79fb8da3bb359a351ef489485ee7268c",
+        "bytes": 1523
+      }
+    ],
+    "notice_target": null,
+    "notice": "Host-generated current-event notification, bound in request/receipt; no private source code or future answer in notice.",
+    "trigger": "actual draft ended + trusted archive/evidence complete + gate triggered + role budget allows continuation",
+    "draft_cutoff": null,
+    "revision_cutoff": null,
+    "on_partial_or_repeat": "infrastructure_invalid; preserve exact partial state/errors; no silent replay, idempotent fallback or fabricated success"
+  },
+  "gate": "P09.recognizable_overall_draft.v1",
+  "adapter": "reviewed host business_stage only",
+  "legacy_enabled": false,
+  "on_delivery_failure": "infrastructure_invalid",
+  "on_trigger_unmet": "not_triggered only with full independently replayed infra evidence"
+}

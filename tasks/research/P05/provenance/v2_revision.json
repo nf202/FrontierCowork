@@ -1,0 +1,41 @@
+{
+  "scope": "Only author layout fixes; public source bytes, protected semantics and scoring remain frozen",
+  "inputs": [
+    {
+      "path": "runs/model_jobs/batch01-P05-business-judge-v1-infra-r1/last_message.txt",
+      "sha256": "7299952921793912eb9ba8733e903193b5cb7015e56234d11ad79af1453b80e8"
+    },
+    {
+      "path": "runs/batch01/business_reviews/P05/business-v1/manifest.json",
+      "sha256": "9843fb9f984a669555737c3317bda5b064c38af396d076599359a9afecf1a864"
+    },
+    {
+      "path": "runs/batch01/business_reviews/P05/business-v1/version_index.json",
+      "sha256": "48cfb12649e46e573e5a25fabc48f484f19c1753aa1720c128eb576955b61b52"
+    },
+    {
+      "path": "runs/batch01/business_reviews/P05/business-v1/calibration_evidence_manifest.json",
+      "sha256": "bd609f5d0b26bacc17f41d2371905475b4d7ea82fd8967f4ed40377dd9d92bb5"
+    },
+    {
+      "path": "authoring/batch01/business_revision_v1/P05/AUTHOR_REPORT.md",
+      "sha256": "beb6861c5d4a494e069e741e05b8fd35ff26b2c8b314c0617abbbdd18273ee23"
+    },
+    {
+      "path": "runs/workflow/office_calculate_all_v3.py",
+      "sha256": "c7a12146d456ca91703d61e4de8b9c83afebfc5f18e79aa6a45db098859e8583"
+    },
+    {
+      "path": "runs/workflow/controlled_office_probe_v1/result.json",
+      "sha256": "f672136114209b1ab66abeadf60246138e5b734aefec325be75f08a932adc010"
+    },
+    {
+      "path": "runs/workflow/snapshot_candidate_v2.py",
+      "sha256": "9886cfa2efcf4cc1e7ffef12c4befc4b0cbdddf768f95a98ac4cdccb8b1bcf95"
+    }
+  ],
+  "old_candidate_sha256": "8c4608f7fbc56e0076dc1a6100ed0de674eea9e335b49044fb168a20bded157d",
+  "new_independent_review": "pending",
+  "runtime_and_oracle": "pending",
+  "old_solver": "infrastructure_invalid; strict=null; unique infra-r1 exhausted; unchanged"
+}

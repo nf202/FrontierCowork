@@ -1,0 +1,200 @@
+{
+  "title": "Leakage pilot replan and retention approval",
+  "continuation": {
+    "Inputs!B2": 5,
+    "Inputs!B3": 1.15
+  },
+  "memo_tables": [
+    {
+      "sheet": "Projects",
+      "headers": [
+        "Project",
+        "Survey status",
+        "Repair status",
+        "Allocated",
+        "Future cost",
+        "Unreleased retention"
+      ],
+      "columns": [
+        1,
+        4,
+        6,
+        13,
+        14,
+        17
+      ],
+      "first": 2,
+      "last": 13
+    },
+    {
+      "sheet": "Company",
+      "headers": [
+        "Company",
+        "Verified saving",
+        "Future saving",
+        "Post-pilot leakage"
+      ],
+      "columns": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "first": 2,
+      "last": 5
+    },
+    {
+      "sheet": "Summary",
+      "headers": [
+        "Metric",
+        "Value"
+      ],
+      "columns": [
+        1,
+        2
+      ],
+      "first": 2,
+      "last": 9
+    }
+  ],
+  "reference_memo": [
+    "Approve the remaining crew allocation under the agreed first-fit policy after reconstructing survey and repair acceptance. Reopened jobs retain their incurred payments but lose verified savings until the remedial attempt is accepted.",
+    "The EA source figures are real; projects and savings assumptions are authored. Historical South West includes Bournemouth in the comparison. Observed leakage is not replaced with dry-year equivalent leakage. Retention is an unpaid commitment with no payment authority, so it remains outside the new-work cash forecast."
+  ],
+  "negative_controls": {
+    "typical_wrong": {
+      "Projects!O3": "=J3"
+    },
+    "broken_dependency": {
+      "Projects!N3": "=H3*0.4"
+    },
+    "omitted_branch": {
+      "Summary!B7": "=SUM(Projects!G2:G13)+SUM(Projects!K2:K13)+SUM(Projects!N2:N13)"
+    }
+  },
+  "cell_tolerances": {
+    "Facts!B2": 1e-06,
+    "Facts!B3": 1e-06,
+    "Facts!B4": 1e-06,
+    "Facts!B5": 1e-06,
+    "Facts!C2": 1e-06,
+    "Facts!C3": 1e-06,
+    "Facts!C4": 1e-06,
+    "Facts!C5": 1e-06,
+    "Facts!D2": 1e-06,
+    "Facts!D3": 1e-06,
+    "Facts!D4": 1e-06,
+    "Facts!D5": 1e-06,
+    "Facts!E2": 1e-06,
+    "Facts!E3": 1e-06,
+    "Facts!E4": 1e-06,
+    "Facts!E5": 1e-06,
+    "Facts!F2": 1e-06,
+    "Facts!F3": 1e-06,
+    "Facts!F4": 1e-06,
+    "Facts!F5": 1e-06,
+    "Facts!G2": 1e-06,
+    "Facts!G3": 1e-06,
+    "Facts!G4": 1e-06,
+    "Facts!G5": 1e-06,
+    "Projects!J2": 1e-06,
+    "Projects!J3": 1e-06,
+    "Projects!J4": 1e-06,
+    "Projects!J5": 1e-06,
+    "Projects!J6": 1e-06,
+    "Projects!J7": 1e-06,
+    "Projects!J8": 1e-06,
+    "Projects!J9": 1e-06,
+    "Projects!J10": 1e-06,
+    "Projects!J11": 1e-06,
+    "Projects!J12": 1e-06,
+    "Projects!J13": 1e-06,
+    "Projects!O2": 1e-06,
+    "Projects!O3": 1e-06,
+    "Projects!O4": 1e-06,
+    "Projects!O5": 1e-06,
+    "Projects!O6": 1e-06,
+    "Projects!O7": 1e-06,
+    "Projects!O8": 1e-06,
+    "Projects!O9": 1e-06,
+    "Projects!O10": 1e-06,
+    "Projects!O11": 1e-06,
+    "Projects!O12": 1e-06,
+    "Projects!O13": 1e-06,
+    "Projects!P2": 1e-06,
+    "Projects!P3": 1e-06,
+    "Projects!P4": 1e-06,
+    "Projects!P5": 1e-06,
+    "Projects!P6": 1e-06,
+    "Projects!P7": 1e-06,
+    "Projects!P8": 1e-06,
+    "Projects!P9": 1e-06,
+    "Projects!P10": 1e-06,
+    "Projects!P11": 1e-06,
+    "Projects!P12": 1e-06,
+    "Projects!P13": 1e-06,
+    "Company!B2": 1e-06,
+    "Company!B3": 1e-06,
+    "Company!B4": 1e-06,
+    "Company!B5": 1e-06,
+    "Company!C2": 1e-06,
+    "Company!C3": 1e-06,
+    "Company!C4": 1e-06,
+    "Company!C5": 1e-06,
+    "Company!D2": 1e-06,
+    "Company!D3": 1e-06,
+    "Company!D4": 1e-06,
+    "Company!D5": 1e-06,
+    "Company!E2": 1e-06,
+    "Company!E3": 1e-06,
+    "Company!E4": 1e-06,
+    "Company!E5": 1e-06,
+    "Summary!B3": 1e-06,
+    "Summary!B4": 1e-06
+  },
+  "exact_cells": [
+    "Projects!I2",
+    "Projects!I3",
+    "Projects!I4",
+    "Projects!I5",
+    "Projects!I6",
+    "Projects!I7",
+    "Projects!I8",
+    "Projects!I9",
+    "Projects!I10",
+    "Projects!I11",
+    "Projects!I12",
+    "Projects!I13",
+    "Projects!L2",
+    "Projects!L3",
+    "Projects!L4",
+    "Projects!L5",
+    "Projects!L6",
+    "Projects!L7",
+    "Projects!L8",
+    "Projects!L9",
+    "Projects!L10",
+    "Projects!L11",
+    "Projects!L12",
+    "Projects!L13",
+    "Projects!M2",
+    "Projects!M3",
+    "Projects!M4",
+    "Projects!M5",
+    "Projects!M6",
+    "Projects!M7",
+    "Projects!M8",
+    "Projects!M9",
+    "Projects!M10",
+    "Projects!M11",
+    "Projects!M12",
+    "Projects!M13",
+    "Summary!B2"
+  ],
+  "audit_labels": [
+    "accepted",
+    "draft",
+    "future",
+    "superseded"
+  ]
+}

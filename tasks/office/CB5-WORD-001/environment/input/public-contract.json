@@ -1,0 +1,93 @@
+{
+  "schema_version": "cowork-public-contract-v1",
+  "task_id": "CB5-WORD-001",
+  "language": "en",
+  "rules": [
+    {
+      "id": "R1",
+      "text": "Preserve source content outside explicit approved optional-body and Order Form changes."
+    },
+    {
+      "id": "R2",
+      "text": "Maintain six Arabic annex numbers with a working native numbering mechanism."
+    },
+    {
+      "id": "R3",
+      "text": "Keep each native reference attached to the same semantic target; no static replacements."
+    },
+    {
+      "id": "R4",
+      "text": "Keep an updateable contents index and page fields; native refresh must resolve retained content."
+    },
+    {
+      "id": "R5",
+      "text": "Provide the baseline Word handoff facts and six-row native annex table."
+    },
+    {
+      "id": "R6",
+      "text": "Support the two declared native insertion and title-rename operations."
+    }
+  ],
+  "fields": [
+    {
+      "id": "contract",
+      "locator": "/workspace/output/review-edition.docx",
+      "identity": "Six original annex subjects and protected original text; bookmark identifiers and styles are flexible.",
+      "meaning": "Approved internal technical review edition",
+      "unit": "Native Word content and dependency semantics",
+      "direction": "Original source identities retained",
+      "null_policy": "Only approved bodies4\u20136 and the two choices may be not used/not applicable. Other project unknowns remain unknown.",
+      "representations": "Whitespace, run splitting, native style and bookmark names flexible. No rasterized substitute or fixed replacement for live fields.",
+      "precision": "Original legal text preserved, whitespace-insensitive; actual live field outputs checked in pinned Writer.",
+      "rules": [
+        "R1",
+        "R2",
+        "R3",
+        "R4",
+        "R6"
+      ]
+    },
+    {
+      "id": "handoff",
+      "locator": "/workspace/output/handoff.docx",
+      "identity": "Unique complete original annex number1\u20136 rows; public header aliases and any column order.",
+      "meaning": "Source edition, adopted approved email, annex body states",
+      "unit": "Document records",
+      "direction": "Baseline snapshot only",
+      "null_policy": "All six required rows populated; approved unused states explicitly marked",
+      "representations": "Public display aliases and capitalization/punctuation normalization; native text/table.",
+      "precision": "Numbers exact integer; subject/state normalized as public policy.",
+      "rules": [
+        "R5"
+      ]
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "baseline",
+      "inputs": "Untouched official source and two authored emails",
+      "expected_behavior": "Approved review edition and handoff"
+    },
+    {
+      "id": "insert_annex",
+      "inputs": "Temporary clone of Specification heading before Charges, new Editorial review notes subject",
+      "expected_behavior": "Original later annexes and their native references shift by one"
+    },
+    {
+      "id": "rename_annex",
+      "inputs": "Temporary Specification heading subject becomes Service specification",
+      "expected_behavior": "Live title references/index follow; ordinary defined-term mentions unchanged"
+    }
+  ],
+  "output_files": [
+    "review-edition.docx",
+    "handoff.docx"
+  ],
+  "runtime": {
+    "track": "native-file-api",
+    "refresh_mode": "none",
+    "continuation_mode": "trusted_native_word_fields_and_indexes_no_submitted_code",
+    "baseline_handoff_only": true,
+    "submitted_programs_executed": false
+  }
+}

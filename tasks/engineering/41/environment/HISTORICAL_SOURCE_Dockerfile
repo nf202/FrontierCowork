@@ -1,0 +1,28 @@
+FROM --platform=linux/amd64 python:3.12-bookworm@sha256:5560e9ab8709f459489e5b8aa696eda8a07ef821e14bb122be62d91234bfa98b AS compiler
+COPY environment/commit.c /tmp/commit.c
+RUN gcc -O2 -o /tmp/commit-baseline /tmp/commit.c
+FROM --platform=linux/amd64 nrel/energyplus:22.1.0@sha256:f5049166677456ca9d7aa88c514119b4ff893b92be7e10c0c30e53eea4d3494b AS energyplus
+FROM --platform=linux/amd64 python:3.12-slim@sha256:05cda9777409a9c3ffddd94a4c476b79f0769a0b4857f0c7ed9226b6800b0d6f
+COPY --from=energyplus /EnergyPlus-22.1.0-ed759b17ee-Linux-Ubuntu18.04-x86_64 /opt/EnergyPlus
+COPY --from=compiler /usr/lib/x86_64-linux-gnu/libgomp.so.1.0.0 /usr/lib/x86_64-linux-gnu/libgomp.so.1
+COPY --from=compiler /usr/lib/x86_64-linux-gnu/libX11.so.6* /usr/lib/x86_64-linux-gnu/
+COPY --from=compiler /usr/lib/x86_64-linux-gnu/libxcb.so.1* /usr/lib/x86_64-linux-gnu/
+COPY --from=compiler /usr/lib/x86_64-linux-gnu/libXau.so.6* /usr/lib/x86_64-linux-gnu/
+COPY --from=compiler /usr/lib/x86_64-linux-gnu/libXdmcp.so.6* /usr/lib/x86_64-linux-gnu/
+COPY --from=compiler /usr/lib/x86_64-linux-gnu/libbsd.so.0* /usr/lib/x86_64-linux-gnu/
+COPY --from=compiler /usr/lib/x86_64-linux-gnu/libmd.so.0* /usr/lib/x86_64-linux-gnu/
+COPY --from=compiler /usr/share/doc/libx11-6/copyright /usr/share/doc/task41-runtime-licenses/libx11-copyright
+COPY --from=compiler /usr/share/doc/libxcb1/copyright /usr/share/doc/task41-runtime-licenses/libxcb-copyright
+COPY --from=compiler /usr/share/doc/libxau6/copyright /usr/share/doc/task41-runtime-licenses/libxau-copyright
+COPY --from=compiler /usr/share/doc/libxdmcp6/copyright /usr/share/doc/task41-runtime-licenses/libxdmcp-copyright
+COPY --from=compiler /usr/share/doc/libbsd0/copyright /usr/share/doc/task41-runtime-licenses/libbsd-copyright
+COPY --from=compiler /usr/share/doc/libmd0/copyright /usr/share/doc/task41-runtime-licenses/libmd-copyright
+COPY --from=compiler /usr/share/doc/gcc-12-base/copyright /usr/share/doc/task41-runtime-licenses/libgomp-copyright
+COPY --from=compiler /tmp/commit-baseline /usr/local/bin/commit-baseline
+COPY environment/commit.py environment/bulletin.jsonl /opt/task/
+COPY public /workspace
+ENV PATH=/opt/EnergyPlus:/usr/local/bin:/usr/sbin:/usr/bin:/bin
+RUN groupadd -g 1000 agent && useradd -m -u 1000 -g 1000 agent && mkdir /seals /workspace/output && chown agent:agent /workspace/output && chmod 700 /seals && chmod 4755 /usr/local/bin/commit-baseline && chmod 700 /opt/task && chmod -R a-w /workspace/inputs && chmod 1777 /tmp
+WORKDIR /workspace
+USER 1000:1000
+CMD ["sleep","infinity"]

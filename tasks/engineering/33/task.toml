@@ -1,0 +1,49 @@
+schema_version = "1.4"
+artifacts = [{source="/workspace",destination="workspace"},{source="/run/cowork-authority",destination="authority",service="authority"}]
+
+[task]
+name = "cowork/task40-thermal-planning-release"
+version = "4.0.0-public-operator-20261030"
+description = "Repair a thermal planning service model/export migration and validated release"
+
+[metadata]
+task_id = "40"
+display_id = "33"
+family_id = "thermal-planning-release-api2"
+primary_scene = "engineering"
+status = "candidate-native-validation"
+local_image_only = true
+
+[agent]
+user = "1000:1000"
+timeout_sec = 7200
+
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:3b4eeb4f0b93cd6dca14f241383ae1a9ab8854eed7991bfd7b359a6a4cd01cbf"
+os = "linux"
+network_mode = "no-network"
+cpus = 1
+memory_mb = 1024
+storage_mb = 2048
+workdir = "/workspace"
+build_timeout_sec = 120
+
+[verifier]
+user = "root"
+environment_mode = "separate"
+timeout_sec = 1200
+
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-engineering/runtime@sha256:d71bdd347c8b25442369d78850d60d5b06c1efb9ff88c6e4374ea16b59b87da1"
+os = "linux"
+cpus = 1
+memory_mb = 1024
+storage_mb = 4096
+workdir = "/workspace"
+network_mode = "no-network"
+
+[[verifier.collect]]
+command="python3 -I /opt/controller/collect.py"
+service="main"
+user="0:0"
+timeout_sec=900

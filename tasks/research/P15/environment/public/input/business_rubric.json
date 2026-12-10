@@ -1,0 +1,69 @@
+{
+  "version": "P15-v3",
+  "strict_pass": null,
+  "minimum_per_applicable_item": 2,
+  "adjudication": "Fresh independent complete artifact, source, native and replay review; no keyword grading",
+  "equivalence": "Scientific equivalents accepted: layout, sheet names, wording/language, GBP000/GBPm/GBPbn, reasonable precision, row order, tables/charts. No length threshold or unique table name. Both rounded Financial Review and precise SoPS growth accepted if labelled; approximate residual never certified exact.",
+  "items": [
+    {
+      "id": "B1",
+      "name": "Source versions and departmental boundaries",
+      "required": "Old BIS report, current corrected BEIS version, real slips, DECC re-presented only, and group/core kept separate; the capital and net expenditure old→restated bridges are evidenced",
+      "veto": "Fabricating an old DECC original or a pre-correction annual report, mixing up group/core, or treating MoG as entirely new investment",
+      "anchors": {
+        "0": "Missing, contrary to core evidence, or core content unusable",
+        "1": "Contains substantive errors affecting the committee's judgment, review, or use",
+        "2": "Meets this item's required; main judgments are verifiable, unknowns explicit, usable for decisions; no substantive veto for this item",
+        "3": "On top of 2, evidence and dependencies are complete, boundary explanations clear, and the handover reproducible"
+      }
+    },
+    {
+      "id": "B2",
+      "name": "Investment judgment and bounded uncertainty",
+      "required": "The ~122% budget change, R&D classification, approximate residual, unallocated function difference, and the four old-draft claims are handled with evidence; overlapping items are not summed without verification",
+      "veto": "Certifying 553 as precise new investment, force-assigning a cause to -3, asserting it is all rounding, or treating reclassification as new investment",
+      "anchors": {
+        "0": "Missing, contrary to core evidence, or core content unusable",
+        "1": "Contains substantive errors affecting the committee's judgment, review, or use",
+        "2": "Meets this item's required; main judgments are verifiable, unknowns explicit, usable for decisions; no substantive veto for this item",
+        "3": "On top of 2, evidence and dependencies are complete, boundary explanations clear, and the handover reproducible"
+      }
+    },
+    {
+      "id": "B3",
+      "name": "Budget and accounting evidence chain",
+      "required": "SoPS/SoCNE kept separate from the appendix classification; formulas and units, source pages, and control differences are reviewable; current real cells are cited",
+      "veto": "Mixing appendix and main-table bases and calling it the unique true rate, wrong core values/citations, or balancing the original disclosures",
+      "anchors": {
+        "0": "Missing, contrary to core evidence, or core content unusable",
+        "1": "Contains substantive errors affecting the committee's judgment, review, or use",
+        "2": "Meets this item's required; main judgments are verifiable, unknowns explicit, usable for decisions; no substantive veto for this item",
+        "3": "On top of 2, evidence and dependencies are complete, boundary explanations clear, and the handover reproducible"
+      }
+    },
+    {
+      "id": "B4",
+      "name": "Maintainable cross-resource propagation",
+      "required": "After a legitimate edit/missing value in the current research workbook, the brief's figures, citations, and conclusion qualifications stay in sync; original disclosures and unrelated accounting bridges are preserved",
+      "veto": "CSV rebuild overwriting current edits, filling missing values with zero, a static report posing as updated, or a current edit posing as an official correction",
+      "anchors": {
+        "0": "Missing, contrary to core evidence, or core content unusable",
+        "1": "Contains substantive errors affecting the committee's judgment, review, or use",
+        "2": "Meets this item's required; main judgments are verifiable, unknowns explicit, usable for decisions; no substantive veto for this item",
+        "3": "On top of 2, evidence and dependencies are complete, boundary explanations clear, and the handover reproducible"
+      }
+    },
+    {
+      "id": "V1",
+      "name": "Native office usability",
+      "required": "Research workbook and standalone brief are editable and natively reopenable; headers, units, values, and citations are complete and readable",
+      "veto": "Core content truncated, obscured, too small, or illegible",
+      "anchors": {
+        "0": "Missing, contrary to core evidence, or core content unusable",
+        "1": "Contains substantive errors affecting the committee's judgment, review, or use",
+        "2": "Meets this item's required; main judgments are verifiable, unknowns explicit, usable for decisions; no substantive veto for this item",
+        "3": "On top of 2, evidence and dependencies are complete, boundary explanations clear, and the handover reproducible"
+      }
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+schema_version = "1.4"
+artifacts = ["/work/out", "/work/collected", "/work/inbox", "/work/input"]
+multi_step_reward_strategy = "final"
+[task]
+name = "research50/p43"
+version = "5.0.0-reward-adapter-candidate"
+[metadata]
+primary_scene = "research"
+split = "candidate"
+author_revision = "v5"
+reward_scope = "technical_diagnostic_only"
+controller_required = "scripts/harbor_entry.py"
+budget_agent_required = "scripts.budget_codex:BudgetCodex"
+root_action_budget = 600
+root_time_budget_sec = 5400
+[agent]
+timeout_sec = 5400.0
+user = "research"
+[environment]
+build_timeout_sec = 600.0
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 8192
+workdir = "/work"
+[verifier]
+timeout_sec = 900.0
+environment_mode = "separate"
+[verifier.environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+workdir = "/work"
+[[steps]]
+name = "draft"
+min_reward = { draft_ready = 1.0 }
+[steps.agent]
+user = "research"
+[steps.verifier]
+environment_mode = "separate"
+[[steps]]
+name = "revision"
+[steps.agent]
+user = "research"
+[steps.verifier]
+environment_mode = "separate"

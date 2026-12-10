@@ -1,0 +1,398 @@
+PDF PAGE 2
+  
+NIST Special Publication 800-128 
+Guide for Security-Focused 
+Configuration Management of 
+Information Systems 
+Arnold Johnson 
+Kelley Dempsey 
+Ron Ross 
+Computer Security Division 
+Information Technology Laboratory 
+Sarbari Gupta 
+Dennis Bailey 
+Electrosoft Services, Inc. 
+Reston, VA 
+ 
+ 
+This publication is available free of charge from: 
+https://doi.org/10.6028/NIST.SP.800-128 
+ 
+August 2011 
+INCLUDES UPDATES AS OF 10-10-2019; SEE PAGE IV 
+ 
+ 
+ 
+ 
+U.S. Department of Commerce 
+Wilbur L. Ross, Jr., Secretary 
+ 
+National Institute of Standards and Technology  
+Walter Copan, NIST Director and Under Secretary of Commerce for Standards and Technology 
+
+PDF PAGE 3
+PAGE i 
+  
+Authority 
+This publication has been developed by NIST to further its statutory responsibilities under the Federal 
+Information Security Modernization Act of 2014, 44 U.S.C. § 3551 et seq., Public Law (P.L.) 113-283. 
+NIST is responsible for developing information security standards and guidelines, including minimum 
+requirements for federal information systems, but such standards and guidelines shall not apply to 
+national security systems without the express approval of appropriate federal officials exercising policy 
+authority over such systems. This guideline is consistent with the requirements of the Office of 
+Management and Budget (OMB) Circular. 
+Nothing in this publication should be taken to contradict the standards and guidelines made mandatory 
+and binding on federal agencies by the Secretary of Commerce under statutory authority. Nor should 
+these guidelines be interpreted as altering or superseding the existing authorities of the Secretary of 
+Commerce, Director of the OMB, or any other federal official. This publication may be used by 
+nongovernmental organizations on a voluntary basis and is not subject to copyright in the United States. 
+Attribution would, however, be appreciated by NIST. 
+National Institute of Standards and Technology Special Publication 800-128 
+Natl. Inst. Stand. Technol. Spec. Publ. 800-128, 99 pages (August 2011) 
+CODEN: NSPUE2 
+This publication is available free of charge from: 
+https://doi.org/10.6028/NIST.SP.800-128 
+Certain commercial entities, equipment, or materials may be identified in this document in order to describe an 
+experimental procedure or concept adequately. Such identification is not intended to imply recommendation or 
+endorsement by NIST, nor is it inte nded to imply that the entities, materials, or equipment are necessarily the best 
+available for the purpose.  
+There may be references in this publication to other publications currently under development by NIST in accordance 
+with its assigned statutory responsibilities. The information in this publication, including concepts and methodologies, 
+may be used by federal agencies even before the completion of such companion publications. Thus, until each 
+publication is completed, current requirements, guideline s, and procedures, where they exist, remain operative. For 
+planning and transition purposes, federal agencies may wish to closely follow the development of these new 
+publications by NIST.  
+Organizations are encouraged to review all draft publications during public comment periods and provide feedback to 
+NIST. Many NIST cybersecurity publications , ot her than the ones noted above, are available at 
+https://csrc.nist.gov/publications. 
+Comments on this publication may be submitted to: 
+National Institute of Standards and Technology 
+Attn: Computer Security Division, Information Technology Laboratory 
+100 Bureau Drive (Mail Stop 8930) Gaithersburg, MD 20899-8930 
+Electronic mail: sec-cert@nist.gov 
+All comments are subject to release under the Freedom of Information Act (FOIA). 
+
+PDF PAGE 31
+NIST SP 800-128 GUIDE FOR SECURITY-FOCUSED CONFIGURATION MANAGEMENT OF INFORMATION SYSTEMS 
+_______________________________________________________________________________________________ 
+CHAPTER 3  PAGE 18 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-128 
+mitigate risk from the deviations), in the event that the configuration for a given system must 
+diverge from the defined configuration due to mission requirements or other constraints.  
+ 
+Patch Management – Defines how an organization’s patch management process is integrated into 
+SecCM, how patches are prioritized and approved through the configuration change control 
+process, and how patches are tested for their impact on existing secure configurations. Also 
+defines how patches are integrated into updates to approved baseline configurations and how 
+patch implementation is controlled (access controls, etc.).  
+ 
+Configuration Change Control – Identifies the steps to move a configuration change from its 
+initial request to eventual release into the operational environment. The procedure includes, but is 
+not limited to: 
+ 
+• Change request and approval procedures; 
+• Criteria to determine the types of changes that are preapproved or exempt from 
+configuration control such as vendor-provided security patches, updated antivirus 
+signatures, creation or deletion of users, replacement of defective peripherals, 
+motherboard or hard drives, etc.;15  
+• Security impact analysis procedures including how and with what level of rigor analysis 
+results are to be documented and requirements for post-implementation review to 
+confirm that the change was implemented as approved and that no additional security 
+impact has resulted; 
+• Criteria to determine whether a change is significant enough to trigger consideration of 
+system reauthorization activities;  
+• Review for consistency with organizational enterprise architecture; 
+• Establishment of a group that approves changes (e.g., a Configuration Control Board); 
+• Requirements for testing of changes for submission to the CCB (i.e., the format and types 
+of information to present to the CCB such as a test plan, schedule, and test results); 
+• If change approvals at the system level are permitted, criteria for elevating a change 
+request from system level approval to organizational approval (e.g., the change will 
+affect other organizational systems, the change will require a system outage that could 
+adversely impact the mission, etc.); 
+• Requirements for testing of changes prior to release into the operational environment; 
+• Requirements for access restrictions for change (i.e., who can make change to the 
+information system and under what circumstances);  
+• Requirements for rollback of changes in the event that problems occur;  
+• Requirements for management of unscheduled changes (e.g., changes needed for critical 
+flaw remediation) that are tailored to support expedited reviews and approvals; and 
+• Requirements for retroactive analysis, testing, and approval of changes that are 
+implemented outside of the change control process. 
+ 
+Help Desk Procedures – Describes how change requests originating through the help desk are 
+recorded, submitted, tracked, and integrated into the configuration change control process.  
+ 
+SDLC Procedures – Describes how SecCM is used to manage and control system configurations 
+and changes within the organizationally defined SDLC process and throughout the life cycle of a 
+system.   
+                                                 
+15 Preapproved changes are still tested and documented prior to implementation. 
+
+PDF PAGE 48
+NIST SP 800-128 GUIDE FOR SECURITY-FOCUSED CONFIGURATION MANAGEMENT OF INFORMATION SYSTEMS 
+_______________________________________________________________________________________________ 
+CHAPTER 3  PAGE 35 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-128 
+Expected Input: Organizational and/or system-level policies and procedures including mandated 
+or suggested common secure configurations; System Security Plan/system security requirements; 
+system/component technical documentation 
+ 
+Expected Output: Approved, recorded, and deployed secure baseline configuration(s) for system 
+CI(s), including recorded deviations from common secure configurations 
+ 
+ 
+3.3  CONTROLLING CONFIGURATION CHANGE 
+If organizations are to maintain secure configurations for systems in an environment where 
+technology is continually evolving and the number and seriousness of threats is expanding, 
+changes to system configurations need to be managed and controlled.  
+ 
+The following subsections describe the Controlling Configuration Changes phase activities. In 
+this phase, the activities are normally implemented at the system level following policy and 
+procedures. The following subsections are listed in the order in which the configuration activities 
+typically occur. As always, organizations have flexibility in determining which activities are 
+performed at what level and in what order. Completion of the Controlling Configuration Changes 
+phase results in implementation of access restrictions for change, and documented configuration 
+change control and security impact analysis processes. 
+ 
+3.3.1 IMPLEMENT ACCESS RESTRICTIONS FOR CHANGE  
+Access restrictions for change represent the enforcement side of SecCM. Configuration change 
+control is a process for funneling changes for a system through a managed process; however, 
+without access restrictions, there is nothing preventing someone from implementing changes 
+outside of the process. Access restrictions are a mechanism to enforce configuration control 
+processes by controlling who has access to the system and/or its constituent CIs to make changes. 
+Access restrictions for change may also include controlling access to additional change-related 
+information such as change requests, records, correspondence, change test plans and results, etc.  
+ 
+To implement access restrictions for change: 
+ 
+i. Determine the possible types of configuration changes that can be made in the system 
+including network, operating system, and application layers; 
+ii. Determine which individuals have privileged access and which of those privileged 
+individuals are authorized to make what types of changes; and 
+iii. Implement technical mechanisms (e.g., role-based access, file/group permissions, etc.) 
+to ensure that only authorized individuals are able to make the appropriate changes.   
+ 
+SDLC Phase: Implementation/Assessment phase 
+ 
+Primary Roles: System Owner; SSO   
+ 
+Supporting Roles: SA 
+ 
+Expected Input: System Security Plan/system security requirements; organizational and/or 
+system-level policies and procedures 
+ 
+Expected Output: Appropriate access restrictions for change implemented for the system  
+
+PDF PAGE 49
+NIST SP 800-128 GUIDE FOR SECURITY-FOCUSED CONFIGURATION MANAGEMENT OF INFORMATION SYSTEMS 
+_______________________________________________________________________________________________ 
+CHAPTER 3  PAGE 36 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-128 
+  
+3.3.2 IMPLEMENT THE CONFIGURATION CHANGE CONTROL PROCESS 
+A well-defined configuration change control process is fundamental to any SecCM program. 
+Configuration change control is the process for ensuring that configuration changes to a system 
+are formally requested, evaluated for their security impact, tested for effectiveness, and approved 
+before the changes are implemented. Although the process may have different steps and levels of 
+rigor depending on organizational risk tolerance and/or system-impact level, configuration 
+change control generally consists of the following steps: 
+  
+i. Request the change. A request for change may originate from any number of sources 
+including the end user of the system, a help desk, or from management. Proposed 
+changes may also originate from vendor-supplied patches, application updates, security 
+alerts, system scans, etc. See Appendix E for a Sample Change Request Template. 
+ 
+ii. Record the request for the proposed change. A change request is formally entered into 
+the configuration change control process when it is recorded in accordance with 
+organizational procedures. Organizations may use paper-based requests, emails, a help 
+desk, and/or automated tools to track change requests, route them based on workflow 
+processes, and allow for electronic acknowledgements/approvals. 
+ 
+iii. Determine if the proposed change requires configuration control. Some types of changes 
+may be exempt from configuration change control or pre-approved as defined in the 
+SecCM plan and/or procedures. If the change is exempt or pre-approved, note this on the 
+change request and allow the change to be made without further analysis or approval; 
+however, system documentation may still require updating (e.g., the System Security 
+Plan, the baseline configuration, system component inventory, etc.).  
+ 
+iv. Analyze the proposed change for its security impact on the system (see Section 3.3.3).  
+ 
+v. Test the proposed change for security and functional impacts. Testing confirms the 
+impacts identified during analysis and/or reveals additional impacts. The impacts of the 
+change are presented to the CCB and to the AO.  
+ 
+vi. Approve the change. This step is usually performed by the CCB. The CCB may require 
+the implementation of additional controls if the change is necessary for mission 
+accomplishment but has a negative impact on the security of the system and organization. 
+Implementation of additional controls is coordinated with the AO and System Owner.   
+ 
+vii. Implement the approved change. Once approved, authorized staff makes the change. 
+Depending upon the scope of the change, it may be helpful to develop an implementation 
+plan. Change implementation includes changes to applicable/related configuration 
+parameters as well as updating system documentation to reflect the change(s). 
+Stakeholders (e.g., users, management, help desk, etc.) are notified about the change, 
+especially if the change implementation requires a service interruption or alters the 
+functionality of the system. In the case of the latter situation, user and help desk training 
+may be required.   
+ 
+viii. Verify that the change was implemented correctly (e.g., vulnerability scans, post-
+implementation security and functionality analysis, reassessment of affected security 
+controls, etc.). Configuration change control is not complete and a change request not 
+
+PDF PAGE 50
+NIST SP 800-128 GUIDE FOR SECURITY-FOCUSED CONFIGURATION MANAGEMENT OF INFORMATION SYSTEMS 
+_______________________________________________________________________________________________ 
+CHAPTER 3  PAGE 37 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-128 
+closed until it has been confirmed that the change was deployed without issues. Although 
+the initial security impact analysis and testing may have found no impact from the 
+change, an improperly implemented change can cause its own security issues. 
+ 
+ix. Close out the change request. With completion of the above steps, the change request is 
+closed out in accordance with organizational procedures.  
+ 
+Changes are also evaluated for consistency with organizational enterprise architecture. 
+ 
+If configuration change control procedures have been defined by the organization, the system 
+owner interprets the procedures in the context of the target system, and refines the process to 
+make it practical to perform. Changes to the process may need to be approved by the 
+organizational CCB in accordance with SecCM policy.  
+ 
+It is important that IT operations and maintenance staff who support the system are active 
+participants in the configuration change control process and are aware of their responsibility for 
+following it. If significant business process reengineering is needed, for example, updating help 
+desk activities or a patch management process, training may be required. 
+ 
+Unscheduled or Unauthorized Changes 
+ 
+Unfortunately, it is not uncommon to see activities such as deploying or disposing of hardware, 
+making changes to configurations, and installing patches occurring outside the configuration 
+change control process even though such activities can have a significant impact on the security 
+of a system. Additionally, situations may arise that necessitate an unscheduled (emergency) 
+change. It is incumbent upon system owners to identify all sources of change to make certain that 
+changes requiring configuration control go through the configuration change control process, 
+even if it is after the fact. 
+ 
+When unscheduled changes must be made and time does not allow for following the established 
+configuration change control process, unscheduled changes are still managed and controlled. 
+Organizations include instructions for handling unscheduled changes within the configuration 
+change control procedures as well as instructions for handling unauthorized changes that are 
+subsequently discovered. Configuration change control procedures also address flaw remediation 
+to allow rapid but controlled change to fix software errors. Unscheduled changes are 
+reviewed/resolved by the CCB as soon as is practical after unscheduled changes are made.  
+ 
+SDLC Phase: Implementation/Assessment phase, ongoing during the Operations and 
+Maintenance phase 
+ 
+Primary Roles: System Owner; CCB; SSO   
+ 
+Supporting Roles: SA; System User 
+ 
+Expected Input: Organizational and/or system-level SecCM policies and procedures; System 
+Security Plan/system security requirements 
+ 
+Expected Output: Documented and implemented configuration change control process 
+
+PDF PAGE 90
+NIST SP 800-128 GUIDE FOR SECURITY-FOCUSED CONFIGURATION MANAGEMENT OF INFORMATION SYSTEMS 
+_______________________________________________________________________________________________ 
+APPENDIX G   G-4 
+This publication is available free of charge from: https://doi.org/10.6028/NIST.SP.800-128 
+ 
+System-Level Security-Focused Configuration Management 
+Controlling Configuration Changes Step Tasks
+(Section 3.3)
+Document procedures 
+for controlling changes 
+to configuration 
+baselines 
+Implement access 
+restrictions for 
+changes
+(Section 3.3.1)
+Implement 
+configuration 
+change control 
+process
+(Section 3.3.2)
+Conduct security 
+impact analyses
+(Section 3.3.3)
+Controlling Configuration Change – Implement Configuration Change Control Process 
+(Section 3.3.2)
+Is a change to the baseline 
+needed (all types 
+of changes)?
+Analyze the 
+change for impact 
+on security and 
+functionality
+Document the 
+request for the 
+change
+Test the proposed 
+change to verify 
+security and 
+functionality 
+impact analyses
+Confirm the 
+change was 
+implemented 
+correctly
+Submit the request 
+and the findings 
+from the analyses 
+and testing to the 
+CCB for approval
+Is the change approved 
+by the CCB ?
+Can compensating 
+controls be implemented to 
+mitigate risk posed by the 
+proposed change?
+Is the Authorizing Official 
+willing to accept the risk posed 
+by the proposed change?
+Implement the 
+change (promote 
+to production)Abandon the 
+change
+No
+Modify change 
+documentation, 
+implement 
+compensating control(s) 
+and/or modify the 
+change, and retest
+Document the 
+changes to the 
+baseline (which 
+becomes the new 
+baseline)
+Retain several 
+iterations of 
+baselines for audit, 
+incident response, 
+and historical 
+purposes
+Yes
+Yes
+Process for 
+change is 
+complete
+Can the change be modified 
+such that the risk is reduced?
+No
+No
+Yes
+Is the change on the list of 
+exempt or pre-approved 
+changes?
+Yes
+No
+Yes
+No
+Yes
+No
+ 
+ 
+  

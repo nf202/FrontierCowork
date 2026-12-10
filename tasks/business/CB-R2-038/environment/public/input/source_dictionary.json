@@ -1,0 +1,18 @@
+{
+  "real_fields": [
+    "DescriptionOfIncident",
+    "ActionTaken",
+    "RiskToConsumers",
+    "LinkToNotice",
+    "IssuedDate"
+  ],
+  "derived_fields": [
+    "source_file",
+    "source_row",
+    "notice_id",
+    "notice_family",
+    "source_encoding_warning"
+  ],
+  "source_family_meaning": "URL-derived internal grouping, not source-asserted batch identity",
+  "internal_admissibility": "Constructed review workflow, never public recall withdrawal"
+}

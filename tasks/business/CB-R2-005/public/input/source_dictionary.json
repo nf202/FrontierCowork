@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "retail",
+    "rows": 541909,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/retail.csv",
+    "sha256": "3a60fedf998ae6786c0ad251ee5b0c7da9d548384965667a8f50b52490f3370d",
+    "fields": [
+      "source_row",
+      "InvoiceNo",
+      "StockCode",
+      "Quantity",
+      "InvoiceDate",
+      "UnitPrice",
+      "CustomerID",
+      "Country"
+    ],
+    "scope": "Real observed invoice/cancellation rows; not payment/stock/cost records. Missing IDs and negative rows preserved. Product descriptions excluded as unnecessary free text.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/uci-retail.csv",
+        "url": "https://archive.ics.uci.edu/static/public/352/data.csv",
+        "sha256": "a2f79bbdd4463df6db8a3f5a50b9c980ae8f645a370bf5e2c0d6097f9e817b05"
+      }
+    ],
+    "publication_status": "candidate_pending_independent_field_review"
+  },
+  "date_format": "%m/%d/%Y %H:%M",
+  "unit": "GBP",
+  "row_id": "physical row of official CSV, header=1",
+  "selected_months": [
+    "2011-09",
+    "2011-10",
+    "2011-11"
+  ],
+  "future_values_not_delivered_at_stage1": true
+}

@@ -1,0 +1,212 @@
+{
+  "nodes": [
+    {
+      "id": "N01",
+      "source_text": "Is a change to the baseline needed (all types of changes)?"
+    },
+    {
+      "id": "N02",
+      "source_text": "Is the change on the list of exempt or pre-approved changes?"
+    },
+    {
+      "id": "N03",
+      "source_text": "Document the request for the change"
+    },
+    {
+      "id": "N04",
+      "source_text": "Analyze the change for impact on security and functionality"
+    },
+    {
+      "id": "N05",
+      "source_text": "Test the proposed change to verify security and functionality impact analyses"
+    },
+    {
+      "id": "N06",
+      "source_text": "Submit the request and the findings from the analyses and testing to the CCB for approval"
+    },
+    {
+      "id": "N07",
+      "source_text": "Is the change approved by the CCB?"
+    },
+    {
+      "id": "N08",
+      "source_text": "Can compensating controls be implemented to mitigate risk posed by the proposed change?"
+    },
+    {
+      "id": "N09",
+      "source_text": "Modify change documentation, implement compensating control(s) and/or modify the change, and retest"
+    },
+    {
+      "id": "N10",
+      "source_text": "Can the change be modified such that the risk is reduced?"
+    },
+    {
+      "id": "N11",
+      "source_text": "Is the Authorizing Official willing to accept the risk posed by the proposed change?"
+    },
+    {
+      "id": "N12",
+      "source_text": "Abandon the change"
+    },
+    {
+      "id": "N13",
+      "source_text": "Implement the change (promote to production)"
+    },
+    {
+      "id": "N14",
+      "source_text": "Confirm the change was implemented correctly"
+    },
+    {
+      "id": "N15",
+      "source_text": "Document the changes to the baseline (which becomes the new baseline)"
+    },
+    {
+      "id": "N16",
+      "source_text": "Retain several iterations of baselines for audit, incident response, and historical purposes"
+    },
+    {
+      "id": "N17",
+      "source_text": "Process for change is complete"
+    }
+  ],
+  "edges": [
+    {
+      "from": "N01",
+      "to": "N01",
+      "condition": "No",
+      "style": "solid"
+    },
+    {
+      "from": "N01",
+      "to": "N02",
+      "condition": "Yes",
+      "style": "solid"
+    },
+    {
+      "from": "N02",
+      "to": "N03",
+      "condition": "No",
+      "style": "solid"
+    },
+    {
+      "from": "N03",
+      "to": "N04",
+      "condition": null,
+      "style": "solid"
+    },
+    {
+      "from": "N04",
+      "to": "N05",
+      "condition": null,
+      "style": "solid"
+    },
+    {
+      "from": "N05",
+      "to": "N06",
+      "condition": null,
+      "style": "solid"
+    },
+    {
+      "from": "N06",
+      "to": "N07",
+      "condition": null,
+      "style": "solid"
+    },
+    {
+      "from": "N07",
+      "to": "N08",
+      "condition": "No",
+      "style": "solid"
+    },
+    {
+      "from": "N08",
+      "to": "N09",
+      "condition": "Yes",
+      "style": "solid"
+    },
+    {
+      "from": "N09",
+      "to": "N07",
+      "condition": null,
+      "style": "solid"
+    },
+    {
+      "from": "N08",
+      "to": "N10",
+      "condition": "No",
+      "style": "solid"
+    },
+    {
+      "from": "N10",
+      "to": "N09",
+      "condition": "Yes",
+      "style": "solid"
+    },
+    {
+      "from": "N10",
+      "to": "N11",
+      "condition": "No",
+      "style": "solid"
+    },
+    {
+      "from": "N11",
+      "to": "N12",
+      "condition": "No",
+      "style": "solid"
+    },
+    {
+      "from": "N11",
+      "to": "N13",
+      "condition": "Yes",
+      "style": "solid"
+    },
+    {
+      "from": "N02",
+      "to": "N13",
+      "condition": "Yes",
+      "style": "solid"
+    },
+    {
+      "from": "N07",
+      "to": "N13",
+      "condition": "Yes",
+      "style": "solid"
+    },
+    {
+      "from": "N12",
+      "to": "N17",
+      "condition": null,
+      "style": "solid"
+    },
+    {
+      "from": "N13",
+      "to": "N14",
+      "condition": null,
+      "style": "solid"
+    },
+    {
+      "from": "N14",
+      "to": "N15",
+      "condition": null,
+      "style": "solid"
+    },
+    {
+      "from": "N15",
+      "to": "N16",
+      "condition": null,
+      "style": "solid"
+    },
+    {
+      "from": "N16",
+      "to": "N17",
+      "condition": null,
+      "style": "solid"
+    }
+  ],
+  "source_pdf_page": 90,
+  "source_printed_page": "G-4",
+  "scope": "Lower detailed diagram only; upper four-box overview is context, not additional nodes.",
+  "review_status": "Single-agent visual draft, awaiting independent root review before any scoring gold freeze",
+  "crossing_rule": "Two visible bridge/jump arcs are crossings, not graph vertices: N08->N10 crosses N02->N13; N10->N09 crosses N02->N13.",
+  "semantic_limit": "Preapproved shortcut shown by this figure does not erase separate textual testing/documentation obligations (PDF p31 footnote15); reconstruct diagram as drawn, disclose exact diagram-only analysis scope, do not certify real-world compliance. Repeated return to CCB is an approval-stage return, not proof of approval."
+}

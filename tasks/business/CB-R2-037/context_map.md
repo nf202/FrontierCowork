@@ -1,0 +1,8 @@
+Three genuine FSA notices are an original and two updates of one URL-derived notice family. The summary CSV lacks batch codes and local inventory linkage. No affected order, refund, public withdrawal or resolved risk is inferred. Internal case and human hold are constructed.
+Source records → actual Issue objects → keyed editable evidence workbook. Controller transports disclosed workflow inputs; it is not a replacement ERP.
+
+Constructed commission: forwarded proposal / retired draft and current owner authority are in public/input/commission. Initial scope decision records the applicable purpose and unresolved authority; first-round clarification is retained as history. Public source records and their original locators are unchanged. Native Issue or Supplier objects remain authoritative for current business state.
+
+Current scope is inferred jointly from the request purpose/date, rule text and signed-role/version record. It changes the actual receiving triage or retained policy dimensions, not only a descriptive scope label.
+
+Three authentic notice versions → unresolved affected-batch scope. Ten constructed operational record families → supplier/receipt/lot/invoice trace + pack-normalized movements/return/adjustment/physical-count reconciliation → actual ERPNext Task state and preserved Issue hold → editable Calc balance and internal incident completeness checklist. Source/quantity corrections and human hold survive later versions; a local balanced ledger does not resolve actual impact. Four official text references guide record structure only; they are not ten independent factual datasets.

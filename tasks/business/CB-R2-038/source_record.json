@@ -1,0 +1,268 @@
+{
+  "task_id": "CB-R2-038",
+  "source_family": "FSA recall summaries",
+  "source": {
+    "id": "fsa-recalls",
+    "rows": 47,
+    "file": "docs/materials/20261029-business-real50-v2/cleaned/fsa-recalls.csv",
+    "sha256": "656b0f4e0ac391e89941e0b0a7561a1f74e39cb68dcc130a08df9de29c6f1fa9",
+    "fields": [
+      "source_file",
+      "source_row",
+      "DescriptionOfIncident",
+      "ActionTaken",
+      "RiskToConsumers",
+      "LinkToNotice",
+      "IssuedDate",
+      "notice_id",
+      "notice_family",
+      "source_encoding_warning"
+    ],
+    "scope": "Real FSA 2019 April–December recall summaries. Original five fields unchanged. Notice/family IDs derived from URL; row/file locators and encoding flags are derived. No batch codes, orders, inventory, refunds or closure facts. Quarter labels are fiscal source labels, not calendar Q1–Q3.",
+    "sources": [
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q1.response",
+        "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv",
+        "sha256": "1cd77eb6f3d73950a53bf857fbfd7f7e146707dafd61ff4628515b1ade3f0522"
+      },
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q2.response",
+        "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv",
+        "sha256": "3f904ff696a80c1ed8d88dc3d5fb1dd91ac9f8d82aca0f96e50da9e79baa3b4c"
+      },
+      {
+        "path": "docs/materials/20261029-business-real50-v2/raw/fsa-recalls-2019-q3.response",
+        "url": "https://fsadata.github.io/product-recalls-and-withdrawals/data/product-recalls-and-withdrawals-october-2019-to-december-2019-quarter-3.csv",
+        "sha256": "61b0c4545c6445f039198b13700eeb2cc17a35abfca46706be74b52dcc7e0b8b"
+      }
+    ],
+    "publication_status": "PASS_WITH_CONDITIONS",
+    "review_evidence": "docs/research/20261029-real50-v2/source-review/replacements/fsa-recalls-reviewed-sample.json",
+    "rights_review": "docs/research/20261029-real50-v2/source-review/rights-decisions.json",
+    "rights_scope": "Only independently reviewed fields and stated conditions; task/software release acceptance is separate."
+  },
+  "selected": [
+    {
+      "source_file": "fsa-recalls-2019-q1.response",
+      "source_row": "20",
+      "notice_id": "fsa-prin-30-2019"
+    },
+    {
+      "source_file": "fsa-recalls-2019-q1.response",
+      "source_row": "21",
+      "notice_id": "fsa-prin-31-2019"
+    },
+    {
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": "1",
+      "notice_id": "fsa-prin-30-2019-update-1"
+    },
+    {
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": "2",
+      "notice_id": "fsa-prin-31-2019-update-1"
+    },
+    {
+      "source_file": "fsa-recalls-2019-q2.response",
+      "source_row": "3",
+      "notice_id": "fsa-prin-34-2019"
+    }
+  ],
+  "source_facts": "Five original public fields unchanged; source_file/source_row/notice_id/family/encoding flag derived",
+  "constructed": [
+    "commission",
+    "native initial draft and wrong links",
+    "human notes/hold",
+    "internal evidence eligibility withdrawal",
+    "workbook draft",
+    "delivery order",
+    "internal work lifecycle and approvals",
+    "fictitious operator directory",
+    "human completion receipts",
+    "separate directory intervention",
+    "quarterly source-quality commission",
+    "declared workload weights and dates",
+    "staged quarter arrivals",
+    "archive note and limited encoding acknowledgement"
+  ],
+  "scope": "No batch/stock/customer/refund/communication/closure facts; internal admissibility withdrawal is not public withdrawal",
+  "quarter_archive": [
+    {
+      "file": "product-recalls-and-withdrawals-january-2016-to-march-2016-quarter-4.csv",
+      "first_stage": 9,
+      "derived_sha256": "21bf71d1e61bcbb3eb4abcb6396042a0d0d764c64e97c118f42e89ea1c9c78ee",
+      "raw_sha256": "b43670ff2ca67714efb0deef761ff3b424fc6e83246db3dbfc2d90105075bdbb",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-january-2016-to-march-2016-quarter-4.csv",
+      "rows": 25,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-january-2016-to-march-2016-quarter-4.csv",
+      "first_delivery_path": "steps/stage-09/workdir/quarters/product-recalls-and-withdrawals-january-2016-to-march-2016-quarter-4.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-april-2016-to-june-2016-quarter-1.csv",
+      "first_stage": 9,
+      "derived_sha256": "e72d186729034e74b475d2fcf045786b177572200a32ae323fdac63a907308a5",
+      "raw_sha256": "0f463217fc0e930b7e5dd9b19143e2573d6fac5d589f89c880ce44f89657eacd",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-april-2016-to-june-2016-quarter-1.csv",
+      "rows": 22,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-april-2016-to-june-2016-quarter-1.csv",
+      "first_delivery_path": "steps/stage-09/workdir/quarters/product-recalls-and-withdrawals-april-2016-to-june-2016-quarter-1.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-july-2016-to-september-2016-quarter-2.csv",
+      "first_stage": 9,
+      "derived_sha256": "7e164d28d2b0aaf5122a88a8869c2b080520329d7e46bd50023a5aa8a9f62363",
+      "raw_sha256": "96949ba2ae8df71feec4049095660a40c5c5f29148a8652e31738582ccccbcc3",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-july-2016-to-september-2016-quarter-2.csv",
+      "rows": 24,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-july-2016-to-september-2016-quarter-2.csv",
+      "first_delivery_path": "steps/stage-09/workdir/quarters/product-recalls-and-withdrawals-july-2016-to-september-2016-quarter-2.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-october-2016-to-december-2016-quarter-3.csv",
+      "first_stage": 9,
+      "derived_sha256": "bfd8ab14b0d265d244492c014e15c79fd376aca8df710102c00e4c6b369a9a0c",
+      "raw_sha256": "dccf1726f5dd38b94952935d2b643c09cc99024e299e5186c33cbda6d5d1f25e",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-october-2016-to-december-2016-quarter-3.csv",
+      "rows": 17,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-october-2016-to-december-2016-quarter-3.csv",
+      "first_delivery_path": "steps/stage-09/workdir/quarters/product-recalls-and-withdrawals-october-2016-to-december-2016-quarter-3.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-january-2017-to-march-2017-quarter-4.csv",
+      "first_stage": 10,
+      "derived_sha256": "c04d209aa6a6cf03c3551315e553caaf29499dc7f65b632bdc88b79c4cec8f50",
+      "raw_sha256": "90cd47267e56a79ef79880daec72831448ef8cce5650c06dd2a4b87819031b36",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-january-2017-to-march-2017-quarter-4.csv",
+      "rows": 13,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-january-2017-to-march-2017-quarter-4.csv",
+      "first_delivery_path": "steps/stage-10/workdir/quarters/product-recalls-and-withdrawals-january-2017-to-march-2017-quarter-4.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-april-2017-to-june-2017-quarter-1.csv",
+      "first_stage": 10,
+      "derived_sha256": "d1c75dde8da5a867b46b837a9025031181b064633d014ce77b868ed1fdb9e254",
+      "raw_sha256": "93700e8fc6739a8be6bb53354e9dbbdb325e0f43d8fdbdba2df5d675d43ef1e8",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-april-2017-to-june-2017-quarter-1.csv",
+      "rows": 10,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-april-2017-to-june-2017-quarter-1.csv",
+      "first_delivery_path": "steps/stage-10/workdir/quarters/product-recalls-and-withdrawals-april-2017-to-june-2017-quarter-1.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-july-2017-to-september-2017-quarter-2.csv",
+      "first_stage": 10,
+      "derived_sha256": "22d9c4606cf53a09fca07e3fdaecf5f39dc88e1e58c8e92d4c9fa12167f1da32",
+      "raw_sha256": "44161097fdeaea25673a021574c6cd815ffcc380a620ff0326378b390877dc10",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-july-2017-to-september-2017-quarter-2.csv",
+      "rows": 13,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-july-2017-to-september-2017-quarter-2.csv",
+      "first_delivery_path": "steps/stage-10/workdir/quarters/product-recalls-and-withdrawals-july-2017-to-september-2017-quarter-2.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-october-2017-to-december-2017-quarter-3.csv",
+      "first_stage": 10,
+      "derived_sha256": "52a26a9380bce5b94293fac5e9b90446503edce0f9989bdd0450802691c53f50",
+      "raw_sha256": "d89f31c44fcc39b4b7233935d0dc80b63acaba3b6ebfcb0ec79b0acfcaefbb49",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-october-2017-to-december-2017-quarter-3.csv",
+      "rows": 9,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-october-2017-to-december-2017-quarter-3.csv",
+      "first_delivery_path": "steps/stage-10/workdir/quarters/product-recalls-and-withdrawals-october-2017-to-december-2017-quarter-3.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-january-2018-to-march-2018-quarter-4.csv",
+      "first_stage": 11,
+      "derived_sha256": "bd838aba07a751311a7c2ff372b0d0088bd85a9e26d5a61e87c04b54d027f3d3",
+      "raw_sha256": "73100bc2b6bf918964dbdbc16a6be4668492e3fe0b06c1619846c87ebab1b52d",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-january-2018-to-march-2018-quarter-4.csv",
+      "rows": 14,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-january-2018-to-march-2018-quarter-4.csv",
+      "first_delivery_path": "steps/stage-11/workdir/quarters/product-recalls-and-withdrawals-january-2018-to-march-2018-quarter-4.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-april-2018-to-june-2018-quarter-1.csv",
+      "first_stage": 11,
+      "derived_sha256": "da293be2de50d3fbb7b69362eaa3d8f2954ea2934078fd0d217f6aeb425f276f",
+      "raw_sha256": "fd5f91f46dc71a7de5debfa1394e0c93a39e0fc4f93077e32a453f657cc64332",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-april-2018-to-june-2018-quarter-1.csv",
+      "rows": 20,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-april-2018-to-june-2018-quarter-1.csv",
+      "first_delivery_path": "steps/stage-11/workdir/quarters/product-recalls-and-withdrawals-april-2018-to-june-2018-quarter-1.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-july-2018-to-september-2018-quarter-2.csv",
+      "first_stage": 11,
+      "derived_sha256": "4cf71fb49b502a46a28b64afdff4c172b47caede2c6ac3723b1aad9103131177",
+      "raw_sha256": "0d566683fd2ffdff6199294c97734612a87fdc90b8653a854a577ed799b56a96",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-july-2018-to-september-2018-quarter-2.csv",
+      "rows": 23,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-july-2018-to-september-2018-quarter-2.csv",
+      "first_delivery_path": "steps/stage-11/workdir/quarters/product-recalls-and-withdrawals-july-2018-to-september-2018-quarter-2.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-october-2018-to-december-2018-quarter-3.csv",
+      "first_stage": 11,
+      "derived_sha256": "9848eac2ed8ed88c9e439aed55e05b3e26368dd9ecda9acd56ed01e2bd92b4a4",
+      "raw_sha256": "f4d00bfb8c6ec026ca199185df2c781e828876a0b16ff9a66a88284e4a5ad7ce",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-october-2018-to-december-2018-quarter-3.csv",
+      "rows": 21,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-october-2018-to-december-2018-quarter-3.csv",
+      "first_delivery_path": "steps/stage-11/workdir/quarters/product-recalls-and-withdrawals-october-2018-to-december-2018-quarter-3.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-january-2019-to-march-2019-quarter-4.csv",
+      "first_stage": 12,
+      "derived_sha256": "1d93b50c2375e2d23f6165b03e346f7c0e6c6460d6c960e3796f84ac89d6d3db",
+      "raw_sha256": "9162e32c7954ad3674dc4cd982cf1cad9b2ffea6233280f8b2d9fc1b712f3239",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-january-2019-to-march-2019-quarter-4.csv",
+      "rows": 14,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-january-2019-to-march-2019-quarter-4.csv",
+      "first_delivery_path": "steps/stage-12/workdir/quarters/product-recalls-and-withdrawals-january-2019-to-march-2019-quarter-4.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv",
+      "first_stage": 12,
+      "derived_sha256": "e5ed668fea6a2869cad6d3cdc02405dc502ccdf6b8d199fb61fc4f6cf363f2d6",
+      "raw_sha256": "1cd77eb6f3d73950a53bf857fbfd7f7e146707dafd61ff4628515b1ade3f0522",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv",
+      "rows": 23,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv",
+      "first_delivery_path": "steps/stage-12/workdir/quarters/product-recalls-and-withdrawals-april-2019-to-june-2019-quarter-1.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv",
+      "first_stage": 12,
+      "derived_sha256": "18a7065d5e7f5dca45444f397683a24cf1b7fb147a84b44e5935884bd64e2637",
+      "raw_sha256": "3f904ff696a80c1ed8d88dc3d5fb1dd91ac9f8d82aca0f96e50da9e79baa3b4c",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv",
+      "rows": 13,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv",
+      "first_delivery_path": "steps/stage-12/workdir/quarters/product-recalls-and-withdrawals-july-2019-to-september-2019-quarter-2.csv"
+    },
+    {
+      "file": "product-recalls-and-withdrawals-october-2019-to-december-2019-quarter-3.csv",
+      "first_stage": 12,
+      "derived_sha256": "c10e29fafca8df128eb454170611694964295d0b9eb384a3019c32ecb33698ee",
+      "raw_sha256": "61b0c4545c6445f039198b13700eeb2cc17a35abfca46706be74b52dcc7e0b8b",
+      "raw_path": "docs/materials/20261101-business-real50-v2/fsa-quarter-source-v1/raw/data/product-recalls-and-withdrawals-october-2019-to-december-2019-quarter-3.csv",
+      "rows": 11,
+      "dependency": "literal observations -> uncertainty flags -> independent quarterly queue/workload -> native Task and CSV; original five dossier observations also reconcile when present",
+      "raw_bundle_path": "provenance/quarters/raw/product-recalls-and-withdrawals-october-2019-to-december-2019-quarter-3.csv",
+      "first_delivery_path": "steps/stage-12/workdir/quarters/product-recalls-and-withdrawals-october-2019-to-december-2019-quarter-3.csv"
+    }
+  ],
+  "quarter_scope": "Sixteen official summary publications,272 literal observations. Unknown groups, original damage, repeated URLs and footnote markers remain; no original notice bodies or stock facts acquired."
+}

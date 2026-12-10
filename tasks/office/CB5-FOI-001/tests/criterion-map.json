@@ -1,0 +1,307 @@
+{
+  "schema_version": "cowork-criterion-map-v1",
+  "criteria": [
+    {
+      "id": "output_files",
+      "rules": [
+        "files"
+      ],
+      "fields": [
+        "output_files"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:output_files",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "missing_output"
+      ]
+    },
+    {
+      "id": "workbook_structure",
+      "rules": [
+        "workbook"
+      ],
+      "fields": [
+        "workbook_structure"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:workbook_structure",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "missing_sheet"
+      ]
+    },
+    {
+      "id": "source_import",
+      "rules": [
+        "scope",
+        "source_import",
+        "workbook"
+      ],
+      "fields": [
+        "source_import"
+      ],
+      "scenarios": [
+        "baseline",
+        "departments",
+        "other_bodies"
+      ],
+      "implementation": "verify.py:source_import",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "unchanged",
+        "omitted_branch",
+        "raw_missing_zero"
+      ]
+    },
+    {
+      "id": "summary",
+      "rules": [
+        "summary",
+        "workbook"
+      ],
+      "fields": [
+        "summary"
+      ],
+      "scenarios": [
+        "baseline",
+        "departments",
+        "other_bodies"
+      ],
+      "implementation": "verify.py:summary",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "unreported_zero",
+        "summary_missing_blank"
+      ]
+    },
+    {
+      "id": "outcome_bases",
+      "rules": [
+        "outcome_bases",
+        "workbook"
+      ],
+      "fields": [
+        "outcome_bases"
+      ],
+      "scenarios": [
+        "baseline",
+        "departments",
+        "other_bodies"
+      ],
+      "implementation": "verify.py:outcome_bases",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "typical_wrong"
+      ]
+    },
+    {
+      "id": "review_cohorts",
+      "rules": [
+        "review_cohorts",
+        "workbook"
+      ],
+      "fields": [
+        "review_cohorts"
+      ],
+      "scenarios": [
+        "baseline",
+        "departments",
+        "other_bodies"
+      ],
+      "implementation": "verify.py:review_cohorts",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "wrong_review_denominator"
+      ]
+    },
+    {
+      "id": "native_continuation",
+      "rules": [
+        "continuation"
+      ],
+      "fields": [
+        "native_continuation"
+      ],
+      "scenarios": [
+        "departments",
+        "other_bodies"
+      ],
+      "implementation": "verify.py:native_continuation",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "broken_dependency"
+      ]
+    },
+    {
+      "id": "slide_structure",
+      "rules": [
+        "slides",
+        "layout"
+      ],
+      "fields": [
+        "slide_structure"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:slide_structure",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "offcanvas_chart",
+        "native_chart_title"
+      ]
+    },
+    {
+      "id": "chart_data",
+      "rules": [
+        "slides",
+        "chart_data"
+      ],
+      "fields": [
+        "chart_data"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:chart_data",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "wrong_chart_cache",
+        "stale_embedded",
+        "wrong_cohort"
+      ]
+    },
+    {
+      "id": "chart_units",
+      "rules": [
+        "chart_units"
+      ],
+      "fields": [
+        "chart_units"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:chart_units",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "wrong_percent_axis"
+      ]
+    },
+    {
+      "id": "chart_labels",
+      "rules": [
+        "chart_units",
+        "slides"
+      ],
+      "fields": [
+        "chart_labels"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:chart_labels",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "deleted_point_label",
+        "stale_literal_label",
+        "hidden_legend_entries"
+      ]
+    },
+    {
+      "id": "briefing_reconciliation",
+      "rules": [
+        "summary",
+        "slides"
+      ],
+      "fields": [
+        "briefing_reconciliation"
+      ],
+      "scenarios": [
+        "baseline"
+      ],
+      "implementation": "verify.py:briefing_reconciliation",
+      "positive_controls": [
+        "reference",
+        "equivalent_valid",
+        "percent_scale_valid",
+        "native_title_legend_valid",
+        "raw_missing_blank_valid"
+      ],
+      "negative_controls": [
+        "stale_ppt_summary"
+      ]
+    }
+  ]
+}

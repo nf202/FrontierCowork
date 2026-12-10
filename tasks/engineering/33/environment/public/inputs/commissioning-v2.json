@@ -1,0 +1,72 @@
+{
+  "schema": 2,
+  "project_id": "collections-centre",
+  "spaces": [
+    {
+      "id": "archive-work",
+      "zone": "Archive",
+      "equipment_ids": [
+        "scanner-01"
+      ]
+    },
+    {
+      "id": "prep-bench",
+      "zone": "Preparation",
+      "equipment_ids": [
+        "drying-rack-01"
+      ]
+    }
+  ],
+  "zone_inventories": {
+    "Archive": [
+      "scanner-01"
+    ],
+    "Preparation": [
+      "drying-rack-01"
+    ]
+  },
+  "equipment_assets": {
+    "scanner-01": {
+      "power": {
+        "value": 0.7,
+        "unit": "kW"
+      },
+      "radiant_fraction": 0.25,
+      "lost_fraction": 0,
+      "latent_fraction": 0
+    },
+    "drying-rack-01": {
+      "power": {
+        "value": 2200,
+        "unit": "W"
+      },
+      "radiant_fraction": 0.25,
+      "lost_fraction": 0,
+      "latent_fraction": 0
+    }
+  },
+  "boundary_links": [
+    {
+      "id": "partition-AP",
+      "kind": "interzone",
+      "surfaces": [
+        "Archive_East",
+        "Preparation_West"
+      ]
+    }
+  ],
+  "terminals": {
+    "Archive": {
+      "total_cooling_capacity": {
+        "value": 0.9,
+        "unit": "kW"
+      }
+    },
+    "Preparation": {
+      "total_cooling_capacity": {
+        "value": 6000,
+        "unit": "Btu/h"
+      }
+    }
+  }
+}

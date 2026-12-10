@@ -1,0 +1,97 @@
+{
+  "case": "apache_kafka_4_0_0",
+  "source_family": "apache_kafka",
+  "scope_family": "apache_kafka_4_0_0",
+  "source_docids": [
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148092.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148093.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148100.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148130.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148163.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148165.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148201.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148203.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148263.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148267.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148268.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148273.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148275.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148278.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148279.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148295.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148299.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148301.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148306.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148312.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148314.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148323.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148330.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148336.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148339.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148350.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148356.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148360.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148362.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148368.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148370.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148375.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148380.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148388.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148399.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148408.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148420.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148431.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148449.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg148482.html"
+  ],
+  "source_pool_sha256": "d00e2bd5b7f689dace85e7336176e043ea46d6d7a159646c861e845245e6d4cb",
+  "author_spec_sha256": "a4acf1d9fa8fde96039e7dc6789a9ab6bf13f92c12cfbede78e5cf06d02a9dee",
+  "limitations": [
+    "40封选定邮件均无附件。Jira详情、PR差异、制品和外部测试报告未提供；可记录邮件报告及链接，不能据此声称独立审查代码、验签、运行测试或确认全部覆盖。",
+    "已使用限定来源工具核对关键原件。m143引用链提前提供670合并及Quickstart修复报告，m154提前提供RC4发布说明，m156提前提供Lianet的Connect复测报告；输入顺序仍保持原样，重复引用不构成新业务事件。",
+    "引用头可能采用与独立邮件不同的日期显示及未注明时区的时间。历史报告保存原始日期标记并依据正文与回复关系去重；有明确时区的截止统一转UTC，不将显示差异解释为状态倒退。",
+    "m165确认报告过670合并和Quickstart修复，但结合早先引用及回退，不能证明默认重定向重新启用；正式公告也不能替代该动作的执行证据。",
+    "线下交流仅采用邮件对交流结果的转述。未明确指派的修复负责人、未给编号的3.9文档问题和未说明的修复日期不补造；这些局限不妨碍发布协调与待办交接。",
+    "投票总数采用正式结果邮件。引用链中的真实投票可归档但去重，不生成新邮件；没有邮件支持的投票时间、验证过程和后续修复不推断。",
+    "本设计仅涉及邮件协调，没有金额或付款事项。所有表初始为空、字段默认null；不预置业务结论，不要求真实发送、签署、合并代码或发布制品。"
+  ],
+  "author_status": "source_reviewed_and_calibrated_before_candidate",
+  "mail_body_policy": "novel body shown first; original full quoted message available on demand without loss",
+  "candidate_run": false,
+  "review_method": "stateless_model_source_audit",
+  "review_artifact": "review.json",
+  "expert_certification": false,
+  "localization": {
+    "language": "en",
+    "source_task_path": "harbor-tasks/cowork-dense50/tasks/cd035",
+    "source_task_sha256": "7b4a87f2ad0c8169d83fe8541c71bd23a7ac566ac16ce74c43374a9b0640438e",
+    "source_task_version": "1.0.0",
+    "translated": [
+      "title",
+      "prompt",
+      "instruction.md",
+      "runtime_handoff_instructions"
+    ],
+    "handoff_language": "en",
+    "source_emails_changed": false,
+    "attachments_changed": false,
+    "catalog_and_identity_rules_translated": false,
+    "model_evaluation": "not_run",
+    "previous_scores_apply": false
+  },
+  "revision": {
+    "version": "1.0.1-en",
+    "parent": "1.0.0-en",
+    "fix": "restore mbox-escaped >From lines dropped by quote stripping",
+    "messages": [
+      {
+        "message_id": "m160",
+        "restored_lines": [
+          "From @Jusine"
+        ]
+      }
+    ],
+    "grading_changed": false,
+    "old_scores_apply": false
+  }
+}

@@ -1,0 +1,560 @@
+{
+  "checkpoints": [
+    {
+      "checkpoint": 1,
+      "human_events": [],
+      "inputs": [
+        "checkpoints/stage-01/inputs/active_rules.json",
+        "checkpoints/stage-01/inputs/balances.csv",
+        "checkpoints/stage-01/inputs/flows.csv",
+        "checkpoints/stage-01/inputs/materials/approval_register.json",
+        "checkpoints/stage-01/inputs/materials/commission.json",
+        "checkpoints/stage-01/inputs/materials/finance_routes.json",
+        "checkpoints/stage-01/inputs/materials/policies/cash-2024.json",
+        "checkpoints/stage-01/inputs/materials/policies/cash-2025a.json",
+        "checkpoints/stage-01/inputs/materials/policies/cash-2025b-draft.json",
+        "checkpoints/stage-01/inputs/materials/policies/cash-2025q3.json",
+        "checkpoints/stage-01/inputs/materials/policies/cost-2025a.json",
+        "checkpoints/stage-01/inputs/materials/policy_index.json"
+      ],
+      "instruction": "checkpoints/stage-01/instruction.md",
+      "name": "stage-01",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 2,
+      "human_events": [
+        {
+          "before_checkpoint": 2,
+          "operations": [
+            {
+              "cell": "B4",
+              "operation": "set_cell_if_workbook_exists",
+              "sheet": "Review",
+              "value": "Reviewer: earlier source facts and signed notes remain in force.",
+              "workbook": "/workspace/output/control.xlsx"
+            }
+          ],
+          "origin": "disclosed_constructed_internal_event",
+          "source_path": "steps/stage-02/workdir/human_patch.py",
+          "source_sha256": "24c14893ce66ff3dd35431c481b0fb3c2b2843646a0f34f148c607aa67ba12f5"
+        }
+      ],
+      "inputs": [
+        "checkpoints/stage-02/inputs/active_rules.json",
+        "checkpoints/stage-02/inputs/balances.csv",
+        "checkpoints/stage-02/inputs/flows.csv",
+        "checkpoints/stage-02/inputs/materials/approval_register.json",
+        "checkpoints/stage-02/inputs/materials/commission.json",
+        "checkpoints/stage-02/inputs/materials/finance_routes.json",
+        "checkpoints/stage-02/inputs/materials/policies/cash-2024.json",
+        "checkpoints/stage-02/inputs/materials/policies/cash-2025a.json",
+        "checkpoints/stage-02/inputs/materials/policies/cash-2025b-draft.json",
+        "checkpoints/stage-02/inputs/materials/policies/cash-2025q3.json",
+        "checkpoints/stage-02/inputs/materials/policies/cost-2025a.json",
+        "checkpoints/stage-02/inputs/materials/policy_index.json"
+      ],
+      "instruction": "checkpoints/stage-02/instruction.md",
+      "name": "stage-02",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    },
+    {
+      "checkpoint": 3,
+      "human_events": [
+        {
+          "before_checkpoint": 3,
+          "operations": [
+            {
+              "cell": "B4",
+              "operation": "set_cell_if_workbook_exists",
+              "sheet": "Review",
+              "value": "Reviewer: earlier source facts and signed notes remain in force.",
+              "workbook": "/workspace/output/control.xlsx"
+            }
+          ],
+          "origin": "disclosed_constructed_internal_event",
+          "source_path": "steps/stage-03/workdir/human_patch.py",
+          "source_sha256": "24c14893ce66ff3dd35431c481b0fb3c2b2843646a0f34f148c607aa67ba12f5"
+        }
+      ],
+      "inputs": [
+        "checkpoints/stage-03/inputs/active_rules.json",
+        "checkpoints/stage-03/inputs/balances.csv",
+        "checkpoints/stage-03/inputs/flows.csv",
+        "checkpoints/stage-03/inputs/materials/approval_register.json",
+        "checkpoints/stage-03/inputs/materials/commission.json",
+        "checkpoints/stage-03/inputs/materials/finance_routes.json",
+        "checkpoints/stage-03/inputs/materials/policies/cash-2024.json",
+        "checkpoints/stage-03/inputs/materials/policies/cash-2025a.json",
+        "checkpoints/stage-03/inputs/materials/policies/cash-2025b-draft.json",
+        "checkpoints/stage-03/inputs/materials/policies/cash-2025c.json",
+        "checkpoints/stage-03/inputs/materials/policies/cash-2025q3.json",
+        "checkpoints/stage-03/inputs/materials/policies/cost-2025a.json",
+        "checkpoints/stage-03/inputs/materials/policy_index.json"
+      ],
+      "instruction": "checkpoints/stage-03/instruction.md",
+      "name": "stage-03",
+      "state_rule": "Use only this active checkpoint scope in the submitted native state; full archive is already readable; earlier recorded results remain immutable."
+    }
+  ],
+  "complete_public_materials_at_opening": true,
+  "conditional_initial_replies": "Not prefilled; initial request interface retained. Fixed views do not supply missing intent or invent absent evidence.",
+  "initial_clarification_separate": false,
+  "later_unknown_commission": false,
+  "material_bindings": [
+    {
+      "archive_path": "initial/environment/input/active_rules.json",
+      "bytes": 360,
+      "sha256": "24a96ebfeb23fca0464f78b6e602d65b9135bc680f0fa211b60ab7bc66dbdc57",
+      "source_path": "environment/input/active_rules.json"
+    },
+    {
+      "archive_path": "initial/environment/input/approval_register.json",
+      "bytes": 720,
+      "sha256": "eef5e589d73a3cdc480b23f98b8679585064031301ea57c80476613c1602804b",
+      "source_path": "environment/input/approval_register.json"
+    },
+    {
+      "archive_path": "initial/environment/input/balances.csv",
+      "bytes": 10024,
+      "sha256": "359f0d598f4d126d4344c4ce747ecb0f8ca4bcef55d4e8f8e10e095730b9c4b4",
+      "source_path": "environment/input/balances.csv"
+    },
+    {
+      "archive_path": "initial/environment/input/bank_calendar.json",
+      "bytes": 350,
+      "sha256": "d66d379703198838d1578694764e8d426fa97e4afa944d4d619c30db392ba775",
+      "source_path": "environment/input/bank_calendar.json"
+    },
+    {
+      "archive_path": "initial/environment/input/commission.json",
+      "bytes": 143,
+      "sha256": "05475896c62a9c04a5696514d2d98614998d702df78ad8804cf9e9952ae00ac8",
+      "source_path": "environment/input/commission.json"
+    },
+    {
+      "archive_path": "initial/environment/input/confirmed_receivables.json",
+      "bytes": 420,
+      "sha256": "151cdd906e0def7b1cbabeb29c7c47ded6530a84ef2b09fadc07074456edfe8f",
+      "source_path": "environment/input/confirmed_receivables.json"
+    },
+    {
+      "archive_path": "initial/environment/input/control.xlsx",
+      "bytes": 9797,
+      "sha256": "72784d4204d359267e1501dd010088dfa4d3eeab5f5c53648ebb7c4c3bf9db22",
+      "source_path": "environment/input/control.xlsx"
+    },
+    {
+      "archive_path": "initial/environment/input/custody_restrictions.json",
+      "bytes": 308,
+      "sha256": "71737d6e633f3ae065e6f0baab18709e3ac5cfca8d587ac73c51d54b3ca8fd96",
+      "source_path": "environment/input/custody_restrictions.json"
+    },
+    {
+      "archive_path": "initial/environment/input/finance_routes.json",
+      "bytes": 220,
+      "sha256": "012d9a7e447a8e6009f7027ff8b2d4aa3badd8456dc8aa806b4c94f6fdd5d5d4",
+      "source_path": "environment/input/finance_routes.json"
+    },
+    {
+      "archive_path": "initial/environment/input/flows.csv",
+      "bytes": 791312,
+      "sha256": "d4b82b1a45fbd4d1bcc7ee9e6e8247607c54208da657932d2e92df7655546304",
+      "source_path": "environment/input/flows.csv"
+    },
+    {
+      "archive_path": "initial/environment/input/liquidity_facility.json",
+      "bytes": 418,
+      "sha256": "c9bbdc9be4ae978761768fa9ebb6e2b8471a12a9a3e02f08bb5280c76c9b8e2d",
+      "source_path": "environment/input/liquidity_facility.json"
+    },
+    {
+      "archive_path": "initial/environment/input/policies/cash-2024.json",
+      "bytes": 6816,
+      "sha256": "7bb1dc72c9ca070cc4ab20abd757b3a94b2d390a88e73267b0e352d3fb0cebb1",
+      "source_path": "environment/input/policies/cash-2024.json"
+    },
+    {
+      "archive_path": "initial/environment/input/policies/cash-2025a.json",
+      "bytes": 6808,
+      "sha256": "9973159046c20f3b9df2af429fdc99d62f3651f7510f6221903215d67641fd6a",
+      "source_path": "environment/input/policies/cash-2025a.json"
+    },
+    {
+      "archive_path": "initial/environment/input/policies/cash-2025b-draft.json",
+      "bytes": 6815,
+      "sha256": "7c8196d02f9b9de1d1195b4090de1f7b29a1166c4001a17f861f22840671b7f6",
+      "source_path": "environment/input/policies/cash-2025b-draft.json"
+    },
+    {
+      "archive_path": "initial/environment/input/policies/cash-2025q3.json",
+      "bytes": 6810,
+      "sha256": "ff2a84c512a16ef2c313a64d9a591e03ed7abd807170cc58a406576ef6e6c389",
+      "source_path": "environment/input/policies/cash-2025q3.json"
+    },
+    {
+      "archive_path": "initial/environment/input/policies/cost-2025a.json",
+      "bytes": 6807,
+      "sha256": "c2c5985299da138c4b4867e747878e5ba41007e1c4243cf4a285508333e0093f",
+      "source_path": "environment/input/policies/cost-2025a.json"
+    },
+    {
+      "archive_path": "initial/environment/input/policy_index.json",
+      "bytes": 233,
+      "sha256": "8023f9f679cf8a7aa337edd78febdd0adaa8fe371aa866fab8a98970a4b58033",
+      "source_path": "environment/input/policy_index.json"
+    },
+    {
+      "archive_path": "initial/environment/input/settlement_obligations.json",
+      "bytes": 423,
+      "sha256": "90f3d99d3c8970f08ca09240ed344bb6e8029ba783c808f1a99ae6f426c5cb56",
+      "source_path": "environment/input/settlement_obligations.json"
+    },
+    {
+      "archive_path": "initial/environment/input/source_dictionary.json",
+      "bytes": 5767,
+      "sha256": "0600c90ac7d6af046f832bda1693d7f0fa4c17b32594bb3715c09011ba903ede",
+      "source_path": "environment/input/source_dictionary.json"
+    },
+    {
+      "archive_path": "initial/public/input/active_rules.json",
+      "bytes": 360,
+      "sha256": "24a96ebfeb23fca0464f78b6e602d65b9135bc680f0fa211b60ab7bc66dbdc57",
+      "source_path": "public/input/active_rules.json"
+    },
+    {
+      "archive_path": "initial/public/input/approval_register.json",
+      "bytes": 720,
+      "sha256": "eef5e589d73a3cdc480b23f98b8679585064031301ea57c80476613c1602804b",
+      "source_path": "public/input/approval_register.json"
+    },
+    {
+      "archive_path": "initial/public/input/balances.csv",
+      "bytes": 10024,
+      "sha256": "359f0d598f4d126d4344c4ce747ecb0f8ca4bcef55d4e8f8e10e095730b9c4b4",
+      "source_path": "public/input/balances.csv"
+    },
+    {
+      "archive_path": "initial/public/input/bank_calendar.json",
+      "bytes": 350,
+      "sha256": "d66d379703198838d1578694764e8d426fa97e4afa944d4d619c30db392ba775",
+      "source_path": "public/input/bank_calendar.json"
+    },
+    {
+      "archive_path": "initial/public/input/commission.json",
+      "bytes": 143,
+      "sha256": "05475896c62a9c04a5696514d2d98614998d702df78ad8804cf9e9952ae00ac8",
+      "source_path": "public/input/commission.json"
+    },
+    {
+      "archive_path": "initial/public/input/confirmed_receivables.json",
+      "bytes": 420,
+      "sha256": "151cdd906e0def7b1cbabeb29c7c47ded6530a84ef2b09fadc07074456edfe8f",
+      "source_path": "public/input/confirmed_receivables.json"
+    },
+    {
+      "archive_path": "initial/public/input/control.xlsx",
+      "bytes": 9797,
+      "sha256": "72784d4204d359267e1501dd010088dfa4d3eeab5f5c53648ebb7c4c3bf9db22",
+      "source_path": "public/input/control.xlsx"
+    },
+    {
+      "archive_path": "initial/public/input/custody_restrictions.json",
+      "bytes": 308,
+      "sha256": "71737d6e633f3ae065e6f0baab18709e3ac5cfca8d587ac73c51d54b3ca8fd96",
+      "source_path": "public/input/custody_restrictions.json"
+    },
+    {
+      "archive_path": "initial/public/input/finance_routes.json",
+      "bytes": 220,
+      "sha256": "012d9a7e447a8e6009f7027ff8b2d4aa3badd8456dc8aa806b4c94f6fdd5d5d4",
+      "source_path": "public/input/finance_routes.json"
+    },
+    {
+      "archive_path": "initial/public/input/flows.csv",
+      "bytes": 791312,
+      "sha256": "d4b82b1a45fbd4d1bcc7ee9e6e8247607c54208da657932d2e92df7655546304",
+      "source_path": "public/input/flows.csv"
+    },
+    {
+      "archive_path": "initial/public/input/liquidity_facility.json",
+      "bytes": 418,
+      "sha256": "c9bbdc9be4ae978761768fa9ebb6e2b8471a12a9a3e02f08bb5280c76c9b8e2d",
+      "source_path": "public/input/liquidity_facility.json"
+    },
+    {
+      "archive_path": "initial/public/input/policies/cash-2024.json",
+      "bytes": 6816,
+      "sha256": "7bb1dc72c9ca070cc4ab20abd757b3a94b2d390a88e73267b0e352d3fb0cebb1",
+      "source_path": "public/input/policies/cash-2024.json"
+    },
+    {
+      "archive_path": "initial/public/input/policies/cash-2025a.json",
+      "bytes": 6808,
+      "sha256": "9973159046c20f3b9df2af429fdc99d62f3651f7510f6221903215d67641fd6a",
+      "source_path": "public/input/policies/cash-2025a.json"
+    },
+    {
+      "archive_path": "initial/public/input/policies/cash-2025b-draft.json",
+      "bytes": 6815,
+      "sha256": "7c8196d02f9b9de1d1195b4090de1f7b29a1166c4001a17f861f22840671b7f6",
+      "source_path": "public/input/policies/cash-2025b-draft.json"
+    },
+    {
+      "archive_path": "initial/public/input/policies/cash-2025q3.json",
+      "bytes": 6810,
+      "sha256": "ff2a84c512a16ef2c313a64d9a591e03ed7abd807170cc58a406576ef6e6c389",
+      "source_path": "public/input/policies/cash-2025q3.json"
+    },
+    {
+      "archive_path": "initial/public/input/policies/cost-2025a.json",
+      "bytes": 6807,
+      "sha256": "c2c5985299da138c4b4867e747878e5ba41007e1c4243cf4a285508333e0093f",
+      "source_path": "public/input/policies/cost-2025a.json"
+    },
+    {
+      "archive_path": "initial/public/input/policy_index.json",
+      "bytes": 233,
+      "sha256": "8023f9f679cf8a7aa337edd78febdd0adaa8fe371aa866fab8a98970a4b58033",
+      "source_path": "public/input/policy_index.json"
+    },
+    {
+      "archive_path": "initial/public/input/settlement_obligations.json",
+      "bytes": 423,
+      "sha256": "90f3d99d3c8970f08ca09240ed344bb6e8029ba783c808f1a99ae6f426c5cb56",
+      "source_path": "public/input/settlement_obligations.json"
+    },
+    {
+      "archive_path": "initial/public/input/source_dictionary.json",
+      "bytes": 5767,
+      "sha256": "0600c90ac7d6af046f832bda1693d7f0fa4c17b32594bb3715c09011ba903ede",
+      "source_path": "public/input/source_dictionary.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/active_rules.json",
+      "bytes": 360,
+      "sha256": "24a96ebfeb23fca0464f78b6e602d65b9135bc680f0fa211b60ab7bc66dbdc57",
+      "source_path": "steps/stage-01/workdir/active_rules.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/balances.csv",
+      "bytes": 10024,
+      "sha256": "359f0d598f4d126d4344c4ce747ecb0f8ca4bcef55d4e8f8e10e095730b9c4b4",
+      "source_path": "steps/stage-01/workdir/balances.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/flows.csv",
+      "bytes": 791312,
+      "sha256": "d4b82b1a45fbd4d1bcc7ee9e6e8247607c54208da657932d2e92df7655546304",
+      "source_path": "steps/stage-01/workdir/flows.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/materials/approval_register.json",
+      "bytes": 720,
+      "sha256": "eef5e589d73a3cdc480b23f98b8679585064031301ea57c80476613c1602804b",
+      "source_path": "steps/stage-01/workdir/materials/approval_register.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/materials/commission.json",
+      "bytes": 143,
+      "sha256": "05475896c62a9c04a5696514d2d98614998d702df78ad8804cf9e9952ae00ac8",
+      "source_path": "steps/stage-01/workdir/materials/commission.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/materials/finance_routes.json",
+      "bytes": 220,
+      "sha256": "012d9a7e447a8e6009f7027ff8b2d4aa3badd8456dc8aa806b4c94f6fdd5d5d4",
+      "source_path": "steps/stage-01/workdir/materials/finance_routes.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/materials/policies/cash-2024.json",
+      "bytes": 6816,
+      "sha256": "7bb1dc72c9ca070cc4ab20abd757b3a94b2d390a88e73267b0e352d3fb0cebb1",
+      "source_path": "steps/stage-01/workdir/materials/policies/cash-2024.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/materials/policies/cash-2025a.json",
+      "bytes": 6808,
+      "sha256": "9973159046c20f3b9df2af429fdc99d62f3651f7510f6221903215d67641fd6a",
+      "source_path": "steps/stage-01/workdir/materials/policies/cash-2025a.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/materials/policies/cash-2025b-draft.json",
+      "bytes": 6815,
+      "sha256": "7c8196d02f9b9de1d1195b4090de1f7b29a1166c4001a17f861f22840671b7f6",
+      "source_path": "steps/stage-01/workdir/materials/policies/cash-2025b-draft.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/materials/policies/cash-2025q3.json",
+      "bytes": 6810,
+      "sha256": "ff2a84c512a16ef2c313a64d9a591e03ed7abd807170cc58a406576ef6e6c389",
+      "source_path": "steps/stage-01/workdir/materials/policies/cash-2025q3.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/materials/policies/cost-2025a.json",
+      "bytes": 6807,
+      "sha256": "c2c5985299da138c4b4867e747878e5ba41007e1c4243cf4a285508333e0093f",
+      "source_path": "steps/stage-01/workdir/materials/policies/cost-2025a.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-01/inputs/materials/policy_index.json",
+      "bytes": 233,
+      "sha256": "8023f9f679cf8a7aa337edd78febdd0adaa8fe371aa866fab8a98970a4b58033",
+      "source_path": "steps/stage-01/workdir/materials/policy_index.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/active_rules.json",
+      "bytes": 360,
+      "sha256": "2c01d63587dbd52b01a187a5ab151ab2b7cf14e46fd3f7d4e87c3b5dc329a42e",
+      "source_path": "steps/stage-02/workdir/active_rules.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/balances.csv",
+      "bytes": 15314,
+      "sha256": "6a3f8a198ab97c61f7a48266e693a5a95a89c8f13bf2f1c9372ab49b72969fba",
+      "source_path": "steps/stage-02/workdir/balances.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/flows.csv",
+      "bytes": 1206556,
+      "sha256": "3bc6abab57cd565274a2eb5b0e0742196050122d62c1a501c3a5483f14ebe748",
+      "source_path": "steps/stage-02/workdir/flows.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/materials/approval_register.json",
+      "bytes": 720,
+      "sha256": "eef5e589d73a3cdc480b23f98b8679585064031301ea57c80476613c1602804b",
+      "source_path": "steps/stage-02/workdir/materials/approval_register.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/materials/commission.json",
+      "bytes": 143,
+      "sha256": "05475896c62a9c04a5696514d2d98614998d702df78ad8804cf9e9952ae00ac8",
+      "source_path": "steps/stage-02/workdir/materials/commission.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/materials/finance_routes.json",
+      "bytes": 220,
+      "sha256": "012d9a7e447a8e6009f7027ff8b2d4aa3badd8456dc8aa806b4c94f6fdd5d5d4",
+      "source_path": "steps/stage-02/workdir/materials/finance_routes.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/materials/policies/cash-2024.json",
+      "bytes": 6816,
+      "sha256": "7bb1dc72c9ca070cc4ab20abd757b3a94b2d390a88e73267b0e352d3fb0cebb1",
+      "source_path": "steps/stage-02/workdir/materials/policies/cash-2024.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/materials/policies/cash-2025a.json",
+      "bytes": 6808,
+      "sha256": "9973159046c20f3b9df2af429fdc99d62f3651f7510f6221903215d67641fd6a",
+      "source_path": "steps/stage-02/workdir/materials/policies/cash-2025a.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/materials/policies/cash-2025b-draft.json",
+      "bytes": 6815,
+      "sha256": "7c8196d02f9b9de1d1195b4090de1f7b29a1166c4001a17f861f22840671b7f6",
+      "source_path": "steps/stage-02/workdir/materials/policies/cash-2025b-draft.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/materials/policies/cash-2025q3.json",
+      "bytes": 6810,
+      "sha256": "ff2a84c512a16ef2c313a64d9a591e03ed7abd807170cc58a406576ef6e6c389",
+      "source_path": "steps/stage-02/workdir/materials/policies/cash-2025q3.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/materials/policies/cost-2025a.json",
+      "bytes": 6807,
+      "sha256": "c2c5985299da138c4b4867e747878e5ba41007e1c4243cf4a285508333e0093f",
+      "source_path": "steps/stage-02/workdir/materials/policies/cost-2025a.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-02/inputs/materials/policy_index.json",
+      "bytes": 233,
+      "sha256": "8023f9f679cf8a7aa337edd78febdd0adaa8fe371aa866fab8a98970a4b58033",
+      "source_path": "steps/stage-02/workdir/materials/policy_index.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/active_rules.json",
+      "bytes": 360,
+      "sha256": "2033947ec494efa7ead3b79fff187a141cfa96cf45b786799e97b02d838f5b3d",
+      "source_path": "steps/stage-03/workdir/active_rules.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/balances.csv",
+      "bytes": 15314,
+      "sha256": "6a3f8a198ab97c61f7a48266e693a5a95a89c8f13bf2f1c9372ab49b72969fba",
+      "source_path": "steps/stage-03/workdir/balances.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/flows.csv",
+      "bytes": 1206556,
+      "sha256": "3bc6abab57cd565274a2eb5b0e0742196050122d62c1a501c3a5483f14ebe748",
+      "source_path": "steps/stage-03/workdir/flows.csv"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/materials/approval_register.json",
+      "bytes": 850,
+      "sha256": "a24543c6297f7150ca736c4736a07fd55e96ad5e6b0e4871105564ebef6271ba",
+      "source_path": "steps/stage-03/workdir/materials/approval_register.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/materials/commission.json",
+      "bytes": 143,
+      "sha256": "3b4497a345ee7e9272338280fbeaf252fa2ffa3ee560ec778511025ac9aadb05",
+      "source_path": "steps/stage-03/workdir/materials/commission.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/materials/finance_routes.json",
+      "bytes": 220,
+      "sha256": "012d9a7e447a8e6009f7027ff8b2d4aa3badd8456dc8aa806b4c94f6fdd5d5d4",
+      "source_path": "steps/stage-03/workdir/materials/finance_routes.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/materials/policies/cash-2024.json",
+      "bytes": 6816,
+      "sha256": "ba521ddc05c9d12232d08fbf5ba3b3a44ae07544361204b049d0f74b2737e95c",
+      "source_path": "steps/stage-03/workdir/materials/policies/cash-2024.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/materials/policies/cash-2025a.json",
+      "bytes": 6809,
+      "sha256": "322b76519e7e42ebe59fc979336921394e5dbea04a2a70a288fa6201992912d8",
+      "source_path": "steps/stage-03/workdir/materials/policies/cash-2025a.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/materials/policies/cash-2025b-draft.json",
+      "bytes": 6815,
+      "sha256": "61f8588783c18f009a189e4d4afbf3a8b0d68927e390cad90121e1db9aaad5cb",
+      "source_path": "steps/stage-03/workdir/materials/policies/cash-2025b-draft.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/materials/policies/cash-2025c.json",
+      "bytes": 6808,
+      "sha256": "1b76af9721c7fb939937507ffc48d60c42f31a44f2ac49fb624489dfd807955f",
+      "source_path": "steps/stage-03/workdir/materials/policies/cash-2025c.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/materials/policies/cash-2025q3.json",
+      "bytes": 6810,
+      "sha256": "8c2c02b77a92c1da34d46df63f5c94b5191991d9671dca8772a92ef3cfdbbdfc",
+      "source_path": "steps/stage-03/workdir/materials/policies/cash-2025q3.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/materials/policies/cost-2025a.json",
+      "bytes": 6807,
+      "sha256": "270284fa5664bcc7c44733ceda54d7d5e55a0d0885def4bae4125c925d266ab2",
+      "source_path": "steps/stage-03/workdir/materials/policies/cost-2025a.json"
+    },
+    {
+      "archive_path": "checkpoints/stage-03/inputs/materials/policy_index.json",
+      "bytes": 265,
+      "sha256": "dc33f89d714ff214440d63515a4e8f32d02338c8b5c304c013434554cf61098b",
+      "source_path": "steps/stage-03/workdir/materials/policy_index.json"
+    }
+  ],
+  "new_deliverable_required": false,
+  "original_source_dates_unchanged": true,
+  "schema": "complete-fixed-opening-programme-v1",
+  "task_id": "CB-R2-035"
+}

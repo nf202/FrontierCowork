@@ -1,0 +1,119 @@
+{
+  "source_type": "constructed_request",
+  "request_authenticity": "constructed_request",
+  "rights": {
+    "view": {
+      "status": "allowed",
+      "evidence_date": "2026-10-08",
+      "scope": "selected aggregate event facts; no blanket approval for website content or third-party assets"
+    },
+    "download": {
+      "status": "allowed",
+      "evidence_date": "2026-10-08",
+      "scope": "selected aggregate event facts; no blanket approval for website content or third-party assets"
+    },
+    "internal_eval": {
+      "status": "restricted",
+      "evidence_date": "2026-10-08",
+      "scope": "selected aggregate event facts; no blanket approval for website content or third-party assets"
+    },
+    "training": {
+      "status": "pending",
+      "evidence_date": "2026-10-08",
+      "scope": "selected aggregate event facts; no blanket approval for website content or third-party assets"
+    },
+    "derivative_release": {
+      "status": "pending",
+      "evidence_date": "2026-10-08",
+      "scope": "selected aggregate event facts; no blanket approval for website content or third-party assets"
+    },
+    "redistribution": {
+      "status": "pending",
+      "evidence_date": "2026-10-08",
+      "scope": "selected aggregate event facts; no blanket approval for website content or third-party assets"
+    },
+    "personal_data": {
+      "status": "denied",
+      "evidence_date": "2026-10-08",
+      "scope": "selected aggregate event facts; no blanket approval for website content or third-party assets"
+    }
+  },
+  "task_id": "Q56",
+  "source_groups": [
+    "F24"
+  ],
+  "release_permissions": {
+    "training": "pending",
+    "redistribution": "pending",
+    "derivative_release": "pending"
+  },
+  "local_source_and_license_files": [
+    "provenance/F24/materials_snapshot/catalog.csv",
+    "provenance/F24/materials_snapshot/source_notes.md",
+    "provenance/F24/materials_snapshot/study_brief.json",
+    "provenance/F24/original_materials/pandas_2_0_changes.html",
+    "provenance/F24/original_materials/pandas_license.txt",
+    "provenance/F24/original_materials/registry.json",
+    "provenance/F24/original_materials/usgs_2023.csv",
+    "provenance/F24/original_materials/usgs_copyright.html",
+    "provenance/F24/original_materials/usgs_csv.html",
+    "provenance/F24/original_materials/usgs_data_policy.html",
+    "provenance/F24/original_materials/usgs_service.html",
+    "provenance/F24/rights_current/official_license.html",
+    "tasks/Q56/provenance/original_materials/pandas_2_0_changes.html",
+    "tasks/Q56/provenance/original_materials/pandas_license.txt",
+    "tasks/Q56/provenance/original_materials/registry.json",
+    "tasks/Q56/provenance/original_materials/usgs_2023.csv",
+    "tasks/Q56/provenance/original_materials/usgs_copyright.html",
+    "tasks/Q56/provenance/original_materials/usgs_csv.html",
+    "tasks/Q56/provenance/original_materials/usgs_data_policy.html",
+    "tasks/Q56/provenance/original_materials/usgs_service.html"
+  ],
+  "material_type": "converted_public",
+  "source_catalog": [
+    {
+      "name": "USGS地震目录",
+      "provider": "USGS",
+      "license": "USGS版权与署名政策；第三方材料除外",
+      "source_url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "license_url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits"
+    }
+  ],
+  "original_source_urls": [
+    {
+      "file": "usgs_2023.csv",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=csv&starttime=2023-01-01&endtime=2023-12-31T23:59:59.999&minmagnitude=6&eventtype=earthquake&orderby=time-asc",
+      "sha256": "0a761f4a375ec5bef66bd147ef114fae0aec1a8d8857bc2037105ec46f110a3a"
+    },
+    {
+      "file": "usgs_service.html",
+      "url": "https://earthquake.usgs.gov/fdsnws/event/1/",
+      "sha256": "15993d94d4f02c2a72a9fb7c6dd1405992c7e27b3e831609cb750059c47989f6"
+    },
+    {
+      "file": "usgs_csv.html",
+      "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/csv.php",
+      "sha256": "44937e5c363b57005ee1bfc0db631b12f8789ee41d1edb3cd734f1b01a8baa14"
+    },
+    {
+      "file": "usgs_copyright.html",
+      "url": "https://www.usgs.gov/information-policies-and-instructions/copyrights-and-credits",
+      "sha256": "7a7f88f88d6eb4cff792974452e262f8d29579f910a1b6ee4634f14b79486872"
+    },
+    {
+      "file": "usgs_data_policy.html",
+      "url": "https://www.usgs.gov/faqs/what-usgs-policy-release-scientific-data-are-any-usgs-products-restricted",
+      "sha256": "1f383e22edaab44fdef01d597f0005704c65ebe059f6ec54be35b9e9be47573d"
+    },
+    {
+      "file": "pandas_2_0_changes.html",
+      "url": "https://pandas.pydata.org/pandas-docs/version/2.2/whatsnew/v2.0.0.html",
+      "sha256": "3d8ac209f87e5566b8b63f0c9f6335c7cb932baefdc3c6a38955346f307d1d1c"
+    },
+    {
+      "file": "pandas_license.txt",
+      "url": "https://raw.githubusercontent.com/pandas-dev/pandas/v2.2.3/LICENSE",
+      "sha256": "533eb6d0b98e5be3ddd12dce97be35dd11282f5c47cdf8d08c81756fd5d70a26"
+    }
+  ]
+}

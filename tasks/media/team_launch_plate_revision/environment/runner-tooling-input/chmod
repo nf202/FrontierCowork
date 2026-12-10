@@ -1,0 +1,19 @@
+#!/usr/bin/python3 -I
+"""Accept an already satisfied CLI mode request on a readonly platform mount."""
+import os,stat,sys
+from pathlib import Path
+args=sys.argv[1:]
+allowed={'/usr/local/bin/codex','/usr/local/bin/codex-code-mode-host','/usr/local/lib/node_modules/@openai/codex/bin/codex-code-mode-host'}
+if len(args)==2 and args[0] in ('0755','755') and args[1] in allowed:
+ p=Path(args[1])
+ try:
+  s=p.lstat()
+  # The bind preserves the host UID (which need not be container root).
+  # A readonly 0555/0755 executable already supplies all requested read/exec
+  # access; root's requested write bit cannot change this readonly mount.
+  mode=stat.S_IMODE(s.st_mode)
+  if stat.S_ISREG(s.st_mode) and not p.is_symlink() and mode in (0o555,0o755) and s.st_size>0 and os.statvfs(p).f_flag&os.ST_RDONLY:
+   raise SystemExit(0)
+  print('CLI chmod compatibility declined: uid=%s mode=%s readonly=%s' % (s.st_uid,oct(mode),bool(os.statvfs(p).f_flag&os.ST_RDONLY)),file=sys.stderr)
+ except OSError:pass
+os.execv('/opt/runner-system-chmod',['/opt/runner-system-chmod',*args])

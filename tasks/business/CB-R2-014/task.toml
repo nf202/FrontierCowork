@@ -1,0 +1,53 @@
+version = "1.0"
+multi_step_reward_strategy = "mean"
+artifacts = [{source="/opt/coworkbench/fixed-opening",service="main"},{source="/workspace/handoff.md",service="main"},{source="/workspace/output",service="main"},{source="/workspace/instruction.md",service="main"}]
+[metadata]
+name = "CB-R2-014"
+category = "business"
+[agent]
+[verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:ad00616225d0cd368669cadb4ae1dccc5b27d623adb4610d6cbdee986fb5b58d"
+cpus = 2
+memory_mb = 4096
+[environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:34bb60fae60d62ae24e386d0f205bccd9867218d91a006fb23a57c69aff4c459"
+build_timeout_sec = 900
+cpus = 2
+memory_mb = 4096
+storage_mb = 16384
+
+[[steps]]
+name = "stage-01"
+[steps.agent]
+[steps.verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:ad00616225d0cd368669cadb4ae1dccc5b27d623adb4610d6cbdee986fb5b58d"
+cpus = 2
+memory_mb = 4096
+
+[[steps]]
+name = "stage-02"
+[steps.agent]
+[steps.verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:5ee90150d39cd83c38f748a420bdec097af55319fd836101b673eb910e66d046"
+cpus = 2
+memory_mb = 4096
+
+[[steps]]
+name = "stage-03"
+[steps.agent]
+[steps.verifier]
+timeout_sec = 900
+environment_mode = "separate"
+[steps.verifier.environment]
+docker_image = "registry.example.com/frontiercowork/cowork-bench-business46/runtime@sha256:2ad9c3294cdb189b7c0a06a518e5dd976a16e4584d5a9a82d3200aaed3e9c55c"
+cpus = 2
+memory_mb = 4096

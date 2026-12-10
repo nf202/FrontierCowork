@@ -1,0 +1,18 @@
+{
+  "task": "SF5-38",
+  "version": "2.0.0",
+  "image_id": "sha256:bb84b66367ed4897a2b1213b20c29742c0d04efcb7f085d872db47c26438d1e5",
+  "image_tag": "task38-bridge-native:20261008-r3",
+  "base_image_id": "sha256:bdd9e1fe46a170173362d262cb2472997781243477e845ce73183c8d57b79088",
+  "architecture": "linux/arm64",
+  "freecad": "0.20.2",
+  "libreoffice": "7.4.7.2",
+  "libreoffice_debian_package": "4:7.4.7-1+deb12u14",
+  "python3_uno_debian_package": "4:7.4.7-1+deb12u14",
+  "poppler_utils_debian_package": "22.12.0-2+deb12u3",
+  "recalculation": "UNO XCalculatable.calculateAll then native ODS storeAsURL",
+  "native_python": "/usr/bin/python3",
+  "constraints": {"cpus": 1, "memory": "1g", "network": "none"},
+  "licenses": {"FreeCAD": "LGPL-2.1-or-later", "LibreOffice": "MPL-2.0", "Poppler": "GPL-2.0-or-later"},
+  "native_mount_contract": {"/runtime": "only public runtime scripts, read-only", "/work": "fresh temporary directory containing only required submitted native files"}
+}

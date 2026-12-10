@@ -1,0 +1,931 @@
+{
+  "sheets": [
+    {
+      "name": "Summary",
+      "rows": [
+        [
+          "Metric",
+          "Value"
+        ],
+        [
+          "Target new contacts",
+          null
+        ],
+        [
+          "Confirmed unique contacts",
+          null
+        ],
+        [
+          "Month 3 new contacts",
+          null
+        ],
+        [
+          "Month 3 follow-up obligations",
+          null
+        ],
+        [
+          "Unserved after month 3",
+          null
+        ],
+        [
+          "Three-month expense",
+          null
+        ],
+        [
+          "Budget remaining",
+          null
+        ]
+      ],
+      "formulas": {
+        "B2": "=SUM(Workflow!B2:B11)",
+        "B3": "=SUM(Workflow!D2:D11)+SUM(Workflow!G2:G11)",
+        "B4": "=SUM(Workflow!J2:J11)",
+        "B5": "=SUM(Workflow!I2:I11)",
+        "B6": "=SUM(Workflow!K2:K11)",
+        "B7": "=SUM(Months!G2:G4)",
+        "B8": "=Months!H4"
+      }
+    },
+    {
+      "name": "Inputs",
+      "rows": [
+        [
+          "Parameter",
+          "Value"
+        ],
+        [
+          "Target fraction",
+          0.2
+        ],
+        [
+          "Follow-up fraction",
+          0.5
+        ],
+        [
+          "Hours per new contact",
+          2
+        ],
+        [
+          "Hours per follow-up",
+          1
+        ],
+        [
+          "Historical hourly cost",
+          35
+        ],
+        [
+          "Month 3 hourly cost",
+          35
+        ],
+        [
+          "Travel per new contact",
+          8
+        ],
+        [
+          "Travel per follow-up",
+          4
+        ],
+        [
+          "Budget",
+          27000
+        ],
+        [
+          "Month 1 hours",
+          240
+        ],
+        [
+          "Month 2 hours",
+          240
+        ],
+        [
+          "Month 3 hours",
+          220
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Facts",
+      "rows": [
+        [
+          "Cohort",
+          "Authority",
+          "Phase",
+          "Annual enrolments",
+          "Annual PA",
+          "Annual severe",
+          "National enrolments",
+          "National PA",
+          "Autumn enrolments",
+          "Autumn PA",
+          "Priority excess",
+          "Target new contacts"
+        ],
+        [
+          "CAM-S",
+          "Camden",
+          "State-funded secondary",
+          7608,
+          2256,
+          289,
+          3348969,
+          782609,
+          7446,
+          1852,
+          null,
+          null
+        ],
+        [
+          "ISL-P",
+          "Islington",
+          "State-funded primary",
+          10678,
+          2002,
+          110,
+          3890781,
+          505502,
+          10231,
+          1793,
+          null,
+          null
+        ],
+        [
+          "WES-P",
+          "Westminster",
+          "State-funded primary",
+          6533,
+          1224,
+          100,
+          3890781,
+          505502,
+          6345,
+          1167,
+          null,
+          null
+        ],
+        [
+          "CAM-P",
+          "Camden",
+          "State-funded primary",
+          8366,
+          1384,
+          90,
+          3890781,
+          505502,
+          8175,
+          1400,
+          null,
+          null
+        ],
+        [
+          "ISL-S",
+          "Islington",
+          "State-funded secondary",
+          7597,
+          1995,
+          329,
+          3348969,
+          782609,
+          7465,
+          1679,
+          null,
+          null
+        ],
+        [
+          "HAR-P",
+          "Haringey",
+          "State-funded primary",
+          16920,
+          2546,
+          203,
+          3890781,
+          505502,
+          16431,
+          2468,
+          null,
+          null
+        ],
+        [
+          "HAC-P",
+          "Hackney",
+          "State-funded primary",
+          14500,
+          2016,
+          118,
+          3890781,
+          505502,
+          14060,
+          1964,
+          null,
+          null
+        ],
+        [
+          "WES-S",
+          "Westminster",
+          "State-funded secondary",
+          9593,
+          2304,
+          233,
+          3348969,
+          782609,
+          9400,
+          1866,
+          null,
+          null
+        ],
+        [
+          "HAR-S",
+          "Haringey",
+          "State-funded secondary",
+          13644,
+          3091,
+          344,
+          3348969,
+          782609,
+          13345,
+          2538,
+          null,
+          null
+        ],
+        [
+          "HAC-S",
+          "Hackney",
+          "State-funded secondary",
+          12506,
+          2753,
+          318,
+          3348969,
+          782609,
+          12304,
+          2282,
+          null,
+          null
+        ]
+      ],
+      "formulas": {
+        "K2": "=E2/D2-H2/G2",
+        "L2": "=ROUNDUP(F2*Inputs!$B$2,0)",
+        "K3": "=E3/D3-H3/G3",
+        "L3": "=ROUNDUP(F3*Inputs!$B$2,0)",
+        "K4": "=E4/D4-H4/G4",
+        "L4": "=ROUNDUP(F4*Inputs!$B$2,0)",
+        "K5": "=E5/D5-H5/G5",
+        "L5": "=ROUNDUP(F5*Inputs!$B$2,0)",
+        "K6": "=E6/D6-H6/G6",
+        "L6": "=ROUNDUP(F6*Inputs!$B$2,0)",
+        "K7": "=E7/D7-H7/G7",
+        "L7": "=ROUNDUP(F7*Inputs!$B$2,0)",
+        "K8": "=E8/D8-H8/G8",
+        "L8": "=ROUNDUP(F8*Inputs!$B$2,0)",
+        "K9": "=E9/D9-H9/G9",
+        "L9": "=ROUNDUP(F9*Inputs!$B$2,0)",
+        "K10": "=E10/D10-H10/G10",
+        "L10": "=ROUNDUP(F10*Inputs!$B$2,0)",
+        "K11": "=E11/D11-H11/G11",
+        "L11": "=ROUNDUP(F11*Inputs!$B$2,0)"
+      }
+    },
+    {
+      "name": "Evidence",
+      "rows": [
+        [
+          "Cohort month",
+          "Accepted record",
+          "New attended",
+          "Follow-up completed"
+        ],
+        [
+          "CAM-S-M1",
+          "CAM-S-M1-v2",
+          57,
+          0
+        ],
+        [
+          "ISL-P-M1",
+          "ISL-P-M1-v2",
+          20,
+          0
+        ],
+        [
+          "WES-P-M1",
+          "WES-P-M1-v2",
+          17,
+          0
+        ],
+        [
+          "CAM-P-M1",
+          "CAM-P-M1-v2",
+          17,
+          0
+        ],
+        [
+          "ISL-S-M1",
+          "ISL-S-M1-v2",
+          0,
+          0
+        ],
+        [
+          "HAR-P-M1",
+          "HAR-P-M1-v2",
+          0,
+          0
+        ],
+        [
+          "HAC-P-M1",
+          "HAC-P-M1-v2",
+          0,
+          0
+        ],
+        [
+          "WES-S-M1",
+          "WES-S-M1-v2",
+          0,
+          0
+        ],
+        [
+          "HAR-S-M1",
+          "HAR-S-M1-v2",
+          0,
+          0
+        ],
+        [
+          "HAC-S-M1",
+          "HAC-S-M1-v2",
+          0,
+          0
+        ],
+        [
+          "CAM-S-M2",
+          "CAM-S-M2-v2",
+          0,
+          29
+        ],
+        [
+          "ISL-P-M2",
+          "ISL-P-M2-v2",
+          0,
+          10
+        ],
+        [
+          "WES-P-M2",
+          "WES-P-M2-v2",
+          0,
+          9
+        ],
+        [
+          "CAM-P-M2",
+          "CAM-P-M2-v2",
+          0,
+          9
+        ],
+        [
+          "ISL-S-M2",
+          "ISL-S-M2-v2",
+          64,
+          0
+        ],
+        [
+          "HAR-P-M2",
+          "HAR-P-M2-v2",
+          15,
+          0
+        ],
+        [
+          "HAC-P-M2",
+          "HAC-P-M2-v2",
+          0,
+          0
+        ],
+        [
+          "WES-S-M2",
+          "WES-S-M2-v2",
+          0,
+          0
+        ],
+        [
+          "HAR-S-M2",
+          "HAR-S-M2-v2",
+          0,
+          0
+        ],
+        [
+          "HAC-S-M2",
+          "HAC-S-M2-v2",
+          0,
+          0
+        ]
+      ],
+      "formulas": {}
+    },
+    {
+      "name": "Workflow",
+      "rows": [
+        [
+          "Cohort",
+          "Target",
+          "Month 1 plan",
+          "Month 1 new actual",
+          "Month 2 follow-up due",
+          "Month 2 plan",
+          "Month 2 new actual",
+          "Month 2 follow-up actual",
+          "Month 3 follow-up due",
+          "Month 3 new plan",
+          "Unserved after month 3"
+        ],
+        [
+          "CAM-S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "ISL-P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WES-P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "CAM-P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "ISL-S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAR-P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAC-P",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "WES-S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAR-S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "HAC-S",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {
+        "B2": "=Facts!L2",
+        "C2": "=MIN(B2,MAX(0,INT(Inputs!$B$11/Inputs!$B$4)-0))",
+        "D2": "=Evidence!C2",
+        "E2": "=ROUNDUP(D2*Inputs!$B$3,0)",
+        "F2": "=MIN(B2-D2,MAX(0,INT((Inputs!$B$12-SUM(E$2:E$11)*Inputs!$B$5)/Inputs!$B$4)-0))",
+        "G2": "=Evidence!C12",
+        "H2": "=Evidence!D12",
+        "I2": "=MAX(0,E2-H2)+ROUNDUP(G2*Inputs!$B$3,0)",
+        "J2": "=MIN(B2-D2-G2,MAX(0,INT((Inputs!$B$13-SUM(I$2:I$11)*Inputs!$B$5)/Inputs!$B$4)-0))",
+        "K2": "=B2-D2-G2-J2",
+        "B3": "=Facts!L3",
+        "C3": "=MIN(B3,MAX(0,INT(Inputs!$B$11/Inputs!$B$4)-SUM(C$2:C2)))",
+        "D3": "=Evidence!C3",
+        "E3": "=ROUNDUP(D3*Inputs!$B$3,0)",
+        "F3": "=MIN(B3-D3,MAX(0,INT((Inputs!$B$12-SUM(E$2:E$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(F$2:F2)))",
+        "G3": "=Evidence!C13",
+        "H3": "=Evidence!D13",
+        "I3": "=MAX(0,E3-H3)+ROUNDUP(G3*Inputs!$B$3,0)",
+        "J3": "=MIN(B3-D3-G3,MAX(0,INT((Inputs!$B$13-SUM(I$2:I$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(J$2:J2)))",
+        "K3": "=B3-D3-G3-J3",
+        "B4": "=Facts!L4",
+        "C4": "=MIN(B4,MAX(0,INT(Inputs!$B$11/Inputs!$B$4)-SUM(C$2:C3)))",
+        "D4": "=Evidence!C4",
+        "E4": "=ROUNDUP(D4*Inputs!$B$3,0)",
+        "F4": "=MIN(B4-D4,MAX(0,INT((Inputs!$B$12-SUM(E$2:E$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(F$2:F3)))",
+        "G4": "=Evidence!C14",
+        "H4": "=Evidence!D14",
+        "I4": "=MAX(0,E4-H4)+ROUNDUP(G4*Inputs!$B$3,0)",
+        "J4": "=MIN(B4-D4-G4,MAX(0,INT((Inputs!$B$13-SUM(I$2:I$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(J$2:J3)))",
+        "K4": "=B4-D4-G4-J4",
+        "B5": "=Facts!L5",
+        "C5": "=MIN(B5,MAX(0,INT(Inputs!$B$11/Inputs!$B$4)-SUM(C$2:C4)))",
+        "D5": "=Evidence!C5",
+        "E5": "=ROUNDUP(D5*Inputs!$B$3,0)",
+        "F5": "=MIN(B5-D5,MAX(0,INT((Inputs!$B$12-SUM(E$2:E$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(F$2:F4)))",
+        "G5": "=Evidence!C15",
+        "H5": "=Evidence!D15",
+        "I5": "=MAX(0,E5-H5)+ROUNDUP(G5*Inputs!$B$3,0)",
+        "J5": "=MIN(B5-D5-G5,MAX(0,INT((Inputs!$B$13-SUM(I$2:I$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(J$2:J4)))",
+        "K5": "=B5-D5-G5-J5",
+        "B6": "=Facts!L6",
+        "C6": "=MIN(B6,MAX(0,INT(Inputs!$B$11/Inputs!$B$4)-SUM(C$2:C5)))",
+        "D6": "=Evidence!C6",
+        "E6": "=ROUNDUP(D6*Inputs!$B$3,0)",
+        "F6": "=MIN(B6-D6,MAX(0,INT((Inputs!$B$12-SUM(E$2:E$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(F$2:F5)))",
+        "G6": "=Evidence!C16",
+        "H6": "=Evidence!D16",
+        "I6": "=MAX(0,E6-H6)+ROUNDUP(G6*Inputs!$B$3,0)",
+        "J6": "=MIN(B6-D6-G6,MAX(0,INT((Inputs!$B$13-SUM(I$2:I$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(J$2:J5)))",
+        "K6": "=B6-D6-G6-J6",
+        "B7": "=Facts!L7",
+        "C7": "=MIN(B7,MAX(0,INT(Inputs!$B$11/Inputs!$B$4)-SUM(C$2:C6)))",
+        "D7": "=Evidence!C7",
+        "E7": "=ROUNDUP(D7*Inputs!$B$3,0)",
+        "F7": "=MIN(B7-D7,MAX(0,INT((Inputs!$B$12-SUM(E$2:E$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(F$2:F6)))",
+        "G7": "=Evidence!C17",
+        "H7": "=Evidence!D17",
+        "I7": "=MAX(0,E7-H7)+ROUNDUP(G7*Inputs!$B$3,0)",
+        "J7": "=MIN(B7-D7-G7,MAX(0,INT((Inputs!$B$13-SUM(I$2:I$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(J$2:J6)))",
+        "K7": "=B7-D7-G7-J7",
+        "B8": "=Facts!L8",
+        "C8": "=MIN(B8,MAX(0,INT(Inputs!$B$11/Inputs!$B$4)-SUM(C$2:C7)))",
+        "D8": "=Evidence!C8",
+        "E8": "=ROUNDUP(D8*Inputs!$B$3,0)",
+        "F8": "=MIN(B8-D8,MAX(0,INT((Inputs!$B$12-SUM(E$2:E$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(F$2:F7)))",
+        "G8": "=Evidence!C18",
+        "H8": "=Evidence!D18",
+        "I8": "=MAX(0,E8-H8)+ROUNDUP(G8*Inputs!$B$3,0)",
+        "J8": "=MIN(B8-D8-G8,MAX(0,INT((Inputs!$B$13-SUM(I$2:I$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(J$2:J7)))",
+        "K8": "=B8-D8-G8-J8",
+        "B9": "=Facts!L9",
+        "C9": "=MIN(B9,MAX(0,INT(Inputs!$B$11/Inputs!$B$4)-SUM(C$2:C8)))",
+        "D9": "=Evidence!C9",
+        "E9": "=ROUNDUP(D9*Inputs!$B$3,0)",
+        "F9": "=MIN(B9-D9,MAX(0,INT((Inputs!$B$12-SUM(E$2:E$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(F$2:F8)))",
+        "G9": "=Evidence!C19",
+        "H9": "=Evidence!D19",
+        "I9": "=MAX(0,E9-H9)+ROUNDUP(G9*Inputs!$B$3,0)",
+        "J9": "=MIN(B9-D9-G9,MAX(0,INT((Inputs!$B$13-SUM(I$2:I$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(J$2:J8)))",
+        "K9": "=B9-D9-G9-J9",
+        "B10": "=Facts!L10",
+        "C10": "=MIN(B10,MAX(0,INT(Inputs!$B$11/Inputs!$B$4)-SUM(C$2:C9)))",
+        "D10": "=Evidence!C10",
+        "E10": "=ROUNDUP(D10*Inputs!$B$3,0)",
+        "F10": "=MIN(B10-D10,MAX(0,INT((Inputs!$B$12-SUM(E$2:E$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(F$2:F9)))",
+        "G10": "=Evidence!C20",
+        "H10": "=Evidence!D20",
+        "I10": "=MAX(0,E10-H10)+ROUNDUP(G10*Inputs!$B$3,0)",
+        "J10": "=MIN(B10-D10-G10,MAX(0,INT((Inputs!$B$13-SUM(I$2:I$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(J$2:J9)))",
+        "K10": "=B10-D10-G10-J10",
+        "B11": "=Facts!L11",
+        "C11": "=MIN(B11,MAX(0,INT(Inputs!$B$11/Inputs!$B$4)-SUM(C$2:C10)))",
+        "D11": "=Evidence!C11",
+        "E11": "=ROUNDUP(D11*Inputs!$B$3,0)",
+        "F11": "=MIN(B11-D11,MAX(0,INT((Inputs!$B$12-SUM(E$2:E$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(F$2:F10)))",
+        "G11": "=Evidence!C21",
+        "H11": "=Evidence!D21",
+        "I11": "=MAX(0,E11-H11)+ROUNDUP(G11*Inputs!$B$3,0)",
+        "J11": "=MIN(B11-D11-G11,MAX(0,INT((Inputs!$B$13-SUM(I$2:I$11)*Inputs!$B$5)/Inputs!$B$4)-SUM(J$2:J10)))",
+        "K11": "=B11-D11-G11-J11"
+      }
+    },
+    {
+      "name": "Months",
+      "rows": [
+        [
+          "Month",
+          "New contacts",
+          "Follow-ups",
+          "Staff hours",
+          "Staff expense",
+          "Travel",
+          "Total expense",
+          "Remaining budget",
+          "Capacity status"
+        ],
+        [
+          1,
+          null,
+          0,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          2,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "formulas": {
+        "B2": "=SUM(Workflow!D2:D11)",
+        "B3": "=SUM(Workflow!G2:G11)",
+        "B4": "=SUM(Workflow!J2:J11)",
+        "C3": "=SUM(Workflow!H2:H11)",
+        "C4": "=SUM(Workflow!I2:I11)",
+        "D2": "=B2*Inputs!$B$4+C2*Inputs!$B$5",
+        "D3": "=B3*Inputs!$B$4+C3*Inputs!$B$5",
+        "D4": "=B4*Inputs!$B$4+C4*Inputs!$B$5",
+        "E2": "=D2*Inputs!$B$6",
+        "E3": "=D3*Inputs!$B$6",
+        "E4": "=D4*Inputs!$B$7",
+        "F2": "=B2*Inputs!$B$8+C2*Inputs!$B$9",
+        "F3": "=B3*Inputs!$B$8+C3*Inputs!$B$9",
+        "F4": "=B4*Inputs!$B$8+C4*Inputs!$B$9",
+        "G2": "=E2+F2",
+        "G3": "=E3+F3",
+        "G4": "=E4+F4",
+        "H2": "=Inputs!$B$10-SUM(G$2:G2)",
+        "H3": "=Inputs!$B$10-SUM(G$2:G3)",
+        "H4": "=Inputs!$B$10-SUM(G$2:G4)",
+        "I2": "=IF(D2<=Inputs!B11,\"OK\",\"OVER\")",
+        "I3": "=IF(D3<=Inputs!B12,\"OK\",\"OVER\")",
+        "I4": "=IF(D4<=Inputs!B13,\"OK\",\"OVER\")"
+      }
+    },
+    {
+      "name": "Audit",
+      "rows": [
+        [
+          "Evidence",
+          "Disposition"
+        ],
+        [
+          "CAM-S-M1-v1",
+          "superseded"
+        ],
+        [
+          "CAM-S-M1-v2",
+          "accepted"
+        ],
+        [
+          "ISL-P-M1-v1",
+          "superseded"
+        ],
+        [
+          "ISL-P-M1-v2",
+          "accepted"
+        ],
+        [
+          "ISL-P-M1-v3",
+          "draft"
+        ],
+        [
+          "WES-P-M1-v1",
+          "superseded"
+        ],
+        [
+          "WES-P-M1-v2",
+          "accepted"
+        ],
+        [
+          "CAM-P-M1-v1",
+          "superseded"
+        ],
+        [
+          "CAM-P-M1-v2",
+          "accepted"
+        ],
+        [
+          "ISL-S-M1-v1",
+          "superseded"
+        ],
+        [
+          "ISL-S-M1-v2",
+          "accepted"
+        ],
+        [
+          "ISL-S-M1-v3",
+          "draft"
+        ],
+        [
+          "HAR-P-M1-v1",
+          "superseded"
+        ],
+        [
+          "HAR-P-M1-v2",
+          "accepted"
+        ],
+        [
+          "HAC-P-M1-v1",
+          "superseded"
+        ],
+        [
+          "HAC-P-M1-v2",
+          "accepted"
+        ],
+        [
+          "WES-S-M1-v1",
+          "superseded"
+        ],
+        [
+          "WES-S-M1-v2",
+          "accepted"
+        ],
+        [
+          "HAR-S-M1-v1",
+          "superseded"
+        ],
+        [
+          "HAR-S-M1-v2",
+          "accepted"
+        ],
+        [
+          "HAC-S-M1-v1",
+          "superseded"
+        ],
+        [
+          "HAC-S-M1-v2",
+          "accepted"
+        ],
+        [
+          "CAM-S-M2-v1",
+          "superseded"
+        ],
+        [
+          "CAM-S-M2-v2",
+          "accepted"
+        ],
+        [
+          "ISL-P-M2-v1",
+          "superseded"
+        ],
+        [
+          "ISL-P-M2-v2",
+          "accepted"
+        ],
+        [
+          "ISL-P-M2-v3",
+          "draft"
+        ],
+        [
+          "WES-P-M2-v1",
+          "superseded"
+        ],
+        [
+          "WES-P-M2-v2",
+          "accepted"
+        ],
+        [
+          "CAM-P-M2-v1",
+          "superseded"
+        ],
+        [
+          "CAM-P-M2-v2",
+          "accepted"
+        ],
+        [
+          "ISL-S-M2-v1",
+          "superseded"
+        ],
+        [
+          "ISL-S-M2-v2",
+          "accepted"
+        ],
+        [
+          "ISL-S-M2-v3",
+          "draft"
+        ],
+        [
+          "HAR-P-M2-v1",
+          "superseded"
+        ],
+        [
+          "HAR-P-M2-v2",
+          "accepted"
+        ],
+        [
+          "HAC-P-M2-v1",
+          "superseded"
+        ],
+        [
+          "HAC-P-M2-v2",
+          "accepted"
+        ],
+        [
+          "WES-S-M2-v1",
+          "superseded"
+        ],
+        [
+          "WES-S-M2-v2",
+          "accepted"
+        ],
+        [
+          "HAR-S-M2-v1",
+          "superseded"
+        ],
+        [
+          "HAR-S-M2-v2",
+          "accepted"
+        ],
+        [
+          "HAC-S-M2-v1",
+          "superseded"
+        ],
+        [
+          "HAC-S-M2-v2",
+          "accepted"
+        ]
+      ],
+      "formulas": {}
+    }
+  ]
+}

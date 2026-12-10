@@ -1,0 +1,50 @@
+{
+  "format": "original-client-geometry-r1",
+  "units": "mm",
+  "nature": "fictional editable inspection fixture; client dimensional facts retained, no imported native CAD asset",
+  "roles": {
+    "target_frame": {
+      "origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "sensor_frame": {
+      "origin": [
+        120.0,
+        0.0,
+        40.0
+      ],
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "hole_array": {
+      "count": 3,
+      "pitch_mm": 42.0,
+      "diameter_mm": 8.0
+    },
+    "keepout_envelope": {
+      "radius_m": 24.0,
+      "height_mm": 0.8
+    },
+    "fillet": {
+      "radius_mm": 3.0
+    },
+    "locating_step": {
+      "width_mm": 64.0,
+      "height_mm": 12.0
+    }
+  },
+  "property_tolerance_mm": 1e-05,
+  "vertex_tolerance_mm": 0.0001,
+  "surface_radius_tolerance_mm": 0.001
+}

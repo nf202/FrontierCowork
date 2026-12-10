@@ -1,0 +1,51 @@
+{
+  "version": "P09-business-v1",
+  "acquisition": "offline local reuse; no new network access",
+  "inherited_record": "inherited_p09_source_record.json",
+  "source_identity": "Defra UK Statistics on Waste, September 2026; acquired 2026-09-24 per inherited record",
+  "ods_sha256": "fad30f37a76d436d6cab6ebed14e226eea2ae6c4cc16f7712f55699684f831e3",
+  "facts_not_constructed": [
+    "native 2010–2024 England generation rows",
+    "native 2010–2020 UK generation rows",
+    "Notes and frozen official methodology prose"
+  ],
+  "constructed": [
+    {
+      "id": "P09-COM-01",
+      "path": "environment/public/input/commission.md",
+      "created_utc_date": "2026-10-31",
+      "scenario_time": "2026-10-01 09:00 UTC simulated",
+      "entity": "simulated policy research office",
+      "authority": "editor may set local brief purpose, cannot revise Defra facts",
+      "units": "tonnes; percent; percentage points",
+      "permissions": "internal authoring/evaluation allowed for constructed text; assembled release/training pending"
+    },
+    {
+      "id": "P09-ED-02",
+      "path": "events/payload/editor_request.md",
+      "created_utc_date": "2026-10-31",
+      "scenario_time": "after draft collection; no invented actual delivery timestamp",
+      "entity": "same simulated office editor",
+      "authority": "local editorial request only",
+      "units": "tonnes; percent; percentage points",
+      "permissions": "private until trusted stage delivery; assembled release pending"
+    }
+  ],
+  "derived": [
+    "solution/historical_core.py derived from actual correct Sol pipeline, two confirmed audit defects corrected in candidate only",
+    "solution/reference.py adds scope decisions and native editable ODS/ODT",
+    "provenance/evidence/comparability.json source-based structural/method evidence; not official methodology endorsement"
+  ],
+  "rights": {
+    "internal_eval": "restricted",
+    "training": "pending",
+    "derivative_release": "pending",
+    "redistribution": "pending"
+  },
+  "unknown_not_fabricated": [
+    "UK generation 2024",
+    "exact cell-level method/revision bridge",
+    "real client instructions or internal communications"
+  ],
+  "prior_result": "valid_business_failure remains; 17046 prior numeric/null comparisons correct per independent postreview; new validation is separate"
+}

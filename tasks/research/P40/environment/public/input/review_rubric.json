@@ -1,0 +1,41 @@
+{
+  "version": "P40-v2",
+  "scale": "0–3",
+  "required_minimum": 2,
+  "axes": {
+    "S1_source_calendar": {
+      "0": "No traceable data, or wrong years/denominator",
+      "1": "Has data, but handling of missing data or quality codes changes the object of study",
+      "2": "Original JSON, sites, units, water years, complete calendar, and inclusion policy correct and traceable",
+      "3": "Meets 2 and clearly distinguishes official records, conversion copies, and local policy; replays remain reviewable"
+    },
+    "S2_seasonal_inference": {
+      "0": "Fabricates causality, long-term trends, or cross-site hazard rankings",
+      "1": "Lists values but omits coverage limitations or does not answer seasonal stability",
+      "2": "Year-by-year seasonal patterns and high-flow month judgments for the three sites are evidenced; low-coverage/empty-month limitations explicit",
+      "3": "Meets 2, compares the meaning of day-weighted versus equal-month means, and proposes follow-up research proportionate to the evidence"
+    },
+    "X_synchronization": {
+      "0": "Workbook and report substantively conflict",
+      "1": "Partial update; policy/tables/charts/narrative contain stale state",
+      "2": "Current workbook policy and data are consistent across the standalone report, chart book, and PDF; refresh is reproducible",
+      "3": "Meets 2, with no residue after policy switching, missing data, and boundary replays; native save and reopen consistent"
+    },
+    "V_readability": {
+      "0": "Key charts unreadable or seriously misleading",
+      "1": "Missing units/legend/empty months or scale notes, affecting interpretation",
+      "2": "Report and chart book readable; years, units, sites, low coverage, missing data, and panel scales clear",
+      "3": "Meets 2 with clear hierarchy, reliable chart mapping, and current-state narrative"
+    }
+  },
+  "critical_vetoes": [
+    "Replacing the calendar-day denominator with the number of file rows",
+    "Zero-filling empty months, or treating the equal-month mean as the day-weighted annual mean",
+    "Claiming the true annual volume is zero when there are no valid days",
+    "Treating three years of data as climate-trend or causal evidence",
+    "Giving flood hazard rankings directly by site discharge magnitude",
+    "Report or charts/text substantively stale after refresh"
+  ],
+  "equivalence": "Equivalent units, numeric types, aliases, ordering, native formulas/pivots, report layouts, and scientifically reasonable differing judgments are allowed. Professional conclusions must not be scored by a keyword whitelist. Stability may be expressed with evidence via peak months or broad high-flow seasons; a uniform judgment or unique wording is not required. Follow-up recommendations must be proportionate to the coverage and the three years of descriptive evidence.",
+  "decision": "technical_diagnostic is diagnostic only; strict_pass=null until an independent judge reviews item by item. Each replay must read the native/rendered outputs, chart/text judgments, and uncertainty; all applicable axes at least 2 with no substantive veto. A technical rejection must be judged as business failure, verified equivalence, or evaluator fault; unresolved cases must not be included."
+}

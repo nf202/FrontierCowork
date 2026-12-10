@@ -1,0 +1,5 @@
+# CB5-EIA-001
+
+Real historical EIA diagrams and an official conversion-method notice; authored editorial brief and reporting policy. No benchmark content or invented source figures. The native diagram, exact source observations, direct balance term sets, independent rounding interval and same-year revision comparison are scored. An unresolved published balance is a HOLD, not a guessed repaired figure or cause. Excel and PPT are cross-artifact baseline deliverables; only Excel undergoes independent selector/unit continuations. This does not establish long-horizon performance or native GUI use.
+
+Private Decimal oracle is independent of the JS spreadsheet formulas. Required visible native nodes/edges and table values are machine checked; free prose and visual legibility remain human-reviewed. Local/native controls and root independent acceptance must precede any model evaluation. No model pass rate is claimed. Read environment/input/PROVENANCE.md for original/derivative hashes, trademark exclusion and software boundary.

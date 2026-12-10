@@ -1,0 +1,435 @@
+{
+  "task_id": "CB4-LH-012",
+  "history": [
+    {
+      "invoice": "H11",
+      "subaward": "SA-N",
+      "category": "subaward",
+      "amount": 18000,
+      "paid_month": 0
+    },
+    {
+      "invoice": "H12",
+      "subaward": "SA-N",
+      "category": "subaward",
+      "amount": 24000,
+      "paid_month": 0
+    },
+    {
+      "invoice": "H21",
+      "subaward": "SA-S",
+      "category": "subaward",
+      "amount": 27000,
+      "paid_month": 0
+    },
+    {
+      "invoice": "H22",
+      "subaward": "SA-S",
+      "category": "subaward",
+      "amount": 26000,
+      "paid_month": 0
+    },
+    {
+      "invoice": "H31",
+      "subaward": "SA-E",
+      "category": "subaward",
+      "amount": 32000,
+      "paid_month": 0
+    },
+    {
+      "invoice": "H32",
+      "subaward": "SA-E",
+      "category": "subaward",
+      "amount": 11000,
+      "paid_month": 0
+    },
+    {
+      "invoice": "H41",
+      "subaward": "SA-W",
+      "category": "subaward",
+      "amount": 14000,
+      "paid_month": 0
+    },
+    {
+      "invoice": "H42",
+      "subaward": "SA-W",
+      "category": "subaward",
+      "amount": 19000,
+      "paid_month": 0
+    },
+    {
+      "invoice": "H51",
+      "subaward": "",
+      "category": "services",
+      "amount": 18000,
+      "paid_month": 0
+    },
+    {
+      "invoice": "H52",
+      "subaward": "",
+      "category": "equipment",
+      "amount": 16000,
+      "paid_month": 0
+    },
+    {
+      "invoice": "H53",
+      "subaward": "",
+      "category": "participant_support",
+      "amount": 12500,
+      "paid_month": 0
+    }
+  ],
+  "projects": [
+    {
+      "id": "NORTH",
+      "subaward": "SA-N",
+      "phase_costs": [
+        8000,
+        11000,
+        14000
+      ],
+      "benefits": [
+        30,
+        27,
+        20
+      ],
+      "phase_months": [
+        1,
+        2,
+        3
+      ],
+      "category": "subaward",
+      "minimum": 1
+    },
+    {
+      "id": "SOUTH",
+      "subaward": "SA-S",
+      "phase_costs": [
+        7500,
+        10500,
+        14500
+      ],
+      "benefits": [
+        28,
+        26,
+        21
+      ],
+      "phase_months": [
+        1,
+        2,
+        3
+      ],
+      "category": "subaward",
+      "minimum": 1
+    },
+    {
+      "id": "EAST",
+      "subaward": "SA-E",
+      "phase_costs": [
+        9000,
+        12000,
+        15000
+      ],
+      "benefits": [
+        32,
+        28,
+        23
+      ],
+      "phase_months": [
+        1,
+        2,
+        3
+      ],
+      "category": "subaward",
+      "minimum": 0
+    },
+    {
+      "id": "WEST",
+      "subaward": "SA-W",
+      "phase_costs": [
+        7000,
+        9500,
+        13500
+      ],
+      "benefits": [
+        25,
+        24,
+        22
+      ],
+      "phase_months": [
+        1,
+        2,
+        3
+      ],
+      "category": "subaward",
+      "minimum": 0
+    },
+    {
+      "id": "ACCESS",
+      "subaward": "",
+      "phase_costs": [
+        5000,
+        6000,
+        7000
+      ],
+      "benefits": [
+        18,
+        20,
+        20
+      ],
+      "phase_months": [
+        1,
+        2,
+        3
+      ],
+      "category": "participant_support",
+      "minimum": 1
+    },
+    {
+      "id": "TRAIN",
+      "subaward": "",
+      "phase_costs": [
+        6500,
+        8500,
+        10000
+      ],
+      "benefits": [
+        22,
+        25,
+        27
+      ],
+      "phase_months": [
+        1,
+        2,
+        3
+      ],
+      "category": "services",
+      "minimum": 0
+    }
+  ],
+  "revisions": [
+    {
+      "record": "NORTH-1-v1",
+      "project": "NORTH",
+      "phase": 1,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 8000
+    },
+    {
+      "record": "NORTH-2-v1",
+      "project": "NORTH",
+      "phase": 2,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 11000
+    },
+    {
+      "record": "NORTH-3-v1",
+      "project": "NORTH",
+      "phase": 3,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 14000
+    },
+    {
+      "record": "SOUTH-1-v1",
+      "project": "SOUTH",
+      "phase": 1,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 7500
+    },
+    {
+      "record": "SOUTH-2-v1",
+      "project": "SOUTH",
+      "phase": 2,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 10500
+    },
+    {
+      "record": "SOUTH-3-v1",
+      "project": "SOUTH",
+      "phase": 3,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 14500
+    },
+    {
+      "record": "EAST-1-v1",
+      "project": "EAST",
+      "phase": 1,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 9000
+    },
+    {
+      "record": "EAST-2-v1",
+      "project": "EAST",
+      "phase": 2,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 12000
+    },
+    {
+      "record": "EAST-3-v1",
+      "project": "EAST",
+      "phase": 3,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 15000
+    },
+    {
+      "record": "WEST-1-v1",
+      "project": "WEST",
+      "phase": 1,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 7000
+    },
+    {
+      "record": "WEST-2-v1",
+      "project": "WEST",
+      "phase": 2,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 9500
+    },
+    {
+      "record": "WEST-3-v1",
+      "project": "WEST",
+      "phase": 3,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 13500
+    },
+    {
+      "record": "ACCESS-1-v1",
+      "project": "ACCESS",
+      "phase": 1,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 5000
+    },
+    {
+      "record": "ACCESS-2-v1",
+      "project": "ACCESS",
+      "phase": 2,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 6000
+    },
+    {
+      "record": "ACCESS-3-v1",
+      "project": "ACCESS",
+      "phase": 3,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 7000
+    },
+    {
+      "record": "TRAIN-1-v1",
+      "project": "TRAIN",
+      "phase": 1,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 6500
+    },
+    {
+      "record": "TRAIN-2-v1",
+      "project": "TRAIN",
+      "phase": 2,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 8500
+    },
+    {
+      "record": "TRAIN-3-v1",
+      "project": "TRAIN",
+      "phase": 3,
+      "version": 1,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 10000
+    },
+    {
+      "record": "EAST-2-v2",
+      "project": "EAST",
+      "phase": 2,
+      "version": 2,
+      "approval": "approved",
+      "effective_month": 1,
+      "amount": 10800
+    },
+    {
+      "record": "EAST-2-v3",
+      "project": "EAST",
+      "phase": 2,
+      "version": 3,
+      "approval": "draft",
+      "effective_month": 1,
+      "amount": 8000
+    },
+    {
+      "record": "WEST-1-v2",
+      "project": "WEST",
+      "phase": 1,
+      "version": 2,
+      "approval": "approved",
+      "effective_month": 4,
+      "amount": 5500
+    },
+    {
+      "record": "TRAIN-3-v2",
+      "project": "TRAIN",
+      "phase": 3,
+      "version": 2,
+      "approval": "withdrawn",
+      "effective_month": 1,
+      "amount": 7500
+    }
+  ],
+  "decision_month": 1,
+  "grant_headroom": 92000,
+  "local_match_available": 30000,
+  "opening_cash": 18000,
+  "working_capital_limit": 38000,
+  "federal_share": 0.8,
+  "elected_indirect_rate": 0.15,
+  "initial_advance": 26000,
+  "local_contributions": [
+    6000,
+    6000,
+    6000,
+    6000
+  ],
+  "refund_month": 4,
+  "constraints": {
+    "at_least_two_regions_phase2": true,
+    "train_phase2_requires_access_phase2": true,
+    "east_phase3_requires_train_phase1": true
+  },
+  "continuation": {
+    "indirect_rate": 0.12,
+    "local_month2": 1000
+  },
+  "scope": "Authored 2026 grant expansion decision under supplied 2025 federal publications; elected rate is 15%, not assumed mandatory. Historical costs are already paid and consume the lifetime subaward MTDC caps but are not charged again against current headroom."
+}

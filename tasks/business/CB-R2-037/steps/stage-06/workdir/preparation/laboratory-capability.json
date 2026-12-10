@@ -1,0 +1,35 @@
+{
+  "origin": "constructed_business_record_not_public_FSA_fact",
+  "authorizes_external_action": false,
+  "owner": "Independent laboratory intake director",
+  "record_id": "LAB-037",
+  "labs": [
+    {
+      "id": "LAB-X",
+      "active": true,
+      "assays": [
+        "internal_houmous_trace_panel"
+      ],
+      "matrices": [
+        "houmous"
+      ],
+      "intake_close_hour": 17,
+      "required_preparer": "cold-evidence-planner",
+      "fee_gbp": 40
+    },
+    {
+      "id": "LAB-Y",
+      "active": true,
+      "assays": [
+        "internal_houmous_trace_panel"
+      ],
+      "matrices": [
+        "houmous"
+      ],
+      "intake_close_hour": 19,
+      "required_preparer": "cold-evidence-planner",
+      "fee_gbp": 55
+    }
+  ],
+  "boundary": "Provider capability and intake constraints, not an issued test result or accepted laboratory order."
+}

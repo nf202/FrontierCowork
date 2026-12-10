@@ -1,0 +1,73 @@
+{
+  "scope": "Only listed source fields; does not certify new fields, software/image redistribution or final task acceptance.",
+  "sources": [
+    {
+      "source_id": "fsa-recalls",
+      "decision": "PASS_WITH_CONDITIONS",
+      "authenticity": "Real FSA published risk/recall summaries, not internal business commissions.",
+      "license_basis": "OGL-v3.0",
+      "evidence": [
+        {
+          "path": "provenance/rights/fsa-recalls-0-product-recalls-data.response",
+          "url": "https://www.data.gov.uk/dataset/dd196518-9447-40ad-a097-f0a055b07af1/product-recalls-and-withdrawals",
+          "sha256": "c9c127afbffee1c2b4b1fc1dfc211b6062ae8d8712036415cc02489c3c5edc0c"
+        },
+        {
+          "path": "provenance/rights/fsa-recalls-1-fsa-recalls-reviewed-sample.json",
+          "url": "https://www.data.gov.uk/dataset/dd196518-9447-40ad-a097-f0a055b07af1/product-recalls-and-withdrawals",
+          "sha256": "b2554f5f16867eed36761d3d7dc72e8773ca46923f002d4d56c49af2c69cc81f"
+        }
+      ],
+      "reviewed_cleaned_sha256": "656b0f4e0ac391e89941e0b0a7561a1f74e39cb68dcc130a08df9de29c6f1fa9",
+      "public_release_fields": [
+        "DescriptionOfIncident",
+        "ActionTaken",
+        "RiskToConsumers",
+        "LinkToNotice",
+        "IssuedDate"
+      ],
+      "training_fields": [
+        "DescriptionOfIncident",
+        "ActionTaken",
+        "RiskToConsumers",
+        "LinkToNotice",
+        "IssuedDate"
+      ],
+      "derived_fields": [
+        "source_file",
+        "source_row",
+        "notice_id",
+        "notice_family",
+        "source_encoding_warning"
+      ],
+      "excluded_fields": [
+        "Linked web pages, third-party attachments, logos and images"
+      ],
+      "semantic_limits": [
+        "Only reviewed five CSV fields are covered; no linked attachments, images or logos.",
+        "Notice URLs are provenance, not evidence that linked content has been downloaded or licensed.",
+        "Company/product names are factual identifiers; do not imply endorsement.",
+        "Preserve source question marks and punctuation corruption; do not silently repair names.",
+        "No stock, order, lot code, distribution, receipt, refund or closure evidence is present in CSV; any constructed completion must be marked.",
+        "Updates are notice history; do not infer precise changed lot scope without underlying notice detail.",
+        "No claim of licensing third-party material elsewhere on linked pages; no claim that OGL expressly mentions AI training."
+      ],
+      "conditions": [
+        "Contains public sector information licensed under the Open Government Licence v3.0. Source: Food Standards Agency, Product Recalls and Withdrawals.",
+        "Only five source fields and declared derived metadata; preserve original character damage. Any internal requirements and completion documents must be marked constructed."
+      ],
+      "permission_status": {
+        "view": "allowed",
+        "download": "allowed",
+        "internal_eval": "allowed",
+        "training": "allowed_under_OGL_conditions_not_explicit_AI_clause",
+        "derivative_release": "allowed_under_OGL_conditions",
+        "redistribution": "allowed_under_OGL_conditions"
+      },
+      "license_text": {
+        "path": "provenance/rights/ogl-v3.html",
+        "sha256": "f5b2b9f2af63647cde889fa6c3508f5705925295b74912c68caa28dd37e64aa5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<net version="1.9" junctionCornerDetail="5" limitTurnSpeed="false" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <location netOffset="0.00,0.00" convBoundary="0.00,0.00,200.00,120.00" origBoundary="0.00,0.00,200.00,120.00" projParameter="!"/>
+  <edge id="e_w" from="n_w" to="n_c" priority="1" numLanes="1" speed="13.9"><lane id="e_w_0" index="0" speed="13.9" length="100.0" shape="0.0,60.0 100.0,60.0"/></edge>
+  <edge id="e_e" from="n_c" to="n_e" priority="1" numLanes="1" speed="13.9"><lane id="e_e_0" index="0" speed="13.9" length="100.0" shape="100.0,60.0 200.0,60.0"/></edge>
+  <junction id="n_w" type="dead_end" x="0.0" y="60.0" incLanes="" intLanes=""/>
+  <junction id="n_c" type="priority" x="100.0" y="60.0" incLanes="e_w_0" intLanes=""/>
+  <junction id="n_e" type="dead_end" x="200.0" y="60.0" incLanes="e_e_0" intLanes=""/>
+</net>

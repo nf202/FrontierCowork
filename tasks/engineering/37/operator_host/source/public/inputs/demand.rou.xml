@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- OR2 newly constructed protected demand and explicit routing; CC0-1.0 controlled fixture -->
+<routes>
+  <flow id="od00" from="e000" to="e040" begin="0" end="7200" vehsPerHour="300" departLane="best" />
+  <flow id="od01" from="e001" to="e047" begin="0" end="7200" vehsPerHour="410" departLane="best" />
+  <flow id="od02" from="e002" to="e054" begin="0" end="7200" vehsPerHour="520" departLane="best" />
+  <flow id="od03" from="e003" to="e061" begin="0" end="7200" vehsPerHour="630" departLane="best" />
+  <flow id="od04" from="e004" to="e068" begin="0" end="7200" vehsPerHour="740" departLane="best" />
+  <flow id="od05" from="e005" to="e075" begin="0" end="7200" vehsPerHour="850" departLane="best" />
+  <flow id="od06" from="e006" to="e082" begin="0" end="7200" vehsPerHour="960" departLane="best" />
+  <flow id="od07" from="e007" to="e089" begin="0" end="7200" vehsPerHour="1070" departLane="best" />
+  <flow id="od08" from="e008" to="e096" begin="0" end="7200" vehsPerHour="1180" departLane="best" />
+  <flow id="od09" from="e009" to="e096" begin="0" end="7200" vehsPerHour="300" departLane="best" />
+  <flow id="od10" from="e010" to="e110" begin="0" end="7200" vehsPerHour="410" departLane="best" />
+  <flow id="od11" from="e011" to="e117" begin="0" end="7200" vehsPerHour="520" departLane="best" />
+  <flow id="od12" from="e012" to="e124" begin="0" end="7200" vehsPerHour="630" departLane="best" />
+  <flow id="od13" from="e013" to="e131" begin="0" end="7200" vehsPerHour="740" departLane="best" />
+  <flow id="od14" from="e014" to="e138" begin="0" end="7200" vehsPerHour="850" departLane="best" />
+  <flow id="od15" from="e015" to="e145" begin="0" end="7200" vehsPerHour="960" departLane="best" />
+  <flow id="od16" from="e016" to="e152" begin="0" end="7200" vehsPerHour="1070" departLane="best" />
+  <flow id="od17" from="e017" to="e006" begin="0" end="7200" vehsPerHour="1180" departLane="best" />
+  <flow id="od18" from="e018" to="e013" begin="0" end="7200" vehsPerHour="300" departLane="best" />
+  <flow id="od19" from="e019" to="e020" begin="0" end="7200" vehsPerHour="410" departLane="best" />
+  <flow id="od20" from="e020" to="e027" begin="0" end="7200" vehsPerHour="520" departLane="best" />
+  <flow id="od21" from="e021" to="e034" begin="0" end="7200" vehsPerHour="630" departLane="best" />
+  <flow id="od22" from="e022" to="e041" begin="0" end="7200" vehsPerHour="740" departLane="best" />
+  <flow id="od23" from="e023" to="e048" begin="0" end="7200" vehsPerHour="850" departLane="best" />
+  <flow id="od24" from="e024" to="e055" begin="0" end="7200" vehsPerHour="960" departLane="best" />
+  <flow id="od25" from="e025" to="e062" begin="0" end="7200" vehsPerHour="1070" departLane="best" />
+  <flow id="od26" from="e026" to="e069" begin="0" end="7200" vehsPerHour="1180" departLane="best" />
+  <flow id="od27" from="e027" to="e076" begin="0" end="7200" vehsPerHour="300" departLane="best" />
+  <flow id="od28" from="e028" to="e083" begin="0" end="7200" vehsPerHour="410" departLane="best" />
+  <flow id="od29" from="e029" to="e090" begin="0" end="7200" vehsPerHour="520" departLane="best" />
+  <vType id="emergency" vClass="emergency" accel="3" decel="5" length="6" />
+  <route id="evac_route_1" edges="e001 e072 e105 e117 e122 e091" />
+  <route id="evac_route_2" edges="e004 e136 e080 e143 e126 e056 e132 e001" />
+  <vehicle id="evac_2" type="emergency" depart="0" route="evac_route_2" />
+  <vehicle id="evac_1" type="emergency" depart="220" route="evac_route_1" />
+  <vType id="bus" vClass="bus" length="12" />
+  <flow id="bus_route" type="bus" from="e005" to="e097" begin="0" end="7200" vehsPerHour="36" />
+  <vType id="class_1" vClass="passenger" accel="2.15" decel="4.2" length="4.5" />
+  <vType id="class_2" vClass="passenger" accel="2.30" decel="4.2" length="5.0" />
+  <vType id="class_3" vClass="passenger" accel="2.45" decel="4.2" length="5.5" />
+  <vType id="class_4" vClass="passenger" accel="2.60" decel="4.2" length="6.0" />
+  <vType id="class_5" vClass="passenger" accel="2.75" decel="4.2" length="6.5" />
+  <vType id="class_6" vClass="passenger" accel="2.90" decel="4.2" length="7.0" />
+</routes>

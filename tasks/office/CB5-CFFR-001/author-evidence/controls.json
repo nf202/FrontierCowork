@@ -1,0 +1,71 @@
+{
+  "cases": [
+    {
+      "name": "reference",
+      "expected_pass": true
+    },
+    {
+      "name": "equivalent_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "reordered_valid",
+      "expected_pass": true
+    },
+    {
+      "name": "missing_output",
+      "expected_pass": false
+    },
+    {
+      "name": "unchanged",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_revision",
+      "expected_pass": false
+    },
+    {
+      "name": "double_capitalise",
+      "expected_pass": false
+    },
+    {
+      "name": "grant_as_income",
+      "expected_pass": false
+    },
+    {
+      "name": "ignore_retention",
+      "expected_pass": false
+    },
+    {
+      "name": "sale_cash_equals_gain",
+      "expected_pass": false
+    },
+    {
+      "name": "changed_actual",
+      "expected_pass": false
+    },
+    {
+      "name": "omitted_branch",
+      "expected_pass": false
+    },
+    {
+      "name": "broken_dependency",
+      "expected_pass": false
+    },
+    {
+      "name": "wrong_source_formula",
+      "expected_pass": false
+    },
+    {
+      "name": "stale_word",
+      "expected_pass": false
+    },
+    {
+      "name": "combined_alias_valid",
+      "expected_pass": true
+    }
+  ],
+  "control_roles": {
+    "typical_wrong": "wrong_revision"
+  }
+}

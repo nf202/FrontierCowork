@@ -1,0 +1,3 @@
+# Rights
+
+Online Retail, Daqing Chen (2015), UCI Machine Learning Repository, DOI 10.24432/C5BW33, CC BY 4.0. https://archive.ics.uci.edu/dataset/352/online+retail . Source values and row provenance retained; free-text descriptions removed. Derived filtering/workbook/policies disclosed in context_map. Source licence: https://creativecommons.org/licenses/by/4.0/ . Independent source decisions and publisher evidence are bundled in provenance/rights/field-rights-decisions.json. Customer IDs are opaque original identifiers, not a claim of irreversible anonymization. Original benchmark code/commission and LibreOffice software have separate authorship/licenses.

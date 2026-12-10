@@ -1,0 +1,107 @@
+{
+  "reviewed_at": "2026-10-29T18:04:31.855936+00:00",
+  "reviewer": "root",
+  "independent_of_task_author": true,
+  "decision": "approved_for_public_release_and_training_within_reviewed_field_scope",
+  "source": "US Treasury Daily Treasury Statement official aggregate statistics",
+  "fields": [
+    "transaction_mtd_amt",
+    "transaction_fytd_amt"
+  ],
+  "publisher_statement": {
+    "url": "https://fiscaldata.treasury.gov/about-us/",
+    "path": "docs/research/20261029-real50-v2/source-review/evidence/treasury-about.html",
+    "sha256": "e57acb676d3939f229a61d3e50a6849fa9f4aa57ceb77ce9fe833e1022b48efa",
+    "heading": "Licensing",
+    "quote": "The data on this site is available to copy, adapt, redistribute, or otherwise use for non-commercial and commercial purposes."
+  },
+  "publisher_snapshot_hash_verified": true,
+  "field_basis": "Two factual aggregate numeric cash statistics from official Treasury API metadata, CURRENCY0 / USD millions. No individual transactions or third-party expressive content in these fields. Publisher expressly allows copying, adapting, redistribution and other non-commercial/commercial use.",
+  "verified_raw_files": {
+    "docs/materials/20261029-business-real50-v2/raw/treasury-flows.response": "5a74652ae43868280ad5519893388b443ce6b403c645e16ad1b0e25d366a54df",
+    "docs/materials/20261029-business-real50-v2/raw/treasury-flows-p2.response": "4c219234d79b58e6cb3bbc78945d06b6b1b99a03a456ea5a12b6cf68cb07358c"
+  },
+  "csv_checks": [
+    {
+      "file": "bench/business-real50-v2/tasks/CB-R2-034/public/input/flows.csv",
+      "sha256": "3bc6abab57cd565274a2eb5b0e0742196050122d62c1a501c3a5483f14ebe748",
+      "records": 11163,
+      "compared_field_values": 22326,
+      "mismatches": 0
+    },
+    {
+      "file": "bench/business-real50-v2/tasks/CB-R2-034/steps/stage-01/workdir/flows.csv",
+      "sha256": "3bc6abab57cd565274a2eb5b0e0742196050122d62c1a501c3a5483f14ebe748",
+      "records": 11163,
+      "compared_field_values": 22326,
+      "mismatches": 0
+    },
+    {
+      "file": "bench/business-real50-v2/tasks/CB-R2-034/steps/stage-02/workdir/flows.csv",
+      "sha256": "3bc6abab57cd565274a2eb5b0e0742196050122d62c1a501c3a5483f14ebe748",
+      "records": 11163,
+      "compared_field_values": 22326,
+      "mismatches": 0
+    },
+    {
+      "file": "bench/business-real50-v2/tasks/CB-R2-035/public/input/flows.csv",
+      "sha256": "d4b82b1a45fbd4d1bcc7ee9e6e8247607c54208da657932d2e92df7655546304",
+      "records": 7320,
+      "compared_field_values": 14640,
+      "mismatches": 0
+    },
+    {
+      "file": "bench/business-real50-v2/tasks/CB-R2-035/steps/stage-01/workdir/flows.csv",
+      "sha256": "d4b82b1a45fbd4d1bcc7ee9e6e8247607c54208da657932d2e92df7655546304",
+      "records": 7320,
+      "compared_field_values": 14640,
+      "mismatches": 0
+    },
+    {
+      "file": "bench/business-real50-v2/tasks/CB-R2-035/steps/stage-02/workdir/flows.csv",
+      "sha256": "3bc6abab57cd565274a2eb5b0e0742196050122d62c1a501c3a5483f14ebe748",
+      "records": 11163,
+      "compared_field_values": 22326,
+      "mismatches": 0
+    },
+    {
+      "file": "bench/business-real50-v2/tasks/CB-R2-035/steps/stage-03/workdir/flows.csv",
+      "sha256": "3bc6abab57cd565274a2eb5b0e0742196050122d62c1a501c3a5483f14ebe748",
+      "records": 11163,
+      "compared_field_values": 22326,
+      "mismatches": 0
+    },
+    {
+      "file": "bench/business-real50-v2/tasks/CB-R2-036/public/input/flows.csv",
+      "sha256": "3bc6abab57cd565274a2eb5b0e0742196050122d62c1a501c3a5483f14ebe748",
+      "records": 11163,
+      "compared_field_values": 22326,
+      "mismatches": 0
+    },
+    {
+      "file": "bench/business-real50-v2/tasks/CB-R2-036/steps/stage-01/workdir/flows.csv",
+      "sha256": "3bc6abab57cd565274a2eb5b0e0742196050122d62c1a501c3a5483f14ebe748",
+      "records": 11163,
+      "compared_field_values": 22326,
+      "mismatches": 0
+    },
+    {
+      "file": "bench/business-real50-v2/tasks/CB-R2-036/steps/stage-02/workdir/flows.csv",
+      "sha256": "3bc6abab57cd565274a2eb5b0e0742196050122d62c1a501c3a5483f14ebe748",
+      "records": 11163,
+      "compared_field_values": 22326,
+      "mismatches": 0
+    }
+  ],
+  "distinct_csv_payloads": 2,
+  "unique_source_records_verified": 11163,
+  "conditions": [
+    "Keep publisher/source attribution, original values and units, API URLs and page/record lineage.",
+    "Keep MTD/FYTD separate from daily flows and closing stock; disclose derived computations and constructed policies.",
+    "No extension to website artwork, logos, third-party attachments, personal transaction records, or runtime software licences."
+  ],
+  "scope_not_covered": [
+    "Final task quality, accounting advice or overall benchmark feature acceptance"
+  ],
+  "prior_review": "Explicit new field review; does not inherit historical033 daily-only approval."
+}

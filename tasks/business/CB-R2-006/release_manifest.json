@@ -1,0 +1,1906 @@
+{
+  "schema": "real50-task-files-v1",
+  "task_id": "CB-R2-006",
+  "files": {
+    "README.md": {
+      "sha256": "d75bd01d4a49286973adc90142fbc1dfa95ddf1611cce81f6282d3c05fad3b9e",
+      "bytes": 482,
+      "mode": 420
+    },
+    "SOP-MAPPING.md": {
+      "sha256": "f1fb61b50ff46ba79bed8e0257aa2c0ab38f08d63526e123442f261d380f15ab",
+      "bytes": 848,
+      "mode": 420
+    },
+    "context_map.md": {
+      "sha256": "f996052876ac657c06f620f6a5dbf0aeac10cb8ce6a2ec26e87be68cba67f3e5",
+      "bytes": 5013,
+      "mode": 420
+    },
+    "environment/Dockerfile": {
+      "sha256": "8561f95716f61f93d8383944b5c8094f2859e960538ac37da74adcadf29fa00c",
+      "bytes": 211,
+      "mode": 420
+    },
+    "environment/assembly.json": {
+      "sha256": "d0a1266e06c199e963040375b75664b94c56c404e59541af9b8580047e5b7481",
+      "bytes": 219,
+      "mode": 420
+    },
+    "environment/bootstrap/generate_secrets.py": {
+      "sha256": "e1d7a47aeb7461abcbccd746279618784b7e781f66136745e142555a5a6dfe47",
+      "bytes": 364,
+      "mode": 420
+    },
+    "environment/bootstrap/native_snapshot.py": {
+      "sha256": "70b9a150bbe8cd01a51cb622c6f65f69d305036350f8f8f136c5979fc66c63fa",
+      "bytes": 1544,
+      "mode": 420
+    },
+    "environment/bootstrap/seed.py": {
+      "sha256": "3fe0fd7bd6634c9338b9192f9e405eb9f98dc72035d9616c096ec9065106f9a7",
+      "bytes": 6431,
+      "mode": 420
+    },
+    "environment/bootstrap/setup.py": {
+      "sha256": "453de54074ddb665077c83950fe0a6dc7730d2c912404c51780aca4abdf7c3b1",
+      "bytes": 2617,
+      "mode": 420
+    },
+    "environment/compose.json": {
+      "sha256": "20030dc14acc1845837b998ccb3c421fa5053dee1ef5294413752c13376012de",
+      "bytes": 4450,
+      "mode": 420
+    },
+    "environment/docker-compose.yaml": {
+      "sha256": "8f72e222563672cd746d659bf94bf5f07d3c985fa902becf137272fba5628cae",
+      "bytes": 7296,
+      "mode": 420
+    },
+    "environment/public/API.md": {
+      "sha256": "85c9d1ac338513044711c272a7cdec554e3217ef7a6c2849e125214846b8258b",
+      "bytes": 821,
+      "mode": 420
+    },
+    "environment/public/client.py": {
+      "sha256": "4f8e05f9c47e5971680120c309c6d89cffa8025fc63beeef834975049caa9e6e",
+      "bytes": 2642,
+      "mode": 420
+    },
+    "environment/public/input/ATTRIBUTION.md": {
+      "sha256": "f05a7e32ab0d34c8d113d2936107368e4d28541aeae9a8f85f1c3e51757073e9",
+      "bytes": 1389,
+      "mode": 420
+    },
+    "environment/public/input/commission.json": {
+      "sha256": "c2810b708cfb8c91692e996ea7de39df92a3f3647912c95d9743d44c9c9b8081",
+      "bytes": 564,
+      "mode": 420
+    },
+    "environment/public/input/current.json": {
+      "sha256": "f979ec6828428d3b98a1b690388ccdb78f3e4e0d6da5ea63f9f0341546d40059",
+      "bytes": 215,
+      "mode": 420
+    },
+    "environment/public/input/execution.json": {
+      "sha256": "7b338b78620b1609e192eee283725e16e99cdaa48d9a830e2dfd5cf0711893fc",
+      "bytes": 103,
+      "mode": 420
+    },
+    "environment/public/input/invoices/540946.json": {
+      "sha256": "530e0812723d3f3c1ed59bc82bf02cd33fabf7aa59cae84cb7d05e0a53996ab1",
+      "bytes": 4946,
+      "mode": 420
+    },
+    "environment/public/input/invoices/541430.json": {
+      "sha256": "29c15f7331a76a7e7d1daddea0b3b8e08e0cf798a8501b592f5d82d58960998b",
+      "bytes": 9892,
+      "mode": 420
+    },
+    "environment/public/input/invoices/541431.json": {
+      "sha256": "2c1e647079a3cce7698d0ac01fd223c07a32b9bdf8f3ebbd750d7a3db15e944a",
+      "bytes": 1290,
+      "mode": 420
+    },
+    "environment/public/input/invoices/541998.json": {
+      "sha256": "a504f075b137105b3e436c029ba5b86646fc4bd2f629cec16bf55e29d2d15f1a",
+      "bytes": 2510,
+      "mode": 420
+    },
+    "environment/public/input/invoices/542237.json": {
+      "sha256": "14c621e88d0558adfab4a3df1050d9d7c1ea08ef4da0595f0902c89b4c7d128e",
+      "bytes": 8160,
+      "mode": 420
+    },
+    "environment/public/input/invoices/543037.json": {
+      "sha256": "604e32bc77c1f057cc3a7a46cac7503d56088b35da260a44db81aedefbeadb34",
+      "bytes": 5177,
+      "mode": 420
+    },
+    "environment/public/input/invoices/543370.json": {
+      "sha256": "7006929c94019b1e5148adf8ac88a861581837022f87d20ec30f59f447a659eb",
+      "bytes": 20490,
+      "mode": 420
+    },
+    "environment/public/input/invoices/544156.json": {
+      "sha256": "a71dee797759921a3cdbe721b7f606e787a1a36eb138cf7c5be4f64eb9f24cdf",
+      "bytes": 4701,
+      "mode": 420
+    },
+    "environment/public/input/invoices/544203.json": {
+      "sha256": "54a7639c32f1db3b5cf7cdad37c97dd1f1e78529b7b7655f9c66da129226952c",
+      "bytes": 7663,
+      "mode": 420
+    },
+    "environment/public/input/invoices/544574.json": {
+      "sha256": "9a23a31c38d71d37075fda8624c64c785f55766e517a6c177b16f2a74fe776f9",
+      "bytes": 6172,
+      "mode": 420
+    },
+    "environment/public/input/invoices/544578.json": {
+      "sha256": "8561591b810855e9bf08879621b034ffec0048a540fe27a85f7a2c4e50aeb1e9",
+      "bytes": 1276,
+      "mode": 420
+    },
+    "environment/public/input/invoices/545323.json": {
+      "sha256": "f904edefe5bf5a1a7c9b1a3682a3d7945c6d8458d3268e0b636835cdf6c8f62e",
+      "bytes": 2251,
+      "mode": 420
+    },
+    "environment/public/input/invoices/545332.json": {
+      "sha256": "028cfaff1307a1495cde8284a1e21c981ecb9f55f6e0cffd3ae1c2705071a7d2",
+      "bytes": 1759,
+      "mode": 420
+    },
+    "environment/public/input/invoices/546236.json": {
+      "sha256": "b778419a80c85520f77510d2a01082f99745d45a09f69055c2a5a692424326b8",
+      "bytes": 12827,
+      "mode": 420
+    },
+    "environment/public/input/invoices/546869.json": {
+      "sha256": "be72a1f5f56fecb7447548698e56fb8c1e7d7a9982012fb4e926b60bbe01c332",
+      "bytes": 2753,
+      "mode": 420
+    },
+    "environment/public/input/invoices/547390.json": {
+      "sha256": "6d0579c95739ff9d23143facc36162a58d9ee8852021982fad4d95c5fa61855e",
+      "bytes": 2995,
+      "mode": 420
+    },
+    "environment/public/input/invoices/548955.json": {
+      "sha256": "94199ed27f1e4909efe978752b87b86aed60145a6881402ca5d71af66941fefb",
+      "bytes": 2260,
+      "mode": 420
+    },
+    "environment/public/input/invoices/549222.json": {
+      "sha256": "4040b8e399ddbfd9bed5ad95707d44ee2f2b2fd68bf1573f1013898ebd4eb08f",
+      "bytes": 6931,
+      "mode": 420
+    },
+    "environment/public/input/invoices/549435.json": {
+      "sha256": "19bbaa013a5f20c7c2d794c17f5400f3c79c5644e2c903a3843b642978ec75a4",
+      "bytes": 6216,
+      "mode": 420
+    },
+    "environment/public/input/invoices/551346.json": {
+      "sha256": "d4d4d365722452ffccb1b85c8a4d2de4cbfefaa037bfefef7cbc480e17dca094",
+      "bytes": 8152,
+      "mode": 420
+    },
+    "environment/public/input/invoices/554132.json": {
+      "sha256": "266298e37fcd9d9891a679e0db4935f0b40c026a96e98220376a298ec15f9c96",
+      "bytes": 12084,
+      "mode": 420
+    },
+    "environment/public/input/invoices/555477.json": {
+      "sha256": "978d9ef56df22c9cbc3dd8057e2784446c14688f678d573e7fdbaa0f7cbed304",
+      "bytes": 12525,
+      "mode": 420
+    },
+    "environment/public/input/invoices/556201.json": {
+      "sha256": "4168b0a245eea9d9b2994e1e5ccec63ae0d4a4c3cc2c6e38420011500c45d847",
+      "bytes": 5455,
+      "mode": 420
+    },
+    "environment/public/input/invoices/559295.json": {
+      "sha256": "e65a11d97760b1b55f4791179218789dc36a5588ce93b4b633571d0d96514353",
+      "bytes": 5696,
+      "mode": 420
+    },
+    "environment/public/input/invoices/562032.json": {
+      "sha256": "f3d83ef12e5d86ea2b8155e3fd2e4193ab52a6a1a084497d2dd3034a21767dc3",
+      "bytes": 6418,
+      "mode": 420
+    },
+    "environment/public/input/invoices/563037.json": {
+      "sha256": "9acec01d9d3d01324f51dc62ca39a6041237ce81839b4833ed3fccf80efb83c5",
+      "bytes": 8433,
+      "mode": 420
+    },
+    "environment/public/input/invoices/563749.json": {
+      "sha256": "a7dc7ee90390bb5bf07967dba681d828fcdc99596f395f9028af1199f3d1cb07",
+      "bytes": 8423,
+      "mode": 420
+    },
+    "environment/public/input/invoices/567505.json": {
+      "sha256": "301ef0c6f6d51b1b77f439fda9cad9b68b34379632080e46d85c4f49a35cb6a6",
+      "bytes": 5447,
+      "mode": 420
+    },
+    "environment/public/input/invoices/568172.json": {
+      "sha256": "61ff35afab89dac77d38a82114b01cdd955358d7d4b77b941b643897322a2c22",
+      "bytes": 1772,
+      "mode": 420
+    },
+    "environment/public/input/invoices/568651.json": {
+      "sha256": "e01f237f958fc4e60ca1f58bce0fad27b2965a43aa75962f4fe0a9d80b10b17e",
+      "bytes": 10887,
+      "mode": 420
+    },
+    "environment/public/input/invoices/568699.json": {
+      "sha256": "edd3c4c9dad719d17b4173571723de092cdfef4c85035c1830a2b51f2bf3f81a",
+      "bytes": 4463,
+      "mode": 420
+    },
+    "environment/public/input/invoices/C541433.json": {
+      "sha256": "77d09a8c9eb68ac5c9eae7313f538d058d7967535c942cc10b7ae8f0d0bd43f7",
+      "bytes": 1293,
+      "mode": 420
+    },
+    "environment/public/input/invoices/C544577.json": {
+      "sha256": "343ab9c6055c11dd0e67596cfbde11612d933ebbf3ced06e7c190306eaf4fdb8",
+      "bytes": 1279,
+      "mode": 420
+    },
+    "environment/public/input/invoices/C544902.json": {
+      "sha256": "dd69a83fbbda1791c22a69128a9d3f05e95aace98b5a4bfb03d1a50f5442b34a",
+      "bytes": 1531,
+      "mode": 420
+    },
+    "environment/public/input/invoices/C545329.json": {
+      "sha256": "bedec051c20b5b2ababadee1ced05eefc01462d49eb5e20c4e30c236267cb5af",
+      "bytes": 1523,
+      "mode": 420
+    },
+    "environment/public/input/invoices/C545330.json": {
+      "sha256": "6a4f9c691c0270294bb9b43d38879d9b192df14734bd7a5bb0114e2797aaf353",
+      "bytes": 1278,
+      "mode": 420
+    },
+    "environment/public/input/invoices/C547388.json": {
+      "sha256": "84094956f14adc255dec7d514adfd65891bbd110473193ee9f38207dbc57da88",
+      "bytes": 2768,
+      "mode": 420
+    },
+    "environment/public/input/invoices/C549955.json": {
+      "sha256": "97ebdf921691360084329faece114095b5f97f474c183865cfeb17fe1e89b082",
+      "bytes": 1530,
+      "mode": 420
+    },
+    "environment/public/input/invoices/C563752.json": {
+      "sha256": "ce590e0e9b86bc4bb9349492b8d1b9167c574257cb024724282bc93434747047",
+      "bytes": 1779,
+      "mode": 420
+    },
+    "environment/public/input/reconciliation.xlsx": {
+      "sha256": "02b6c055fb634c443e196898bebe37773e639f62a2f54ce8ab90f0987bdcd693",
+      "bytes": 9918,
+      "mode": 420
+    },
+    "environment/public/input/source_dictionary.json": {
+      "sha256": "40cd56363297c3dcc20c181d1fc32b8e83511e96bdb9c5764d9d91b0a44dd90f",
+      "bytes": 1559,
+      "mode": 420
+    },
+    "environment/task/instruction.md": {
+      "sha256": "641899a837fda5ee838329f992cbcd8de8a500fa84d6cf2cf7516feabfb220ce",
+      "bytes": 12195,
+      "mode": 420
+    },
+    "environment/task/task_spec.json": {
+      "sha256": "d302d29faacf37ef438ec5ae9cd5499c89f05b01d07cae240e21b85c36cfb3fb",
+      "bytes": 1754,
+      "mode": 420
+    },
+    "evaluator/README.md": {
+      "sha256": "048e0e76a7dc608410ddf7d9d1155910e61336baf9e7f766910aca799e4f14ce",
+      "bytes": 319,
+      "mode": 420
+    },
+    "instruction.md": {
+      "sha256": "641899a837fda5ee838329f992cbcd8de8a500fa84d6cf2cf7516feabfb220ce",
+      "bytes": 12195,
+      "mode": 420
+    },
+    "prompt.md": {
+      "sha256": "641899a837fda5ee838329f992cbcd8de8a500fa84d6cf2cf7516feabfb220ce",
+      "bytes": 12195,
+      "mode": 420
+    },
+    "provenance/construction-boundaries.json": {
+      "sha256": "5db9e5d8745c6bf64c7983d69ce85d306b5ce557bdba593dbd376d8041cc545e",
+      "bytes": 408,
+      "mode": 420
+    },
+    "provenance/events.json": {
+      "sha256": "35016a0240b3234992cc16b17077ff02bd157bdf7991be6fa50f47b22d6da46d",
+      "bytes": 2177,
+      "mode": 420
+    },
+    "provenance/invoice-source-review/README.md": {
+      "sha256": "9e28fac0a0f18f0cf984863317b1b9e4e342c9b7346a5222140675f7e528ccb9",
+      "bytes": 1334,
+      "mode": 420
+    },
+    "provenance/invoice-source-review/antecedent-rights-decisions.json": {
+      "sha256": "dd440e4eade74e6b3c592dced6bcd7a007d269d636fedb2c035d3ff2fe8fb85e",
+      "bytes": 56501,
+      "mode": 420
+    },
+    "provenance/invoice-source-review/check_sources.py": {
+      "sha256": "30c33f1477085e3fb00af82471b589ec26949b093a49893fcd7fb36f9e223094",
+      "bytes": 7637,
+      "mode": 420
+    },
+    "provenance/invoice-source-review/publisher-evidence-0.html": {
+      "sha256": "6ba52107546205b50644356e27b727fbe42cfedf65ec518863662c2a788741fb",
+      "bytes": 174303,
+      "mode": 420
+    },
+    "provenance/invoice-source-review/review.json": {
+      "sha256": "507e51ef9f3574f1cbc808908aaa19307499b0cdc6a17aee54aab2b32b21f8a5",
+      "bytes": 5154,
+      "mode": 420
+    },
+    "provenance/invoice-source-review/rights-evidence-map.json": {
+      "sha256": "97b1ffa8bf81150c8df234dc03b5c57e0b1103b94528a6027928a4dacf526cb7",
+      "bytes": 683,
+      "mode": 420
+    },
+    "provenance/invoice-source-review/source-checks.json": {
+      "sha256": "fb758f9b9a4cd3102865b463822dee644682fece5e900f54d4304166bf6ca65a",
+      "bytes": 1235849,
+      "mode": 420
+    },
+    "provenance/publication-evidence-map.json": {
+      "sha256": "895decac3c2f719744932fae5970e30efcdb1d16dccc755c8c85fd539bffbf4d",
+      "bytes": 1174,
+      "mode": 420
+    },
+    "provenance/rights/README.md": {
+      "sha256": "f89438b427338a9aee1f2a6c860dbf50a0e5d1236066dd79f0c327dd826a4d19",
+      "bytes": 310,
+      "mode": 420
+    },
+    "provenance/rights/cc-by-4.0.txt": {
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411",
+      "bytes": 18657,
+      "mode": 420
+    },
+    "provenance/rights/field-rights-decisions.json": {
+      "sha256": "83cec23c56253f82735fd275d10ddcfefa3f7324af948d83396aa51cfa0880ff",
+      "bytes": 2958,
+      "mode": 420
+    },
+    "provenance/rights/retail-0-uci-retail-rights.html": {
+      "sha256": "6ba52107546205b50644356e27b727fbe42cfedf65ec518863662c2a788741fb",
+      "bytes": 174303,
+      "mode": 420
+    },
+    "public/input/ATTRIBUTION.md": {
+      "sha256": "f05a7e32ab0d34c8d113d2936107368e4d28541aeae9a8f85f1c3e51757073e9",
+      "bytes": 1389,
+      "mode": 420
+    },
+    "public/input/commission.json": {
+      "sha256": "c2810b708cfb8c91692e996ea7de39df92a3f3647912c95d9743d44c9c9b8081",
+      "bytes": 564,
+      "mode": 420
+    },
+    "public/input/current.json": {
+      "sha256": "f979ec6828428d3b98a1b690388ccdb78f3e4e0d6da5ea63f9f0341546d40059",
+      "bytes": 215,
+      "mode": 420
+    },
+    "public/input/execution.json": {
+      "sha256": "7b338b78620b1609e192eee283725e16e99cdaa48d9a830e2dfd5cf0711893fc",
+      "bytes": 103,
+      "mode": 420
+    },
+    "public/input/invoices/540946.json": {
+      "sha256": "530e0812723d3f3c1ed59bc82bf02cd33fabf7aa59cae84cb7d05e0a53996ab1",
+      "bytes": 4946,
+      "mode": 420
+    },
+    "public/input/invoices/541430.json": {
+      "sha256": "29c15f7331a76a7e7d1daddea0b3b8e08e0cf798a8501b592f5d82d58960998b",
+      "bytes": 9892,
+      "mode": 420
+    },
+    "public/input/invoices/541431.json": {
+      "sha256": "2c1e647079a3cce7698d0ac01fd223c07a32b9bdf8f3ebbd750d7a3db15e944a",
+      "bytes": 1290,
+      "mode": 420
+    },
+    "public/input/invoices/541998.json": {
+      "sha256": "a504f075b137105b3e436c029ba5b86646fc4bd2f629cec16bf55e29d2d15f1a",
+      "bytes": 2510,
+      "mode": 420
+    },
+    "public/input/invoices/542237.json": {
+      "sha256": "14c621e88d0558adfab4a3df1050d9d7c1ea08ef4da0595f0902c89b4c7d128e",
+      "bytes": 8160,
+      "mode": 420
+    },
+    "public/input/invoices/543037.json": {
+      "sha256": "604e32bc77c1f057cc3a7a46cac7503d56088b35da260a44db81aedefbeadb34",
+      "bytes": 5177,
+      "mode": 420
+    },
+    "public/input/invoices/543370.json": {
+      "sha256": "7006929c94019b1e5148adf8ac88a861581837022f87d20ec30f59f447a659eb",
+      "bytes": 20490,
+      "mode": 420
+    },
+    "public/input/invoices/544156.json": {
+      "sha256": "a71dee797759921a3cdbe721b7f606e787a1a36eb138cf7c5be4f64eb9f24cdf",
+      "bytes": 4701,
+      "mode": 420
+    },
+    "public/input/invoices/544203.json": {
+      "sha256": "54a7639c32f1db3b5cf7cdad37c97dd1f1e78529b7b7655f9c66da129226952c",
+      "bytes": 7663,
+      "mode": 420
+    },
+    "public/input/invoices/544574.json": {
+      "sha256": "9a23a31c38d71d37075fda8624c64c785f55766e517a6c177b16f2a74fe776f9",
+      "bytes": 6172,
+      "mode": 420
+    },
+    "public/input/invoices/544578.json": {
+      "sha256": "8561591b810855e9bf08879621b034ffec0048a540fe27a85f7a2c4e50aeb1e9",
+      "bytes": 1276,
+      "mode": 420
+    },
+    "public/input/invoices/545323.json": {
+      "sha256": "f904edefe5bf5a1a7c9b1a3682a3d7945c6d8458d3268e0b636835cdf6c8f62e",
+      "bytes": 2251,
+      "mode": 420
+    },
+    "public/input/invoices/545332.json": {
+      "sha256": "028cfaff1307a1495cde8284a1e21c981ecb9f55f6e0cffd3ae1c2705071a7d2",
+      "bytes": 1759,
+      "mode": 420
+    },
+    "public/input/invoices/546236.json": {
+      "sha256": "b778419a80c85520f77510d2a01082f99745d45a09f69055c2a5a692424326b8",
+      "bytes": 12827,
+      "mode": 420
+    },
+    "public/input/invoices/546869.json": {
+      "sha256": "be72a1f5f56fecb7447548698e56fb8c1e7d7a9982012fb4e926b60bbe01c332",
+      "bytes": 2753,
+      "mode": 420
+    },
+    "public/input/invoices/547390.json": {
+      "sha256": "6d0579c95739ff9d23143facc36162a58d9ee8852021982fad4d95c5fa61855e",
+      "bytes": 2995,
+      "mode": 420
+    },
+    "public/input/invoices/548955.json": {
+      "sha256": "94199ed27f1e4909efe978752b87b86aed60145a6881402ca5d71af66941fefb",
+      "bytes": 2260,
+      "mode": 420
+    },
+    "public/input/invoices/549222.json": {
+      "sha256": "4040b8e399ddbfd9bed5ad95707d44ee2f2b2fd68bf1573f1013898ebd4eb08f",
+      "bytes": 6931,
+      "mode": 420
+    },
+    "public/input/invoices/549435.json": {
+      "sha256": "19bbaa013a5f20c7c2d794c17f5400f3c79c5644e2c903a3843b642978ec75a4",
+      "bytes": 6216,
+      "mode": 420
+    },
+    "public/input/invoices/551346.json": {
+      "sha256": "d4d4d365722452ffccb1b85c8a4d2de4cbfefaa037bfefef7cbc480e17dca094",
+      "bytes": 8152,
+      "mode": 420
+    },
+    "public/input/invoices/554132.json": {
+      "sha256": "266298e37fcd9d9891a679e0db4935f0b40c026a96e98220376a298ec15f9c96",
+      "bytes": 12084,
+      "mode": 420
+    },
+    "public/input/invoices/555477.json": {
+      "sha256": "978d9ef56df22c9cbc3dd8057e2784446c14688f678d573e7fdbaa0f7cbed304",
+      "bytes": 12525,
+      "mode": 420
+    },
+    "public/input/invoices/556201.json": {
+      "sha256": "4168b0a245eea9d9b2994e1e5ccec63ae0d4a4c3cc2c6e38420011500c45d847",
+      "bytes": 5455,
+      "mode": 420
+    },
+    "public/input/invoices/559295.json": {
+      "sha256": "e65a11d97760b1b55f4791179218789dc36a5588ce93b4b633571d0d96514353",
+      "bytes": 5696,
+      "mode": 420
+    },
+    "public/input/invoices/562032.json": {
+      "sha256": "f3d83ef12e5d86ea2b8155e3fd2e4193ab52a6a1a084497d2dd3034a21767dc3",
+      "bytes": 6418,
+      "mode": 420
+    },
+    "public/input/invoices/563037.json": {
+      "sha256": "9acec01d9d3d01324f51dc62ca39a6041237ce81839b4833ed3fccf80efb83c5",
+      "bytes": 8433,
+      "mode": 420
+    },
+    "public/input/invoices/563749.json": {
+      "sha256": "a7dc7ee90390bb5bf07967dba681d828fcdc99596f395f9028af1199f3d1cb07",
+      "bytes": 8423,
+      "mode": 420
+    },
+    "public/input/invoices/567505.json": {
+      "sha256": "301ef0c6f6d51b1b77f439fda9cad9b68b34379632080e46d85c4f49a35cb6a6",
+      "bytes": 5447,
+      "mode": 420
+    },
+    "public/input/invoices/568172.json": {
+      "sha256": "61ff35afab89dac77d38a82114b01cdd955358d7d4b77b941b643897322a2c22",
+      "bytes": 1772,
+      "mode": 420
+    },
+    "public/input/invoices/568651.json": {
+      "sha256": "e01f237f958fc4e60ca1f58bce0fad27b2965a43aa75962f4fe0a9d80b10b17e",
+      "bytes": 10887,
+      "mode": 420
+    },
+    "public/input/invoices/568699.json": {
+      "sha256": "edd3c4c9dad719d17b4173571723de092cdfef4c85035c1830a2b51f2bf3f81a",
+      "bytes": 4463,
+      "mode": 420
+    },
+    "public/input/invoices/C541433.json": {
+      "sha256": "77d09a8c9eb68ac5c9eae7313f538d058d7967535c942cc10b7ae8f0d0bd43f7",
+      "bytes": 1293,
+      "mode": 420
+    },
+    "public/input/invoices/C544577.json": {
+      "sha256": "343ab9c6055c11dd0e67596cfbde11612d933ebbf3ced06e7c190306eaf4fdb8",
+      "bytes": 1279,
+      "mode": 420
+    },
+    "public/input/invoices/C544902.json": {
+      "sha256": "dd69a83fbbda1791c22a69128a9d3f05e95aace98b5a4bfb03d1a50f5442b34a",
+      "bytes": 1531,
+      "mode": 420
+    },
+    "public/input/invoices/C545329.json": {
+      "sha256": "bedec051c20b5b2ababadee1ced05eefc01462d49eb5e20c4e30c236267cb5af",
+      "bytes": 1523,
+      "mode": 420
+    },
+    "public/input/invoices/C545330.json": {
+      "sha256": "6a4f9c691c0270294bb9b43d38879d9b192df14734bd7a5bb0114e2797aaf353",
+      "bytes": 1278,
+      "mode": 420
+    },
+    "public/input/invoices/C547388.json": {
+      "sha256": "84094956f14adc255dec7d514adfd65891bbd110473193ee9f38207dbc57da88",
+      "bytes": 2768,
+      "mode": 420
+    },
+    "public/input/invoices/C549955.json": {
+      "sha256": "97ebdf921691360084329faece114095b5f97f474c183865cfeb17fe1e89b082",
+      "bytes": 1530,
+      "mode": 420
+    },
+    "public/input/invoices/C563752.json": {
+      "sha256": "ce590e0e9b86bc4bb9349492b8d1b9167c574257cb024724282bc93434747047",
+      "bytes": 1779,
+      "mode": 420
+    },
+    "public/input/reconciliation.xlsx": {
+      "sha256": "02b6c055fb634c443e196898bebe37773e639f62a2f54ce8ab90f0987bdcd693",
+      "bytes": 9918,
+      "mode": 420
+    },
+    "public/input/source_dictionary.json": {
+      "sha256": "40cd56363297c3dcc20c181d1fc32b8e83511e96bdb9c5764d9d91b0a44dd90f",
+      "bytes": 1559,
+      "mode": 420
+    },
+    "rights.md": {
+      "sha256": "763634c823c27142659c8622085c482a5b2b7dff425d23e1de73c52ab60af133",
+      "bytes": 685,
+      "mode": 420
+    },
+    "solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "solution/solve.py": {
+      "sha256": "05e6c9ed9af20192602b9e59638ada2bd55afd46fe8a2c3fa6d4347646484b0b",
+      "bytes": 12875,
+      "mode": 420
+    },
+    "solution/solve.sh": {
+      "sha256": "a616cae58f1e1d17d79882bf9ab837d075d09e684f717d3a6cc92eef5fff8cef",
+      "bytes": 93,
+      "mode": 493
+    },
+    "source_record.json": {
+      "sha256": "c7ef7e30f3f28e4821d23a2af83a327d13e257b29811f0bd99a9921b66c8e13e",
+      "bytes": 20983,
+      "mode": 420
+    },
+    "steps/stage-01/instruction.md": {
+      "sha256": "d1ad151907d229c660cde8a2b9136609e583842869f70b2a2a86ed61dc696758",
+      "bytes": 12357,
+      "mode": 420
+    },
+    "steps/stage-01/solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "steps/stage-01/solution/solve.py": {
+      "sha256": "05e6c9ed9af20192602b9e59638ada2bd55afd46fe8a2c3fa6d4347646484b0b",
+      "bytes": 12875,
+      "mode": 420
+    },
+    "steps/stage-01/solution/solve.sh": {
+      "sha256": "a616cae58f1e1d17d79882bf9ab837d075d09e684f717d3a6cc92eef5fff8cef",
+      "bytes": 93,
+      "mode": 493
+    },
+    "steps/stage-01/tests/Dockerfile": {
+      "sha256": "6106ea45913c2c6bcc171a41d6771e12cce5ccaeeea300af0bb79f626f6ee199",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-01/tests/context.sha256": {
+      "sha256": "9b27e081a12eb68c4dcca8666075d8858609d669dc62a621ccb45a65c3a6ad2f",
+      "bytes": 551,
+      "mode": 420
+    },
+    "steps/stage-01/tests/docker-compose.yaml": {
+      "sha256": "64117f8ea9aaf0079e4d12718197c069dbfb071262a742560a657e33725661dc",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-01/tests/early.csv": {
+      "sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a",
+      "bytes": 40379,
+      "mode": 420
+    },
+    "steps/stage-01/tests/evaluate.py": {
+      "sha256": "9531b23183f98f5cff73eb8501d12f9068d5c2ef75677f7431dc996b9d9650a7",
+      "bytes": 16606,
+      "mode": 420
+    },
+    "steps/stage-01/tests/invoice_inputs.json": {
+      "sha256": "396055a5cc1556f05f10671e64c20e74cf717fb328a40532f0384be985d4a982",
+      "bytes": 17923,
+      "mode": 420
+    },
+    "steps/stage-01/tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "steps/stage-01/tests/source.csv": {
+      "sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a",
+      "bytes": 40379,
+      "mode": 420
+    },
+    "steps/stage-01/tests/spec.json": {
+      "sha256": "2e0ec3c70097b1bf7779929495646fe6b5f9c331192d81fdcc7af7cd7b83291f",
+      "bytes": 1445,
+      "mode": 420
+    },
+    "steps/stage-01/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-01/tests/verifier-payload/9b27e081a12eb68c4dcca8666075d8858609d669dc62a621ccb45a65c3a6ad2f.tar": {
+      "sha256": "4b6e5a39d46c869a70d819a1458f78718b8aec8365a630dd5869fcc3d7732a45",
+      "bytes": 133120,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/current.json": {
+      "sha256": "f979ec6828428d3b98a1b690388ccdb78f3e4e0d6da5ea63f9f0341546d40059",
+      "bytes": 215,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/execution.json": {
+      "sha256": "7b338b78620b1609e192eee283725e16e99cdaa48d9a830e2dfd5cf0711893fc",
+      "bytes": 103,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/540946.json": {
+      "sha256": "530e0812723d3f3c1ed59bc82bf02cd33fabf7aa59cae84cb7d05e0a53996ab1",
+      "bytes": 4946,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/541430.json": {
+      "sha256": "29c15f7331a76a7e7d1daddea0b3b8e08e0cf798a8501b592f5d82d58960998b",
+      "bytes": 9892,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/541431.json": {
+      "sha256": "2c1e647079a3cce7698d0ac01fd223c07a32b9bdf8f3ebbd750d7a3db15e944a",
+      "bytes": 1290,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/541998.json": {
+      "sha256": "a504f075b137105b3e436c029ba5b86646fc4bd2f629cec16bf55e29d2d15f1a",
+      "bytes": 2510,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/542237.json": {
+      "sha256": "14c621e88d0558adfab4a3df1050d9d7c1ea08ef4da0595f0902c89b4c7d128e",
+      "bytes": 8160,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/543037.json": {
+      "sha256": "604e32bc77c1f057cc3a7a46cac7503d56088b35da260a44db81aedefbeadb34",
+      "bytes": 5177,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/543370.json": {
+      "sha256": "7006929c94019b1e5148adf8ac88a861581837022f87d20ec30f59f447a659eb",
+      "bytes": 20490,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/544156.json": {
+      "sha256": "a71dee797759921a3cdbe721b7f606e787a1a36eb138cf7c5be4f64eb9f24cdf",
+      "bytes": 4701,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/544203.json": {
+      "sha256": "54a7639c32f1db3b5cf7cdad37c97dd1f1e78529b7b7655f9c66da129226952c",
+      "bytes": 7663,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/544574.json": {
+      "sha256": "9a23a31c38d71d37075fda8624c64c785f55766e517a6c177b16f2a74fe776f9",
+      "bytes": 6172,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/544578.json": {
+      "sha256": "8561591b810855e9bf08879621b034ffec0048a540fe27a85f7a2c4e50aeb1e9",
+      "bytes": 1276,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/545323.json": {
+      "sha256": "f904edefe5bf5a1a7c9b1a3682a3d7945c6d8458d3268e0b636835cdf6c8f62e",
+      "bytes": 2251,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/545332.json": {
+      "sha256": "028cfaff1307a1495cde8284a1e21c981ecb9f55f6e0cffd3ae1c2705071a7d2",
+      "bytes": 1759,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/546236.json": {
+      "sha256": "b778419a80c85520f77510d2a01082f99745d45a09f69055c2a5a692424326b8",
+      "bytes": 12827,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/546869.json": {
+      "sha256": "be72a1f5f56fecb7447548698e56fb8c1e7d7a9982012fb4e926b60bbe01c332",
+      "bytes": 2753,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/547390.json": {
+      "sha256": "6d0579c95739ff9d23143facc36162a58d9ee8852021982fad4d95c5fa61855e",
+      "bytes": 2995,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/548955.json": {
+      "sha256": "94199ed27f1e4909efe978752b87b86aed60145a6881402ca5d71af66941fefb",
+      "bytes": 2260,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/549222.json": {
+      "sha256": "4040b8e399ddbfd9bed5ad95707d44ee2f2b2fd68bf1573f1013898ebd4eb08f",
+      "bytes": 6931,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/549435.json": {
+      "sha256": "19bbaa013a5f20c7c2d794c17f5400f3c79c5644e2c903a3843b642978ec75a4",
+      "bytes": 6216,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/551346.json": {
+      "sha256": "d4d4d365722452ffccb1b85c8a4d2de4cbfefaa037bfefef7cbc480e17dca094",
+      "bytes": 8152,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/554132.json": {
+      "sha256": "266298e37fcd9d9891a679e0db4935f0b40c026a96e98220376a298ec15f9c96",
+      "bytes": 12084,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/555477.json": {
+      "sha256": "978d9ef56df22c9cbc3dd8057e2784446c14688f678d573e7fdbaa0f7cbed304",
+      "bytes": 12525,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/556201.json": {
+      "sha256": "4168b0a245eea9d9b2994e1e5ccec63ae0d4a4c3cc2c6e38420011500c45d847",
+      "bytes": 5455,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/559295.json": {
+      "sha256": "e65a11d97760b1b55f4791179218789dc36a5588ce93b4b633571d0d96514353",
+      "bytes": 5696,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/562032.json": {
+      "sha256": "f3d83ef12e5d86ea2b8155e3fd2e4193ab52a6a1a084497d2dd3034a21767dc3",
+      "bytes": 6418,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/563037.json": {
+      "sha256": "9acec01d9d3d01324f51dc62ca39a6041237ce81839b4833ed3fccf80efb83c5",
+      "bytes": 8433,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/563749.json": {
+      "sha256": "a7dc7ee90390bb5bf07967dba681d828fcdc99596f395f9028af1199f3d1cb07",
+      "bytes": 8423,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/567505.json": {
+      "sha256": "301ef0c6f6d51b1b77f439fda9cad9b68b34379632080e46d85c4f49a35cb6a6",
+      "bytes": 5447,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/568172.json": {
+      "sha256": "61ff35afab89dac77d38a82114b01cdd955358d7d4b77b941b643897322a2c22",
+      "bytes": 1772,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/568651.json": {
+      "sha256": "e01f237f958fc4e60ca1f58bce0fad27b2965a43aa75962f4fe0a9d80b10b17e",
+      "bytes": 10887,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/568699.json": {
+      "sha256": "edd3c4c9dad719d17b4173571723de092cdfef4c85035c1830a2b51f2bf3f81a",
+      "bytes": 4463,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/C541433.json": {
+      "sha256": "77d09a8c9eb68ac5c9eae7313f538d058d7967535c942cc10b7ae8f0d0bd43f7",
+      "bytes": 1293,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/C544577.json": {
+      "sha256": "343ab9c6055c11dd0e67596cfbde11612d933ebbf3ced06e7c190306eaf4fdb8",
+      "bytes": 1279,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/C544902.json": {
+      "sha256": "dd69a83fbbda1791c22a69128a9d3f05e95aace98b5a4bfb03d1a50f5442b34a",
+      "bytes": 1531,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/C545329.json": {
+      "sha256": "bedec051c20b5b2ababadee1ced05eefc01462d49eb5e20c4e30c236267cb5af",
+      "bytes": 1523,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/C545330.json": {
+      "sha256": "6a4f9c691c0270294bb9b43d38879d9b192df14734bd7a5bb0114e2797aaf353",
+      "bytes": 1278,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/C547388.json": {
+      "sha256": "84094956f14adc255dec7d514adfd65891bbd110473193ee9f38207dbc57da88",
+      "bytes": 2768,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/C549955.json": {
+      "sha256": "97ebdf921691360084329faece114095b5f97f474c183865cfeb17fe1e89b082",
+      "bytes": 1530,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/invoices/C563752.json": {
+      "sha256": "ce590e0e9b86bc4bb9349492b8d1b9167c574257cb024724282bc93434747047",
+      "bytes": 1779,
+      "mode": 420
+    },
+    "steps/stage-01/workdir/setup.sh": {
+      "sha256": "05fd78664ba9edb945e05bac3ad2531dcea6b12a418d5b28f113e7ba17ca948a",
+      "bytes": 304,
+      "mode": 493
+    },
+    "steps/stage-01/workdir/stage_instruction.md": {
+      "sha256": "d1ad151907d229c660cde8a2b9136609e583842869f70b2a2a86ed61dc696758",
+      "bytes": 12357,
+      "mode": 420
+    },
+    "steps/stage-02/instruction.md": {
+      "sha256": "4c5e5e49e457fef6ad0d4b6bd5a25290d194c5b636c5f7579c1e3bfbefa9eafa",
+      "bytes": 12454,
+      "mode": 420
+    },
+    "steps/stage-02/solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "steps/stage-02/solution/solve.py": {
+      "sha256": "05e6c9ed9af20192602b9e59638ada2bd55afd46fe8a2c3fa6d4347646484b0b",
+      "bytes": 12875,
+      "mode": 420
+    },
+    "steps/stage-02/solution/solve.sh": {
+      "sha256": "f7f53af4c9f9dfc62aa09ca36567117bf72b60396004518a973471ae1dad666f",
+      "bytes": 93,
+      "mode": 493
+    },
+    "steps/stage-02/tests/Dockerfile": {
+      "sha256": "e0f09f7ef876dab536612a2299c17f74f17b75108d87cddfd01da91157795363",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-02/tests/context.sha256": {
+      "sha256": "6c6ce303f93afba03aecd7c59378b15f905ac24bb93e303d7b03ee007ffe456f",
+      "bytes": 551,
+      "mode": 420
+    },
+    "steps/stage-02/tests/docker-compose.yaml": {
+      "sha256": "0752bad5928d9b67b7968a5053cde1ebd925e59753b107caf8a89d142d5143fb",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-02/tests/early.csv": {
+      "sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a",
+      "bytes": 40379,
+      "mode": 420
+    },
+    "steps/stage-02/tests/evaluate.py": {
+      "sha256": "9531b23183f98f5cff73eb8501d12f9068d5c2ef75677f7431dc996b9d9650a7",
+      "bytes": 16606,
+      "mode": 420
+    },
+    "steps/stage-02/tests/invoice_inputs.json": {
+      "sha256": "b393a132bd35349c3facbba6d61ec5317aff46aed507564640095395518f53c5",
+      "bytes": 17923,
+      "mode": 420
+    },
+    "steps/stage-02/tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "steps/stage-02/tests/source.csv": {
+      "sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a",
+      "bytes": 40379,
+      "mode": 420
+    },
+    "steps/stage-02/tests/spec.json": {
+      "sha256": "9a4c80e3c39286cb38c11da05dbfc66e98954d539c70973fb12203a900b0b863",
+      "bytes": 2206,
+      "mode": 420
+    },
+    "steps/stage-02/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-02/tests/verifier-payload/6c6ce303f93afba03aecd7c59378b15f905ac24bb93e303d7b03ee007ffe456f.tar": {
+      "sha256": "74801486567ee7384dc60095b87b95ea91d5b5322e7b2d86b311dba0e477a236",
+      "bytes": 133120,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/current.json": {
+      "sha256": "47c85cc8a0fff12eced9d16c3f9982245342a190de4ff57fc5f4686f61cbca45",
+      "bytes": 242,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/execution.json": {
+      "sha256": "93f805489d7381bf6d990cedbe65073e1cf18963f10f8b10e5e6db272e2e1c9d",
+      "bytes": 787,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/human_patch.py": {
+      "sha256": "c04a5cfd896d0e06c69f9b9a9fb78e30b6ef5312678d19ba52c6f323fda198f8",
+      "bytes": 1079,
+      "mode": 420
+    },
+    "steps/stage-02/workdir/setup.sh": {
+      "sha256": "122c52bb4aed4ef8c7f62ac346860212a347a5ac4adf0638c610aaee58c050d8",
+      "bytes": 245,
+      "mode": 493
+    },
+    "steps/stage-02/workdir/stage_instruction.md": {
+      "sha256": "4c5e5e49e457fef6ad0d4b6bd5a25290d194c5b636c5f7579c1e3bfbefa9eafa",
+      "bytes": 12454,
+      "mode": 420
+    },
+    "steps/stage-03/instruction.md": {
+      "sha256": "65b48bfae6b3b8a73710e41ed28b03bbd13c627eb525da4b4d88991ba58fdcb3",
+      "bytes": 12479,
+      "mode": 420
+    },
+    "steps/stage-03/solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "steps/stage-03/solution/solve.py": {
+      "sha256": "05e6c9ed9af20192602b9e59638ada2bd55afd46fe8a2c3fa6d4347646484b0b",
+      "bytes": 12875,
+      "mode": 420
+    },
+    "steps/stage-03/solution/solve.sh": {
+      "sha256": "2fb05cb1401034422f60fce4af891139e762bcd95714dde6616dda900ea75b56",
+      "bytes": 93,
+      "mode": 493
+    },
+    "steps/stage-03/tests/Dockerfile": {
+      "sha256": "e71a3e764841060b0836c6db3b33fdfe7cbb131bd8df7bbbb46773cecc8b51cc",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-03/tests/context.sha256": {
+      "sha256": "44216c3763e9f1e2580441a7a37df1c8277b327639b69e77867f1df39c7de4d2",
+      "bytes": 551,
+      "mode": 420
+    },
+    "steps/stage-03/tests/docker-compose.yaml": {
+      "sha256": "0b81bd7f5839774a09b8c5c544156c6b807e7f4e73fef4a61dc3c5fc8f95bfa7",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-03/tests/early.csv": {
+      "sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a",
+      "bytes": 40379,
+      "mode": 420
+    },
+    "steps/stage-03/tests/evaluate.py": {
+      "sha256": "9531b23183f98f5cff73eb8501d12f9068d5c2ef75677f7431dc996b9d9650a7",
+      "bytes": 16606,
+      "mode": 420
+    },
+    "steps/stage-03/tests/invoice_inputs.json": {
+      "sha256": "8ca304b874a4e433ae51d836cdbf5610809dfe059f5996cc90cabec830007124",
+      "bytes": 28172,
+      "mode": 420
+    },
+    "steps/stage-03/tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "steps/stage-03/tests/source.csv": {
+      "sha256": "0c3f0319e5d2d34f6390dac743d4bca782d7bc2f8d522d432f06faa1c85c5139",
+      "bytes": 68924,
+      "mode": 420
+    },
+    "steps/stage-03/tests/spec.json": {
+      "sha256": "0879b964769983d8b6ba76f8a69a3bbde6c7bf1fb7c5eb851dc72cbc32ee194a",
+      "bytes": 2207,
+      "mode": 420
+    },
+    "steps/stage-03/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-03/tests/verifier-payload/44216c3763e9f1e2580441a7a37df1c8277b327639b69e77867f1df39c7de4d2.tar": {
+      "sha256": "965c3b62aa0f9ec46dc724e60033942c592daa80a38aa9857ab0c3a74143f49c",
+      "bytes": 174080,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/current.json": {
+      "sha256": "5260c63e1ec42a79d05fefce2492e91d5a0dedfa99a92896d8b96af6c5deddca",
+      "bytes": 243,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/execution.json": {
+      "sha256": "93f805489d7381bf6d990cedbe65073e1cf18963f10f8b10e5e6db272e2e1c9d",
+      "bytes": 787,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/570667.json": {
+      "sha256": "ff70906e226b32f6fe9e09f071571c2fffe561f280fad255ccf5c74aad45db44",
+      "bytes": 4750,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/571034.json": {
+      "sha256": "2884835e13d3e43ffda4fa7845a8b9de10942b224fe1dbb398626ea96c7f8306",
+      "bytes": 26898,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/571705.json": {
+      "sha256": "9a62136ce6fd0d71cd85e94c70a768a031b987e651c5f3b74bbb0342bf66d8f1",
+      "bytes": 14392,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/571905.json": {
+      "sha256": "3bfb58b69f092ab1b037aedc8d4feb77b9d120ee368f58ab3997ab0c952193d7",
+      "bytes": 7943,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/572887.json": {
+      "sha256": "ea83d7c04b60b5578a91396aa15cadd371c5b61ab4d8a01aedab7d29df708543",
+      "bytes": 9198,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/573173.json": {
+      "sha256": "7b46945da41276848e3895af8151a7deee1cd3772508d66b507c142bfc6399fb",
+      "bytes": 7706,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/573511.json": {
+      "sha256": "da26ce1aadd8bef269aa3de811c5147752f5fac25b11696222faf6f35788884f",
+      "bytes": 12681,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/574275.json": {
+      "sha256": "7344901f2ed52e0142c06050e97c50ba3acaab5cb1e9b744608f051b6ab810b3",
+      "bytes": 4712,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/574329.json": {
+      "sha256": "25b12adf1677f86055c94cad64f556f303656e76aa92f4835e95008d8dcfdfd8",
+      "bytes": 4963,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/574740.json": {
+      "sha256": "78b6c8f463d7d69fc7417ac0b0e3b1a5d69232cc5bca32ef8de1ffd81b6a1f68",
+      "bytes": 33901,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/576895.json": {
+      "sha256": "b30d796541456c5c79f99973f928096b86618a6fa4492762ecf53dbc6e787e11",
+      "bytes": 1530,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/invoices/C579178.json": {
+      "sha256": "099c31008876c450ac25dc32f2348bb9a654376bd986763799659cf8be1a02da",
+      "bytes": 1780,
+      "mode": 420
+    },
+    "steps/stage-03/workdir/setup.sh": {
+      "sha256": "05fd78664ba9edb945e05bac3ad2531dcea6b12a418d5b28f113e7ba17ca948a",
+      "bytes": 304,
+      "mode": 493
+    },
+    "steps/stage-03/workdir/stage_instruction.md": {
+      "sha256": "65b48bfae6b3b8a73710e41ed28b03bbd13c627eb525da4b4d88991ba58fdcb3",
+      "bytes": 12479,
+      "mode": 420
+    },
+    "steps/stage-04/instruction.md": {
+      "sha256": "b922f186ef4784c3aa5027d69984754d56753205d6cdd8d1c4eace149342dae0",
+      "bytes": 12441,
+      "mode": 420
+    },
+    "steps/stage-04/solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "steps/stage-04/solution/solve.py": {
+      "sha256": "05e6c9ed9af20192602b9e59638ada2bd55afd46fe8a2c3fa6d4347646484b0b",
+      "bytes": 12875,
+      "mode": 420
+    },
+    "steps/stage-04/solution/solve.sh": {
+      "sha256": "0b17475cb53f0fd7b63d53188a608f53d254bc97248d353187c44bf2bd5e7e0c",
+      "bytes": 93,
+      "mode": 493
+    },
+    "steps/stage-04/tests/Dockerfile": {
+      "sha256": "4604aa39587035a0403466f34e407a5da5f64da5c6889a5d1cfc3b8f6979d01e",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-04/tests/context.sha256": {
+      "sha256": "a2a40b6e7399444cf27ed3d6ddd8abdc2e2dd3044f7271916ae593231545269b",
+      "bytes": 551,
+      "mode": 420
+    },
+    "steps/stage-04/tests/docker-compose.yaml": {
+      "sha256": "8ac670da3cf0fbc8283a5c5fcf6b09d144c97463709ce3f86e56e7ba0a7d3762",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-04/tests/early.csv": {
+      "sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a",
+      "bytes": 40379,
+      "mode": 420
+    },
+    "steps/stage-04/tests/evaluate.py": {
+      "sha256": "9531b23183f98f5cff73eb8501d12f9068d5c2ef75677f7431dc996b9d9650a7",
+      "bytes": 16606,
+      "mode": 420
+    },
+    "steps/stage-04/tests/invoice_inputs.json": {
+      "sha256": "de39888fefbbee272985e6998d38e01adb47df3ff2c2f239e7985dacea8895b3",
+      "bytes": 28172,
+      "mode": 420
+    },
+    "steps/stage-04/tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "steps/stage-04/tests/source.csv": {
+      "sha256": "0c3f0319e5d2d34f6390dac743d4bca782d7bc2f8d522d432f06faa1c85c5139",
+      "bytes": 68924,
+      "mode": 420
+    },
+    "steps/stage-04/tests/spec.json": {
+      "sha256": "eee49edf02933ec61ce3c12104d071ef2ae8822d5f21fb5253dc037ed3bf4356",
+      "bytes": 2546,
+      "mode": 420
+    },
+    "steps/stage-04/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-04/tests/verifier-payload/a2a40b6e7399444cf27ed3d6ddd8abdc2e2dd3044f7271916ae593231545269b.tar": {
+      "sha256": "bc8378ac5d04c083670de48943508cfdf9c07f93cbdfd6b5dbcfe809290518fc",
+      "bytes": 174080,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/current.json": {
+      "sha256": "1b05447b118718e64eb6c3645b3448c95307442a30f85ffaf57758db5ee5314f",
+      "bytes": 548,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/execution.json": {
+      "sha256": "93f805489d7381bf6d990cedbe65073e1cf18963f10f8b10e5e6db272e2e1c9d",
+      "bytes": 787,
+      "mode": 420
+    },
+    "steps/stage-04/workdir/setup.sh": {
+      "sha256": "75cccd8145d9425c5cab7623bf41e7007f76e43e8b9d1000a4d952725bee7af5",
+      "bytes": 214,
+      "mode": 493
+    },
+    "steps/stage-04/workdir/stage_instruction.md": {
+      "sha256": "b922f186ef4784c3aa5027d69984754d56753205d6cdd8d1c4eace149342dae0",
+      "bytes": 12441,
+      "mode": 420
+    },
+    "steps/stage-05/instruction.md": {
+      "sha256": "2ccf484ca52a42ce2e112bc3d78486adfe128836e1927834674b8f378820f7d6",
+      "bytes": 12498,
+      "mode": 420
+    },
+    "steps/stage-05/solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "steps/stage-05/solution/solve.py": {
+      "sha256": "05e6c9ed9af20192602b9e59638ada2bd55afd46fe8a2c3fa6d4347646484b0b",
+      "bytes": 12875,
+      "mode": 420
+    },
+    "steps/stage-05/solution/solve.sh": {
+      "sha256": "850c1aa810baac426bf5e7e045f50b976760efd151addd3c33ad2547afc8c8d8",
+      "bytes": 93,
+      "mode": 493
+    },
+    "steps/stage-05/tests/Dockerfile": {
+      "sha256": "c02663562c3f03c4ffac8d637ba652dd3f6cebe7fbb5a2fed2d3411cd0dad546",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-05/tests/context.sha256": {
+      "sha256": "01dde6775f277a280521968b272654b1a266e07541bcf6d0c40c36eb9cab6524",
+      "bytes": 551,
+      "mode": 420
+    },
+    "steps/stage-05/tests/docker-compose.yaml": {
+      "sha256": "e28756ab327d7e7843ea73005c1d3a625b9c50a166c595f7cc8e7326f4eaef09",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-05/tests/early.csv": {
+      "sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a",
+      "bytes": 40379,
+      "mode": 420
+    },
+    "steps/stage-05/tests/evaluate.py": {
+      "sha256": "9531b23183f98f5cff73eb8501d12f9068d5c2ef75677f7431dc996b9d9650a7",
+      "bytes": 16606,
+      "mode": 420
+    },
+    "steps/stage-05/tests/invoice_inputs.json": {
+      "sha256": "2cd43532e65d36489ea81fd226d240c9bea2b823ed37ce2c25de20e20f393b15",
+      "bytes": 28172,
+      "mode": 420
+    },
+    "steps/stage-05/tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "steps/stage-05/tests/source.csv": {
+      "sha256": "0c3f0319e5d2d34f6390dac743d4bca782d7bc2f8d522d432f06faa1c85c5139",
+      "bytes": 68924,
+      "mode": 420
+    },
+    "steps/stage-05/tests/spec.json": {
+      "sha256": "b0cdbb053bf269b09ed68a919e4d372598d2267f7bf54b4d34440d3ffc46fcc9",
+      "bytes": 2541,
+      "mode": 420
+    },
+    "steps/stage-05/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-05/tests/verifier-payload/01dde6775f277a280521968b272654b1a266e07541bcf6d0c40c36eb9cab6524.tar": {
+      "sha256": "95e710203e9507d617965adf63675ad6263dddd7eac60eea1928c5399b4b4904",
+      "bytes": 174080,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/current.json": {
+      "sha256": "1a6161808105eca32356395908300501dedaa0c142a788ff5e41791366715114",
+      "bytes": 545,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/execution.json": {
+      "sha256": "93f805489d7381bf6d990cedbe65073e1cf18963f10f8b10e5e6db272e2e1c9d",
+      "bytes": 787,
+      "mode": 420
+    },
+    "steps/stage-05/workdir/setup.sh": {
+      "sha256": "75cccd8145d9425c5cab7623bf41e7007f76e43e8b9d1000a4d952725bee7af5",
+      "bytes": 214,
+      "mode": 493
+    },
+    "steps/stage-05/workdir/stage_instruction.md": {
+      "sha256": "2ccf484ca52a42ce2e112bc3d78486adfe128836e1927834674b8f378820f7d6",
+      "bytes": 12498,
+      "mode": 420
+    },
+    "steps/stage-06/instruction.md": {
+      "sha256": "eb96a3e957ed20d584060b440a51c5556b74ac816fafcc2d276befdf208e3611",
+      "bytes": 11786,
+      "mode": 420
+    },
+    "steps/stage-06/solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "steps/stage-06/solution/solve.py": {
+      "sha256": "a181736610eed7921ec0c632a0af2222aef2dc0b464e123f16b72bfc6685cafb",
+      "bytes": 9218,
+      "mode": 420
+    },
+    "steps/stage-06/solution/solve.sh": {
+      "sha256": "91e7d1bbd25212873d246f12cc5f2435440426a3118847ef2f056548a0915140",
+      "bytes": 93,
+      "mode": 493
+    },
+    "steps/stage-06/tests/Dockerfile": {
+      "sha256": "7bcdfe66eeb5758301354535b8946413fa0b9f4e055e635192dd57fbfb99fa7a",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-06/tests/context.sha256": {
+      "sha256": "546e77098d28153a57349190d546d6cf5dc173f1187bb27cf6af8013321e2988",
+      "bytes": 477,
+      "mode": 420
+    },
+    "steps/stage-06/tests/docker-compose.yaml": {
+      "sha256": "df3561e18f778913f5093ffea72df6dfca7e6e71c7eafdfe04af99a62def107d",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-06/tests/evaluate.py": {
+      "sha256": "b6adf34a9255e1bcda1e53820b8e23b08e95c32d03d41924ef28b19479a2096f",
+      "bytes": 20874,
+      "mode": 420
+    },
+    "steps/stage-06/tests/invoice_inputs.json": {
+      "sha256": "c5c8c156bb11891cf38f3aea88588efca5644bd7b4352b2da7929644ac549bcc",
+      "bytes": 28172,
+      "mode": 420
+    },
+    "steps/stage-06/tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "steps/stage-06/tests/policy.json": {
+      "sha256": "44c6e5ed3c850be817ef884703d25790c1e029300b7fcca8aa0af1921675b370",
+      "bytes": 141,
+      "mode": 420
+    },
+    "steps/stage-06/tests/source.csv": {
+      "sha256": "0c3f0319e5d2d34f6390dac743d4bca782d7bc2f8d522d432f06faa1c85c5139",
+      "bytes": 68924,
+      "mode": 420
+    },
+    "steps/stage-06/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-06/tests/verifier-payload/546e77098d28153a57349190d546d6cf5dc173f1187bb27cf6af8013321e2988.tar": {
+      "sha256": "771f687b7f8befa889ac701b18d7114e4682e398ce882bb5685779fcd44e77f3",
+      "bytes": 133120,
+      "mode": 420
+    },
+    "steps/stage-06/workdir/human.py": {
+      "sha256": "b16f937b4484170b82321f2e0a64ee65e160cc652e43e2e4831f6b308e4ef3aa",
+      "bytes": 2095,
+      "mode": 420
+    },
+    "steps/stage-06/workdir/lineage_policy.json": {
+      "sha256": "44c6e5ed3c850be817ef884703d25790c1e029300b7fcca8aa0af1921675b370",
+      "bytes": 141,
+      "mode": 420
+    },
+    "steps/stage-06/workdir/setup.sh": {
+      "sha256": "b1d101e9ab4683bdb7d0039e4d8ca0058bd217d4bec1a89320adc864a8955602",
+      "bytes": 202,
+      "mode": 493
+    },
+    "steps/stage-06/workdir/stage_instruction.md": {
+      "sha256": "eb96a3e957ed20d584060b440a51c5556b74ac816fafcc2d276befdf208e3611",
+      "bytes": 11786,
+      "mode": 420
+    },
+    "steps/stage-07/instruction.md": {
+      "sha256": "8b793f5cd6e39d6ee18ac544e4ebe2504da8334a3d9ff40b35ed43a99c0c232d",
+      "bytes": 11833,
+      "mode": 420
+    },
+    "steps/stage-07/solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "steps/stage-07/solution/solve.py": {
+      "sha256": "a181736610eed7921ec0c632a0af2222aef2dc0b464e123f16b72bfc6685cafb",
+      "bytes": 9218,
+      "mode": 420
+    },
+    "steps/stage-07/solution/solve.sh": {
+      "sha256": "cda08b0565b4654917c2b0a08ebc1161451cd516908aa355883e167abf6aaf2d",
+      "bytes": 93,
+      "mode": 493
+    },
+    "steps/stage-07/tests/Dockerfile": {
+      "sha256": "f7f7622a5a020825a192e906c6901560e6a1a12f3193025717f28978cf643613",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-07/tests/context.sha256": {
+      "sha256": "692a566e04b7d180268903ee88e94f05f719721943b636b17fd7cf8f3779d582",
+      "bytes": 477,
+      "mode": 420
+    },
+    "steps/stage-07/tests/docker-compose.yaml": {
+      "sha256": "e72df16525311e68e37f95a94f0c67ef21c9acf6447089086b8ac3af288db327",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-07/tests/evaluate.py": {
+      "sha256": "b6adf34a9255e1bcda1e53820b8e23b08e95c32d03d41924ef28b19479a2096f",
+      "bytes": 20874,
+      "mode": 420
+    },
+    "steps/stage-07/tests/invoice_inputs.json": {
+      "sha256": "906f004a6f4203f99a8eabc23e33ce6a28972f0c4837d8fa624d40a547fed8ff",
+      "bytes": 28172,
+      "mode": 420
+    },
+    "steps/stage-07/tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "steps/stage-07/tests/policy.json": {
+      "sha256": "5947af492f17c56ef7cbe4b70bd417b5de1953bbe7ac3e7b297841d8455b3dba",
+      "bytes": 374,
+      "mode": 420
+    },
+    "steps/stage-07/tests/source.csv": {
+      "sha256": "0c3f0319e5d2d34f6390dac743d4bca782d7bc2f8d522d432f06faa1c85c5139",
+      "bytes": 68924,
+      "mode": 420
+    },
+    "steps/stage-07/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-07/tests/verifier-payload/692a566e04b7d180268903ee88e94f05f719721943b636b17fd7cf8f3779d582.tar": {
+      "sha256": "74c4a52b63d924348acf3b6d688c1ca9b9f5d2b3f86bb15c6de7a7a7ebfae9e8",
+      "bytes": 133120,
+      "mode": 420
+    },
+    "steps/stage-07/workdir/human.py": {
+      "sha256": "b16f937b4484170b82321f2e0a64ee65e160cc652e43e2e4831f6b308e4ef3aa",
+      "bytes": 2095,
+      "mode": 420
+    },
+    "steps/stage-07/workdir/lineage_policy.json": {
+      "sha256": "5947af492f17c56ef7cbe4b70bd417b5de1953bbe7ac3e7b297841d8455b3dba",
+      "bytes": 374,
+      "mode": 420
+    },
+    "steps/stage-07/workdir/setup.sh": {
+      "sha256": "b1d101e9ab4683bdb7d0039e4d8ca0058bd217d4bec1a89320adc864a8955602",
+      "bytes": 202,
+      "mode": 493
+    },
+    "steps/stage-07/workdir/stage_instruction.md": {
+      "sha256": "8b793f5cd6e39d6ee18ac544e4ebe2504da8334a3d9ff40b35ed43a99c0c232d",
+      "bytes": 11833,
+      "mode": 420
+    },
+    "steps/stage-08/instruction.md": {
+      "sha256": "5596ee03d98988eb5bc10b6a7c73c74e7c630f03326b6dc1a80b2db3a1c59fb0",
+      "bytes": 11871,
+      "mode": 420
+    },
+    "steps/stage-08/solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "steps/stage-08/solution/solve.py": {
+      "sha256": "a181736610eed7921ec0c632a0af2222aef2dc0b464e123f16b72bfc6685cafb",
+      "bytes": 9218,
+      "mode": 420
+    },
+    "steps/stage-08/solution/solve.sh": {
+      "sha256": "d74736f296f9a81ce0bd29831440d9a740629a56bce942594dd299371bff40d8",
+      "bytes": 93,
+      "mode": 493
+    },
+    "steps/stage-08/tests/Dockerfile": {
+      "sha256": "aaf22a2a39e7ba363582bcffaecf2ac00ec888e6d23be582ba7a7783bef4f414",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-08/tests/context.sha256": {
+      "sha256": "79d6bc4eea6ff6622072ea2e345727b6a01627d6cfe974cb939a23931a5da687",
+      "bytes": 477,
+      "mode": 420
+    },
+    "steps/stage-08/tests/docker-compose.yaml": {
+      "sha256": "df1b887f89d49fd3a72266bad10e3a6c50923bb4fc9c37ed9c69406abd5d0955",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-08/tests/evaluate.py": {
+      "sha256": "b6adf34a9255e1bcda1e53820b8e23b08e95c32d03d41924ef28b19479a2096f",
+      "bytes": 20874,
+      "mode": 420
+    },
+    "steps/stage-08/tests/invoice_inputs.json": {
+      "sha256": "6b433316c33bb099be899babaea5d75aff80ae9def18e4a23901d97c00bdf1fb",
+      "bytes": 29403,
+      "mode": 420
+    },
+    "steps/stage-08/tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "steps/stage-08/tests/policy.json": {
+      "sha256": "e8c0d7473f3e3293c79e4f520182d20099c4e06756e5c9a61e3971ed2a15001a",
+      "bytes": 374,
+      "mode": 420
+    },
+    "steps/stage-08/tests/source.csv": {
+      "sha256": "250804477e4285fb288e15d75607c292465d2eddeebd66671428d55c6bdbdf53",
+      "bytes": 71561,
+      "mode": 420
+    },
+    "steps/stage-08/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-08/tests/verifier-payload/79d6bc4eea6ff6622072ea2e345727b6a01627d6cfe974cb939a23931a5da687.tar": {
+      "sha256": "a883d32a5537db0027d05e5fda18476db122e5117201dc372ee453d7daa3a51d",
+      "bytes": 133120,
+      "mode": 420
+    },
+    "steps/stage-08/workdir/human.py": {
+      "sha256": "b16f937b4484170b82321f2e0a64ee65e160cc652e43e2e4831f6b308e4ef3aa",
+      "bytes": 2095,
+      "mode": 420
+    },
+    "steps/stage-08/workdir/invoices/580979.json": {
+      "sha256": "df1614304417c46d412b5fb44c135be12ccc3d14816c405f1af79877902d948f",
+      "bytes": 8426,
+      "mode": 420
+    },
+    "steps/stage-08/workdir/invoices/581180.json": {
+      "sha256": "0cb7a809e7bb7c4a458f1291be392c6e6979d54d316773b7e51a9a3eec8e8f7e",
+      "bytes": 3752,
+      "mode": 420
+    },
+    "steps/stage-08/workdir/invoices/C580165.json": {
+      "sha256": "26b87ba03a4dac04dbc13d34520179efb2b4bc11ed0433580e41cf67706cb71e",
+      "bytes": 2024,
+      "mode": 420
+    },
+    "steps/stage-08/workdir/lineage_policy.json": {
+      "sha256": "e8c0d7473f3e3293c79e4f520182d20099c4e06756e5c9a61e3971ed2a15001a",
+      "bytes": 374,
+      "mode": 420
+    },
+    "steps/stage-08/workdir/setup.sh": {
+      "sha256": "15cf564ad9198bc7b987edc78a8a1f3228f91c7047987d57997cf489a841ba58",
+      "bytes": 292,
+      "mode": 493
+    },
+    "steps/stage-08/workdir/stage_instruction.md": {
+      "sha256": "5596ee03d98988eb5bc10b6a7c73c74e7c630f03326b6dc1a80b2db3a1c59fb0",
+      "bytes": 11871,
+      "mode": 420
+    },
+    "steps/stage-09/instruction.md": {
+      "sha256": "d0675b25b1bc5202c44adc7f555e89751ac3eca5906e20a9d1fc263c2bcc16bf",
+      "bytes": 11835,
+      "mode": 420
+    },
+    "steps/stage-09/solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "steps/stage-09/solution/solve.py": {
+      "sha256": "a181736610eed7921ec0c632a0af2222aef2dc0b464e123f16b72bfc6685cafb",
+      "bytes": 9218,
+      "mode": 420
+    },
+    "steps/stage-09/solution/solve.sh": {
+      "sha256": "d54cd9e0a5afb1867a56cd768636e3df4583157f61ff9c6a85d8ac0035a53d09",
+      "bytes": 93,
+      "mode": 493
+    },
+    "steps/stage-09/tests/Dockerfile": {
+      "sha256": "266ad6664809e825cd13e82ef823bd4ef84176dfbf9dee8b1ca24a53e1a65b20",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-09/tests/context.sha256": {
+      "sha256": "0b0bca363c7c5d681a0311de951cbeffe5dfeb22339cbd5c78a3f015f7630423",
+      "bytes": 477,
+      "mode": 420
+    },
+    "steps/stage-09/tests/docker-compose.yaml": {
+      "sha256": "aecb25b05411b6ef47900f29ba2bec60c76fc6d2a12274161264dd7f4ee7490a",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-09/tests/evaluate.py": {
+      "sha256": "b6adf34a9255e1bcda1e53820b8e23b08e95c32d03d41924ef28b19479a2096f",
+      "bytes": 20874,
+      "mode": 420
+    },
+    "steps/stage-09/tests/invoice_inputs.json": {
+      "sha256": "bb0eac81c143be42d11a2751fe50b948645c2c31dc255a9a6a7d6dcf8ebdd83f",
+      "bytes": 29403,
+      "mode": 420
+    },
+    "steps/stage-09/tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "steps/stage-09/tests/policy.json": {
+      "sha256": "cded0b644249b02535548618d73797301754289bdf0da6052d9bd62b8ea6eee0",
+      "bytes": 652,
+      "mode": 420
+    },
+    "steps/stage-09/tests/source.csv": {
+      "sha256": "250804477e4285fb288e15d75607c292465d2eddeebd66671428d55c6bdbdf53",
+      "bytes": 71561,
+      "mode": 420
+    },
+    "steps/stage-09/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-09/tests/verifier-payload/0b0bca363c7c5d681a0311de951cbeffe5dfeb22339cbd5c78a3f015f7630423.tar": {
+      "sha256": "7effe8e490e3cdb291d8564786a5d72ac8a7e8b1dbbf54274e3f9fb7478c0f22",
+      "bytes": 133120,
+      "mode": 420
+    },
+    "steps/stage-09/workdir/human.py": {
+      "sha256": "b16f937b4484170b82321f2e0a64ee65e160cc652e43e2e4831f6b308e4ef3aa",
+      "bytes": 2095,
+      "mode": 420
+    },
+    "steps/stage-09/workdir/lineage_policy.json": {
+      "sha256": "cded0b644249b02535548618d73797301754289bdf0da6052d9bd62b8ea6eee0",
+      "bytes": 652,
+      "mode": 420
+    },
+    "steps/stage-09/workdir/setup.sh": {
+      "sha256": "b1d101e9ab4683bdb7d0039e4d8ca0058bd217d4bec1a89320adc864a8955602",
+      "bytes": 202,
+      "mode": 493
+    },
+    "steps/stage-09/workdir/stage_instruction.md": {
+      "sha256": "d0675b25b1bc5202c44adc7f555e89751ac3eca5906e20a9d1fc263c2bcc16bf",
+      "bytes": 11835,
+      "mode": 420
+    },
+    "steps/stage-10/instruction.md": {
+      "sha256": "1c77cbafe7d821f13d1e57aceb614494b8aa9d47e9f755fd8536ddcb5d34a226",
+      "bytes": 11836,
+      "mode": 420
+    },
+    "steps/stage-10/solution/invoice_inputs.py": {
+      "sha256": "e70989c3bea8933f3392f848c2e8c48ab88053c8f2b51dc7f04be3bd8734d937",
+      "bytes": 3808,
+      "mode": 420
+    },
+    "steps/stage-10/solution/solve.py": {
+      "sha256": "a181736610eed7921ec0c632a0af2222aef2dc0b464e123f16b72bfc6685cafb",
+      "bytes": 9218,
+      "mode": 420
+    },
+    "steps/stage-10/solution/solve.sh": {
+      "sha256": "95044afda855a46b394fdd2979115e12369dc8b83c88c74c675019e0121f9770",
+      "bytes": 94,
+      "mode": 493
+    },
+    "steps/stage-10/tests/Dockerfile": {
+      "sha256": "2b05a268fb1374162cfe1cbe259ea7ec658f0be048da6cc630e13fffafc77f49",
+      "bytes": 478,
+      "mode": 420
+    },
+    "steps/stage-10/tests/context.sha256": {
+      "sha256": "9f949c216b5ecc15215d2f53f7a3222d0654f76b7bfec56ba3055fcd963d5a82",
+      "bytes": 477,
+      "mode": 420
+    },
+    "steps/stage-10/tests/docker-compose.yaml": {
+      "sha256": "d0749aa3c098101c7430cb1892bd5d29866e4e76a28db34b71cec8c6f0a2eb1b",
+      "bytes": 263,
+      "mode": 420
+    },
+    "steps/stage-10/tests/evaluate.py": {
+      "sha256": "b6adf34a9255e1bcda1e53820b8e23b08e95c32d03d41924ef28b19479a2096f",
+      "bytes": 20874,
+      "mode": 420
+    },
+    "steps/stage-10/tests/invoice_inputs.json": {
+      "sha256": "4bbccf37a56acb2f3eca85acb6ccac06405c3dbfb164e7e869b2b37c35259998",
+      "bytes": 29404,
+      "mode": 420
+    },
+    "steps/stage-10/tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "steps/stage-10/tests/policy.json": {
+      "sha256": "e3c1d52bd71c7fe58296184cbe1cb241bb55c4a77e80f0dfdd66ba355caab81e",
+      "bytes": 796,
+      "mode": 420
+    },
+    "steps/stage-10/tests/source.csv": {
+      "sha256": "250804477e4285fb288e15d75607c292465d2eddeebd66671428d55c6bdbdf53",
+      "bytes": 71561,
+      "mode": 420
+    },
+    "steps/stage-10/tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "steps/stage-10/tests/verifier-payload/9f949c216b5ecc15215d2f53f7a3222d0654f76b7bfec56ba3055fcd963d5a82.tar": {
+      "sha256": "c1bb5427f581fd49c586ee3fb5279b2a972257c80730018bb14568d1421c28a4",
+      "bytes": 133120,
+      "mode": 420
+    },
+    "steps/stage-10/workdir/human.py": {
+      "sha256": "b16f937b4484170b82321f2e0a64ee65e160cc652e43e2e4831f6b308e4ef3aa",
+      "bytes": 2095,
+      "mode": 420
+    },
+    "steps/stage-10/workdir/lineage_policy.json": {
+      "sha256": "e3c1d52bd71c7fe58296184cbe1cb241bb55c4a77e80f0dfdd66ba355caab81e",
+      "bytes": 796,
+      "mode": 420
+    },
+    "steps/stage-10/workdir/setup.sh": {
+      "sha256": "b1d101e9ab4683bdb7d0039e4d8ca0058bd217d4bec1a89320adc864a8955602",
+      "bytes": 202,
+      "mode": 493
+    },
+    "steps/stage-10/workdir/stage_instruction.md": {
+      "sha256": "1c77cbafe7d821f13d1e57aceb614494b8aa9d47e9f755fd8536ddcb5d34a226",
+      "bytes": 11836,
+      "mode": 420
+    },
+    "task.json": {
+      "sha256": "4e703d0181b2795649cdc55b9fa1ee30f9671a8ad7f9d41d41d7122259f38d5b",
+      "bytes": 1196,
+      "mode": 420
+    },
+    "task.toml": {
+      "sha256": "093672689af1cd363f5a10ba771aa58e99d3525238d50d5172a9f072cc49c875",
+      "bytes": 6247,
+      "mode": 420
+    },
+    "tests/Dockerfile": {
+      "sha256": "6106ea45913c2c6bcc171a41d6771e12cce5ccaeeea300af0bb79f626f6ee199",
+      "bytes": 478,
+      "mode": 420
+    },
+    "tests/context.sha256": {
+      "sha256": "9b27e081a12eb68c4dcca8666075d8858609d669dc62a621ccb45a65c3a6ad2f",
+      "bytes": 551,
+      "mode": 420
+    },
+    "tests/docker-compose.yaml": {
+      "sha256": "64117f8ea9aaf0079e4d12718197c069dbfb071262a742560a657e33725661dc",
+      "bytes": 263,
+      "mode": 420
+    },
+    "tests/early.csv": {
+      "sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a",
+      "bytes": 40379,
+      "mode": 420
+    },
+    "tests/evaluate.py": {
+      "sha256": "9531b23183f98f5cff73eb8501d12f9068d5c2ef75677f7431dc996b9d9650a7",
+      "bytes": 16606,
+      "mode": 420
+    },
+    "tests/invoice_inputs.json": {
+      "sha256": "396055a5cc1556f05f10671e64c20e74cf717fb328a40532f0384be985d4a982",
+      "bytes": 17923,
+      "mode": 420
+    },
+    "tests/invoice_verify.py": {
+      "sha256": "45a627bd81d22853cc26fb2154b01efdfa5119356708f97a494d859372a3e0ad",
+      "bytes": 3794,
+      "mode": 420
+    },
+    "tests/source.csv": {
+      "sha256": "886f82e03a691152092c2b6c9185d2c69b0f2a4e9d61550bcf77d3b7b738b31a",
+      "bytes": 40379,
+      "mode": 420
+    },
+    "tests/spec.json": {
+      "sha256": "2e0ec3c70097b1bf7779929495646fe6b5f9c331192d81fdcc7af7cd7b83291f",
+      "bytes": 1445,
+      "mode": 420
+    },
+    "tests/test.sh": {
+      "sha256": "d1f2ac0fe72ba0410a3024524fee20052024a53d1f9d87a386bdc14098fedd73",
+      "bytes": 88,
+      "mode": 493
+    },
+    "tests/verifier-payload/9b27e081a12eb68c4dcca8666075d8858609d669dc62a621ccb45a65c3a6ad2f.tar": {
+      "sha256": "4b6e5a39d46c869a70d819a1458f78718b8aec8365a630dd5869fcc3d7732a45",
+      "bytes": 133120,
+      "mode": 420
+    }
+  }
+}

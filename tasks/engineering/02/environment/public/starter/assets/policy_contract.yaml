@@ -1,0 +1,17 @@
+schema: depot-policy-v1
+time_step_minutes: 15
+comfort:
+  occupied_min_c: 21.0
+  occupied_max_c: 24.5
+  unoccupied_max_c: 26.0
+charger:
+  charger_ids: [C01, C02, C03]
+  per_charger_max_kw: 80
+  feeder_cap_source: tariff.csv
+  reservation_ttl_seconds: 600
+policies:
+  hvac_only: {charger_dispatch: observed_schedule, feeder_margin_kw: 10}
+  hvac_plus_charging: {charger_dispatch: controlled, feeder_margin_kw: 10}
+report:
+  required_metrics: [travel_time_s, detector_flow_vph, comfort_degree_hours, peak_kw, cost_usd]
+  trace_columns: [epoch, policy, temperature_c, hvac_kw, charger_kw, tariff_usd_per_kwh]

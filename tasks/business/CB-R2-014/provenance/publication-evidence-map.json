@@ -1,0 +1,282 @@
+{
+  "task_id": "CB-R2-014",
+  "original_manifest_sha256": "15976d428f0edfc9899e62c4f5cfaf63dbb51b4ffc73bdc188ecc40149efbaf6",
+  "current_construction_review_sha256": "657b295f873cc54f05f25ead6236cb550b5a63d2220eec35239dd9a3d53d5852",
+  "review_scope": "Original signed bytes remain the construction basis. Publication changes below require their own acceptance; historical reviews are retained without rewriting.",
+  "transformations": [],
+  "source_pointer_files": [],
+  "public_runtime_files_unchanged": 93,
+  "public_runtime_paths_amended": 0,
+  "amendment_files_added": [],
+  "original_source_path_semantics": "Historical source paths identify internal acquisition snapshots; consult the source pointer files for originals omitted from this publication copy.",
+  "model_or_final_feature_acceptance": false,
+  "integration_revision_chain": [
+    {
+      "base_archive_sha256": "9314abc500cc1a5dd8b2d1a7b8101cf83c2a15adb17ecc55deed911c11df5188",
+      "revision": "audit/integration-v6/revision.json",
+      "revision_sha256": "f197092dc011c06ea532ed60bf00c24ca5c99d3f580d9c2f4d2d5d64e882accc",
+      "changes": [
+        {
+          "name": "tasks/CB-R2-014/steps/stage-01/tests/Dockerfile",
+          "task_id": "CB-R2-014",
+          "before": "56a9be3f37455c7814136a98ac6ac176ecfae939531f6eda760f80a5e78a32d3",
+          "after": "93338adba2db93cc5bc7018b1f67dd21ddbd82057c1cfbf62731c26f297be131",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-01/tests/context.sha256",
+          "task_id": "CB-R2-014",
+          "before": "49d9284fdd49c3041db127fe825bfd1d35c44303539c47af923639444fc1350c",
+          "after": "a99e36ffc60426ee91fe91d61b52204c376e6072004a452a03ff1d0655ca57cd",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-01/tests/decision_verify.py",
+          "task_id": "CB-R2-014",
+          "before": "06e00cd7413b63ab3a55ddbf32671f5eafb1f0ee949d7e271489502c55e36991",
+          "after": "c3c2c3ea453dacd8ea67dff52b0a41aa917ba7145d12b97d874cc1b052eb349c",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-01/tests/docker-compose.yaml",
+          "task_id": "CB-R2-014",
+          "before": "fe16c68f9576e21063ef26c28a62dcac87cfcd355c5590855e414e0fce0a2e07",
+          "after": "152a33db1e6dad184684e4ac2a3481cb694d76a281d8422ec2020c0c76158d8c",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-01/tests/evaluate.py",
+          "task_id": "CB-R2-014",
+          "before": "07d3335292bab056b57907222857ea080ac547b84d484af5441789bb7619abf7",
+          "after": "bad866df7d9039bb7ac20a0338c973c1c446aa8d1cf901099b6f82e34d4794cb",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-01/tests/verifier-payload/49d9284fdd49c3041db127fe825bfd1d35c44303539c47af923639444fc1350c.tar",
+          "task_id": "CB-R2-014",
+          "before": "a8d5caea9ea217ec3ddd20e3e586113c84741b7d0fab167bc31c792783b71bdb",
+          "after": null,
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-01/tests/verifier-payload/a99e36ffc60426ee91fe91d61b52204c376e6072004a452a03ff1d0655ca57cd.tar",
+          "task_id": "CB-R2-014",
+          "before": null,
+          "after": "16ea963ce1734d8104c26dd26998be442509b1e7d0b2c1edeeea740f11d9315e",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/tests/Dockerfile",
+          "task_id": "CB-R2-014",
+          "before": "56a9be3f37455c7814136a98ac6ac176ecfae939531f6eda760f80a5e78a32d3",
+          "after": "93338adba2db93cc5bc7018b1f67dd21ddbd82057c1cfbf62731c26f297be131",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/tests/context.sha256",
+          "task_id": "CB-R2-014",
+          "before": "49d9284fdd49c3041db127fe825bfd1d35c44303539c47af923639444fc1350c",
+          "after": "a99e36ffc60426ee91fe91d61b52204c376e6072004a452a03ff1d0655ca57cd",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/tests/decision_verify.py",
+          "task_id": "CB-R2-014",
+          "before": "06e00cd7413b63ab3a55ddbf32671f5eafb1f0ee949d7e271489502c55e36991",
+          "after": "c3c2c3ea453dacd8ea67dff52b0a41aa917ba7145d12b97d874cc1b052eb349c",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/tests/docker-compose.yaml",
+          "task_id": "CB-R2-014",
+          "before": "fe16c68f9576e21063ef26c28a62dcac87cfcd355c5590855e414e0fce0a2e07",
+          "after": "152a33db1e6dad184684e4ac2a3481cb694d76a281d8422ec2020c0c76158d8c",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/tests/evaluate.py",
+          "task_id": "CB-R2-014",
+          "before": "07d3335292bab056b57907222857ea080ac547b84d484af5441789bb7619abf7",
+          "after": "bad866df7d9039bb7ac20a0338c973c1c446aa8d1cf901099b6f82e34d4794cb",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/tests/verifier-payload/49d9284fdd49c3041db127fe825bfd1d35c44303539c47af923639444fc1350c.tar",
+          "task_id": "CB-R2-014",
+          "before": "a8d5caea9ea217ec3ddd20e3e586113c84741b7d0fab167bc31c792783b71bdb",
+          "after": null,
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/tests/verifier-payload/a99e36ffc60426ee91fe91d61b52204c376e6072004a452a03ff1d0655ca57cd.tar",
+          "task_id": "CB-R2-014",
+          "before": null,
+          "after": "16ea963ce1734d8104c26dd26998be442509b1e7d0b2c1edeeea740f11d9315e",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-02/tests/Dockerfile",
+          "task_id": "CB-R2-014",
+          "before": "0bf6154e769fc59014e082e4ae517aba6803a85d783b8c01344842f4001f2d99",
+          "after": "ec98c0e2f9c755e4c2e16abd3aee8c6d2ec09578f535335a976cb75ffe5c9fa4",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-02/tests/context.sha256",
+          "task_id": "CB-R2-014",
+          "before": "981d49f4b60c6f539a6e4c55d5d12093f1332d96dafb3b8834ce4baa83da3af7",
+          "after": "b726ef69f7da8b04ab03ea90db24fce97eda2d528d26fa0014e55e24e8f5966b",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-02/tests/decision_verify.py",
+          "task_id": "CB-R2-014",
+          "before": "06e00cd7413b63ab3a55ddbf32671f5eafb1f0ee949d7e271489502c55e36991",
+          "after": "c3c2c3ea453dacd8ea67dff52b0a41aa917ba7145d12b97d874cc1b052eb349c",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-02/tests/docker-compose.yaml",
+          "task_id": "CB-R2-014",
+          "before": "b6608147802a1f1d173dca9cafb957e85444a2df3c84f4f4f386439f5fb7ffcc",
+          "after": "f5bbee9d1633bf21edd71d9fbb1f046888870a35a8f1a6693c872b8d84e21120",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-02/tests/evaluate.py",
+          "task_id": "CB-R2-014",
+          "before": "07d3335292bab056b57907222857ea080ac547b84d484af5441789bb7619abf7",
+          "after": "bad866df7d9039bb7ac20a0338c973c1c446aa8d1cf901099b6f82e34d4794cb",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-02/tests/verifier-payload/981d49f4b60c6f539a6e4c55d5d12093f1332d96dafb3b8834ce4baa83da3af7.tar",
+          "task_id": "CB-R2-014",
+          "before": "c5abcd5c3ec9a366fb3863e6858f189ef8551a8e451c2c25023e5a9216d63d5d",
+          "after": null,
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-02/tests/verifier-payload/b726ef69f7da8b04ab03ea90db24fce97eda2d528d26fa0014e55e24e8f5966b.tar",
+          "task_id": "CB-R2-014",
+          "before": null,
+          "after": "4fe609920b3384db05fdaf008e0eecfbc36c505527c3e69315026d1e6b119b6e",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-03/tests/Dockerfile",
+          "task_id": "CB-R2-014",
+          "before": "e37b01a4b7a0aa56e63072c59d89d54e1b4645c232005cd07d22cfeff2a6fa40",
+          "after": "21fe30c505cff3ac7fef30c76a88f21dde47b78601604e8be3000cc94eb37683",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-03/tests/context.sha256",
+          "task_id": "CB-R2-014",
+          "before": "8194859719e26ca7086237694f588ee9132446bf36d75f55230eb2b0f6c0a123",
+          "after": "b9debc0c4c84849d08f8102914d4e52c4b78dbadb81daa923d723ce1c2a20711",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-03/tests/decision_verify.py",
+          "task_id": "CB-R2-014",
+          "before": "06e00cd7413b63ab3a55ddbf32671f5eafb1f0ee949d7e271489502c55e36991",
+          "after": "c3c2c3ea453dacd8ea67dff52b0a41aa917ba7145d12b97d874cc1b052eb349c",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-03/tests/docker-compose.yaml",
+          "task_id": "CB-R2-014",
+          "before": "577e8c7edb35646a56fa3ca85d5c0bc62c7ef6125f88fa6bccf197d5aaeac16b",
+          "after": "f3ae7d238a681dabfeae3ddfca35a0fd99e2dad019f06226970a1faf62881cdd",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-03/tests/evaluate.py",
+          "task_id": "CB-R2-014",
+          "before": "07d3335292bab056b57907222857ea080ac547b84d484af5441789bb7619abf7",
+          "after": "bad866df7d9039bb7ac20a0338c973c1c446aa8d1cf901099b6f82e34d4794cb",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-03/tests/verifier-payload/8194859719e26ca7086237694f588ee9132446bf36d75f55230eb2b0f6c0a123.tar",
+          "task_id": "CB-R2-014",
+          "before": "50d248fe807d14068528b4321136dadfbfb83b6ea0d0a198fb29148d8e7c34c1",
+          "after": null,
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        },
+        {
+          "name": "tasks/CB-R2-014/steps/stage-03/tests/verifier-payload/b9debc0c4c84849d08f8102914d4e52c4b78dbadb81daa923d723ce1c2a20711.tar",
+          "task_id": "CB-R2-014",
+          "before": null,
+          "after": "8fada1242d6a842359743fa74b8a5cd66a37c22f1414025772552618c4ccc2f6",
+          "kind": "scoring",
+          "review_sha256": "0cce5ccd779b967c56c0c6796930ab3bf5a1dfb5f288f194e5ee5bd4db6d8eed",
+          "delta_sha256": "370e081c8197db10d20a705aec56acb7dcb3af62a0c309dec5cc522ce61f214e"
+        }
+      ]
+    }
+  ],
+  "composition_candidate": {
+    "schema": "historical27-composition-v1",
+    "base_v6_archive_sha256": "e3a90f8760244c5c5fb59db667b3e19cdc100a054ee9cb1dd124602e7c40e155",
+    "prior_v6_task_manifest_sha256": "b1352fce2a781428a07afd450a6461a6de925cda7decff5353175a27f6ea35d1",
+    "changes": [],
+    "independent_acceptance": false,
+    "model_run": false
+  }
+}

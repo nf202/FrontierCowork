@@ -1,0 +1,103 @@
+{
+  "version": "p09-business-v1",
+  "public": true,
+  "scale": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "minimum_each": 2,
+  "strict_pass": "pending until independent professional, visual, runtime and native lifecycle review; technical diagnostic never substitutes",
+  "dimensions": [
+    {
+      "id": "scope_evidence",
+      "weight": 1,
+      "required": true,
+      "anchors": {
+        "0": "No scope basis, or treats missing data as known",
+        "1": "Has a ledger but it contradicts the charts/text or omits key limitations",
+        "2": "Coverage, classification, revision/provisional status, and containment evidence suffice to support the actual window; unknowns are evidenced; the ledger constrains claims",
+        "3": "On top of 2, clearly distinguishes structural matching from methodological comparability, limits use, and gives high-value evidence-gathering paths"
+      }
+    },
+    {
+      "id": "decomposition",
+      "weight": 1,
+      "required": true,
+      "anchors": {
+        "0": "Major calculation or denominator errors",
+        "1": "Partly correct but key decomposition/screening fails",
+        "2": "Retains the correct common window, screening, and decomposition per the public rules; algebraic equivalents are acceptable",
+        "3": "Numeric checks are transparent and explain the difference between positive/negative offsetting, composition, and the breadth of industry change"
+      }
+    },
+    {
+      "id": "industry_and_business",
+      "weight": 1,
+      "required": true,
+      "anchors": {
+        "0": "Fabricates causality, claims all industries move the same way, or provides no geographic facts",
+        "1": "Main numbers correct but claims overreach or next steps are vague",
+        "2": "Industry breadth and main drivers are evidenced; publish/narrow/defer decisions are consistent with the evidence; there are specific data questions",
+        "3": "Gives prudent, handover-ready investigation actions for each geography/category"
+      }
+    },
+    {
+      "id": "dynamic_response",
+      "weight": 1,
+      "required": true,
+      "anchors": {
+        "0": "Ignores the actual later-delivered request or fabricates sources",
+        "1": "Only changes titles, does not respond to the scope/claims affected by the request",
+        "2": "Explains kept/changed/unknown relative to the archived actual first draft, updates per the actual later-delivered request, and retains correct earlier research",
+        "3": "Clearly explains why parts of the request cannot be met and gives publishable alternatives; no need to force changes to existing correct conclusions"
+      }
+    },
+    {
+      "id": "resource_consistency",
+      "weight": 1,
+      "required": true,
+      "anchors": {
+        "0": "Main ledger and charts/text contradict each other, or invalidated results are frozen",
+        "1": "Partially synchronized, with contradictions still affecting publication judgments",
+        "2": "Entity, version, window, and unknowns are consistent between the research workbook/ledger and the standalone brief and chart; changes propagate along actual dependencies",
+        "3": "Clearly retains both the old window and the updated use; readers can trace every publication judgment"
+      }
+    },
+    {
+      "id": "visual_usability",
+      "weight": 1,
+      "required": true,
+      "anchors": {
+        "0": "Chart is incomprehensible or misleads about magnitude/scope",
+        "1": "Key information clipped; labels or scales ambiguous",
+        "2": "After independent native reopening, charts and text are clear; geography/window/units/zero line/sources and unknowns are distinguishable",
+        "3": "Easy for the editor to use directly; scale and uncertainty are especially clearly presented; no fixed layout required"
+      }
+    },
+    {
+      "id": "reusability",
+      "weight": 1,
+      "required": true,
+      "anchors": {
+        "0": "Native files corrupted or cannot be edited/rebuilt",
+        "1": "Readable but key calculations/charts/text cannot be maintained further",
+        "2": "Native files are editable and source code/formulas can be recomputed; Notes, source values, and correct content are semantically preserved",
+        "3": "Colleagues can continue along the evidence and calculation chain; metadata and equivalent structures from normal saving are allowed"
+      }
+    }
+  ],
+  "equivalences": [
+    "Evidence-based unknowns and not adopting comparisons that lack sufficient support; must explain the evidence and retain the parts that can be done",
+    "Keeping an old conclusion does not equal dynamic failure; judged against the actual first draft and request",
+    "Shapley/symmetric identities are equivalent; status synonyms and finer-grained reasons are fine; chart type/citations/row order/language/layout are not fixed",
+    "Numeric tolerances follow the old contract; XML/ZIP byte or image byte changes are not used as protection or propagation gates",
+    "The new comparison does not mandate the original UK fixed weights, complex decompositions, or invented uncovered geographies"
+  ],
+  "evidence_required": [
+    "Formal draft archive, actual later delivery, and final outputs (dynamic)",
+    "Native workbook reopen and recalculation, and report/chart rendering (native and visual)",
+    "Scope ledger—source evidence—charts/text—action chain (professional)"
+  ]
+}

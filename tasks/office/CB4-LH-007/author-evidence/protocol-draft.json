@@ -1,0 +1,150 @@
+{
+  "title": "Business support grant close and ringfenced recycling",
+  "continuation": {
+    "Inputs!B2": 0.35,
+    "Inputs!B3": 0.2
+  },
+  "memo_tables": [
+    {
+      "sheet": "Facts",
+      "headers": [
+        "District code",
+        "Recent two year non-survival",
+        "Five year survival"
+      ],
+      "columns": [
+        1,
+        7,
+        8
+      ],
+      "first": 2,
+      "last": 6
+    },
+    {
+      "sheet": "Claims",
+      "headers": [
+        "Business",
+        "Accepted award",
+        "Payable now",
+        "Recovery outstanding"
+      ],
+      "columns": [
+        1,
+        3,
+        10,
+        12
+      ],
+      "first": 2,
+      "last": 11
+    },
+    {
+      "sheet": "Districts",
+      "headers": [
+        "District",
+        "Available for new commitments",
+        "Waitlist committed",
+        "Closing uncommitted"
+      ],
+      "columns": [
+        1,
+        6,
+        7,
+        8
+      ],
+      "first": 2,
+      "last": 6
+    },
+    {
+      "sheet": "Summary",
+      "headers": [
+        "Metric",
+        "Value"
+      ],
+      "columns": [
+        1,
+        2
+      ],
+      "first": 2,
+      "last": 8
+    }
+  ],
+  "cell_tolerances": {
+    "Facts!G2": 1e-06,
+    "Facts!H2": 1e-06,
+    "Facts!G3": 1e-06,
+    "Facts!H3": 1e-06,
+    "Facts!G4": 1e-06,
+    "Facts!H4": 1e-06,
+    "Facts!G5": 1e-06,
+    "Facts!H5": 1e-06,
+    "Facts!G6": 1e-06,
+    "Facts!H6": 1e-06
+  },
+  "exact_cells": [
+    "Facts!C2",
+    "Facts!D2",
+    "Facts!E2",
+    "Facts!F2",
+    "Facts!C3",
+    "Facts!D3",
+    "Facts!E3",
+    "Facts!F3",
+    "Facts!C4",
+    "Facts!D4",
+    "Facts!E4",
+    "Facts!F4",
+    "Facts!C5",
+    "Facts!D5",
+    "Facts!E5",
+    "Facts!F5",
+    "Facts!C6",
+    "Facts!D6",
+    "Facts!E6",
+    "Facts!F6",
+    "Waitlist!C2",
+    "Waitlist!E2",
+    "Waitlist!F2",
+    "Waitlist!C3",
+    "Waitlist!E3",
+    "Waitlist!F3",
+    "Waitlist!C4",
+    "Waitlist!E4",
+    "Waitlist!F4",
+    "Waitlist!C5",
+    "Waitlist!E5",
+    "Waitlist!F5",
+    "Waitlist!C6",
+    "Waitlist!E6",
+    "Waitlist!F6",
+    "Waitlist!C7",
+    "Waitlist!E7",
+    "Waitlist!F7",
+    "Waitlist!C8",
+    "Waitlist!E8",
+    "Waitlist!F8",
+    "Waitlist!C9",
+    "Waitlist!E9",
+    "Waitlist!F9",
+    "Waitlist!C10",
+    "Waitlist!E10",
+    "Waitlist!F10",
+    "Waitlist!C11",
+    "Waitlist!E11",
+    "Waitlist!F11"
+  ],
+  "reference_memo": [
+    "The ONS counts are real rounded public statistics and describe different survival horizons. All applicants and operational grants are authored; neither cohort rate is an individual credit assessment.",
+    "Highest approved revisions control; draft invoices and awards do not alter evidence. Retention is unpaid grant entitlement, not a clawback. Historic advances remain actuals. Only received recoveries fund new commitments, and no money crosses district boundaries."
+  ],
+  "negative_controls": {
+    "typical_wrong": {
+      "Claims!E3": 20000
+    },
+    "broken_dependency": {
+      "Claims!H2": "=MIN(D2,E2*0.45)"
+    },
+    "omitted_branch": {
+      "Districts!F2": "=B2+C2+D2+E2"
+    }
+  }
+}

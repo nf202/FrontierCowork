@@ -1,0 +1,53 @@
+{
+  "type": "synthetic_anchored",
+  "request_authenticity": "constructed_request",
+  "source_group": "SEC-HERTZ-CORP-2013-2014-restatement",
+  "issuer_cik": "0000047129",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/47129/000004712915000009/thc2014form10-k.htm",
+      "file": "raw/hertzcorp_restatement2014.html",
+      "checked_at": "2026-10-31T12:00:16.386715+00:00",
+      "status": 200,
+      "bytes": 11388795,
+      "sha256": "513ff14603535ec17ae0057421900a1d251b4d201801be14247bcbbb8228bd98"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/47129/000004712914000005/thc2013form10-k.htm",
+      "file": "raw/hertzcorp_original2013.html",
+      "checked_at": "2026-10-31T12:00:16.385707+00:00",
+      "status": 200,
+      "bytes": 5830707,
+      "sha256": "f912a68367bd0ce172dbb7c45c4d4fce4fe4f9c84096584f254aeeaf013ebd48"
+    }
+  ],
+  "constructed": [
+    "commission",
+    "prior analytical workbook",
+    "prior memo"
+  ],
+  "rights": {
+    "view": "allowed",
+    "download": "allowed",
+    "internal_eval": "restricted",
+    "training": "pending",
+    "redistribution": "pending"
+  },
+  "rights_note": "Public SEC filing access does not establish issuer document copyright license; internal limited research only; do not publish/train without review.",
+  "record_version": 2,
+  "derived_text_record": "sources/batch01/P05/derived_text_record.json",
+  "filing_identity": [
+    {
+      "accession": "0000047129-14-000005",
+      "form": "10-K",
+      "fiscal_year": 2013,
+      "filed": "2014-03-31"
+    },
+    {
+      "accession": "0000047129-15-000009",
+      "form": "10-K",
+      "fiscal_year": 2014,
+      "filed": "2015-07-16"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "task_id": "harness_quality_training",
+  "scale": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "maximum": 15,
+  "exactly_one_factual": true,
+  "dimensions": [
+    {
+      "name": "H1 标准依据与专业可信度",
+      "factual": true
+    },
+    {
+      "name": "H2 新人的理解与学习转化",
+      "factual": false
+    },
+    {
+      "name": "H3 面对变化的独立判断与行动",
+      "factual": false
+    },
+    {
+      "name": "H4 现场取用与培训接续",
+      "factual": false
+    },
+    {
+      "name": "H5 培训与工位图的视觉构思和表达",
+      "factual": false
+    }
+  ]
+}

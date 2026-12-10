@@ -1,0 +1,29 @@
+{
+  "stage": 5,
+  "policy": {
+    "minimum_n": 200,
+    "profile_id": "reviewed-feb-nov-double",
+    "weights": {
+      "jan": 1,
+      "feb": 2,
+      "mar": 1,
+      "apr": 1,
+      "may": 1,
+      "jun": 1,
+      "jul": 1,
+      "aug": 1,
+      "sep": 1,
+      "oct": 1,
+      "nov": 2,
+      "dec": 1
+    },
+    "excluded": [
+      "may"
+    ],
+    "origin": "constructed_internal_descriptive_policy; original UCI observations unchanged"
+  },
+  "human_notes": {
+    "may": "Reviewer decision: exclude May from this descriptive sensitivity comparison; the source observations remain valid and retained.",
+    "A4": "Human review: a later weight profile or Dashboard expansion does not revoke the May exclusion. This is descriptive sensitivity analysis, not causal uplift."
+  }
+}

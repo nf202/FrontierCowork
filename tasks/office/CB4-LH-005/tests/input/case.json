@@ -1,0 +1,330 @@
+{
+  "task_id": "CB4-LH-005",
+  "companies": [
+    "South West Water Ltd",
+    "Bristol Water",
+    "Cambridge Water",
+    "Essex & Suffolk Water"
+  ],
+  "projects": [
+    {
+      "id": "P01",
+      "company": "South West Water Ltd",
+      "survey_cost": 2000,
+      "repair_price": 18000,
+      "forecast_repair_days": 1,
+      "forecast_saving_mld": 0.32328,
+      "repair_paid_to_date": 14400.0
+    },
+    {
+      "id": "P02",
+      "company": "South West Water Ltd",
+      "survey_cost": 2200,
+      "repair_price": 20500,
+      "forecast_repair_days": 2,
+      "forecast_saving_mld": 0.43104,
+      "repair_paid_to_date": 16400.0
+    },
+    {
+      "id": "P03",
+      "company": "South West Water Ltd",
+      "survey_cost": 2400,
+      "repair_price": 23000,
+      "forecast_repair_days": 1,
+      "forecast_saving_mld": 0.5388,
+      "repair_paid_to_date": 0
+    },
+    {
+      "id": "P04",
+      "company": "Bristol Water",
+      "survey_cost": 2000,
+      "repair_price": 25500,
+      "forecast_repair_days": 2,
+      "forecast_saving_mld": 0.110144,
+      "repair_paid_to_date": 0
+    },
+    {
+      "id": "P05",
+      "company": "Bristol Water",
+      "survey_cost": 2200,
+      "repair_price": 18000,
+      "forecast_repair_days": 1,
+      "forecast_saving_mld": 0.146859,
+      "repair_paid_to_date": 14400.0
+    },
+    {
+      "id": "P06",
+      "company": "Bristol Water",
+      "survey_cost": 2400,
+      "repair_price": 20500,
+      "forecast_repair_days": 2,
+      "forecast_saving_mld": 0.183574,
+      "repair_paid_to_date": 0
+    },
+    {
+      "id": "P07",
+      "company": "Cambridge Water",
+      "survey_cost": 2000,
+      "repair_price": 23000,
+      "forecast_repair_days": 1,
+      "forecast_saving_mld": 0.03261,
+      "repair_paid_to_date": 18400.0
+    },
+    {
+      "id": "P08",
+      "company": "Cambridge Water",
+      "survey_cost": 2200,
+      "repair_price": 25500,
+      "forecast_repair_days": 2,
+      "forecast_saving_mld": 0.04348,
+      "repair_paid_to_date": 0
+    },
+    {
+      "id": "P09",
+      "company": "Cambridge Water",
+      "survey_cost": 2400,
+      "repair_price": 18000,
+      "forecast_repair_days": 1,
+      "forecast_saving_mld": 0.05435,
+      "repair_paid_to_date": 0
+    },
+    {
+      "id": "P10",
+      "company": "Essex & Suffolk Water",
+      "survey_cost": 2000,
+      "repair_price": 20500,
+      "forecast_repair_days": 2,
+      "forecast_saving_mld": 0.164247,
+      "repair_paid_to_date": 0
+    },
+    {
+      "id": "P11",
+      "company": "Essex & Suffolk Water",
+      "survey_cost": 2200,
+      "repair_price": 23000,
+      "forecast_repair_days": 1,
+      "forecast_saving_mld": 0.218996,
+      "repair_paid_to_date": 18400.0
+    },
+    {
+      "id": "P12",
+      "company": "Essex & Suffolk Water",
+      "survey_cost": 2400,
+      "repair_price": 25500,
+      "forecast_repair_days": 2,
+      "forecast_saving_mld": 0.273745,
+      "repair_paid_to_date": 0
+    }
+  ],
+  "events": [
+    {
+      "record": "P01-S1",
+      "project": "P01",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "accepted"
+    },
+    {
+      "record": "P01-R1",
+      "project": "P01",
+      "phase": "repair",
+      "version": 1,
+      "approval": "approved",
+      "day": 3,
+      "state": "accepted"
+    },
+    {
+      "record": "P01-R2",
+      "project": "P01",
+      "phase": "repair",
+      "version": 2,
+      "approval": "draft",
+      "day": 6,
+      "state": "reopened"
+    },
+    {
+      "record": "P02-S1",
+      "project": "P02",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "accepted"
+    },
+    {
+      "record": "P02-R1",
+      "project": "P02",
+      "phase": "repair",
+      "version": 1,
+      "approval": "approved",
+      "day": 3,
+      "state": "accepted"
+    },
+    {
+      "record": "P02-R2",
+      "project": "P02",
+      "phase": "repair",
+      "version": 2,
+      "approval": "approved",
+      "day": 5,
+      "state": "reopened"
+    },
+    {
+      "record": "P03-S1",
+      "project": "P03",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "accepted"
+    },
+    {
+      "record": "P04-S1",
+      "project": "P04",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "pending"
+    },
+    {
+      "record": "P04-S2",
+      "project": "P04",
+      "phase": "survey",
+      "version": 2,
+      "approval": "approved",
+      "day": 9,
+      "state": "accepted"
+    },
+    {
+      "record": "P05-S1",
+      "project": "P05",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "accepted"
+    },
+    {
+      "record": "P05-R1",
+      "project": "P05",
+      "phase": "repair",
+      "version": 1,
+      "approval": "approved",
+      "day": 3,
+      "state": "accepted"
+    },
+    {
+      "record": "P05-R2",
+      "project": "P05",
+      "phase": "repair",
+      "version": 2,
+      "approval": "draft",
+      "day": 6,
+      "state": "reopened"
+    },
+    {
+      "record": "P06-S1",
+      "project": "P06",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "accepted"
+    },
+    {
+      "record": "P07-S1",
+      "project": "P07",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "accepted"
+    },
+    {
+      "record": "P07-R1",
+      "project": "P07",
+      "phase": "repair",
+      "version": 1,
+      "approval": "approved",
+      "day": 3,
+      "state": "accepted"
+    },
+    {
+      "record": "P07-R2",
+      "project": "P07",
+      "phase": "repair",
+      "version": 2,
+      "approval": "approved",
+      "day": 5,
+      "state": "reopened"
+    },
+    {
+      "record": "P08-S1",
+      "project": "P08",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "accepted"
+    },
+    {
+      "record": "P09-S1",
+      "project": "P09",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "pending"
+    },
+    {
+      "record": "P10-S1",
+      "project": "P10",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "accepted"
+    },
+    {
+      "record": "P11-S1",
+      "project": "P11",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "accepted"
+    },
+    {
+      "record": "P11-R1",
+      "project": "P11",
+      "phase": "repair",
+      "version": 1,
+      "approval": "approved",
+      "day": 3,
+      "state": "accepted"
+    },
+    {
+      "record": "P12-S1",
+      "project": "P12",
+      "phase": "survey",
+      "version": 1,
+      "approval": "approved",
+      "day": 1,
+      "state": "accepted"
+    }
+  ],
+  "cutoff_day": 7,
+  "remaining_crew_days": 7,
+  "retention_fraction": 0.2,
+  "future_cost_multiplier": 1,
+  "programme_budget": 250000,
+  "opening_cash": 190000,
+  "continuation": {
+    "remaining_crew_days": 5,
+    "future_cost_multiplier": 1.15
+  },
+  "scope": "Authored small pilot leak-detection and repair-office programme. Published company leakage is context for sizing and priority, not evidence that these fictional projects or forecast savings exist. Source observed totals are distinct from dry-year equivalents."
+}

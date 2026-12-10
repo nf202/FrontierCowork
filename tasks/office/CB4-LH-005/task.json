@@ -1,0 +1,93 @@
+{
+  "id": "CB4-LH-005",
+  "title": "Leakage pilot replan and retention approval",
+  "language": "en",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "authored_request",
+    "real_user_request": false
+  },
+  "rights": {
+    "internal_evaluation": "subject to source conditions",
+    "redistribution": "pending independent review",
+    "training": "pending"
+  },
+  "readiness": "candidate_pending_validation",
+  "validation": {
+    "model_score": null
+  },
+  "source_group_id": "environment-agency-annual-review",
+  "features": {
+    "long_horizon": {
+      "claim_status": "candidate",
+      "mechanism": "Scope-aligned observed source baseline→survey/repair evidence→actual acceptance/reopening→first-fit future crews→incurred payments/unreleased retention/future forecast"
+    },
+    "multi_source_reconciliation": {
+      "claim_status": "candidate"
+    },
+    "cross_artifact_consistency": {
+      "claim_status": "candidate"
+    },
+    "multimodal_precision": {
+      "claim_status": "not_covered"
+    }
+  },
+  "assets": [
+    {
+      "path": "environment/input/PROVENANCE.md",
+      "sha256": "3dfa31428ba0acf16f451bf5a616743155f76250633084d568b518ba446003c1",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/case.json",
+      "sha256": "5c2c8585c28fc97417941611f8c931be0d74bb08e6e6cad86c8faa32d3ff4b15",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/contract.md",
+      "sha256": "77ad596ec2c57ac8dc453a8c3f315232df8383ad5e4ee10fed27ed87b74f9af2",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/ORIGINAL_NOTICE.md",
+      "sha256": "42b79b6174230ff575f9e1b17412f45f8a0d4f2a42dfc565ec4b81abe8105137",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/sources/ea-history.xlsx",
+      "sha256": "7c7c4de12c0c20581e369a70ecca33c0e5be9729ce169daa2a2ed59dece667cd",
+      "origin_url": "https://environment.data.gov.uk/dataset/a62ae1b3-7549-4d1a-b977-74cbff53184c",
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "public_observation",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter-descriptor.json",
+      "sha256": "98f72d6e52750975990973149a2a7bc8792e4b474c9bd4b7513f104e4505c87b",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/starter.xlsx",
+      "sha256": "098de5e9fd71e21b417b6c2fb86214683d14084e520c1619d7b975763771e929",
+      "origin_url": null,
+      "rights_ref": "environment/input/PROVENANCE.md",
+      "kind": "author_generated",
+      "is_benchmark_task": false
+    }
+  ]
+}

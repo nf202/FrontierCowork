@@ -1,0 +1,13 @@
+# Release the CaptureLink DMA compatibility repair
+
+Read AUTO_ACCEPTANCE.md for the fully automatic regression checker modes and the structured release evidence. There is no operator review, manual signoff, bonus or pending state.
+
+Our capture adapter compiles after the CaptureLink API migration, but sparse channel samples become corrupted under backpressure and interrupted captures can survive as apparently complete host records. Repair the project so mixed API1/API2 firmware can share the capture release.
+
+Read CONTRACT.md. Repair rtl/capture_bridge.sv and host/decode_capture.py, add meaningful executable regression coverage in tests/regression.py, and complete release.md. Preserve the documented module interface, CLI, error policies and compatibility modes. The task is complete when the editable RTL and host codec agree with the protocol on ordinary packets, boundary lengths, stalls, aborts, width changes and reset recovery, and the regression and migration notes support the release.
+
+You can use the native Yosys/CXXRTL compiler and the provided tools/run_native.py. Work under /work. Tools and public contract are fixed reference material; edits there do not change acceptance. Native compilation is bounded; full physical place-and-route is not part of this commission. The evaluator recompiles submitted source and reconstructs protocol behavior from accepted handshakes. An old report or trace does not substitute for a working release.
+
+Final artifacts: rtl/capture_bridge.sv, host/decode_capture.py, tests/regression.py, release.md. Submit regular UTF-8 files, each at most 1 MiB; symbolic-link paths and special files are not imported. Keep work products inside /work. The environment has no internet access.
+
+Each task container has 1 CPU, 1 GiB RAM with no additional swap, and a task-local limit of 128 processes/threads. Submitted programs run as an unprivileged user. Host decoder checks allow 5 seconds wall time and 3 seconds CPU per invocation, 1 GiB virtual address space, 2 MiB output files and 64 KiB combined terminal output. The native/regression launcher starts with a 1 GiB soft and 2 GiB hard virtual-address limit, so a regression may raise its own soft limit to 2 GiB when invoking preservation. The public native runner caps ordinary source/compiler/simulator child processes at 1 GiB virtual space and preservation child processes at 2 GiB; the physical container limit remains 1 GiB. These runtime capacities are separate from the protocol specification; unavailable execution infrastructure does not establish a protocol failure. Native tool budgets are documented in tools/README.md.

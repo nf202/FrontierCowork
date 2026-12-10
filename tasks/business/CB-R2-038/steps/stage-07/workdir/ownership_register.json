@@ -1,0 +1,63 @@
+{
+  "as_of": "2026-11-07",
+  "records": [
+    {
+      "id": "OWN-evidence-1",
+      "role": "evidence",
+      "action": "assign",
+      "owner": "b38-analyst@cowork.invalid",
+      "approved": true,
+      "effective": "2026-11-01",
+      "signed_at": "2026-10-30",
+      "version": "v1"
+    },
+    {
+      "id": "OWN-impact-1",
+      "role": "impact",
+      "action": "assign",
+      "owner": "b38-reviewer@cowork.invalid",
+      "approved": true,
+      "effective": "2026-11-01",
+      "signed_at": "2026-10-30",
+      "version": "v1"
+    },
+    {
+      "id": "OWN-handoff-1",
+      "role": "handoff",
+      "action": "assign",
+      "owner": "b38-dispatcher@cowork.invalid",
+      "approved": true,
+      "effective": "2026-11-01",
+      "signed_at": "2026-10-30",
+      "version": "v1"
+    },
+    {
+      "id": "OWN-handoff-withdraw-1",
+      "action": "withdraw",
+      "target": "OWN-handoff-1",
+      "approved": true,
+      "effective": "2026-11-06"
+    },
+    {
+      "id": "OWN-handoff-2",
+      "action": "assign",
+      "role": "handoff",
+      "owner": "b38-backup@cowork.invalid",
+      "approved": true,
+      "effective": "2026-11-06",
+      "signed_at": "2026-11-05",
+      "version": "v2"
+    },
+    {
+      "id": "OWN-invalid-draft",
+      "action": "assign",
+      "role": "impact",
+      "owner": "b38-backup@cowork.invalid",
+      "approved": false,
+      "effective": "2026-11-07",
+      "signed_at": "2026-11-06",
+      "version": "draft"
+    }
+  ],
+  "origin": "constructed_internal_directory"
+}

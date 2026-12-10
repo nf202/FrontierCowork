@@ -1,0 +1,330 @@
+{
+  "policy": {
+    "capacity_hours": 24,
+    "origin": "constructed_internal_requirement",
+    "scope": "all",
+    "stage": 3,
+    "threshold": 100,
+    "version": "v3"
+  },
+  "protected": {},
+  "protected_row_notes": {},
+  "readonly_sources": {
+    "input/ATTRIBUTION.md": {
+      "bytes": 303,
+      "sha256": "f74c7356c49157870f755c62141b87e34b949a329afc353cb1de8d980f300612"
+    },
+    "input/analysis.xlsx": {
+      "bytes": 7967,
+      "sha256": "98b426fc37f8e765158765e24bbf2679aa6291fa8aaa6a284864838a6cec5aa2"
+    },
+    "input/metrics.md": {
+      "bytes": 165,
+      "sha256": "223fc77780878752f3d7104a36a0a93c605b783f2b32100ca59d27612aaace75"
+    },
+    "input/policy.json": {
+      "bytes": 146,
+      "sha256": "914d5c51e9409a6c6ac9f6d9a228ff3dfbb5db733c3e9a1cba3b40b8215e2959"
+    },
+    "input/projection.json": {
+      "bytes": 2608,
+      "sha256": "bdd28eae7f2ecf22fdaacfc4e1f02d98fa4d4f557ca6c55b6dc9e1639e16bcda"
+    },
+    "input/schema.json": {
+      "bytes": 687,
+      "sha256": "1396dd72bdd8088f9547e8c3388bae6353296144a05caa7510827ab9d4e3c387"
+    },
+    "input/source.csv": {
+      "bytes": 1800418,
+      "sha256": "adefe4b8cb0fdc7ec0e3e5f6594035d60d6b2065ac37f7d4aa34a50162c27daf"
+    },
+    "input/source_dictionary.json": {
+      "bytes": 2190,
+      "sha256": "6316a9b6e270ed7d8fab23cd34100db7577973297c11bdcc9d6b834bada1cd3c"
+    }
+  },
+  "rows": [
+    [
+      "NaN|apr",
+      "NaN",
+      "apr",
+      6,
+      1351
+    ],
+    [
+      "NaN|aug",
+      "NaN",
+      "aug",
+      51,
+      6727
+    ],
+    [
+      "NaN|dec",
+      "NaN",
+      "dec",
+      3,
+      575
+    ],
+    [
+      "NaN|feb",
+      "NaN",
+      "feb",
+      13,
+      2575
+    ],
+    [
+      "NaN|jan",
+      "NaN",
+      "jan",
+      9,
+      634
+    ],
+    [
+      "NaN|jul",
+      "NaN",
+      "jul",
+      276,
+      60645
+    ],
+    [
+      "NaN|jun",
+      "NaN",
+      "jun",
+      4532,
+      1079835
+    ],
+    [
+      "NaN|mar",
+      "NaN",
+      "mar",
+      7,
+      1035
+    ],
+    [
+      "NaN|may",
+      "NaN",
+      "may",
+      7975,
+      2114237
+    ],
+    [
+      "NaN|nov",
+      "NaN",
+      "nov",
+      51,
+      10625
+    ],
+    [
+      "NaN|oct",
+      "NaN",
+      "oct",
+      50,
+      5623
+    ],
+    [
+      "NaN|sep",
+      "NaN",
+      "sep",
+      47,
+      1611
+    ],
+    [
+      "cellular|apr",
+      "cellular",
+      "apr",
+      2727,
+      823288
+    ],
+    [
+      "cellular|aug",
+      "cellular",
+      "aug",
+      5950,
+      1393426
+    ],
+    [
+      "cellular|dec",
+      "cellular",
+      "dec",
+      174,
+      58107
+    ],
+    [
+      "cellular|feb",
+      "cellular",
+      "feb",
+      2362,
+      590377
+    ],
+    [
+      "cellular|jan",
+      "cellular",
+      "jan",
+      1265,
+      344623
+    ],
+    [
+      "cellular|jul",
+      "cellular",
+      "jul",
+      5767,
+      1590152
+    ],
+    [
+      "cellular|jun",
+      "cellular",
+      "jun",
+      729,
+      198039
+    ],
+    [
+      "cellular|mar",
+      "cellular",
+      "mar",
+      417,
+      101092
+    ],
+    [
+      "cellular|may",
+      "cellular",
+      "may",
+      5331,
+      1392455
+    ],
+    [
+      "cellular|nov",
+      "cellular",
+      "nov",
+      3540,
+      908118
+    ],
+    [
+      "cellular|oct",
+      "cellular",
+      "oct",
+      557,
+      161064
+    ],
+    [
+      "cellular|sep",
+      "cellular",
+      "sep",
+      466,
+      141623
+    ],
+    [
+      "telephone|apr",
+      "telephone",
+      "apr",
+      199,
+      49387
+    ],
+    [
+      "telephone|aug",
+      "telephone",
+      "aug",
+      246,
+      51663
+    ],
+    [
+      "telephone|dec",
+      "telephone",
+      "dec",
+      37,
+      11794
+    ],
+    [
+      "telephone|feb",
+      "telephone",
+      "feb",
+      274,
+      64790
+    ],
+    [
+      "telephone|jan",
+      "telephone",
+      "jan",
+      129,
+      31056
+    ],
+    [
+      "telephone|jul",
+      "telephone",
+      "jul",
+      852,
+      196893
+    ],
+    [
+      "telephone|jun",
+      "telephone",
+      "jun",
+      80,
+      20458
+    ],
+    [
+      "telephone|mar",
+      "telephone",
+      "mar",
+      53,
+      14452
+    ],
+    [
+      "telephone|may",
+      "telephone",
+      "may",
+      460,
+      85164
+    ],
+    [
+      "telephone|nov",
+      "telephone",
+      "nov",
+      379,
+      86257
+    ],
+    [
+      "telephone|oct",
+      "telephone",
+      "oct",
+      131,
+      46080
+    ],
+    [
+      "telephone|sep",
+      "telephone",
+      "sep",
+      66,
+      25980
+    ]
+  ],
+  "schema": {
+    "cross": false,
+    "erp": false,
+    "headers": [
+      "group_key",
+      "contact",
+      "month",
+      "observations",
+      "duration_seconds",
+      "actual_hours",
+      "mean_seconds",
+      "scenario_observations",
+      "time_share",
+      "review_note"
+    ],
+    "limitations": "Rows are contact observations, not unique customers. month has no usable year; pdays=-1 is a no-previous-contact sentinel, not minus one day. y and duration are observed outcomes, not predictors or causal effects. NaN remains literal unknown.",
+    "mode": "capacity",
+    "new_report": true,
+    "source_columns": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "table": "Evidence",
+    "task_id": "CB-R2-012",
+    "visual": false
+  },
+  "stage": 3
+}

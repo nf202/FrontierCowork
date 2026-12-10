@@ -1,0 +1,7 @@
+{
+  "finding": "R020-TRUST: a solver-writable delivered flag cannot establish an earlier valid handover.",
+  "fix": "At stage5 collection the host invokes a backend-only capture. The backend mounts workspace read-only and writes immutable handover bytes to its isolated state volume. Stage6 scoring independently validates these bytes and binds the public receipt to their SHA.",
+  "isolation": "Solver has no trusted-state mount, backend shell or Docker socket. Backend capture is host-invoked, not an ERP API endpoint. Source/setup/author business logic unchanged.",
+  "missing_request": "A genuinely absent/invalid stage5 request is a collaboration failure; a missing/corrupt trusted capture is a verification error.",
+  "model_calls": 0
+}

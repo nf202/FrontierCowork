@@ -1,0 +1,100 @@
+{
+  "case": "apache_kafka_3_8_0",
+  "source_family": "apache_kafka",
+  "scope_family": "apache_kafka_3_8_0",
+  "source_docids": [
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140144.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140179.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140186.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140188.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140191.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140197.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140198.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140220.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140221.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140230.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140231.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140232.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140262.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140548.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140556.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140557.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140558.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140560.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140565.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140574.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140577.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140581.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg140613.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141549.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141579.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141596.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141598.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141601.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141609.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141658.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141664.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141686.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141805.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141806.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141824.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141832.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141842.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141845.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141856.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141858.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141879.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141927.html",
+    "https://www.mail-archive.com/dev@kafka.apache.org/msg141967.html"
+  ],
+  "source_pool_sha256": "d9986fa768a19751c468a9206b8c33cecf32aa32c1c4e52efbeadb6544578de1",
+  "author_spec_sha256": "b04452793e03ebf9263cdb91cc80a9facea940f45861960bf56c0d758dfba4df",
+  "limitations": [
+    "所有邮件均无附件；不能据此核验外部PR、JIRA、构建报告、制品或网页实际内容。",
+    "外部URL仅记录为报告链接，不表示已下载、签名验证或页面已更新。",
+    "KIP-853最终是否完成或延期的中间决策未在选定邮件中明确，不能推断。",
+    "文档包差异被判断为非阻塞不等于站点修正已经执行。",
+    "正式公告证明发布已宣布，但不能补足候选测试、代码合并或全部技术细节。",
+    "候选功能清单、候选间变更说明与行为复验可分别支持已纳入或已验证，但不必然证明具体PR的合并方式、执行人或执行时间；相应判断须注明证据层次。",
+    "部分转发或引用中的原始报告时间没有时区，历史表保留原文日期片段，不借用外层邮件偏移，也不据此制造事件先后冲突。"
+  ],
+  "author_status": "source_reviewed_and_calibrated_before_candidate",
+  "mail_body_policy": "novel body shown first; original full quoted message available on demand without loss",
+  "candidate_run": false,
+  "review_method": "stateless_model_source_audit_with_deterministic_manual_addendum",
+  "review_artifact": "review.json",
+  "expert_certification": false,
+  "localization": {
+    "language": "en",
+    "source_task_path": "harbor-tasks/cowork-dense50/tasks/cd033",
+    "source_task_sha256": "1e3ddc444d028251b762a2cd2655695d4a232ebaf9d74eb89816843f471d80ad",
+    "source_task_version": "1.0.0",
+    "translated": [
+      "title",
+      "prompt",
+      "instruction.md",
+      "runtime_handoff_instructions"
+    ],
+    "handoff_language": "en",
+    "source_emails_changed": false,
+    "attachments_changed": false,
+    "catalog_and_identity_rules_translated": false,
+    "model_evaluation": "not_run",
+    "previous_scores_apply": false
+  },
+  "revision": {
+    "version": "1.0.1-en",
+    "parent": "1.0.0-en",
+    "fix": "restore mbox-escaped >From lines dropped by quote stripping",
+    "messages": [
+      {
+        "message_id": "m030",
+        "restored_lines": [
+          "From this point, most changes should go to trunk."
+        ]
+      }
+    ],
+    "grading_changed": false,
+    "old_scores_apply": false
+  }
+}

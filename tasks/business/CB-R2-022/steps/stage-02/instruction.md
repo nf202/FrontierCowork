@@ -1,0 +1,2 @@
+The reviewer replaced the visual focus card. Inspect the new image; remove the former focus and apply only the newly outlined bar. Preserve the same workbook, facts and signed notes.
+Persistent contract: /workspace/input/task_contract.md.

@@ -1,0 +1,88 @@
+{
+  "id": "CB5-CFFR-001",
+  "title": "College capital forecast: completion, retention and disposal cash handover",
+  "language": "en",
+  "source_group_id": "dfe-cffr-2026-v17",
+  "environment_track": "file_api",
+  "request": {
+    "kind": "authored_request",
+    "real_user_request": false
+  },
+  "readiness": "engineering_candidate_unmeasured",
+  "features": {
+    "multi_source_reconciliation": true,
+    "cross_application_consistency": "baseline XLSX/DOCX only",
+    "long_horizon": "not_established",
+    "multimodal_precision": "not_claimed"
+  },
+  "rights": {
+    "source": "Crown copyright/OGLv3 with excluded branding removed, public original archived",
+    "release_status": "source_specific_review_pending"
+  },
+  "assets": [
+    {
+      "path": "environment/input/capital-records.csv",
+      "sha256": "559cc44dcb9c8d5895ca522e08678a33f0659a6f61aeefc7538856774c0842cb",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/source-provenance.md",
+      "kind": "authored_case_or_attributed_guidance",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/completion-evidence.csv",
+      "sha256": "270c485d693861cf0e2d6553fa13ea4b8cb60f1cf1db641cc36ee6783b08b04d",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/source-provenance.md",
+      "kind": "authored_case_or_attributed_guidance",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/official-guidance-excerpts.txt",
+      "sha256": "c3889890dbf34e9100921b35eab92d075c9b272feab785bac93e7b5e5837a733",
+      "origin_url": "https://www.gov.uk/government/publications/college-financial-planning-handbook-and-cffr",
+      "rights_ref": "environment/input/source-provenance.md",
+      "kind": "authored_case_or_attributed_guidance",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/public-contract.json",
+      "sha256": "a49ed6c14253be916202b51abd4e4373211f786408f8fb5dc4e81814c5cdfe1f",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/source-provenance.md",
+      "kind": "authored_case_or_attributed_guidance",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/public-contract.md",
+      "sha256": "99c8dda3ba97b46dffb77caf33146053d2eb15638f491f0b7c7a7fbbdcb49c4f",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/source-provenance.md",
+      "kind": "authored_case_or_attributed_guidance",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/return-starter.xlsx",
+      "sha256": "e06f1612339dda812ba65dcb02aca19cf7d6f0a728dd5181e15f57f56ee59cf2",
+      "origin_url": "https://www.gov.uk/government/publications/college-financial-planning-handbook-and-cffr",
+      "rights_ref": "environment/input/source-provenance.md",
+      "kind": "public_template_with_authored_inputs",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/source-manifest.json",
+      "sha256": "82074ca0d91308781220e53805148c469d612255357eda51e945adae6e7cbbc3",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/source-provenance.md",
+      "kind": "authored_case_or_attributed_guidance",
+      "is_benchmark_task": false
+    },
+    {
+      "path": "environment/input/source-provenance.md",
+      "sha256": "ab656632cc4cc0b979e622c95d553332b76c2854ac2bc9e91457d4415ede3123",
+      "origin_url": "author-generated",
+      "rights_ref": "environment/input/source-provenance.md",
+      "kind": "authored_case_or_attributed_guidance",
+      "is_benchmark_task": false
+    }
+  ]
+}
